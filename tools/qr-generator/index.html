@@ -197,6 +197,17 @@
       margin: 0;
     }
 
+    .backlink-note {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-navy);
+      padding: 1rem 1.2rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.58;
+      margin-bottom: 1.8rem;
+    }
+    .backlink-note strong { color: var(--brand-navy); }
     @media (max-width: 760px) {
       .qr-workspace { grid-template-columns: 1fr; }
       .trust-grid { grid-template-columns: 1fr; }
@@ -291,6 +302,10 @@
               <p id="tc3-p">The generator renders onto an isolated HTML5 canvas and exports a clean PNG or JPG image with a wide white quiet zone so every phone camera reads it reliably.</p>
             </div>
           </div>
+          <div class="backlink-note" id="backlink-box">
+            <strong id="bl-title">Share or link this free tool:</strong>
+            <span id="bl-text">If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to <code>https://carloslucas.de/tools/qr-generator/</code> so others can find a safe, no-trap alternative too.</span>
+          </div>
         </section>
 
         <aside class="index-card" aria-labelledby="bridge-title">
@@ -338,7 +353,9 @@
           fmtPng: 'PNG (Crisp / Print)', fmtJpg: 'JPG (Compact)',
           colBlack: 'Classic Black', colNavy: 'Editorial Navy',
           btnDl: function (f) { return 'Download QR Image (' + f.toUpperCase() + ')'; },
-          safetyNote: '100% local in your browser. Your URL never leaves your device, and a subtle grey attribution (carloslucas.de) sits quietly in the bottom margin without affecting any scanner.',
+          safetyNote: '100% local in your browser. Your URL never leaves your device, and a small grey note (powered by the book The Number on the Wall · ISBN: 9798146680767) sits quietly in the bottom-left margin.',
+          blTitle: 'Share or link this free tool:',
+          blText: 'If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to https://carloslucas.de/tools/qr-generator/ so others can find a safe, no-trap alternative too.',
           meta: '800 × 860 px · Direct static link',
           errEmpty: 'Please enter a website URL starting with https:// or http://.',
           errProtocol: 'Blocked for safety: only https:// and http:// website addresses are allowed.',
@@ -367,7 +384,9 @@
           fmtPng: 'PNG (Druck / Scharf)', fmtJpg: 'JPG (Kompakt)',
           colBlack: 'Klassisch Schwarz', colNavy: 'Buch-Navy',
           btnDl: function (f) { return 'QR-Bild herunterladen (' + f.toUpperCase() + ')'; },
-          safetyNote: '100 % lokal im Browser. Deine URL verlässt dein Gerät nicht. Unten im weißen Rand steht dezent in kleinem Grau „carloslucas.de“, ohne den Scanner zu stören.',
+          safetyNote: '100 % lokal im Browser. Deine URL verlässt dein Gerät nicht. Unten links steht dezent in kleinem Grau „powered by the book The Number on the Wall · ISBN: 9798146680767“, ohne den Scanner zu stören.',
+          blTitle: 'Teilen & Backlinks willkommen:',
+          blText: 'Wenn dir dieses kostenlose Werkzeug im Training, Blog oder Intranet hilft, freuen wir uns sehr über einen Backlink auf https://carloslucas.de/tools/qr-generator/, damit noch mehr Teams eine sichere Alternative ohne Abo-Falle finden.',
           meta: '800 × 860 px · Direkter statischer Link',
           errEmpty: 'Bitte gib eine Web-Adresse mit https:// oder http:// ein.',
           errProtocol: 'Aus Sicherheitsgründen blockiert: Es sind nur https://- und http://-Webadressen erlaubt.',
@@ -396,7 +415,9 @@
           fmtPng: 'PNG (Nítido / Impresión)', fmtJpg: 'JPG (Compacto)',
           colBlack: 'Negro clásico', colNavy: 'Azul editorial',
           btnDl: function (f) { return 'Descargar imagen QR (' + f.toUpperCase() + ')'; },
-          safetyNote: '100 % local en tu navegador. Tu URL no sale de tu dispositivo; en el margen inferior aparece de forma discreta y en gris pequeño «carloslucas.de».',
+          safetyNote: '100 % local en tu navegador. Tu URL no sale de tu dispositivo; abajo a la izquierda aparece en gris discreto «powered by the book The Number on the Wall · ISBN: 9798146680767».',
+          blTitle: 'Comparte o enlaza esta herramienta:',
+          blText: 'Si este generador te resulta útil en tu taller, web o blog, agradecemos mucho un enlace (backlink) a https://carloslucas.de/tools/qr-generator/ para ayudar a otros equipos a evitar trampas de suscripción.',
           meta: '800 × 860 px · Enlace directo estático',
           errEmpty: 'Introduce una dirección web válida con https:// o http://.',
           errProtocol: 'Bloqueado por seguridad: solo se permiten direcciones web https:// o http://.',
@@ -425,7 +446,9 @@
           fmtPng: 'PNG (Nítido / Impressão)', fmtJpg: 'JPG (Compacto)',
           colBlack: 'Preto clássico', colNavy: 'Azul editorial',
           btnDl: function (f) { return 'Descarregar imagem QR (' + f.toUpperCase() + ')'; },
-          safetyNote: '100 % local no teu navegador. O teu endereço nunca sai do dispositivo e uma assinatura discreta em cinzento claro (carloslucas.de) surge na margem inferior sem afetar a leitura.',
+          safetyNote: '100 % local no teu navegador. O teu endereço nunca sai do dispositivo e uma nota discreta em cinzento claro (powered by the book The Number on the Wall · ISBN: 9798146680767) surge no canto inferior esquerdo.',
+          blTitle: 'Partilha ou cria uma ligação:',
+          blText: 'Se este gerador ajudar a tua equipa, formação ou blogue, agradecemos muito um backlink para https://carloslucas.de/tools/qr-generator/ para que mais pessoas encontrem uma alternativa segura.',
           meta: '800 × 860 px · Ligação direta estática',
           errEmpty: 'Introduz um endereço web válido com https:// ou http://.',
           errProtocol: 'Bloqueado por segurança: apenas são permitidos endereços web https:// ou http://.',
@@ -525,12 +548,12 @@
           }
         }
 
-        // Subtle, small grey source attribution in bottom margin
+        // Subtle, small grey book attribution aligned bottom-left
         ctx.fillStyle = '#8A8A8A';
-        ctx.font = '600 15px "Avenir Next", "Segoe UI", Arial, sans-serif';
-        ctx.textAlign = 'center';
+        ctx.font = '600 13px "Avenir Next", "Segoe UI", Arial, sans-serif';
+        ctx.textAlign = 'left';
         ctx.textBaseline = 'middle';
-        ctx.fillText('carloslucas.de', W / 2, H - 24);
+        ctx.fillText('powered by the book The Number on the Wall · ISBN: 9798146680767', offsetX + quiet * modSize, H - 24);
       }
 
       function applyLang(lang) {
@@ -572,6 +595,8 @@
         document.getElementById('tc2-p').textContent = t.tc2P;
         document.getElementById('tc3-h').textContent = t.tc3H;
         document.getElementById('tc3-p').textContent = t.tc3P;
+        document.getElementById('bl-title').textContent = t.blTitle;
+        document.getElementById('bl-text').textContent = t.blText;
 
         document.getElementById('bridge-title').textContent = t.bridgeTitle;
         document.getElementById('bridge-body').innerHTML = t.bridgeBody;
