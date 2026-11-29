@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>XML gegen XSD prüfen einfach erklärt: Pflichtfelder verstehen ohne Programmieren | Carlos Lucas</title>
-  <meta name="description" content="Woher XML (1998) und XSD (2001) stammen, Unterschied zwischen wohlgeformt und XSD-valide, Vor- und Nachteile gegenüber CSV/JSON und wie Vorab-Prüfungen Scrum-Engpässe verhindern.">
+  <title>Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“ , Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen | Carlos Lucas</title>
+  <meta name="description" content="Warum E-Rechnungen und Lieferantenportale XML-Bestellungen mit kryptischen XSD-Fehlern ablehnen, was wohlgeformt vs. XSD-valide bedeutet und wie du den Fehler direkt in der richtigen Zeile korrigierst.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/de/news/xml-xsd-schema-pruefung-fuer-fachabteilungen/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://carloslucas.de/de/news/xml-xsd-schema-pruefung-fuer-fachabteilungen/">
-  <meta property="og:title" content="XML gegen XSD prüfen einfach erklärt: Pflichtfelder verstehen ohne Programmieren">
-  <meta property="og:description" content="Woher XML (1998) und XSD (2001) stammen, Unterschied zwischen wohlgeformt und XSD-valide, Vor- und Nachteile gegenüber CSV/JSON und wie Vorab-Prüfungen Scrum-Engpässe verhindern.">
+  <meta property="og:title" content="Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“ , Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen">
+  <meta property="og:description" content="Warum E-Rechnungen und Lieferantenportale XML-Bestellungen mit kryptischen XSD-Fehlern ablehnen, was wohlgeformt vs. XSD-valide bedeutet und wie du den Fehler direkt in der richtigen Zeile korrigierst.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "XML gegen XSD prüfen einfach erklärt: Pflichtfelder verstehen ohne Programmieren",
-    "description": "Woher XML (1998) und XSD (2001) stammen, Unterschied zwischen wohlgeformt und XSD-valide, Vor- und Nachteile gegenüber CSV/JSON und wie Vorab-Prüfungen Scrum-Engpässe verhindern.",
+    "headline": "Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“ , Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen",
+    "description": "Warum E-Rechnungen und Lieferantenportale XML-Bestellungen mit kryptischen XSD-Fehlern ablehnen, was wohlgeformt vs. XSD-valide bedeutet und wie du den Fehler direkt in der richtigen Zeile korrigierst.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "de",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "XML gegen XSD prüfen einfach erklärt: Pflichtfelder verstehen ohne Programmieren",
+        "name": "Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“ , Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen",
         "item": "https://carloslucas.de/de/news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,19 +117,19 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Praxis-Leitfaden · EDI, Rechnungen & Datenqualität</span>
-          <h1>XML gegen XSD prüfen einfach erklärt: Pflichtfelder verstehen ohne Programmieren</h1>
-          <p class="article-lead">Spätestens bei E-Rechnungen, Lieferanten-Bestellungen oder SEPA-Dateien meldet ein System plötzlich „XSD-Validierung fehlgeschlagen“. Erfahre, was XML und XSD sind und wie du Dateien sicher lokal prüfst, ohne vertrauliche Aufträge hochzuladen.</p>
+          <h1>Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“ , Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen</h1>
+          <p class="article-lead">Freitag, 16:40 Uhr. Die dringende Ersatzteil-Bestellung kommt vom Lieferantenportal zurück: „XSD Validation Failed“. Im Einkauf schaut jeder ratlos auf die Mail: Fehlt ein Pflichtfeld? Stimmt das Datumsformat nicht? Mit einem direkten Live-Editor findest und korrigierst du die genaue Zeile in 30 Sekunden , ganz ohne IT-Ticket.</p>
           <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 6 Min. Lesezeit</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. Kurze Historie: Warum XML & XSD bis heute den Geschäftsalltag tragen</h2><p>1998 veröffentlichte das W3C <strong>XML (Extensible Markup Language)</strong> als universelles Austauschformat zwischen verschiedenen Firmensystemen. 2001 folgte <strong>XSD (XML Schema Definition)</strong> als strenges Regelwerk: Welche Felder sind Pflicht, in welcher Reihenfolge stehen sie und welches Datums- oder Zahlenformat ist erlaubt?</p><p>Gerade bei E-Rechnungen, Bankdateien (SEPA), Zoll und ERP-Schnittstellen sind XML und XSD bis heute Standard.</p><h2>2. Wohlgeformt vs. XSD-valide: Der entscheidende Unterschied</h2><ul><li><strong>Wohlgeformtes XML:</strong> Jedes geöffnete Tag wie <code>&lt;OrderId&gt;</code> wird sauber mit <code>&lt;/OrderId&gt;</code> geschlossen. Inhaltlich können aber Pflichtfelder fehlen.</li><li><strong>XSD-valides XML:</strong> Die Datei erfüllt zusätzlich jede Regel aus dem XSD-Vertrag (Pflichtfelder, Attribute, Datumsformat <code>YYYY-MM-DD</code> und erlaubte Werte).</li></ul><h2>3. Vor- und Nachteile gegenüber CSV und JSON</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Format</th><th>Stärke</th><th>Schwäche</th></tr></thead><tbody><tr><td><strong>XML + XSD</strong></td><td>Strenge Vertragsprüfung (Typen, Reihenfolge, Pflichtfelder).</td><td>Viel Text; kryptische Fehlermeldungen ohne klaren Prüfer.</td></tr><tr><td><strong>CSV</strong></td><td>Direkt in Excel zu öffnen.</td><td>Keine eingebaute Datentyp- oder Pflichtfeld-Prüfung.</td></tr><tr><td><strong>JSON</strong></td><td>Schlank für moderne Web-APIs.</td><td>Benötigt separates JSON-Schema bzw. OpenAPI.</td></tr></tbody></table></div><h2>4. Die Brücke zu Scrum & „The Number on the Wall“</h2><p>In <em>The Number on the Wall</em> entstehen Verzögerungen dort, wo unvollständige Vorgänge weitergereicht werden und Tage später zurückprallen. Wer XML-Daten vor der Übergabe gegen das XSD prüft, spart sich tagelanges Rückfragen-Ping-Pong.</p>
+          <h2>Warum ausgerechnet XML & XSD bei Rechnungen und Bestellungen so streng sind</h2><p>Seit 1998 (<strong>XML</strong>) und 2001 (<strong>XSD</strong>) sichern elektronische Rechnungen, SEPA-Bankdateien und ERP-Bestellungen ihre Qualität über ein gemeinsames Regelwerk. Anders als bei einer losen CSV-Datei prüft das XSD gnadenlos jedes Datumsformat (<code>2026-11-29</code> statt <code>29.11.2026</code>), jedes Pflicht-Attribut und jede erlaubte Zahl.</p><h2>Wohlgeformt vs. XSD-valide (der kleine, aber teure Unterschied)</h2><ul><li><strong>Wohlgeformtes XML:</strong> Alle Klammern und Tags sind sauber geschlossen , technisch lesbar, aber vielleicht fehlt das Pflichtfeld <code>&lt;PartNumber&gt;</code>.</li><li><strong>XSD-valides XML:</strong> Jedes Pflichtfeld, jedes Attribut und jedes Format entspricht zu 100 % der Vorgabe des Empfängers.</li></ul><aside class="inline-try-note"><p>Willst du sofort sehen, wie das funktioniert? Wähle in unserem lokalen Prüfer einfach die Vorlage „Fehlerhaftes XML“: <a href="/tools/xml-xsd-validator/?lang=de">XML-gegen-XSD-Prüfer testen &rarr;</a></p></aside><h2>Schluss mit Lieferanten-Ping-Pong in Scrum</h2><p>In <em>The Number on the Wall</em> gehen ganze Tage verloren, weil unvollständige Vorgänge hin- und hergeschoben werden. Wer seine XML-Datei vor dem Versand kurz lokal gegen das XSD prüft, fängt Fehler sofort ab, bevor sie eine ganze Woche blockieren.</p>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Sicher und 100 % lokal im Browser ausprobieren</h3>
-          <p>Prüfe XML-Dateien gegen ein XSD-Schema zu 100 % lokal im Browser mit XXE-/DOCTYPE-Schutz, Pflichtfeld-Übersicht und verständlichen Fehlermeldungen.</p>
-          <a href="/tools/xml-xsd-validator/?lang=de" class="tool-cta-btn">XML-gegen-XSD-Prüfer öffnen</a>
+          <h3 id="try-tool-title">In 60 Sekunden selbst testen (100 % lokal, ohne Login)</h3>
+          <p>Öffne den XML-gegen-XSD-Prüfer, wähle „Fehlerhaftes XML (Fehler testen)“, klicke auf einen der roten „Zeile N“-Buttons und korrigiere den Wert direkt im Editor. Sobald alles stimmt, springt die Anzeige live auf Grün.</p>
+          <a href="/tools/xml-xsd-validator/?lang=de" class="tool-cta-btn">XML-gegen-XSD-Prüfer testen</a>
         </aside>
 
         <aside class="index-card" aria-labelledby="book-bridge-title">
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/de/news/">&larr; Zurück zu allen News & Leitfäden</a>
-          <a href="/tools/?lang=de">Alle 8 kostenlosen Tools öffnen &rarr;</a>
+          <a href="/tools/?lang=de">Alle 9 kostenlosen Tools öffnen &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>

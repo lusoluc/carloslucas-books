@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Validar XML contra XSD explicado para equipas de negócio | Carlos Lucas</title>
-  <meta name="description" content="Origem do XML e XSD, diferença entre XML bem formado e válido, vantagens face a CSV/JSON e como evitar devoluções.">
+  <title>Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos | Carlos Lucas</title>
+  <meta name="description" content="Porque os portais de fornecedores rejeitam encomendas XML, diferença entre bem formado e válido e como saltar direto para a linha certa.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/pt/news/validacao-xml-xsd-para-equipas-negocio/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:url" content="https://carloslucas.de/pt/news/validacao-xml-xsd-para-equipas-negocio/">
-  <meta property="og:title" content="Validar XML contra XSD explicado para equipas de negócio">
-  <meta property="og:description" content="Origem do XML e XSD, diferença entre XML bem formado e válido, vantagens face a CSV/JSON e como evitar devoluções.">
+  <meta property="og:title" content="Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos">
+  <meta property="og:description" content="Porque os portais de fornecedores rejeitam encomendas XML, diferença entre bem formado e válido e como saltar direto para a linha certa.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Validar XML contra XSD explicado para equipas de negócio",
-    "description": "Origem do XML e XSD, diferença entre XML bem formado e válido, vantagens face a CSV/JSON e como evitar devoluções.",
+    "headline": "Sexta-feira, 16:40: \"Falha na validação XSD\": Como corrigir ficheiros XML rejeitados em segundos",
+    "description": "Porque os portais de fornecedores rejeitam encomendas XML, diferença entre bem formado e válido e como saltar direto para a linha certa.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "pt-PT",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Validar XML contra XSD explicado para equipas de negócio",
+        "name": "Sexta-feira, 16:40: \"Falha na validação XSD\": Como corrigir ficheiros XML rejeitados em segundos",
         "item": "https://carloslucas.de/pt/news/validacao-xml-xsd-para-equipas-negocio/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,18 +117,18 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Guia prático · EDI, Faturas e Dados</span>
-          <h1>Validar XML contra XSD explicado para equipas de negócio</h1>
-          <p class="article-lead">Em faturas eletrónicas ou encomendas surge muitas vezes o erro "Falha na validação XSD". Descobre o que são XML e XSD e como validar ficheiros localmente sem enviar dados para servidores.</p>
+          <h1>Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos</h1>
+          <p class="article-lead">Sexta-feira às 16:40. A tua encomenda urgente volta rejeitada: "XSD Validation Failed". Ninguém sabe que campo falta nem porque a data falhou. Eis como encontrar e corrigir a linha exata em 30 segundos sem enviar dados para servidores.</p>
           <div class="article-meta">Por Carlos Lucas &middot; 29 de novembro de 2026 &middot; 6 min de leitura</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. Origem do XML e do XSD</h2><p>O W3C lançou o <strong>XML</strong> em 1998 e o <strong>XSD</strong> em 2001 como regra estrita para troca de encomendas, faturas e dados bancários.</p><h2>2. Bem formado vs. válido</h2><ul><li><strong>Bem formado:</strong> Etiquetas fechadas corretamente.</li><li><strong>Válido face ao XSD:</strong> Cumpre todos os campos obrigatórios, tipos e formatos de data.</li></ul><h2>3. Comparação rápida</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Formato</th><th>Vantagem</th><th>Desvantagem</th></tr></thead><tbody><tr><td><strong>XML + XSD</strong></td><td>Contrato estrito e fiável.</td><td>Verbosidade sem validador claro.</td></tr><tr><td><strong>CSV</strong></td><td>Direto no Excel.</td><td>Sem validação de tipos.</td></tr><tr><td><strong>JSON</strong></td><td>Leve para APIs.</td><td>Exige esquema separado.</td></tr></tbody></table></div><h2>4. Ligação a Scrum</h2><p>Validar os dados antes da passagem de tarefa evita devoluções e atrasos.</p>
+          <h2>Porque XML e XSD continuam essenciais em faturas e encomendas</h2><p>Desde 1998 (<strong>XML</strong>) e 2001 (<strong>XSD</strong>), faturas eletrónicas e encomendas ERP exigem datas exatas (<code>2026-11-29</code>) e campos obrigatórios.</p><h2>Bem formado vs. válido</h2><ul><li><strong>Bem formado:</strong> Etiquetas fechadas corretamente.</li><li><strong>Válido face ao XSD:</strong> Cumpre todos os campos obrigatórios e tipos.</li></ul><aside class="inline-try-note"><p>Testa já com o modelo de erros: <a href="/tools/xml-xsd-validator/?lang=pt">Abrir Validador XML vs. XSD &rarr;</a></p></aside>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Experimenta grátis e 100 % local no teu navegador</h3>
-          <p>Valida ficheiros XML contra um esquema XSD 100 % local no navegador com proteção XXE e tabela de campos obrigatórios.</p>
+          <h3 id="try-tool-title">Testa em 60 segundos (100 % local, sem registo)</h3>
+          <p>Abre o Validador XML vs. XSD, escolhe "XML com erros", clica num botão vermelho "Linha N" e corrige ao vivo no editor.</p>
           <a href="/tools/xml-xsd-validator/?lang=pt" class="tool-cta-btn">Abrir Validador XML vs. XSD</a>
         </aside>
 
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/pt/news/">&larr; Voltar a Notícias e Guias</a>
-          <a href="/tools/?lang=pt">Abrir as 8 ferramentas gratuitas &rarr;</a>
+          <a href="/tools/?lang=pt">Abrir as 9 ferramentas gratuitas &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/pt/">O livro</a> &middot; <a href="/pt/news/">Notícias</a> &middot; <a href="/tools/?lang=pt">Ferramentas</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/pt/">O livro</a> &middot; <a href="/pt/news/">Notícias</a> &middot; <a href="/tools/?lang=pt">Ferramentas</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Was ist YAML & OpenAPI (Swagger)? Schnittstellen als Fachbereich sicher lesen | Carlos Lucas</title>
-  <meta name="description" content="Herkunft von YAML und Swagger/OpenAPI, Vor- und Nachteile gegenüber Excel-Listen, wie Nicht-IT-Teams GET/POST und Pflichtfelder lesen und wie das Scrum-Übergaben beschleunigt.">
+  <title>Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen | Carlos Lucas</title>
+  <meta name="description" content="Warum Entwickler YAML statt Excel verschicken, was GET, POST und required für deinen Fachbereich wirklich bedeuten und wie du Dateien sicher lokal liest.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/de/news/yaml-openapi-swagger-fuer-fachabteilungen/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://carloslucas.de/de/news/yaml-openapi-swagger-fuer-fachabteilungen/">
-  <meta property="og:title" content="Was ist YAML & OpenAPI (Swagger)? Schnittstellen als Fachbereich sicher lesen">
-  <meta property="og:description" content="Herkunft von YAML und Swagger/OpenAPI, Vor- und Nachteile gegenüber Excel-Listen, wie Nicht-IT-Teams GET/POST und Pflichtfelder lesen und wie das Scrum-Übergaben beschleunigt.">
+  <meta property="og:title" content="Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen">
+  <meta property="og:description" content="Warum Entwickler YAML statt Excel verschicken, was GET, POST und required für deinen Fachbereich wirklich bedeuten und wie du Dateien sicher lokal liest.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Was ist YAML & OpenAPI (Swagger)? Schnittstellen als Fachbereich sicher lesen",
-    "description": "Herkunft von YAML und Swagger/OpenAPI, Vor- und Nachteile gegenüber Excel-Listen, wie Nicht-IT-Teams GET/POST und Pflichtfelder lesen und wie das Scrum-Übergaben beschleunigt.",
+    "headline": "Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen",
+    "description": "Warum Entwickler YAML statt Excel verschicken, was GET, POST und required für deinen Fachbereich wirklich bedeuten und wie du Dateien sicher lokal liest.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "de",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Was ist YAML & OpenAPI (Swagger)? Schnittstellen als Fachbereich sicher lesen",
+        "name": "Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen",
         "item": "https://carloslucas.de/de/news/yaml-openapi-swagger-fuer-fachabteilungen/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,18 +117,18 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Praxis-Leitfaden · Schnittstellen & Daten</span>
-          <h1>Was ist YAML & OpenAPI (Swagger)? Schnittstellen als Fachbereich sicher lesen</h1>
-          <p class="article-lead">Wenn die IT vor einem Abstimmungstermin eine „.yaml“- oder „Swagger“-Datei schickt, stehen Fachabteilungen oft vor einer Textwand. So liest du OpenAPI- und YAML-Dateien in Sekunden als klare Tabellen, ganz ohne Programmieren.</p>
+          <h1>Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen</h1>
+          <p class="article-lead">Fünf Minuten vor dem Abstimmungs-Call landet eine Datei namens „bestell-api.yaml“ in deinem Postfach. Du öffnest sie, siehst hunderte eingerückte Zeilen und denkst: „Ich wollte doch nur wissen, welche Felder Pflicht sind!“ Genau dafür gibt es einen viel einfacheren Weg.</p>
           <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 6 Min. Lesezeit</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. Kurze Historie: Warum es YAML und Swagger gibt</h2><p>2001 entstand <strong>YAML</strong> („YAML Ain't Markup Language“), um Konfigurationsdaten ohne sperrige XML-Klammern lesbar zu machen. 2011 entwickelte Tony Tam <strong>Swagger</strong> (heute der offene Standard <strong>OpenAPI</strong>), damit Schnittstellen einheitlich in einer einzigen YAML-Datei beschrieben werden können.</p><p>Statt veralteter Word- oder Excel-Tabellen arbeiten IT und Fachbereich damit theoretisch auf derselben Grundlage.</p><h2>2. Vor- und Nachteile für Fachanwender</h2><ul><li><strong>Vorteile:</strong> Eindeutige Liste aller Aktionen (Lesen, Anlegen, Ändern, Löschen), exakte Feldnamen und klare Kennzeichnung von Pflichtfeldern (<code>required</code>).</li><li><strong>Nachteile:</strong> Rohes YAML scheitert an einzelnen Leerzeichen, versteckt Felder hinter <code>$ref</code>-Verweisen, und das Einfügen in öffentliche Online-Editoren birgt Datenschutz-Risiken.</li></ul><h2>3. OpenAPI in 60 Sekunden verstehen</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Technischer Begriff</th><th>Bedeutung für den Fachbereich</th></tr></thead><tbody><tr><td><strong>GET</strong></td><td>Nur lesen / abfragen (z. B. Lagerbestand prüfen).</td></tr><tr><td><strong>POST</strong></td><td>Neuen Vorgang anlegen (z. B. Ersatzteil bestellen).</td></tr><tr><td><strong>PUT / PATCH</strong></td><td>Bestehenden Vorgang ändern.</td></tr><tr><td><strong>DELETE</strong></td><td>Vorgang stornieren oder löschen.</td></tr><tr><td><strong>required: true</strong></td><td>Pflichtfeld: Ohne diesen Wert lehnt das System die Eingabe ab.</td></tr></tbody></table></div><h2>4. Der Nutzen für Scrum & saubere Übergaben</h2><p>Unklare Schnittstellen sprengen in Scrum die <strong>Definition of Ready</strong>: Das Team startet in den Sprint und bleibt an Tag 4 stecken, weil ein Pflichtfeld fehlte. Wer die YAML-Struktur schon im Refinement gemeinsam prüft, spart ganze Sprints.</p>
+          <h2>Warum dir die IT keine Excel-Liste mehr schickt</h2><p>2001 entstand <strong>YAML</strong>, damit Datenstrukturen ohne sperrige Klammern lesbar bleiben. 2011 machte <strong>Swagger</strong> (heute <strong>OpenAPI</strong>) daraus den weltweiten Standard-Vertrag für Schnittstellen.</p><p>Der Vorteil: Es gibt genau eine verbindliche Wahrheit statt drei veralteter Word-Dateien. Der Nachteil: Für Nicht-ITler sieht rohes YAML trotzdem aus wie Programmcode, und vertrauliche Schnittstellen gehören nicht in öffentliche Web-Editoren.</p><h2>Vier Begriffe, mit denen du jede OpenAPI-Datei sofort verstehst</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Was dort steht</th><th>Was es für deinen Fachbereich bedeutet</th></tr></thead><tbody><tr><td><strong>GET</strong> (Grün)</td><td>Nur nachschauen (z. B. „Ist Teil #412 auf Lager?“). Es wird nichts verändert.</td></tr><tr><td><strong>POST</strong> (Blau)</td><td>Etwas Neues anlegen (z. B. „Neue Ersatzteil-Bestellung absenden“).</td></tr><tr><td><strong>PUT / PATCH</strong> (Gelb)</td><td>Einen bestehenden Vorgang ändern (z. B. Liefertermin anpassen).</td></tr><tr><td><strong>required: true</strong> (Rot)</td><td>Pflichtfeld: Wenn ihr das leer lasst, lehnt das System den Vorgang sofort ab.</td></tr></tbody></table></div><aside class="inline-try-note"><p>Liegt gerade eine .yaml- oder .json-Datei in deinem Postfach? Schau sie dir direkt als klare Tabelle an (100 % lokal): <a href="/tools/yaml-reader/?lang=de">Fachlichen YAML- & OpenAPI-Reader öffnen &rarr;</a></p></aside><h2>Warum das in Scrum ganze Sprints rettet</h2><p>Nichts bremst ein Team mehr aus als an Tag 6 eines Sprints zu merken, dass ein Pflichtfeld für die Kostenstelle fehlt, das niemand abgefragt hat. Wer die Pflichtfelder schon im Refinement gemeinsam prüft, spart sich tagelange Rückfragen.</p>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Sicher und 100 % lokal im Browser ausprobieren</h3>
-          <p>Ziehe eine .yaml- oder .json-Datei in unseren abgesicherten lokalen Reader (striktes JSON_SCHEMA, XSS-Schutz, 2-MB-Limit, kein Server-Upload), um Endpunkte und Pflichtfelder sofort zu prüfen.</p>
+          <h3 id="try-tool-title">In 60 Sekunden selbst testen (100 % lokal, ohne Login)</h3>
+          <p>Öffne unseren YAML- & OpenAPI-Reader und klicke auf die Vorlage „Ersatzteil-Bestell-API“. Sieh sofort, wie aus trockenen Textzeilen klare Endpunkt-Karten mit roten „Pflichtfeld“-Markierungen werden.</p>
           <a href="/tools/yaml-reader/?lang=de" class="tool-cta-btn">Fachlichen YAML- & OpenAPI-Reader öffnen</a>
         </aside>
 
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/de/news/">&larr; Zurück zu allen News & Leitfäden</a>
-          <a href="/tools/?lang=de">Alle 8 kostenlosen Tools öffnen &rarr;</a>
+          <a href="/tools/?lang=de">Alle 9 kostenlosen Tools öffnen &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>

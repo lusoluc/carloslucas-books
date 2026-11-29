@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams) | Carlos Lucas</title>
-  <meta name="description" content="Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.">
+  <title>Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt | Carlos Lucas</title>
+  <meta name="description" content="Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML und Mermaid funktionieren, wofür alle 9 Diagrammtypen plus Swimlanes gut sind und wie du sie in 60 Sekunden ohne Code testest.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/">
-  <meta property="og:title" content="PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)">
-  <meta property="og:description" content="Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.">
+  <meta property="og:title" content="Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt">
+  <meta property="og:description" content="Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML und Mermaid funktionieren, wofür alle 9 Diagrammtypen plus Swimlanes gut sind und wie du sie in 60 Sekunden ohne Code testest.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)",
-    "description": "Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.",
+    "headline": "Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt",
+    "description": "Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML und Mermaid funktionieren, wofür alle 9 Diagrammtypen plus Swimlanes gut sind und wie du sie in 60 Sekunden ohne Code testest.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "de",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)",
+        "name": "Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt",
         "item": "https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,19 +117,19 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Praxis-Leitfaden · Prozess- & UML-Diagramme</span>
-          <h1>PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)</h1>
-          <p class="article-lead">Man muss nicht programmieren können, um saubere Prozessabläufe zu zeichnen. Erfahre, woher „Diagrams as Code“ (PlantUML und Mermaid) stammt, wofür welcher der 9 Diagrammtypen gedacht ist und wie Swimlanes Engpässe in Scrum aufdecken.</p>
+          <h1>Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt</h1>
+          <p class="article-lead">Du hast zwei Stunden lang Kästchen und Pfeile in PowerPoint ausgerichtet. Dann sagt jemand in der Runde: „Können wir da in der Mitte noch eine Freigabe einfügen?“ Zack, zwanzig Pfeile sind zerschossen. Genau aus diesem Ärger heraus entstanden PlantUML und Mermaid.</p>
           <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 7 Min. Lesezeit</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. Woher PlantUML und Mermaid stammen</h2><p>Jahrzehntelang bedeutete Prozess-Zeichnen: Kästchen in Visio oder PowerPoint herumschieben, bis ein neuer Schritt zwanzig Pfeile zerschoss. 2009 entwickelte Arnaud Roques deshalb <strong>PlantUML</strong> nach dem Prinzip „Diagramme als Text“: Man schreibt kurze Zeilen wie <code>A -&gt; B : Anfrage</code> und das Layout entsteht automatisch.</p><p>2014 brachte Knut Sveidqvist mit <strong>Mermaid</strong> eine verwandte Text-Syntax direkt in Browser, Markdown-Notizen, Confluence und Notion. Beide Standards sind heute weit verbreitet, weil Textdateien leicht editierbar bleiben und nicht in teuren Spezialformaten eingesperrt sind.</p><h2>2. Vor- und Nachteile gegenüber klassischen Zeichenprogrammen</h2><ul><li><strong>Vorteile:</strong> Kein manuelles Pfeile-Zurechtrücken, extrem schnelle Änderungen im Workshop, klare Versionierbarkeit und direkte Wiederverwendung in Wikis.</li><li><strong>Nachteile:</strong> Reine Text-Syntax wirkt auf Fachabteilungen oft abschreckend. Zudem senden klassische PlantUML-Web-Editoren vertrauliche Prozessdaten an externe Server, sofern sie nicht 100 % lokal im Browser laufen.</li></ul><h2>3. Alle 9 Diagrammtypen plus Swimlanes im Überblick</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Diagrammtyp</th><th>Was wird gezeigt?</th><th>Praxisbeispiel außerhalb der IT</th></tr></thead><tbody><tr><td><strong>Aktivität (+ Swimlanes)</strong></td><td>Ablauf mit Ja/Nein-Entscheidungen, Wartezeiten und Abteilungs-Bahnen.</td><td>Reklamation über Service-Desk, Lager und Logistik.</td></tr><tr><td><strong>Sequenzdiagramm</strong></td><td>Wer sendet wann welche Information an wen.</td><td>Kunde &rarr; Service-Desk &rarr; Lager-Übergaben.</td></tr><tr><td><strong>Zustandsdiagramm</strong></td><td>Status-Lebenszyklus eines Vorgangs.</td><td>Bestellung: Neu &rarr; In Prüfung &rarr; Wartet &rarr; Erledigt.</td></tr><tr><td><strong>Anwendungsfall (Use Case)</strong></td><td>Welche Rollen welche Ziele im System verfolgen.</td><td>HR-Leitung und Bewerber im Onboarding-Portal.</td></tr><tr><td><strong>Klassendiagramm</strong></td><td>Aufbau von Geschäftsobjekten und Regeln.</td><td>Bestellung verknüpft mit Lieferant und Rechnung.</td></tr><tr><td><strong>Objektdiagramm</strong></td><td>Konkretes Beispiel mit echten Werten.</td><td>auftrag412 : Bestellung (Status = Offen, Tage = 3).</td></tr><tr><td><strong>Komponentendiagramm</strong></td><td>Bausteine und Schnittstellen eines Betriebs.</td><td>Web-Portal &rarr; Auftragsservice &rarr; ERP-Anbindung.</td></tr><tr><td><strong>Verteilungsdiagramm</strong></td><td>Wo Systeme und Daten technisch laufen.</td><td>Büro-Browser &rarr; Cloud &rarr; Archiv-Datenbank.</td></tr><tr><td><strong>Zeitverlauf (Timing)</strong></td><td>Zustandswechsel exakt entlang einer Zeitachse.</td><td>Eingangsprüfung bei 0 Min., 5 Min., 15 Min. und 1 Tag.</td></tr></tbody></table></div><h2>4. Die Brücke zu Scrum & „The Number on the Wall“</h2><p>In <em>The Number on the Wall</em> zeigt sich schnell: Teams scheitern selten an zu langsamem Arbeiten, sondern an unsichtbaren Wartezeiten und Übergaben zwischen Abteilungen.</p><p>Wenn man im Sprint Review oder in der Retrospektive <strong>Swimlanes</strong> nach Rollen und explizite <strong>Wartezeiten</strong> („1 Tag warten“) einzeichnet, sieht das gesamte Team sofort, wo Vorgänge liegen bleiben.</p>
+          <h2>Montagmorgen in PowerPoint vs. „Diagramme als Text“</h2><p>2009 hatte der französische Entwickler Arnaud Roques genug vom ewigen Kästchen-Schieben und erfand <strong>PlantUML</strong>. Seine Idee war verblüffend einfach: Man beschreibt die Schritte als schlichten Text, und der Computer kümmert sich automatisch um saubere Linien. 2014 zog Knut Sveidqvist mit <strong>Mermaid</strong> nach, damit solche Diagramme direkt in Webseiten, Wikis und Markdown-Notizen erscheinen.</p><p>Für Fachabteilungen heißt das: Nie wieder schiefe Pfeile, und eine Änderung während eines Meetings dauert zehn Sekunden statt eines halben Nachmittags.</p><h2>Ehrlich abgewogen: Was bringt es, wo hakt es?</h2><ul><li><strong>Das gewinnst du:</strong> Immer saubere Abstände, blitzschnelle Änderungen im Workshop und keine teuren Lizenz-Dateien, die niemand öffnen kann.</li><li><strong>Hier stolpern Einsteiger:</strong> Vor einem leeren Textfenster PlantUML-Befehle tippen zu müssen schreckt Nicht-ITler ab. Außerdem schicken viele Online-Editoren vertrauliche Firmenabläufe an fremde Server. Darum haben wir die Klick-Oberfläche direkt davor gebaut, komplett lokal im Browser.</li></ul><aside class="inline-try-note"><p>Du willst direkt sehen, wie sich ein Ablauf beim Klicken selbst zeichnet? Probiere Swimlanes und eine 1-Tag-Wartezeit sofort aus: <a href="/tools/flow-builder/?lang=de">Prozess- & UML-Flow-Builder testen &rarr;</a></p></aside><h2>Alle 9 Diagrammtypen plus Swimlanes (ohne IT-Chinesisch)</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Diagrammtyp</th><th>Welche Frage beantwortet es?</th><th>Beispiel aus dem Büroalltag</th></tr></thead><tbody><tr><td><strong>Aktivität (+ Swimlanes)</strong></td><td>Was passiert Schritt für Schritt und welche Abteilung ist dran?</td><td>Eine Reklamation wandert von Service-Desk über Lager zu Logistik.</td></tr><tr><td><strong>Sequenzdiagramm</strong></td><td>Wer fragt wen, und wer wartet auf welche Antwort?</td><td>Kunde &rarr; Service-Desk &rarr; Lager prüft Teil #412.</td></tr><tr><td><strong>Zustandsdiagramm</strong></td><td>Welche Status durchläuft ein Vorgang bis zum Abschluss?</td><td>Neu &rarr; In Prüfung &rarr; Wartet 1 Tag &rarr; Erledigt.</td></tr><tr><td><strong>Anwendungsfall (Use Case)</strong></td><td>Wer nutzt ein System mit welchem Ziel?</td><td>Bewerber und HR-Leitung im Onboarding-Portal.</td></tr><tr><td><strong>Klassendiagramm</strong></td><td>Welche Geschäftsregeln verbinden unsere Stammdaten?</td><td>Eine Bestellung gehört immer zu einem Lieferanten und einer Rechnung.</td></tr><tr><td><strong>Objektdiagramm</strong></td><td>Wie sieht ein konkreter Einzelfall heute mit echten Zahlen aus?</td><td>auftrag412 : Bestellung mit Status = Offen und Tage = 3.</td></tr><tr><td><strong>Komponentendiagramm</strong></td><td>Welche Bereiche oder Systeme greifen ineinander?</td><td>Web-Portal &rarr; Auftragsservice &rarr; ERP-Anbindung.</td></tr><tr><td><strong>Verteilungsdiagramm</strong></td><td>Wo liegen und laufen unsere Werkzeuge technisch?</td><td>Büro-Browser &rarr; Cloud &rarr; Archiv-Datenbank.</td></tr><tr><td><strong>Zeitverlauf (Timing)</strong></td><td>Was passiert genau bei Minute 0, Minute 5 und Tag 1?</td><td>Eingangs-Check alle 5 Min. vs. Abholung nach 1 Tag.</td></tr></tbody></table></div><h2>Was das mit Scrum & „The Number on the Wall“ zu tun hat</h2><p>In <em>The Number on the Wall</em> merken George und Janet schnell: Ihre Leute arbeiten nicht zu langsam. Die Arbeit versickert in unsichtbaren Lücken zwischen Abteilungen, weil ein Vorgang zwei Tage unbemerkt auf dem falschen Schreibtisch liegt.</p><p>Sobald du <strong>Swimlanes</strong> nach Abteilungen einschaltest und ehrliche <strong>Wartezeiten</strong> („1 Tag warten“) einfügst, sieht jeder im Sprint Review oder in der Retrospektive auf einen Blick, wo die Zeit wirklich verloren geht.</p>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Sicher und 100 % lokal im Browser ausprobieren</h3>
-          <p>Probiere alle 9 Diagrammtypen, optionale Swimlanes nach Rolle, Wartezeiten (z. B. 1 Tag) und Intervall-Checks (alle 5 Min.) per Click & Drop direkt lokal im Browser aus.</p>
-          <a href="/tools/flow-builder/?lang=de" class="tool-cta-btn">Prozess- & UML-Flow-Builder öffnen</a>
+          <h3 id="try-tool-title">In 60 Sekunden selbst testen (100 % lokal, ohne Login)</h3>
+          <p>Öffne unseren Click-&-Drop-Builder, setze den Haken bei „Swimlanes (nach Rolle)“ und klicke auf „+ Warten (1 Tag)“ oder „+ Frequenz (5 Min.)“. Schau zu, wie Grafik und PlantUML-Code live entstehen, ohne dass Daten deinen Rechner verlassen.</p>
+          <a href="/tools/flow-builder/?lang=de" class="tool-cta-btn">Prozess- & UML-Flow-Builder testen</a>
         </aside>
 
         <aside class="index-card" aria-labelledby="book-bridge-title">
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/de/news/">&larr; Zurück zu allen News & Leitfäden</a>
-          <a href="/tools/?lang=de">Alle 8 kostenlosen Tools öffnen &rarr;</a>
+          <a href="/tools/?lang=de">Alle 9 kostenlosen Tools öffnen &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>

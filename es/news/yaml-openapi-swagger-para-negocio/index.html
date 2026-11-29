@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Qué es YAML y OpenAPI (Swagger): cómo leer especificaciones API en negocio | Carlos Lucas</title>
-  <meta name="description" content="Historia de YAML y Swagger/OpenAPI, ventajas frente a Excel, cómo entender GET/POST y campos obligatorios sin programar.">
+  <title>¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar | Carlos Lucas</title>
+  <meta name="description" content="Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
-  <meta property="og:title" content="Qué es YAML y OpenAPI (Swagger): cómo leer especificaciones API en negocio">
-  <meta property="og:description" content="Historia de YAML y Swagger/OpenAPI, ventajas frente a Excel, cómo entender GET/POST y campos obligatorios sin programar.">
+  <meta property="og:title" content="¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar">
+  <meta property="og:description" content="Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Qué es YAML y OpenAPI (Swagger): cómo leer especificaciones API en negocio",
-    "description": "Historia de YAML y Swagger/OpenAPI, ventajas frente a Excel, cómo entender GET/POST y campos obligatorios sin programar.",
+    "headline": "¿TI te envió un archivo \".yaml\"? Cómo leer Swagger y OpenAPI sin saber programar",
+    "description": "Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "es-ES",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Qué es YAML y OpenAPI (Swagger): cómo leer especificaciones API en negocio",
+        "name": "¿TI te envió un archivo \".yaml\"? Cómo leer Swagger y OpenAPI sin saber programar",
         "item": "https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,18 +117,18 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Guía práctica · Interfaces y Datos</span>
-          <h1>Qué es YAML y OpenAPI (Swagger): cómo leer especificaciones API en negocio</h1>
-          <p class="article-lead">Cuando TI envía un archivo ".yaml" o "Swagger", los equipos de negocio suelen quedarse bloqueados. Aprende qué son YAML y OpenAPI y cómo leerlos en tablas claras sin programar.</p>
+          <h1>¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar</h1>
+          <p class="article-lead">Cinco minutos antes de la reunión, TI envía un archivo llamado "pedidos-api.yaml". Lo abres y ves cientos de líneas con sangrías cuando solo querías saber qué campos son obligatorios. Así se lee en 60 segundos.</p>
           <div class="article-meta">Por Carlos Lucas &middot; 29 de noviembre de 2026 &middot; 6 min de lectura</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. Breve historia de YAML y Swagger</h2><p>En 2001 nació <strong>YAML</strong> para leer configuraciones sin etiquetas XML pesadas. En 2011 apareció <strong>Swagger</strong> (hoy <strong>OpenAPI</strong>) para describir interfaces en un único archivo estructurado.</p><h2>2. Ventajas y desventajas para negocio</h2><ul><li><strong>Ventajas:</strong> Lista exacta de acciones y campos obligatorios (<code>required</code>).</li><li><strong>Inconvenientes:</strong> El texto crudo es difícil de leer y subir archivos internos a editores públicos puede filtrar datos.</li></ul><h2>3. Cómo leer OpenAPI en 60 segundos</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Término técnico</th><th>Significado para negocio</th></tr></thead><tbody><tr><td><strong>GET</strong></td><td>Solo lectura (consultar stock o estado).</td></tr><tr><td><strong>POST</strong></td><td>Crear un registro nuevo.</td></tr><tr><td><strong>PUT / PATCH</strong></td><td>Modificar un registro existente.</td></tr><tr><td><strong>DELETE</strong></td><td>Anular o borrar.</td></tr><tr><td><strong>required: true</strong></td><td>Campo obligatorio sin el cual el sistema rechaza el envío.</td></tr></tbody></table></div><h2>4. Conexión con Scrum</h2><p>Revisar juntos los campos obligatorios en el Refinamiento evita bloqueos a mitad del Sprint.</p>
+          <h2>Por qué ya no usan Word ni Excel</h2><p>Desde 2001 (<strong>YAML</strong>) y 2011 (<strong>Swagger / OpenAPI</strong>), los equipos describen integraciones en un único archivo para evitar documentos desactualizados.</p><h2>Cuatro palabras clave para negocio</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Término</th><th>Significado real</th></tr></thead><tbody><tr><td><strong>GET</strong></td><td>Solo consultar sin cambiar nada.</td></tr><tr><td><strong>POST</strong></td><td>Crear un registro nuevo.</td></tr><tr><td><strong>PUT / PATCH</strong></td><td>Modificar un dato existente.</td></tr><tr><td><strong>required: true</strong></td><td>Campo obligatorio sin el cual el sistema rechaza el envío.</td></tr></tbody></table></div><aside class="inline-try-note"><p>¿Tienes un archivo .yaml o .json ahora mismo? Ábrelo sin subir nada a internet: <a href="/tools/yaml-reader/?lang=es">Abrir Lector YAML y OpenAPI &rarr;</a></p></aside><h2>Ahorro real en Scrum</h2><p>Revisar juntos los campos obligatorios en el Refinamiento evita bloqueos a mitad del Sprint.</p>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Pruébalo gratis y 100 % local en tu navegador</h3>
-          <p>Abre o arrastra tu archivo .yaml o .json en nuestro lector local seguro (JSON_SCHEMA estricto, sin XSS, límite 2 MB, cero subidas a servidores).</p>
+          <h3 id="try-tool-title">Pruébalo en 60 segundos (100 % local, sin registro)</h3>
+          <p>Abre nuestro Lector YAML y OpenAPI con la plantilla de ejemplo y verás cada campo obligatorio marcado en rojo al instante.</p>
           <a href="/tools/yaml-reader/?lang=es" class="tool-cta-btn">Abrir Lector YAML y OpenAPI</a>
         </aside>
 
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/es/news/">&larr; Volver a Noticias y Guías</a>
-          <a href="/tools/?lang=es">Ver las 8 herramientas gratuitas &rarr;</a>
+          <a href="/tools/?lang=es">Ver las 9 herramientas gratuitas &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/es/">El libro</a> &middot; <a href="/es/news/">Noticias</a> &middot; <a href="/tools/?lang=es">Herramientas</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/es/">El libro</a> &middot; <a href="/es/news/">Noticias</a> &middot; <a href="/tools/?lang=es">Herramientas</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>

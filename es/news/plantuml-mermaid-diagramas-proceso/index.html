@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PlantUML, Mermaid y los 9 tipos de diagrama explicados para equipos no técnicos | Carlos Lucas</title>
-  <meta name="description" content="Origen de PlantUML y Mermaid, ventajas y desventajas frente a Visio, los 9 tipos de diagrama UML y Swimlanes explicados con ejemplos reales.">
+  <title>Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga | Carlos Lucas</title>
+  <meta name="description" content="Adiós a mover cajas a mano: cómo funcionan PlantUML y Mermaid, para qué sirve cada uno de los 9 tipos de diagrama más Swimlanes y cómo probarlos en 60 segundos.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
   <link rel="canonical" href="https://carloslucas.de/es/news/plantuml-mermaid-diagramas-proceso/">
@@ -17,8 +17,8 @@
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://carloslucas.de/es/news/plantuml-mermaid-diagramas-proceso/">
-  <meta property="og:title" content="PlantUML, Mermaid y los 9 tipos de diagrama explicados para equipos no técnicos">
-  <meta property="og:description" content="Origen de PlantUML y Mermaid, ventajas y desventajas frente a Visio, los 9 tipos de diagrama UML y Swimlanes explicados con ejemplos reales.">
+  <meta property="og:title" content="Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga">
+  <meta property="og:description" content="Adiós a mover cajas a mano: cómo funcionan PlantUML y Mermaid, para qué sirve cada uno de los 9 tipos de diagrama más Swimlanes y cómo probarlos en 60 segundos.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261128">
@@ -26,8 +26,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "PlantUML, Mermaid y los 9 tipos de diagrama explicados para equipos no técnicos",
-    "description": "Origen de PlantUML y Mermaid, ventajas y desventajas frente a Visio, los 9 tipos de diagrama UML y Swimlanes explicados con ejemplos reales.",
+    "headline": "Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga",
+    "description": "Adiós a mover cajas a mano: cómo funcionan PlantUML y Mermaid, para qué sirve cada uno de los 9 tipos de diagrama más Swimlanes y cómo probarlos en 60 segundos.",
     "datePublished": "2026-11-29",
     "dateModified": "2026-11-29",
     "inLanguage": "es-ES",
@@ -63,7 +63,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "PlantUML, Mermaid y los 9 tipos de diagrama explicados para equipos no técnicos",
+        "name": "Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga",
         "item": "https://carloslucas.de/es/news/plantuml-mermaid-diagramas-proceso/"
       }
     ]
@@ -82,6 +82,10 @@
     .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
     .article-prose p, .article-prose ul { max-width: 68ch; }
     .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
     .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
     .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
     .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
@@ -113,19 +117,19 @@
       <article class="doc-sheet article-sheet">
         <header class="article-header">
           <span class="eyebrow">Guía práctica · Diagramas de Proceso y UML</span>
-          <h1>PlantUML, Mermaid y los 9 tipos de diagrama explicados para equipos no técnicos</h1>
-          <p class="article-lead">No hace falta programar para dibujar flujos claros. Descubre de dónde vienen PlantUML y Mermaid, qué muestra cada uno de los 9 tipos de diagrama y cómo los carriles (Swimlanes) destapan cuellos de botella en Scrum.</p>
+          <h1>Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga</h1>
+          <p class="article-lead">Pasas dos horas alineando cajas en PowerPoint. Alguien dice: "¿Podemos añadir una aprobación en medio?" y veinte flechas se descuadran. De esa frustración nacieron PlantUML y Mermaid.</p>
           <div class="article-meta">Por Carlos Lucas &middot; 29 de noviembre de 2026 &middot; 7 min de lectura</div>
         </header>
 
         <div class="article-prose">
-          <h2>1. De dónde vienen PlantUML y Mermaid</h2><p>Durante años, dibujar un proceso significaba mover cajas a mano en Visio o PowerPoint. En 2009, Arnaud Roques creó <strong>PlantUML</strong> bajo la idea de "Diagramas como texto": escribes líneas simples y el sistema ordena las flechas solo.</p><p>En 2014, Knut Sveidqvist lanzó <strong>Mermaid</strong> para llevar esa misma simplicidad al navegador, Markdown y wikis de equipo.</p><h2>2. Ventajas e inconvenientes frente a herramientas clásicas</h2><ul><li><strong>Ventajas:</strong> Diseño automático, edición rápida en reuniones y sin archivos propietarios cerrados.</li><li><strong>Inconvenientes:</strong> La sintaxis pura asusta al principio, y muchos editores PlantUML envían tus procesos a servidores externos si no se ejecutan localmente.</li></ul><h2>3. Los 9 tipos de diagrama y Swimlanes en lenguaje claro</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Tipo de diagrama</th><th>Qué muestra</th><th>Ejemplo fuera de TI</th></tr></thead><tbody><tr><td><strong>Actividad (+ Swimlanes)</strong></td><td>Pasos, decisiones Sí/No, esperas y carriles por área.</td><td>Reclamación entre Atención, Almacén y Logística.</td></tr><tr><td><strong>Secuencia</strong></td><td>Quién envía qué a quién en el tiempo.</td><td>Cliente &rarr; Atención &rarr; Almacén.</td></tr><tr><td><strong>Estados</strong></td><td>Ciclo de vida de un caso.</td><td>Pedido: Nuevo &rarr; Revisión &rarr; Espera &rarr; Cerrado.</td></tr><tr><td><strong>Casos de uso</strong></td><td>Actores y objetivos frente al sistema.</td><td>RR. HH. y candidato en el portal.</td></tr><tr><td><strong>Clases</strong></td><td>Estructura de conceptos y reglas.</td><td>Pedido unido a Proveedor y Factura.</td></tr><tr><td><strong>Objetos</strong></td><td>Ejemplo concreto con datos reales.</td><td>pedido412 : Pedido (estado = Abierto).</td></tr><tr><td><strong>Componentes</strong></td><td>Módulos e interfaces del negocio.</td><td>Portal web &rarr; Servicio &rarr; ERP.</td></tr><tr><td><strong>Despliegue</strong></td><td>Dónde corre cada herramienta.</td><td>Navegador &rarr; Nube &rarr; Base de datos.</td></tr><tr><td><strong>Tiempos (Timing)</strong></td><td>Cambios exactos en el eje temporal.</td><td>Control a los 0 min, 5 min, 15 min y 1 día.</td></tr></tbody></table></div><h2>4. Conexión con Scrum y The Number on the Wall</h2><p>En <em>The Number on the Wall</em>, los retrasos nacen en las esperas entre áreas. Usar <strong>Swimlanes</strong> y bloques de espera hace visible ese tiempo muerto en segundos durante una Retrospectiva.</p>
+          <h2>Lunes por la mañana en PowerPoint vs. "Diagramas como texto"</h2><p>En 2009, Arnaud Roques creó <strong>PlantUML</strong> para dejar de pelear con flechas manuales: describes los pasos en texto simple y el ordenador ordena el dibujo. En 2014, Knut Sveidqvist creó <strong>Mermaid</strong> para llevarlo directamente al navegador y wikis.</p><h2>Ventajas y límites reales</h2><ul><li><strong>Lo bueno:</strong> Diseño siempre limpio, cambios en segundos durante una reunión y texto abierto.</li><li><strong>El freno habitual:</strong> Escribir código desde cero asusta si no eres programador, y muchos editores online envían tus procesos a servidores externos. Por eso lo ejecutamos 100 % local con botones visuales.</li></ul><aside class="inline-try-note"><p>¿Quieres ver cómo se dibuja solo mientras haces clic? Prueba ahora los carriles y esperas: <a href="/tools/flow-builder/?lang=es">Probar Constructor de Flujos y UML &rarr;</a></p></aside><h2>Los 9 tipos de diagrama y Swimlanes en lenguaje claro</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Tipo</th><th>Qué pregunta responde</th><th>Ejemplo cotidiano</th></tr></thead><tbody><tr><td><strong>Actividad (+ Swimlanes)</strong></td><td>¿Qué pasa paso a paso y qué área actúa?</td><td>Reclamación entre Atención, Almacén y Logística.</td></tr><tr><td><strong>Secuencia</strong></td><td>¿Quién pide qué y quién espera respuesta?</td><td>Cliente &rarr; Atención &rarr; Almacén.</td></tr><tr><td><strong>Estados</strong></td><td>¿Por qué fases pasa un caso?</td><td>Nuevo &rarr; Revisión &rarr; Espera 1 día &rarr; Cerrado.</td></tr><tr><td><strong>Casos de uso</strong></td><td>¿Quién usa el portal y para qué?</td><td>RR. HH. y candidato en el portal.</td></tr><tr><td><strong>Clases</strong></td><td>¿Cómo se conectan las reglas del negocio?</td><td>Pedido unido a Proveedor y Factura.</td></tr><tr><td><strong>Objetos</strong></td><td>¿Cómo luce un caso real con datos hoy?</td><td>pedido412 : Pedido (estado = Abierto).</td></tr><tr><td><strong>Componentes</strong></td><td>¿Qué módulos se conectan entre sí?</td><td>Portal Web &rarr; Servicio &rarr; ERP.</td></tr><tr><td><strong>Despliegue</strong></td><td>¿Dónde corre cada pieza?</td><td>Navegador &rarr; Nube &rarr; Base de datos.</td></tr><tr><td><strong>Tiempos (Timing)</strong></td><td>¿Qué cambia en el minuto 0, 5 y día 1?</td><td>Control cada 5 min vs. recogida en 1 día.</td></tr></tbody></table></div><h2>Conexión con Scrum y The Number on the Wall</h2><p>En <em>The Number on the Wall</em>, los retrasos ocurren en los huecos invisibles entre áreas. Activar <strong>Swimlanes</strong> y bloques de espera convierte quejas vagas en una imagen compartida en 30 segundos.</p>
         </div>
 
         <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Pruébalo gratis y 100 % local en tu navegador</h3>
-          <p>Prueba los 9 tipos de diagrama, Swimlanes opcionales por rol, esperas (1 día) y revisiones cada 5 min con clic y arrastre en tu navegador.</p>
-          <a href="/tools/flow-builder/?lang=es" class="tool-cta-btn">Abrir Constructor de Flujos y UML</a>
+          <h3 id="try-tool-title">Pruébalo en 60 segundos (100 % local, sin registro)</h3>
+          <p>Abre nuestro constructor visual, marca "Carriles (Swimlanes)" y pulsa "+ Esperar (1 día)" o "+ Frecuencia (5 min)". Verás el gráfico y el código PlantUML actualizarse al instante sin subir nada.</p>
+          <a href="/tools/flow-builder/?lang=es" class="tool-cta-btn">Probar Constructor de Flujos y UML</a>
         </aside>
 
         <aside class="index-card" aria-labelledby="book-bridge-title">
@@ -137,7 +141,7 @@
 
         <nav class="article-footer-nav" aria-label="Related links">
           <a href="/es/news/">&larr; Volver a Noticias y Guías</a>
-          <a href="/tools/?lang=es">Ver las 8 herramientas gratuitas &rarr;</a>
+          <a href="/tools/?lang=es">Ver las 9 herramientas gratuitas &rarr;</a>
         </nav>
       </article>
     </div>
@@ -145,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/es/">El libro</a> &middot; <a href="/es/news/">Noticias</a> &middot; <a href="/tools/?lang=es">Herramientas</a></p>
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/es/">El libro</a> &middot; <a href="/es/news/">Noticias</a> &middot; <a href="/tools/?lang=es">Herramientas</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
     </div>
   </footer>
 </body>
