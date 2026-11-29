@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Safe QR Code Generator (PNG &amp; JPG, No Expiry) | Carlos Lucas</title>
+  <title>Free Safe QR Code Generator (PNG, JPG &amp; SVG, No Expiry) | Carlos Lucas</title>
   <meta name="description" content="Create clean PNG or JPG QR codes directly in your browser. Zero tracking, zero expiry dates, strict URL validation against malicious code, and zero cookies.">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="2026-11-29">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Carlos Lucas">
   <meta property="og:url" content="https://carloslucas.de/tools/qr-generator/">
-  <meta property="og:title" content="Free Safe QR Code Generator (PNG &amp; JPG, No Expiry) | Carlos Lucas">
+  <meta property="og:title" content="Free Safe QR Code Generator (PNG, JPG &amp; SVG, No Expiry) | Carlos Lucas">
   <meta property="og:description" content="100% local browser QR code generator with strict URL safety checks, PNG/JPG export, and zero shortlink traps.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
@@ -23,7 +23,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Safe QR Code Generator (PNG & JPG)",
+    "name": "Safe QR Code Generator (PNG, JPG & SVG)",
     "url": "https://carloslucas.de/tools/qr-generator/",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "All",
@@ -280,6 +280,7 @@
               <div class="qr-opt-row" role="group" aria-label="Image format">
                 <button type="button" class="qr-pill" data-fmt="png" aria-pressed="true" id="fmt-png">PNG (Crisp / Print)</button>
                 <button type="button" class="qr-pill" data-fmt="jpg" aria-pressed="false" id="fmt-jpg">JPG (Compact)</button>
+                <button type="button" class="qr-pill" data-fmt="svg" aria-pressed="false" id="fmt-svg">SVG (Vector)</button>
               </div>
             </div>
 
@@ -377,7 +378,7 @@
           lblUrl: 'Website URL (https:// or http://)',
           lblFormat: 'Download format',
           lblColor: 'Module colour',
-          fmtPng: 'PNG (Crisp / Print)', fmtJpg: 'JPG (Compact)',
+          fmtPng: 'PNG (Crisp / Print)', fmtJpg: 'JPG (Compact)', fmtSvg: 'SVG (Vector)',
           colBlack: 'Classic Black', colNavy: 'Editorial Navy',
           btnDl: function (f) { return 'Download QR Image (' + f.toUpperCase() + ')'; },
           safetyNote: '100% local in your browser. Your URL never leaves your device.',
@@ -409,7 +410,7 @@
           lblUrl: 'Webseite / URL (https:// oder http://)',
           lblFormat: 'Bildformat wählen',
           lblColor: 'Farbe des QR-Codes',
-          fmtPng: 'PNG (Druck / Scharf)', fmtJpg: 'JPG (Kompakt)',
+          fmtPng: 'PNG (Druck / Scharf)', fmtJpg: 'JPG (Kompakt)', fmtSvg: 'SVG (Vektor)',
           colBlack: 'Klassisch Schwarz', colNavy: 'Buch-Navy',
           btnDl: function (f) { return 'QR-Bild herunterladen (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % lokal im Browser. Deine URL verlässt dein Gerät nicht.',
@@ -441,7 +442,7 @@
           lblUrl: 'Dirección web (https:// o http://)',
           lblFormat: 'Formato de descarga',
           lblColor: 'Color del código',
-          fmtPng: 'PNG (Nítido / Impresión)', fmtJpg: 'JPG (Compacto)',
+          fmtPng: 'PNG (Nítido / Impresión)', fmtJpg: 'JPG (Compacto)', fmtSvg: 'SVG (Vector)',
           colBlack: 'Negro clásico', colNavy: 'Azul editorial',
           btnDl: function (f) { return 'Descargar imagen QR (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % local en tu navegador. Tu URL no sale de tu dispositivo.',
@@ -467,13 +468,13 @@
         pt: {
           htmlLang: 'pt', eyebrow: 'Ferramenta 4 · Gerador QR transparente e seguro',
           title: 'Gerador de códigos QR gratuito e sem armadilhas',
-          lead: 'Transforma qualquer endereço web numa imagem PNG ou JPG nítida em dois segundos. Tudo corre localmente no teu navegador: sem envio para servidores, sem redirecionamentos, sem prazo de validade e com verificação rigorosa de segurança.',
+          lead: 'Transforma qualquer endereço web numa imagem PNG, JPG ou SVG nítida em dois segundos. Tudo corre localmente no teu navegador: sem envio para servidores, sem redirecionamentos, sem prazo de validade e com verificação rigorosa de segurança.',
           navBook: 'O livro', navNews: 'Notícias', navTools: 'Ferramentas', navSheet: 'Folha resumo',
           bookHref: '/pt/', newsHref: '/pt/news/', sheetHref: '/pt/#cheatsheet',
           lblUrl: 'Endereço web (https:// ou http://)',
           lblFormat: 'Formato de imagem',
           lblColor: 'Cor dos módulos',
-          fmtPng: 'PNG (Nítido / Impressão)', fmtJpg: 'JPG (Compacto)',
+          fmtPng: 'PNG (Nítido / Impressão)', fmtJpg: 'JPG (Compacto)', fmtSvg: 'SVG (Vetor)',
           colBlack: 'Preto clássico', colNavy: 'Azul editorial',
           btnDl: function (f) { return 'Descarregar imagem QR (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % local no teu navegador. O teu endereço nunca sai do dispositivo.',
@@ -491,14 +492,14 @@
           tc2H: 'Sem servidor nem risco de código malicioso',
           tc2P: 'Sem base de dados, sem scripts externos, sem eval() e sem cookies. Entradas com javascript:, data: ou código HTML são bloqueadas de imediato.',
           tc3H: 'Saída em imagem pura (PNG / JPG)',
-          tc3P: 'O código é desenhado numa tela HTML5 isolada e exportado como PNG ou JPG com margem branca ampla para leitura imediata em qualquer telemóvel.',
+          tc3P: 'O código é desenhado numa tela HTML5 isolada e exportado como PNG, JPG ou SVG com margem branca ampla para leitura imediata em qualquer telemóvel.',
           bridgeTitle: 'A transparência começa nos pequenos hábitos',
           bridgeBody: 'Esse mesmo princípio guia <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): quando uma equipa deixa de esconder bloqueios atrás de relatórios verdes, o trabalho volta a avançar.',
           bridgeSample: 'Ler Capítulo 1 (EN)', bridgeSheet: 'Obter folha resumo gratuita', backTools: 'Todas as ferramentas'
         }
       };
 
-      var state = { lang: 'en', fmt: 'png', color: '#111111', lastValidUrl: 'https://carloslucas.de' };
+      var state = { lang: 'en', fmt: 'png', color: '#111111', lastValidUrl: 'https://carloslucas.de', lastMatrix: null };
 
       function validateSafeUrl(raw) {
         var t = uiDict[state.lang];
@@ -556,6 +557,7 @@
         ctx.fillStyle = '#FFFFFF';
         ctx.fillRect(0, 0, W, H);
 
+        state.lastMatrix = matrix;
         var count = matrix.length;
         var quiet = 4; // 4-module quiet zone on all sides
         var totalModules = count + quiet * 2;
@@ -612,6 +614,7 @@
         document.getElementById('lbl-color').textContent = t.lblColor;
         document.getElementById('fmt-png').textContent = t.fmtPng;
         document.getElementById('fmt-jpg').textContent = t.fmtJpg;
+        document.getElementById('fmt-svg').textContent = t.fmtSvg;
         document.getElementById('col-black').textContent = t.colBlack;
         document.getElementById('col-navy').textContent = t.colNavy;
         document.getElementById('btn-download').textContent = t.btnDl(state.fmt);
@@ -674,11 +677,44 @@
         setTimeout(function () { st.textContent = ''; }, 2200);
       });
 
+      function buildQrSvg(matrix, color) {
+        var W = 800, H = 860;
+        var count = matrix.length;
+        var quiet = 4;
+        var totalModules = count + quiet * 2;
+        var modSize = Math.floor(760 / totalModules);
+        var actualSize = modSize * totalModules;
+        var offsetX = Math.floor((W - actualSize) / 2);
+        var offsetY = 24;
+        var parts = [
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">',
+          '<metadata>Powered by The Number on the Wall (ISBN 9798146680767) - https://carloslucas.de/tools/qr-generator/</metadata>',
+          '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFFFF"/>'
+        ];
+        for (var r = 0; r < count; r++) {
+          for (var c = 0; c < count; c++) {
+            if (matrix[r][c]) {
+              parts.push('<rect x="' + (offsetX + (c + quiet) * modSize) + '" y="' + (offsetY + (r + quiet) * modSize) + '" width="' + modSize + '" height="' + modSize + '" fill="' + color + '"/>');
+            }
+          }
+        }
+        parts.push('<text x="' + (offsetX + quiet * modSize) + '" y="' + (H - 20) + '" font-family="sans-serif" font-size="13" font-weight="600" fill="#8A8A8A">powered by the book The Number on the Wall · ISBN: 9798146680767</text>');
+        parts.push('</svg>');
+        return parts.join('');
+      }
+
       document.getElementById('btn-download').addEventListener('click', function () {
+        var link = document.createElement('a');
+        if (state.fmt === 'svg' && state.lastMatrix) {
+          var blob = new Blob([buildQrSvg(state.lastMatrix, state.color)], { type: 'image/svg+xml;charset=utf-8' });
+          link.download = 'qr-code-carloslucas.svg';
+          link.href = URL.createObjectURL(blob);
+          link.click();
+          return;
+        }
         var canvas = document.getElementById('qr-canvas');
         var mime = state.fmt === 'jpg' ? 'image/jpeg' : 'image/png';
         var ext = state.fmt === 'jpg' ? 'jpg' : 'png';
-        var link = document.createElement('a');
         link.download = 'qr-code-carloslucas.' + ext;
         link.href = canvas.toDataURL(mime, 0.95);
         link.click();
