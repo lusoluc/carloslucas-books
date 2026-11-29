@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="date" content="2026-11-29">
+  <title>Process Flow Builder (PlantUML &amp; Mermaid) | Carlos Lucas</title>
+  <meta name="description" content="Free local process flow builder for non-IT teams. Click and drop steps, waits, and repeat checks; export SVG, PNG, PlantUML, or Mermaid with zero cookies and zero server uploads.">
+  <link rel="canonical" href="https://carloslucas.de/tools/flow-builder/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:title" content="Process Flow Builder (PlantUML &amp; Mermaid) | Carlos Lucas">
+  <meta property="og:description" content="Click-and-drop process flow builder for non-IT teams. 100% local SVG/PNG, PlantUML, and Mermaid without server uploads or cookies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carloslucas.de/tools/flow-builder/">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Process Flow Builder (PlantUML & Mermaid)",
+  "url": "https://carloslucas.de/tools/flow-builder/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web Browser",
+  "inLanguage": ["en", "de", "es", "pt"],
+  "isAccessibleForFree": true,
+  "description": "Free 100% local browser process flow builder for non-IT teams with click-and-drop steps, wait timers, repeat frequencies, PlantUML and Mermaid compatibility, and SVG/PNG export.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://carloslucas.de/#author",
+    "name": "Carlos Lucas"
+  },
+  "isBasedOn": {
+    "@type": "Book",
+    "@id": "https://carloslucas.de/#book",
+    "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+    "isbn": "9798146680767"
+  }
+}
+  </script>
+
+  <style>
+    .fb-wide .container {
+      max-width: 1180px;
+    }
+    .tool-lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .lang-switcher {
+      display: flex;
+      gap: 0.35rem;
+    }
+    .lang-pill {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 0.35rem 0.65rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+      background: #FAF6F0;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .lang-pill[aria-pressed="true"] {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+    .fb-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin: 1.25rem 0;
+      padding: 0.9rem 1rem;
+      background: #FAF6F0;
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      border-radius: 6px;
+    }
+    .fb-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .fb-lbl {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .fb-select, .fb-input, .fb-textarea {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      padding: 0.45rem 0.65rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      background: #FFFFFF;
+      color: var(--text-main);
+    }
+    .fb-btn {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.48rem 0.82rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+      background: #FFFFFF;
+      color: var(--brand-navy);
+      cursor: pointer;
+    }
+    .fb-btn:hover {
+      border-color: var(--brand-navy);
+    }
+    .fb-btn.is-primary {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FFFFFF;
+    }
+    .fb-btn.is-navy {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+    .fb-status-msg {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #1D6B44;
+    }
+    .fb-palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+      padding: 0.75rem 0.9rem;
+      background: #FAF6F0;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      align-items: center;
+    }
+    .fb-palette-title {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-right: 0.35rem;
+    }
+    .fb-chip {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.42rem 0.72rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-navy);
+      background: #FFFFFF;
+      color: var(--text-main);
+      cursor: grab;
+      user-select: none;
+    }
+    .fb-chip:hover {
+      border-color: var(--brand-navy);
+      background: #FFFDF9;
+    }
+    .fb-chip[data-type="start"] { border-left-color: #1B2A4A; }
+    .fb-chip[data-type="step"] { border-left-color: #2B547E; }
+    .fb-chip[data-type="decision"] { border-left-color: #A35700; }
+    .fb-chip[data-type="wait"] { border-left-color: #B45309; }
+    .fb-chip[data-type="repeat"] { border-left-color: #1D6B44; }
+    .fb-chip[data-type="handoff"] { border-left-color: #9B1B20; }
+    .fb-chip[data-type="end"] { border-left-color: #1D6B44; }
+
+    .fb-workspace {
+      display: grid;
+      grid-template-columns: 1.02fr 1.18fr;
+      gap: 1.15rem;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .fb-workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+    .fb-panel {
+      background: #FAF6F0;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 0.85rem;
+      min-width: 0;
+    }
+    .fb-tabs {
+      display: flex;
+      gap: 0.35rem;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.65rem;
+      margin-bottom: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .fb-tab {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.38rem 0.72rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+      background: #FFFFFF;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .fb-tab.is-active {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+    .fb-step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      min-height: 220px;
+    }
+    .fb-step-list.is-drop-target {
+      outline: 2px dashed var(--accent-red);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+    .fb-step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-left: 5px solid var(--brand-navy);
+      border-radius: 5px;
+      padding: 0.65rem 0.75rem;
+      cursor: grab;
+    }
+    .fb-step-card.is-dragging {
+      opacity: 0.45;
+    }
+    .fb-step-card[data-type="start"] { border-left-color: #1B2A4A; }
+    .fb-step-card[data-type="step"] { border-left-color: #2B547E; }
+    .fb-step-card[data-type="decision"] { border-left-color: #A35700; }
+    .fb-step-card[data-type="wait"] { border-left-color: #B45309; }
+    .fb-step-card[data-type="repeat"] { border-left-color: #1D6B44; }
+    .fb-step-card[data-type="handoff"] { border-left-color: #9B1B20; }
+    .fb-step-card[data-type="end"] { border-left-color: #1D6B44; }
+
+    .fb-step-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem;
+      margin-bottom: 0.45rem;
+    }
+    .fb-step-badge {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-navy);
+    }
+    .fb-step-actions {
+      display: flex;
+      gap: 0.25rem;
+    }
+    .fb-mini-btn {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.16rem 0.44rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: #FAF6F0;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .fb-mini-btn:hover {
+      border-color: var(--brand-navy);
+    }
+    .fb-step-fields {
+      display: grid;
+      grid-template-columns: 1fr 0.65fr;
+      gap: 0.4rem;
+    }
+    @media (max-width: 560px) {
+      .fb-step-fields {
+        grid-template-columns: 1fr;
+      }
+    }
+    .fb-step-fields .fb-input {
+      width: 100%;
+      box-sizing: border-box;
+      font-size: 0.84rem;
+      padding: 0.36rem 0.5rem;
+    }
+    .fb-step-extra {
+      margin-top: 0.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+    }
+    .fb-preset-btn {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      padding: 0.18rem 0.48rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: #FAF6F0;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .fb-preset-btn:hover {
+      border-color: var(--brand-navy);
+      color: var(--brand-navy);
+    }
+    .fb-code-pane {
+      display: none;
+    }
+    .fb-code-pane.is-visible {
+      display: block;
+    }
+    .fb-textarea {
+      width: 100%;
+      min-height: 310px;
+      box-sizing: border-box;
+      font-family: monospace;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      margin-bottom: 0.55rem;
+    }
+    .fb-preview-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .fb-preview-title {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-navy);
+    }
+    .fb-svg-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-radius: 5px;
+      padding: 0.75rem;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .fb-svg-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: inline-block;
+    }
+    .trust-section {
+      margin-top: 2.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .trust-card {
+      background: #FAF6F0;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 1rem;
+    }
+    .trust-card h3 {
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      margin: 0 0 0.4rem 0;
+      color: var(--brand-navy);
+    }
+    .trust-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    @media print {
+      .site-header, .site-footer, .tool-lang-bar, .fb-toolbar, .fb-palette, .fb-editor-col, .trust-section, .index-card {
+        display: none !important;
+      }
+      .fb-workspace { grid-template-columns: 1fr; }
+      .doc-sheet { box-shadow: none; border: none; padding: 0; }
+      .fb-svg-wrap { border: none; padding: 0; }
+    }
+  </style>
+</head>
+<body class="fb-wide">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/" id="nav-book">The Book</a>
+        <a href="/news/" id="nav-news">News</a>
+        <a href="/tools/" id="nav-tools" aria-current="page">Tools</a>
+        <a href="/#cheatsheet" id="nav-sheet">Cheat Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <div class="tool-lang-bar">
+          <span class="eyebrow" id="ui-eyebrow">Tool 7 · Process Flow Builder (PlantUML &amp; Mermaid)</span>
+          <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+            <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+            <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          </div>
+        </div>
+
+        <h1 id="ui-title">Click-and-Drop Process Flow Builder</h1>
+        <p class="doc-lead" id="ui-lead">
+          Build clear process flows with steps, decisions, waits (e.g. 1 day), and repeat checks (e.g. every 5 min) in seconds. Compatible with PlantUML and Mermaid, running 100% locally in your browser with zero server uploads.
+        </p>
+
+        <div class="fb-toolbar">
+          <div class="fb-group">
+            <label for="sel-template" class="fb-lbl" id="lbl-tpl">Template:</label>
+            <select id="sel-template" class="fb-select">
+              <option value="service" id="tpl-service">Spare Parts &amp; Complaint</option>
+              <option value="monitoring" id="tpl-mon">Interval Check (Every 5 min)</option>
+              <option value="procurement" id="tpl-proc">Purchase Approval</option>
+              <option value="hr" id="tpl-hr">HR Onboarding</option>
+            </select>
+          </div>
+          <div class="fb-group">
+            <button type="button" class="fb-btn is-navy" id="btn-svg">Download SVG</button>
+            <button type="button" class="fb-btn is-primary" id="btn-png">Download PNG</button>
+            <button type="button" class="fb-btn" id="btn-share">Copy Flow Link</button>
+            <button type="button" class="fb-btn" id="btn-print">Print</button>
+            <span class="fb-status-msg" id="fb-status"></span>
+          </div>
+        </div>
+
+        <div class="fb-palette" id="fb-palette" aria-label="Process building blocks">
+          <span class="fb-palette-title" id="lbl-add-block">Click or drag to add:</span>
+          <button type="button" class="fb-chip" draggable="true" data-type="start" id="chip-start">+ Start</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="step" id="chip-step">+ Task / Step</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="decision" id="chip-decision">+ Decision (Yes/No)</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="wait" id="chip-wait">+ Wait (e.g. 1 day)</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="repeat" id="chip-repeat">+ Repeat (e.g. 5 min)</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="handoff" id="chip-handoff">+ Handoff</button>
+          <button type="button" class="fb-chip" draggable="true" data-type="end" id="chip-end">+ End</button>
+        </div>
+
+        <div class="fb-workspace">
+          <div class="fb-panel fb-editor-col">
+            <div class="fb-tabs" role="tablist">
+              <button type="button" class="fb-tab is-active" data-tab="visual" id="tab-visual">Visual Steps</button>
+              <button type="button" class="fb-tab" data-tab="plantuml" id="tab-puml">PlantUML (@startuml)</button>
+              <button type="button" class="fb-tab" data-tab="mermaid" id="tab-mmd">Mermaid (flowchart)</button>
+            </div>
+
+            <div id="pane-visual">
+              <div class="fb-step-list" id="fb-step-list"></div>
+            </div>
+
+            <div id="pane-plantuml" class="fb-code-pane">
+              <textarea id="txt-puml" class="fb-textarea" aria-label="PlantUML source"></textarea>
+              <div class="fb-group">
+                <button type="button" class="fb-btn is-navy" id="btn-apply-puml">Apply PlantUML to Diagram</button>
+                <button type="button" class="fb-btn" id="btn-copy-puml">Copy PlantUML</button>
+              </div>
+            </div>
+
+            <div id="pane-mermaid" class="fb-code-pane">
+              <textarea id="txt-mmd" class="fb-textarea" aria-label="Mermaid source"></textarea>
+              <div class="fb-group">
+                <button type="button" class="fb-btn is-navy" id="btn-apply-mmd">Apply Mermaid to Diagram</button>
+                <button type="button" class="fb-btn" id="btn-copy-mmd">Copy Mermaid</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="fb-panel">
+            <div class="fb-preview-head">
+              <span class="fb-preview-title" id="lbl-preview">Live Process Diagram (100% Local SVG)</span>
+            </div>
+            <div class="fb-svg-wrap" id="fb-svg-wrap"></div>
+          </div>
+        </div>
+
+        <section class="trust-section" aria-labelledby="trust-heading">
+          <h2 id="trust-heading">Built for Real Teams, Compatible with PlantUML &amp; Mermaid</h2>
+          <div class="trust-grid">
+            <div class="trust-card">
+              <h3 id="tc1-h">Zero Server Uploads</h3>
+              <p id="tc1-p">Your internal workflows never leave your computer. Nothing is sent to plantuml.com or any external server, and zero cookies or trackers are used.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc2-h">Waits &amp; Frequencies Included</h3>
+              <p id="tc2-p">Real processes do not run in zero milliseconds. Add explicit wait blocks (1 day, 48 hours) and repeat checks (every 5 minutes, daily) with one click.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc3-h">Instant Format Bridge</h3>
+              <p id="tc3-p">Start visually with click-and-drop, then copy or edit clean PlantUML or Mermaid code for Confluence, Notion, GitHub, or slides.</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Companion to The Number on the Wall</h3>
+          <p id="book-bridge-body">
+            Visualizing handoffs and waiting times exposes hidden bottlenecks in minutes. This tool complements <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.
+          </p>
+          <a href="/#cheatsheet" class="tool-cta" id="book-bridge-link">Get the free one-page Scrum Cheat Sheet</a>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-copy">&copy; 2026 Carlos Lucas &middot; <a href="/tools/" id="footer-tools-link">All Tools</a> &middot; <a href="/#cheatsheet" id="footer-book-link">The Number on the Wall</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var uiDict = {
+        en: {
+          htmlLang: 'en',
+          eyebrow: 'Tool 7 · Process Flow Builder (PlantUML & Mermaid)',
+          title: 'Click-and-Drop Process Flow Builder',
+          lead: 'Build clear process flows with steps, decisions, waits (e.g. 1 day), and repeat checks (e.g. every 5 min) in seconds. Compatible with PlantUML and Mermaid, running 100% locally in your browser with zero server uploads.',
+          navBook: 'The Book', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/', newsHref: '/news/', sheetHref: '/#cheatsheet',
+          lblTpl: 'Template:',
+          tplService: 'Spare Parts & Complaint', tplMon: 'Interval Check (Every 5 min)', tplProc: 'Purchase Approval', tplHr: 'HR Onboarding',
+          btnSvg: 'Download SVG', btnPng: 'Download PNG', btnShare: 'Copy Flow Link', btnPrint: 'Print',
+          lblAdd: 'Click or drag to add:',
+          chips: { start: '+ Start', step: '+ Task / Step', decision: '+ Decision (Yes/No)', wait: '+ Wait (e.g. 1 day)', repeat: '+ Repeat (e.g. 5 min)', handoff: '+ Handoff', end: '+ End' },
+          badges: { start: 'Start', step: 'Task', decision: 'Decision', wait: 'Wait / Delay', repeat: 'Repeat / Frequency', handoff: 'Handoff', end: 'End' },
+          tabVisual: 'Visual Steps', tabPuml: 'PlantUML (@startuml)', tabMmd: 'Mermaid (flowchart)',
+          btnApplyPuml: 'Apply PlantUML to Diagram', btnCopyPuml: 'Copy PlantUML',
+          btnApplyMmd: 'Apply Mermaid to Diagram', btnCopyMmd: 'Copy Mermaid',
+          lblPreview: 'Live Process Diagram (100% Local SVG)',
+          phLabel: 'Step description', phOwner: 'Role / Team', phNoBranch: 'If No (e.g. Escalate)',
+          yesLbl: 'Yes', noLbl: 'No',
+          waitPresets: ['Wait 15 min', 'Wait 2 hours', 'Wait 1 day', 'Wait 3 days'],
+          repeatPresets: ['Check every 5 min', 'Check hourly', 'Check daily 08:00', 'Check weekly'],
+          copiedLink: 'Shareable flow link copied.', copiedCode: 'Code copied to clipboard.', applied: 'Diagram updated from code.',
+          trustH: 'Built for Real Teams, Compatible with PlantUML & Mermaid',
+          tc1H: 'Zero Server Uploads', tc1P: 'Your internal workflows never leave your computer. Nothing is sent to plantuml.com or any external server, and zero cookies or trackers are used.',
+          tc2H: 'Waits & Frequencies Included', tc2P: 'Real processes do not run in zero milliseconds. Add explicit wait blocks (1 day, 48 hours) and repeat checks (every 5 minutes, daily) with one click.',
+          tc3H: 'Instant Format Bridge', tc3P: 'Start visually with click-and-drop, then copy or edit clean PlantUML or Mermaid code for Confluence, Notion, GitHub, or slides.',
+          bridgeTitle: 'Companion to The Number on the Wall',
+          bridgeBody: 'Visualizing handoffs and waiting times exposes hidden bottlenecks in minutes. This tool complements <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Get the free one-page Scrum Cheat Sheet'
+        },
+        de: {
+          htmlLang: 'de',
+          eyebrow: 'Tool 7 · Prozess-Flow-Builder (PlantUML & Mermaid)',
+          title: 'Click-&-Drop Prozess-Flow-Builder',
+          lead: 'Erstelle klare Prozessabläufe mit Schritten, Entscheidungen, Wartezeiten (z. B. 1 Tag) und Intervall-Prüfungen (z. B. alle 5 Min.) in Sekunden. Kompatibel mit PlantUML und Mermaid, 100 % lokal im Browser ohne Server-Upload.',
+          navBook: 'Das Buch', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/de/', newsHref: '/de/news/', sheetHref: '/de/#cheatsheet',
+          lblTpl: 'Vorlage:',
+          tplService: 'Reklamation & Ersatzteil', tplMon: 'Intervall-Prüfung (alle 5 Min.)', tplProc: 'Bestell-Freigabe', tplHr: 'HR-Onboarding',
+          btnSvg: 'SVG speichern', btnPng: 'PNG speichern', btnShare: 'Flow-Link kopieren', btnPrint: 'Drucken',
+          lblAdd: 'Klicken oder ziehen:',
+          chips: { start: '+ Start', step: '+ Aufgabe / Schritt', decision: '+ Entscheidung (Ja/Nein)', wait: '+ Warten (z. B. 1 Tag)', repeat: '+ Frequenz (z. B. 5 Min.)', handoff: '+ Übergabe', end: '+ Ende' },
+          badges: { start: 'Start', step: 'Aufgabe', decision: 'Entscheidung', wait: 'Warten / Pause', repeat: 'Frequenz / Zyklus', handoff: 'Übergabe', end: 'Ende' },
+          tabVisual: 'Visuelle Schritte', tabPuml: 'PlantUML (@startuml)', tabMmd: 'Mermaid (flowchart)',
+          btnApplyPuml: 'PlantUML übernehmen', btnCopyPuml: 'PlantUML kopieren',
+          btnApplyMmd: 'Mermaid übernehmen', btnCopyMmd: 'Mermaid kopieren',
+          lblPreview: 'Live-Prozessdiagramm (100 % lokales SVG)',
+          phLabel: 'Schritt beschreiben', phOwner: 'Rolle / Team', phNoBranch: 'Falls Nein (z. B. Eskalation)',
+          yesLbl: 'Ja', noLbl: 'Nein',
+          waitPresets: ['15 Min. warten', '2 Std. warten', '1 Tag warten', '3 Tage warten'],
+          repeatPresets: ['Alle 5 Min. prüfen', 'Stündlich prüfen', 'Täglich 08:00 prüfen', 'Wöchentlich prüfen'],
+          copiedLink: 'Teilbarer Flow-Link kopiert.', copiedCode: 'Code in Zwischenablage kopiert.', applied: 'Diagramm aus Code aktualisiert.',
+          trustH: 'Für echte Teams gebaut, kompatibel mit PlantUML & Mermaid',
+          tc1H: 'Kein Server-Upload', tc1P: 'Eure internen Abläufe verlassen nie den Rechner. Nichts geht an plantuml.com oder fremde Server; ohne Cookies und ohne Tracking.',
+          tc2H: 'Wartezeiten & Frequenzen', tc2P: 'Echte Prozesse laufen nicht in null Millisekunden. Füge Wartezeiten (1 Tag, 48 Std.) und Intervall-Checks (alle 5 Min., täglich) mit einem Klick ein.',
+          tc3H: 'Sofortige Format-Brücke', tc3P: 'Starte visuell per Click & Drop und übernimm danach sauberen PlantUML- oder Mermaid-Code für Confluence, Notion, GitHub oder Folien.',
+          bridgeTitle: 'Begleiter zu „The Number on the Wall“',
+          bridgeBody: 'Übergaben und Wartezeiten sichtbar zu machen entlarvt versteckte Engpässe in Minuten. Dieses Tool ergänzt <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Kostenloses 1-Seiten-Cheat-Sheet & Warteliste'
+        },
+        es: {
+          htmlLang: 'es',
+          eyebrow: 'Herramienta 7 · Constructor de Flujos (PlantUML y Mermaid)',
+          title: 'Constructor Visual de Flujos de Proceso',
+          lead: 'Crea flujos claros con pasos, decisiones, esperas (p. ej. 1 día) y revisiones periódicas (p. ej. cada 5 min) en segundos. Compatible con PlantUML y Mermaid, 100 % local en tu navegador sin envíos a servidores.',
+          navBook: 'El libro', navNews: 'Noticias', navTools: 'Herramientas', navSheet: 'Hoja resumen',
+          bookHref: '/es/', newsHref: '/es/news/', sheetHref: '/es/#cheatsheet',
+          lblTpl: 'Plantilla:',
+          tplService: 'Repuestos y Reclamación', tplMon: 'Control periódico (cada 5 min)', tplProc: 'Aprobación de compra', tplHr: 'Incorporación RR. HH.',
+          btnSvg: 'Descargar SVG', btnPng: 'Descargar PNG', btnShare: 'Copiar enlace', btnPrint: 'Imprimir',
+          lblAdd: 'Haz clic o arrastra:',
+          chips: { start: '+ Inicio', step: '+ Tarea / Paso', decision: '+ Decisión (Sí/No)', wait: '+ Esperar (1 día)', repeat: '+ Frecuencia (5 min)', handoff: '+ Entrega', end: '+ Fin' },
+          badges: { start: 'Inicio', step: 'Tarea', decision: 'Decisión', wait: 'Espera / Pausa', repeat: 'Frecuencia / Ciclo', handoff: 'Entrega', end: 'Fin' },
+          tabVisual: 'Pasos visuales', tabPuml: 'PlantUML (@startuml)', tabMmd: 'Mermaid (flowchart)',
+          btnApplyPuml: 'Aplicar PlantUML', btnCopyPuml: 'Copiar PlantUML',
+          btnApplyMmd: 'Aplicar Mermaid', btnCopyMmd: 'Copiar Mermaid',
+          lblPreview: 'Diagrama en vivo (SVG 100 % local)',
+          phLabel: 'Descripción del paso', phOwner: 'Rol / Equipo', phNoBranch: 'Si es No (p. ej. Escalar)',
+          yesLbl: 'Sí', noLbl: 'No',
+          waitPresets: ['Esperar 15 min', 'Esperar 2 horas', 'Esperar 1 día', 'Esperar 3 días'],
+          repeatPresets: ['Revisar cada 5 min', 'Revisar cada hora', 'Revisar diario 08:00', 'Revisar semanal'],
+          copiedLink: 'Enlace del flujo copiado.', copiedCode: 'Código copiado al portapapeles.', applied: 'Diagrama actualizado desde el código.',
+          trustH: 'Pensado para equipos reales, compatible con PlantUML y Mermaid',
+          tc1H: 'Cero subidas a servidores', tc1P: 'Tus procesos internos nunca salen de tu ordenador. Nada se envía a plantuml.com ni a servidores externos, sin cookies ni rastreo.',
+          tc2H: 'Esperas y frecuencias incluidas', tc2P: 'Los procesos reales no ocurren al instante. Añade pausas (1 día, 48 horas) y controles periódicos (cada 5 minutos, diario) en un clic.',
+          tc3H: 'Puente de formatos', tc3P: 'Empieza visualmente con clic y arrastre y copia después código PlantUML o Mermaid limpio para Confluence, Notion o presentaciones.',
+          bridgeTitle: 'Complemento de The Number on the Wall',
+          bridgeBody: 'Visualizar entregas y tiempos de espera destapa cuellos de botella en minutos. Esta herramienta complementa <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Descargar la hoja resumen gratuita de Scrum'
+        },
+        pt: {
+          htmlLang: 'pt',
+          eyebrow: 'Ferramenta 7 · Construtor de Fluxos (PlantUML e Mermaid)',
+          title: 'Construtor Visual de Fluxos de Processo',
+          lead: 'Cria fluxos claros com passos, decisões, esperas (ex.: 1 dia) e verificações periódicas (ex.: a cada 5 min) em segundos. Compatível com PlantUML e Mermaid, 100 % local no teu navegador sem envios para servidores.',
+          navBook: 'O livro', navNews: 'Notícias', navTools: 'Ferramentas', navSheet: 'Folha resumo',
+          bookHref: '/pt/', newsHref: '/pt/news/', sheetHref: '/pt/#cheatsheet',
+          lblTpl: 'Modelo:',
+          tplService: 'Peças e Reclamação', tplMon: 'Controlo periódico (5 min)', tplProc: 'Aprovação de compra', tplHr: 'Integração RH',
+          btnSvg: 'Descarregar SVG', btnPng: 'Descarregar PNG', btnShare: 'Copiar ligação', btnPrint: 'Imprimir',
+          lblAdd: 'Clica ou arrasta:',
+          chips: { start: '+ Início', step: '+ Tarefa / Passo', decision: '+ Decisão (Sim/Não)', wait: '+ Esperar (1 dia)', repeat: '+ Frequência (5 min)', handoff: '+ Passagem', end: '+ Fim' },
+          badges: { start: 'Início', step: 'Tarefa', decision: 'Decisão', wait: 'Espera / Pausa', repeat: 'Frequência / Ciclo', handoff: 'Passagem', end: 'Fim' },
+          tabVisual: 'Passos visuais', tabPuml: 'PlantUML (@startuml)', tabMmd: 'Mermaid (flowchart)',
+          btnApplyPuml: 'Aplicar PlantUML', btnCopyPuml: 'Copiar PlantUML',
+          btnApplyMmd: 'Aplicar Mermaid', btnCopyMmd: 'Copiar Mermaid',
+          lblPreview: 'Diagrama em direto (SVG 100 % local)',
+          phLabel: 'Descrição do passo', phOwner: 'Papel / Equipa', phNoBranch: 'Se Não (ex.: Escalar)',
+          yesLbl: 'Sim', noLbl: 'Não',
+          waitPresets: ['Esperar 15 min', 'Esperar 2 horas', 'Esperar 1 dia', 'Esperar 3 dias'],
+          repeatPresets: ['Verificar cada 5 min', 'Verificar de hora a hora', 'Verificar diário 08:00', 'Verificar semanal'],
+          copiedLink: 'Ligação do fluxo copiada.', copiedCode: 'Código copiado.', applied: 'Diagrama atualizado a partir do código.',
+          trustH: 'Feito para equipas reais, compatível com PlantUML e Mermaid',
+          tc1H: 'Zero envios para servidores', tc1P: 'Os teus fluxos internos nunca saem do teu computador. Nada é enviado para plantuml.com nem para servidores externos, sem cookies nem rastreio.',
+          tc2H: 'Esperas e frequências incluídas', tc2P: 'Os processos reais não acontecem em zero milissegundos. Adiciona pausas (1 dia, 48 horas) e verificações periódicas (cada 5 min) num clique.',
+          tc3H: 'Ponte imediata de formatos', tc3P: 'Começa visualmente com clique e arraste e copia código PlantUML ou Mermaid limpo para Confluence, Notion ou apresentações.',
+          bridgeTitle: 'Complemento de The Number on the Wall',
+          bridgeBody: 'Visualizar passagens de tarefa e tempos de espera revela gargalos em minutos. Esta ferramenta complementa <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Obter a folha resumo gratuita de Scrum'
+        }
+      };
+
+      var templates = {
+        service: {
+          en: [
+            { type: 'start', label: 'Customer complaint arrives', owner: 'Service Desk' },
+            { type: 'step', label: 'Check warranty & part number', owner: 'George' },
+            { type: 'decision', label: 'Part in stock?', owner: 'Warehouse', noBranch: 'Order from supplier' },
+            { type: 'wait', label: 'Wait 1 day for courier pickup', owner: 'Logistics' },
+            { type: 'handoff', label: 'Hand over to Field Technician', owner: 'Service Team' },
+            { type: 'end', label: 'Case closed & confirmed', owner: 'Service Desk' }
+          ],
+          de: [
+            { type: 'start', label: 'Kundenreklamation geht ein', owner: 'Service-Desk' },
+            { type: 'step', label: 'Garantie & Teilenummer prüfen', owner: 'George' },
+            { type: 'decision', label: 'Ersatzteil auf Lager?', owner: 'Lager', noBranch: 'Beim Lieferanten bestellen' },
+            { type: 'wait', label: '1 Tag auf Abholung warten', owner: 'Logistik' },
+            { type: 'handoff', label: 'Übergabe an Außendienst', owner: 'Service-Team' },
+            { type: 'end', label: 'Fall abgeschlossen', owner: 'Service-Desk' }
+          ],
+          es: [
+            { type: 'start', label: 'Llega reclamación de cliente', owner: 'Atención' },
+            { type: 'step', label: 'Revisar garantía y referencia', owner: 'George' },
+            { type: 'decision', label: '¿Pieza en almacén?', owner: 'Almacén', noBranch: 'Pedir a proveedor' },
+            { type: 'wait', label: 'Esperar 1 día recogida', owner: 'Logística' },
+            { type: 'handoff', label: 'Entrega a técnico de campo', owner: 'Servicio' },
+            { type: 'end', label: 'Caso cerrado', owner: 'Atención' }
+          ],
+          pt: [
+            { type: 'start', label: 'Chega reclamação de cliente', owner: 'Apoio' },
+            { type: 'step', label: 'Verificar garantia e referência', owner: 'George' },
+            { type: 'decision', label: 'Peça em armazém?', owner: 'Armazém', noBranch: 'Encomendar ao fornecedor' },
+            { type: 'wait', label: 'Esperar 1 dia pela recolha', owner: 'Logística' },
+            { type: 'handoff', label: 'Passar ao técnico de campo', owner: 'Serviço' },
+            { type: 'end', label: 'Caso fechado', owner: 'Apoio' }
+          ]
+        },
+        monitoring: {
+          en: [
+            { type: 'start', label: 'Daily operations active', owner: 'Operations' },
+            { type: 'repeat', label: 'Check inbox & queue every 5 min', owner: 'Duty Officer' },
+            { type: 'decision', label: 'Queue > 10 open items?', owner: 'Duty Officer', noBranch: 'Log normal status' },
+            { type: 'wait', label: 'Wait 15 min for triage', owner: 'Team Lead' },
+            { type: 'handoff', label: 'Escalate to Fast-Lane Pool', owner: 'Specialists' },
+            { type: 'end', label: 'Backlog cleared', owner: 'Operations' }
+          ],
+          de: [
+            { type: 'start', label: 'Tagesbetrieb aktiv', owner: 'Betrieb' },
+            { type: 'repeat', label: 'Eingang alle 5 Min. prüfen', owner: 'Schichtleitung' },
+            { type: 'decision', label: 'Mehr als 10 offene Fälle?', owner: 'Schichtleitung', noBranch: 'Normalstatus dokumentieren' },
+            { type: 'wait', label: '15 Min. für Triage warten', owner: 'Teamleitung' },
+            { type: 'handoff', label: 'Übergabe an Fast-Lane-Team', owner: 'Spezialisten' },
+            { type: 'end', label: 'Engpass behoben', owner: 'Betrieb' }
+          ],
+          es: [
+            { type: 'start', label: 'Operación diaria activa', owner: 'Operaciones' },
+            { type: 'repeat', label: 'Revisar bandeja cada 5 min', owner: 'Responsable' },
+            { type: 'decision', label: '¿Más de 10 casos abiertos?', owner: 'Responsable', noBranch: 'Registrar estado normal' },
+            { type: 'wait', label: 'Esperar 15 min de triaje', owner: 'Jefe de equipo' },
+            { type: 'handoff', label: 'Pasar a equipo Fast-Lane', owner: 'Especialistas' },
+            { type: 'end', label: 'Cola despejada', owner: 'Operaciones' }
+          ],
+          pt: [
+            { type: 'start', label: 'Operação diária ativa', owner: 'Operações' },
+            { type: 'repeat', label: 'Verificar caixa a cada 5 min', owner: 'Responsável' },
+            { type: 'decision', label: 'Mais de 10 casos abertos?', owner: 'Responsável', noBranch: 'Registar estado normal' },
+            { type: 'wait', label: 'Esperar 15 min pela triagem', owner: 'Líder de equipa' },
+            { type: 'handoff', label: 'Passar à equipa Fast-Lane', owner: 'Especialistas' },
+            { type: 'end', label: 'Fila resolvida', owner: 'Operações' }
+          ]
+        },
+        procurement: {
+          en: [
+            { type: 'start', label: 'Purchase request submitted', owner: 'Requester' },
+            { type: 'step', label: 'Compare 2 supplier quotes', owner: 'Procurement' },
+            { type: 'decision', label: 'Amount over 5,000 EUR?', owner: 'Finance', noBranch: 'Approve directly' },
+            { type: 'wait', label: 'Wait 2 days for board sign-off', owner: 'Management' },
+            { type: 'handoff', label: 'Send PO to Supplier', owner: 'Procurement' },
+            { type: 'end', label: 'Order confirmed', owner: 'Accounting' }
+          ],
+          de: [
+            { type: 'start', label: 'Bedarfsanforderung geht ein', owner: 'Fachbereich' },
+            { type: 'step', label: '2 Lieferantenangebote prüfen', owner: 'Einkauf' },
+            { type: 'decision', label: 'Summe über 5.000 EUR?', owner: 'Finanzen', noBranch: 'Direkt freigeben' },
+            { type: 'wait', label: '2 Tage auf Freigabe warten', owner: 'Geschäftsführung' },
+            { type: 'handoff', label: 'Bestellung an Lieferant senden', owner: 'Einkauf' },
+            { type: 'end', label: 'Auftrag bestätigt', owner: 'Buchhaltung' }
+          ],
+          es: [
+            { type: 'start', label: 'Solicitud de compra recibida', owner: 'Área' },
+            { type: 'step', label: 'Comparar 2 presupuestos', owner: 'Compras' },
+            { type: 'decision', label: '¿Importe mayor a 5.000 EUR?', owner: 'Finanzas', noBranch: 'Aprobar directamente' },
+            { type: 'wait', label: 'Esperar 2 días aprobación', owner: 'Dirección' },
+            { type: 'handoff', label: 'Enviar pedido a proveedor', owner: 'Compras' },
+            { type: 'end', label: 'Pedido confirmado', owner: 'Contabilidad' }
+          ],
+          pt: [
+            { type: 'start', label: 'Pedido de compra submetido', owner: 'Área' },
+            { type: 'step', label: 'Comparar 2 orçamentos', owner: 'Compras' },
+            { type: 'decision', label: 'Valor acima de 5.000 EUR?', owner: 'Finanças', noBranch: 'Aprovar diretamente' },
+            { type: 'wait', label: 'Esperar 2 dias por aprovação', owner: 'Direção' },
+            { type: 'handoff', label: 'Enviar encomenda ao fornecedor', owner: 'Compras' },
+            { type: 'end', label: 'Pedido confirmado', owner: 'Contabilidade' }
+          ]
+        },
+        hr: {
+          en: [
+            { type: 'start', label: 'Contract signed', owner: 'HR' },
+            { type: 'step', label: 'Order laptop & access badge', owner: 'Facility' },
+            { type: 'wait', label: 'Wait 3 days before Day 1', owner: 'HR' },
+            { type: 'handoff', label: 'Hand over to Team Buddy', owner: 'Team Lead' },
+            { type: 'repeat', label: 'Check in weekly for 4 weeks', owner: 'HR & Lead' },
+            { type: 'end', label: 'Onboarding complete', owner: 'HR' }
+          ],
+          de: [
+            { type: 'start', label: 'Arbeitsvertrag unterschrieben', owner: 'HR' },
+            { type: 'step', label: 'Arbeitsplatz & Ausweis richten', owner: 'Facility' },
+            { type: 'wait', label: '3 Tage bis Starttermin warten', owner: 'HR' },
+            { type: 'handoff', label: 'Übergabe an Team-Buddy', owner: 'Teamleitung' },
+            { type: 'repeat', label: '4 Wochen lang wöchentlich checken', owner: 'HR & Leitung' },
+            { type: 'end', label: 'Onboarding abgeschlossen', owner: 'HR' }
+          ],
+          es: [
+            { type: 'start', label: 'Contrato firmado', owner: 'RR. HH.' },
+            { type: 'step', label: 'Preparar equipo y tarjeta', owner: 'Oficina' },
+            { type: 'wait', label: 'Esperar 3 días hasta inicio', owner: 'RR. HH.' },
+            { type: 'handoff', label: 'Entrega a compañero guía', owner: 'Jefe de equipo' },
+            { type: 'repeat', label: 'Revisar cada semana (4 sem.)', owner: 'RR. HH.' },
+            { type: 'end', label: 'Incorporación completada', owner: 'RR. HH.' }
+          ],
+          pt: [
+            { type: 'start', label: 'Contrato assinado', owner: 'RH' },
+            { type: 'step', label: 'Preparar posto e cartão', owner: 'Instalações' },
+            { type: 'wait', label: 'Esperar 3 dias até ao início', owner: 'RH' },
+            { type: 'handoff', label: 'Passar ao colega tutor', owner: 'Líder' },
+            { type: 'repeat', label: 'Verificar semanalmente (4 sem.)', owner: 'RH e Líder' },
+            { type: 'end', label: 'Integração concluída', owner: 'RH' }
+          ]
+        }
+      };
+
+      var state = {
+        lang: 'en',
+        steps: [],
+        nextId: 1,
+        dragIndex: null,
+        dragPaletteType: null,
+        activeTab: 'visual'
+      };
+
+      function cloneSteps(arr) {
+        return arr.map(function (s) {
+          return {
+            id: state.nextId++,
+            type: s.type || 'step',
+            label: s.label || '',
+            owner: s.owner || '',
+            noBranch: s.noBranch || ''
+          };
+        });
+      }
+
+      function escXml(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function wrapText(text, maxChars) {
+        var words = String(text || '').trim().split(/\s+/);
+        var lines = [];
+        var cur = '';
+        words.forEach(function (w) {
+          if ((cur + ' ' + w).trim().length > maxChars && cur) {
+            lines.push(cur);
+            cur = w;
+          } else {
+            cur = (cur + ' ' + w).trim();
+          }
+        });
+        if (cur) lines.push(cur);
+        return lines.slice(0, 3);
+      }
+
+      function toPlantUml() {
+        var t = uiDict[state.lang];
+        var lines = ['@startuml', 'skinparam shadowing false', 'skinparam roundcorner 8'];
+        state.steps.forEach(function (s) {
+          var lbl = s.owner ? (s.label + ' [' + s.owner + ']') : s.label;
+          if (s.type === 'start') {
+            lines.push('start');
+            lines.push(':' + lbl + ';');
+          } else if (s.type === 'end') {
+            lines.push(':' + lbl + ';');
+            lines.push('stop');
+          } else if (s.type === 'decision') {
+            lines.push('if (' + lbl + ') then (' + t.yesLbl + ')');
+            lines.push('else (' + t.noLbl + ')');
+            lines.push('  :' + (s.noBranch || t.noLbl) + ';');
+            lines.push('endif');
+          } else if (s.type === 'wait') {
+            lines.push(':' + lbl + ';');
+            lines.push('note right: WAIT');
+          } else if (s.type === 'repeat') {
+            lines.push('repeat :' + lbl + ';');
+            lines.push('repeat while (Active?)');
+          } else if (s.type === 'handoff') {
+            lines.push(':' + lbl + '; <<#9B1B20>>');
+          } else {
+            lines.push(':' + lbl + ';');
+          }
+        });
+        lines.push('@enduml');
+        return lines.join('\n');
+      }
+
+      function toMermaid() {
+        var t = uiDict[state.lang];
+        var lines = ['flowchart TD'];
+        if (!state.steps.length) return lines.join('\n');
+        state.steps.forEach(function (s, idx) {
+          var id = 'S' + (idx + 1);
+          var lbl = (s.owner ? s.label + ' (' + s.owner + ')' : s.label).replace(/"/g, "'");
+          var node = id + '["' + lbl + '"]';
+          if (s.type === 'start' || s.type === 'end') node = id + '(["' + lbl + '"])';
+          else if (s.type === 'decision') node = id + '{"' + lbl + '"}';
+          else if (s.type === 'wait') node = id + '[/"WAIT: ' + lbl + '"/]';
+          else if (s.type === 'repeat') node = id + '(("REPEAT: ' + lbl + '"))';
+          else if (s.type === 'handoff') node = id + '["HANDOFF: ' + lbl + '"]';
+          lines.push('  ' + node);
+          if (idx > 0) {
+            var prev = state.steps[idx - 1];
+            var edge = prev.type === 'decision' ? (' -->|' + t.yesLbl + '| ') : ' --> ';
+            lines.push('  S' + idx + edge + id);
+          }
+          if (s.type === 'decision' && s.noBranch) {
+            lines.push('  ' + id + ' -->|' + t.noLbl + '| ' + id + '_NO["' + s.noBranch.replace(/"/g, "'") + '"]');
+          }
+        });
+        return lines.join('\n');
+      }
+
+      function parsePlantUml(src) {
+        var parsed = [];
+        var rawLines = String(src || '').split(/\r?\n/);
+        for (var i = 0; i < rawLines.length; i++) {
+          var line = rawLines[i].trim();
+          if (!line || line === '@startuml' || line === '@enduml' || line.indexOf('skinparam') === 0 || line === 'endif' || line.indexOf('else') === 0 || line.indexOf('repeat while') === 0) continue;
+          if (line === 'start') {
+            parsed.push({ type: 'start', label: 'Start', owner: '' });
+          } else if (line === 'stop') {
+            if (parsed.length && parsed[parsed.length - 1].type === 'step') {
+              parsed[parsed.length - 1].type = 'end';
+            } else {
+              parsed.push({ type: 'end', label: 'End', owner: '' });
+            }
+          } else if (line.indexOf('if (') === 0) {
+            var mIf = line.match(/^if\s*\(([^)]+)\)/);
+            var q = mIf ? mIf[1] : line;
+            var noTxt = '';
+            if (i + 2 < rawLines.length && rawLines[i + 1].trim().indexOf('else') === 0) {
+              var mNo = rawLines[i + 2].trim().match(/^:([^;]+);/);
+              if (mNo) { noTxt = mNo[1]; i += 2; }
+            }
+            parsed.push({ type: 'decision', label: q, owner: '', noBranch: noTxt });
+          } else if (line.indexOf('repeat :') === 0) {
+            var mRep = line.match(/^repeat\s*:([^;]+);/);
+            parsed.push({ type: 'repeat', label: mRep ? mRep[1] : line, owner: '' });
+          } else if (line.indexOf('note right:') === 0 && parsed.length) {
+            if (line.toUpperCase().indexOf('WAIT') !== -1) parsed[parsed.length - 1].type = 'wait';
+          } else if (line.charAt(0) === ':') {
+            var mStep = line.match(/^:([^;]+);(.*)$/);
+            var txt = mStep ? mStep[1] : line.slice(1);
+            var owner = '';
+            var mOwn = txt.match(/^(.*)\s+\[([^\]]+)\]$/);
+            if (mOwn) { txt = mOwn[1]; owner = mOwn[2]; }
+            var tp = (mStep && mStep[2].indexOf('#9B1B20') !== -1) ? 'handoff' : 'step';
+            if (parsed.length === 1 && parsed[0].type === 'start' && parsed[0].label === 'Start') {
+              parsed[0].label = txt;
+              parsed[0].owner = owner;
+            } else {
+              parsed.push({ type: tp, label: txt, owner: owner });
+            }
+          }
+        }
+        return parsed.length ? cloneSteps(parsed) : null;
+      }
+
+      function parseMermaid(src) {
+        var parsed = [];
+        var rawLines = String(src || '').split(/\r?\n/);
+        rawLines.forEach(function (raw) {
+          var line = raw.trim();
+          if (!line || line.indexOf('flowchart') === 0 || line.indexOf('graph') === 0 || line.indexOf('-->') !== -1) return;
+          var m = line.match(/^[A-Za-z0-9_]+(.*)$/);
+          if (!m) return;
+          var body = m[1].trim();
+          var type = 'step';
+          if (body.indexOf('(["') === 0) type = parsed.length === 0 ? 'start' : 'end';
+          else if (body.indexOf('{"') === 0) type = 'decision';
+          else if (body.indexOf('[/"') === 0) type = 'wait';
+          else if (body.indexOf('(("') === 0) type = 'repeat';
+          var txt = body.replace(/^[\(\[\{\/"]+/, '').replace(/[\)\]\}\/"]+$/, '');
+          txt = txt.replace(/^WAIT:\s*/i, '').replace(/^REPEAT:\s*/i, '');
+          if (txt.indexOf('HANDOFF:') === 0) { type = 'handoff'; txt = txt.replace(/^HANDOFF:\s*/i, ''); }
+          if (txt) parsed.push({ type: type, label: txt, owner: '' });
+        });
+        return parsed.length ? cloneSteps(parsed) : null;
+      }
+
+      function renderSvg() {
+        var wrap = document.getElementById('fb-svg-wrap');
+        var t = uiDict[state.lang];
+        var steps = state.steps;
+        var hasDecision = steps.some(function (s) { return s.type === 'decision' && s.noBranch; });
+        var w = hasDecision ? 620 : 420;
+        var nodeW = 280;
+        var nodeX = hasDecision ? 40 : 70;
+        var curY = 26;
+        var gap = 36;
+        var items = [];
+
+        steps.forEach(function (s, idx) {
+          var lines = wrapText(s.label || t.badges[s.type], 32);
+          var h = 44 + (lines.length - 1) * 16 + (s.owner ? 14 : 0);
+          if (s.type === 'decision') h += 10;
+          items.push({ step: s, x: nodeX, y: curY, w: nodeW, h: h, lines: lines, idx: idx });
+          curY += h + gap;
+        });
+
+        var totalH = Math.max(180, curY + 14);
+        var parts = [];
+        parts.push('<svg id="fb-svg-el" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + totalH + '" width="' + w + '" height="' + totalH + '" role="img" aria-label="Process Flow Diagram">');
+        parts.push('<metadata>Powered by The Number on the Wall (ISBN 9798146680767) - https://carloslucas.de/tools/flow-builder/</metadata>');
+        parts.push('<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#1B2A4A"/></marker>');
+        parts.push('<marker id="arr-red" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#9B1B20"/></marker></defs>');
+        parts.push('<rect x="0" y="0" width="' + w + '" height="' + totalH + '" fill="#FFFFFF"/>');
+
+        var colorMap = {
+          start: { stroke: '#1B2A4A', fill: '#FAF6F0', badge: '#1B2A4A' },
+          step: { stroke: '#2B547E', fill: '#FFFFFF', badge: '#2B547E' },
+          decision: { stroke: '#A35700', fill: '#FFF9F0', badge: '#A35700' },
+          wait: { stroke: '#B45309', fill: '#FEF7EC', badge: '#B45309' },
+          repeat: { stroke: '#1D6B44', fill: '#F3FAF6', badge: '#1D6B44' },
+          handoff: { stroke: '#9B1B20', fill: '#FDF4F4', badge: '#9B1B20' },
+          end: { stroke: '#1D6B44', fill: '#F3FAF6', badge: '#1D6B44' }
+        };
+
+        items.forEach(function (it, idx) {
+          var s = it.step;
+          var c = colorMap[s.type] || colorMap.step;
+          var cx = it.x + it.w / 2;
+
+          if (idx > 0) {
+            var prev = items[idx - 1];
+            var y1 = prev.y + prev.h;
+            var y2 = it.y - 4;
+            parts.push('<line x1="' + cx + '" y1="' + y1 + '" x2="' + cx + '" y2="' + y2 + '" stroke="#1B2A4A" stroke-width="2" marker-end="url(#arr)"/>');
+            if (prev.step.type === 'decision') {
+              parts.push('<text x="' + (cx + 8) + '" y="' + (y1 + 19) + '" font-family="sans-serif" font-size="11" font-weight="700" fill="#1D6B44">' + escXml(t.yesLbl) + '</text>');
+            }
+          }
+
+          var rx = (s.type === 'start' || s.type === 'end') ? 22 : 6;
+          var dash = (s.type === 'wait' || s.type === 'repeat') ? ' stroke-dasharray="5,3"' : '';
+          if (s.type === 'decision') {
+            var midY = it.y + it.h / 2;
+            var pts = (it.x + 16) + ',' + it.y + ' ' + (it.x + it.w - 16) + ',' + it.y + ' ' + (it.x + it.w) + ',' + midY + ' ' + (it.x + it.w - 16) + ',' + (it.y + it.h) + ' ' + (it.x + 16) + ',' + (it.y + it.h) + ' ' + it.x + ',' + midY;
+            parts.push('<polygon points="' + pts + '" fill="' + c.fill + '" stroke="' + c.stroke + '" stroke-width="2"/>');
+          } else {
+            parts.push('<rect x="' + it.x + '" y="' + it.y + '" width="' + it.w + '" height="' + it.h + '" rx="' + rx + '" fill="' + c.fill + '" stroke="' + c.stroke + '" stroke-width="2"' + dash + '/>');
+            parts.push('<rect x="' + it.x + '" y="' + it.y + '" width="6" height="' + it.h + '" rx="2" fill="' + c.badge + '"/>');
+          }
+
+          if (s.type === 'wait') {
+            parts.push('<circle cx="' + (it.x + 22) + '" cy="' + (it.y + 18) + '" r="7" fill="none" stroke="#B45309" stroke-width="1.6"/>');
+            parts.push('<path d="M' + (it.x + 22) + ',' + (it.y + 14) + ' L' + (it.x + 22) + ',' + (it.y + 18) + ' L' + (it.x + 25) + ',' + (it.y + 20) + '" fill="none" stroke="#B45309" stroke-width="1.6"/>');
+          } else if (s.type === 'repeat') {
+            parts.push('<circle cx="' + (it.x + 22) + '" cy="' + (it.y + 18) + '" r="6.5" fill="none" stroke="#1D6B44" stroke-width="1.6" stroke-dasharray="28,7"/>');
+          }
+
+          var badgeText = t.badges[s.type] || s.type;
+          parts.push('<text x="' + (s.type === 'wait' || s.type === 'repeat' ? it.x + 35 : cx) + '" y="' + (it.y + 17) + '" text-anchor="' + (s.type === 'wait' || s.type === 'repeat' ? 'start' : 'middle') + '" font-family="sans-serif" font-size="10" font-weight="700" fill="' + c.badge + '">' + escXml(badgeText.toUpperCase()) + '</text>');
+
+          it.lines.forEach(function (ln, li) {
+            parts.push('<text x="' + cx + '" y="' + (it.y + 34 + li * 16) + '" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#2B2B2B">' + escXml(ln) + '</text>');
+          });
+          if (s.owner) {
+            parts.push('<text x="' + cx + '" y="' + (it.y + it.h - 8) + '" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#5A5A5A">' + escXml(s.owner) + '</text>');
+          }
+
+          if (s.type === 'decision' && s.noBranch) {
+            var bx = it.x + it.w + 46;
+            var bw = 200;
+            var bh = 44;
+            var by = it.y + (it.h - bh) / 2;
+            parts.push('<line x1="' + (it.x + it.w) + '" y1="' + (it.y + it.h / 2) + '" x2="' + (bx - 4) + '" y2="' + (it.y + it.h / 2) + '" stroke="#9B1B20" stroke-width="2" marker-end="url(#arr-red)"/>');
+            parts.push('<text x="' + (it.x + it.w + 10) + '" y="' + (it.y + it.h / 2 - 6) + '" font-family="sans-serif" font-size="11" font-weight="700" fill="#9B1B20">' + escXml(t.noLbl) + '</text>');
+            parts.push('<rect x="' + bx + '" y="' + by + '" width="' + bw + '" height="' + bh + '" rx="5" fill="#FDF4F4" stroke="#9B1B20" stroke-width="1.8"/>');
+            var noLines = wrapText(s.noBranch, 24);
+            noLines.forEach(function (nl, nli) {
+              parts.push('<text x="' + (bx + bw / 2) + '" y="' + (by + 20 + nli * 14) + '" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#2B2B2B">' + escXml(nl) + '</text>');
+            });
+          }
+        });
+
+        parts.push('<text x="' + (w - 10) + '" y="' + (totalH - 6) + '" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8C8375">carloslucas.de · The Number on the Wall</text>');
+        parts.push('</svg>');
+        wrap.innerHTML = parts.join('');
+      }
+
+      function renderSteps() {
+        var list = document.getElementById('fb-step-list');
+        var t = uiDict[state.lang];
+        list.innerHTML = '';
+
+        state.steps.forEach(function (s, idx) {
+          var card = document.createElement('div');
+          card.className = 'fb-step-card';
+          card.setAttribute('draggable', 'true');
+          card.setAttribute('data-type', s.type);
+          card.setAttribute('data-idx', String(idx));
+
+          card.addEventListener('dragstart', function (e) {
+            state.dragIndex = idx;
+            state.dragPaletteType = null;
+            card.classList.add('is-dragging');
+            if (e.dataTransfer) e.dataTransfer.setData('text/plain', String(idx));
+          });
+          card.addEventListener('dragend', function () {
+            state.dragIndex = null;
+            card.classList.remove('is-dragging');
+          });
+          card.addEventListener('dragover', function (e) {
+            e.preventDefault();
+          });
+          card.addEventListener('drop', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            if (state.dragPaletteType) {
+              addStep(state.dragPaletteType, idx);
+              state.dragPaletteType = null;
+              return;
+            }
+            if (state.dragIndex !== null && state.dragIndex !== idx) {
+              var moved = state.steps.splice(state.dragIndex, 1)[0];
+              state.steps.splice(idx, 0, moved);
+              syncAll();
+            }
+          });
+
+          var head = document.createElement('div');
+          head.className = 'fb-step-head';
+          var badge = document.createElement('span');
+          badge.className = 'fb-step-badge';
+          badge.textContent = (idx + 1) + '. ' + (t.badges[s.type] || s.type);
+          head.appendChild(badge);
+
+          var acts = document.createElement('div');
+          acts.className = 'fb-step-actions';
+
+          if (idx > 0) {
+            var up = document.createElement('button');
+            up.type = 'button';
+            up.className = 'fb-mini-btn';
+            up.textContent = '↑';
+            up.addEventListener('click', function () {
+              var tmp = state.steps[idx - 1];
+              state.steps[idx - 1] = state.steps[idx];
+              state.steps[idx] = tmp;
+              syncAll();
+            });
+            acts.appendChild(up);
+          }
+          if (idx < state.steps.length - 1) {
+            var dn = document.createElement('button');
+            dn.type = 'button';
+            dn.className = 'fb-mini-btn';
+            dn.textContent = '↓';
+            dn.addEventListener('click', function () {
+              var tmp = state.steps[idx + 1];
+              state.steps[idx + 1] = state.steps[idx];
+              state.steps[idx] = tmp;
+              syncAll();
+            });
+            acts.appendChild(dn);
+          }
+          var del = document.createElement('button');
+          del.type = 'button';
+          del.className = 'fb-mini-btn';
+          del.textContent = '×';
+          del.addEventListener('click', function () {
+            state.steps.splice(idx, 1);
+            syncAll();
+          });
+          acts.appendChild(del);
+          head.appendChild(acts);
+          card.appendChild(head);
+
+          var fields = document.createElement('div');
+          fields.className = 'fb-step-fields';
+          var inLbl = document.createElement('input');
+          inLbl.type = 'text';
+          inLbl.className = 'fb-input';
+          inLbl.placeholder = t.phLabel;
+          inLbl.value = s.label;
+          inLbl.addEventListener('input', function () {
+            s.label = this.value;
+            renderSvg();
+            syncCodeBoxes();
+          });
+          var inOwn = document.createElement('input');
+          inOwn.type = 'text';
+          inOwn.className = 'fb-input';
+          inOwn.placeholder = t.phOwner;
+          inOwn.value = s.owner;
+          inOwn.addEventListener('input', function () {
+            s.owner = this.value;
+            renderSvg();
+            syncCodeBoxes();
+          });
+          fields.appendChild(inLbl);
+          fields.appendChild(inOwn);
+          card.appendChild(fields);
+
+          if (s.type === 'decision') {
+            var exDec = document.createElement('div');
+            exDec.className = 'fb-step-extra';
+            var inNo = document.createElement('input');
+            inNo.type = 'text';
+            inNo.className = 'fb-input';
+            inNo.placeholder = t.phNoBranch;
+            inNo.value = s.noBranch || '';
+            inNo.addEventListener('input', function () {
+              s.noBranch = this.value;
+              renderSvg();
+              syncCodeBoxes();
+            });
+            exDec.appendChild(inNo);
+            card.appendChild(exDec);
+          } else if (s.type === 'wait' || s.type === 'repeat') {
+            var exPre = document.createElement('div');
+            exPre.className = 'fb-step-extra';
+            var presets = s.type === 'wait' ? t.waitPresets : t.repeatPresets;
+            presets.forEach(function (pTxt) {
+              var pb = document.createElement('button');
+              pb.type = 'button';
+              pb.className = 'fb-preset-btn';
+              pb.textContent = pTxt;
+              pb.addEventListener('click', function () {
+                s.label = pTxt;
+                inLbl.value = pTxt;
+                renderSvg();
+                syncCodeBoxes();
+              });
+              exPre.appendChild(pb);
+            });
+            card.appendChild(exPre);
+          }
+
+          list.appendChild(card);
+        });
+      }
+
+      function syncCodeBoxes() {
+        document.getElementById('txt-puml').value = toPlantUml();
+        document.getElementById('txt-mmd').value = toMermaid();
+      }
+
+      function syncAll() {
+        renderSteps();
+        renderSvg();
+        syncCodeBoxes();
+      }
+
+      function addStep(type, atIndex) {
+        var t = uiDict[state.lang];
+        var defaults = {
+          start: t.badges.start,
+          step: t.badges.step,
+          decision: t.badges.decision + '?',
+          wait: t.waitPresets[2],
+          repeat: t.repeatPresets[0],
+          handoff: t.badges.handoff,
+          end: t.badges.end
+        };
+        var item = {
+          id: state.nextId++,
+          type: type,
+          label: defaults[type] || t.badges.step,
+          owner: '',
+          noBranch: type === 'decision' ? t.noLbl : ''
+        };
+        if (typeof atIndex === 'number') state.steps.splice(atIndex, 0, item);
+        else state.steps.push(item);
+        syncAll();
+      }
+
+      function applyLang(lang) {
+        state.lang = uiDict[lang] ? lang : 'en';
+        var t = uiDict[state.lang];
+        document.documentElement.lang = t.htmlLang;
+        document.querySelectorAll('.lang-pill').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang') === state.lang ? 'true' : 'false');
+        });
+        document.getElementById('ui-eyebrow').textContent = t.eyebrow;
+        document.getElementById('ui-title').textContent = t.title;
+        document.getElementById('ui-lead').textContent = t.lead;
+        document.getElementById('nav-book').textContent = t.navBook;
+        document.getElementById('nav-book').setAttribute('href', t.bookHref);
+        document.getElementById('nav-news').textContent = t.navNews;
+        document.getElementById('nav-news').setAttribute('href', t.newsHref);
+        document.getElementById('nav-tools').textContent = t.navTools;
+        document.getElementById('nav-tools').setAttribute('href', '/tools/?lang=' + state.lang);
+        document.getElementById('nav-sheet').textContent = t.navSheet;
+        document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
+
+        document.getElementById('lbl-tpl').textContent = t.lblTpl;
+        document.getElementById('tpl-service').textContent = t.tplService;
+        document.getElementById('tpl-mon').textContent = t.tplMon;
+        document.getElementById('tpl-proc').textContent = t.tplProc;
+        document.getElementById('tpl-hr').textContent = t.tplHr;
+        document.getElementById('btn-svg').textContent = t.btnSvg;
+        document.getElementById('btn-png').textContent = t.btnPng;
+        document.getElementById('btn-share').textContent = t.btnShare;
+        document.getElementById('btn-print').textContent = t.btnPrint;
+        document.getElementById('lbl-add-block').textContent = t.lblAdd;
+
+        Object.keys(t.chips).forEach(function (k) {
+          document.getElementById('chip-' + k).textContent = t.chips[k];
+        });
+
+        document.getElementById('tab-visual').textContent = t.tabVisual;
+        document.getElementById('tab-puml').textContent = t.tabPuml;
+        document.getElementById('tab-mmd').textContent = t.tabMmd;
+        document.getElementById('btn-apply-puml').textContent = t.btnApplyPuml;
+        document.getElementById('btn-copy-puml').textContent = t.btnCopyPuml;
+        document.getElementById('btn-apply-mmd').textContent = t.btnApplyMmd;
+        document.getElementById('btn-copy-mmd').textContent = t.btnCopyMmd;
+        document.getElementById('lbl-preview').textContent = t.lblPreview;
+
+        document.getElementById('trust-heading').textContent = t.trustH;
+        document.getElementById('tc1-h').textContent = t.tc1H;
+        document.getElementById('tc1-p').textContent = t.tc1P;
+        document.getElementById('tc2-h').textContent = t.tc2H;
+        document.getElementById('tc2-p').textContent = t.tc2P;
+        document.getElementById('tc3-h').textContent = t.tc3H;
+        document.getElementById('tc3-p').textContent = t.tc3P;
+        document.getElementById('book-bridge-title').textContent = t.bridgeTitle;
+        document.getElementById('book-bridge-body').innerHTML = t.bridgeBody;
+        document.getElementById('book-bridge-link').textContent = t.bridgeLink;
+        document.getElementById('book-bridge-link').setAttribute('href', t.sheetHref);
+        document.getElementById('footer-tools-link').setAttribute('href', '/tools/?lang=' + state.lang);
+        document.getElementById('footer-book-link').setAttribute('href', t.bookHref);
+      }
+
+      function showStatus(msg) {
+        var el = document.getElementById('fb-status');
+        el.textContent = msg;
+        setTimeout(function () { el.textContent = ''; }, 2400);
+      }
+
+      function encodeFlow() {
+        var payload = JSON.stringify(state.steps.map(function (s) {
+          return { t: s.type, l: s.label, o: s.owner, n: s.noBranch || '' };
+        }));
+        return btoa(unescape(encodeURIComponent(payload)));
+      }
+
+      function decodeFlow(b64) {
+        try {
+          var arr = JSON.parse(decodeURIComponent(escape(atob(b64))));
+          if (Array.isArray(arr) && arr.length) {
+            return cloneSteps(arr.map(function (x) {
+              return { type: x.t || 'step', label: x.l || '', owner: x.o || '', noBranch: x.n || '' };
+            }));
+          }
+        } catch (e) {}
+        return null;
+      }
+
+      document.querySelectorAll('.lang-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = this.getAttribute('data-lang');
+          var tpl = document.getElementById('sel-template').value;
+          applyLang(lang);
+          state.steps = cloneSteps(templates[tpl][state.lang] || templates[tpl].en);
+          syncAll();
+        });
+      });
+
+      document.getElementById('sel-template').addEventListener('change', function () {
+        var key = this.value;
+        state.steps = cloneSteps(templates[key][state.lang] || templates[key].en);
+        syncAll();
+      });
+
+      document.querySelectorAll('.fb-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          addStep(this.getAttribute('data-type'));
+        });
+        chip.addEventListener('dragstart', function (e) {
+          state.dragPaletteType = this.getAttribute('data-type');
+          state.dragIndex = null;
+          if (e.dataTransfer) e.dataTransfer.setData('text/plain', state.dragPaletteType);
+        });
+      });
+
+      var stepList = document.getElementById('fb-step-list');
+      stepList.addEventListener('dragover', function (e) {
+        e.preventDefault();
+        stepList.classList.add('is-drop-target');
+      });
+      stepList.addEventListener('dragleave', function () {
+        stepList.classList.remove('is-drop-target');
+      });
+      stepList.addEventListener('drop', function (e) {
+        e.preventDefault();
+        stepList.classList.remove('is-drop-target');
+        if (state.dragPaletteType) {
+          addStep(state.dragPaletteType);
+          state.dragPaletteType = null;
+        }
+      });
+
+      document.querySelectorAll('.fb-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = this.getAttribute('data-tab');
+          state.activeTab = target;
+          document.querySelectorAll('.fb-tab').forEach(function (b) {
+            b.classList.toggle('is-active', b === tab);
+          });
+          document.getElementById('pane-visual').style.display = target === 'visual' ? 'block' : 'none';
+          document.getElementById('pane-plantuml').classList.toggle('is-visible', target === 'plantuml');
+          document.getElementById('pane-mermaid').classList.toggle('is-visible', target === 'mermaid');
+        });
+      });
+
+      document.getElementById('btn-apply-puml').addEventListener('click', function () {
+        var parsed = parsePlantUml(document.getElementById('txt-puml').value);
+        if (parsed) {
+          state.steps = parsed;
+          syncAll();
+          showStatus(uiDict[state.lang].applied);
+        }
+      });
+
+      document.getElementById('btn-apply-mmd').addEventListener('click', function () {
+        var parsed = parseMermaid(document.getElementById('txt-mmd').value);
+        if (parsed) {
+          state.steps = parsed;
+          syncAll();
+          showStatus(uiDict[state.lang].applied);
+        }
+      });
+
+      document.getElementById('btn-copy-puml').addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(document.getElementById('txt-puml').value);
+        }
+        showStatus(uiDict[state.lang].copiedCode);
+      });
+
+      document.getElementById('btn-copy-mmd').addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(document.getElementById('txt-mmd').value);
+        }
+        showStatus(uiDict[state.lang].copiedCode);
+      });
+
+      document.getElementById('btn-svg').addEventListener('click', function () {
+        var svgEl = document.getElementById('fb-svg-el');
+        if (!svgEl) return;
+        var blob = new Blob([svgEl.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'process-flow-carloslucas.svg';
+        a.click();
+      });
+
+      document.getElementById('btn-png').addEventListener('click', function () {
+        var svgEl = document.getElementById('fb-svg-el');
+        if (!svgEl) return;
+        var w = parseInt(svgEl.getAttribute('width'), 10) || 600;
+        var h = parseInt(svgEl.getAttribute('height'), 10) || 400;
+        var img = new Image();
+        var blob = new Blob([svgEl.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        img.onload = function () {
+          var canvas = document.createElement('canvas');
+          canvas.width = w * 2;
+          canvas.height = h * 2;
+          var ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          URL.revokeObjectURL(url);
+          var a = document.createElement('a');
+          a.href = canvas.toDataURL('image/png');
+          a.download = 'process-flow-carloslucas.png';
+          a.click();
+        };
+        img.src = url;
+      });
+
+      document.getElementById('btn-share').addEventListener('click', function () {
+        var url = new URL(window.location.href);
+        url.searchParams.set('lang', state.lang);
+        url.searchParams.set('f', encodeFlow());
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url.toString());
+        }
+        showStatus(uiDict[state.lang].copiedLink);
+      });
+
+      document.getElementById('btn-print').addEventListener('click', function () {
+        window.print();
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initLang = params.get('lang');
+      applyLang(initLang && uiDict[initLang] ? initLang : 'en');
+      var restored = params.get('f') ? decodeFlow(params.get('f')) : null;
+      state.steps = restored || cloneSteps(templates.service[state.lang] || templates.service.en);
+      syncAll();
+    })();
+  </script>
+</body>
+</html>
