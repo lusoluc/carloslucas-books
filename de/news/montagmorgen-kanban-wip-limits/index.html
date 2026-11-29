@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban & WIP-Limits für kleine Teams: Erst testen, bevor man teure Software kauft | Carlos Lucas</title>
+  <meta name="description" content="Von Toyotas Signalkarten bis zum Montagmorgen-Meeting: Wie ein einfaches 4-Spalten-Kanban-Board mit Kartenfarben und WIP-Limit Überlastung sofort bremst.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/de/news/montagmorgen-kanban-wip-limits/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/monday-morning-kanban-wip-limits/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/montagmorgen-kanban-wip-limits/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/kanban-lunes-limites-wip/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/kanban-segunda-feira-limites-wip/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/monday-morning-kanban-wip-limits/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/news/montagmorgen-kanban-wip-limits/">
+  <meta property="og:title" content="Kanban & WIP-Limits für kleine Teams: Erst testen, bevor man teure Software kauft">
+  <meta property="og:description" content="Von Toyotas Signalkarten bis zum Montagmorgen-Meeting: Wie ein einfaches 4-Spalten-Kanban-Board mit Kartenfarben und WIP-Limit Überlastung sofort bremst.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Kanban & WIP-Limits für kleine Teams: Erst testen, bevor man teure Software kauft",
+    "description": "Von Toyotas Signalkarten bis zum Montagmorgen-Meeting: Wie ein einfaches 4-Spalten-Kanban-Board mit Kartenfarben und WIP-Limit Überlastung sofort bremst.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/news/montagmorgen-kanban-wip-limits/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/de/news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kanban & WIP-Limits für kleine Teams: Erst testen, bevor man teure Software kauft",
+        "item": "https://carloslucas.de/de/news/montagmorgen-kanban-wip-limits/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 900px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3rem 3.2rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 68ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: #7E1519; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/de/">Das Buch</a>
+        <a href="/de/news/" aria-current="page">News</a>
+        <a href="/tools/?lang=de">Tools</a>
+        <a href="/de/#cheatsheet">Cheat Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Praxis-Leitfaden · Sichtbare Arbeit & Flow</span>
+          <h1>Kanban & WIP-Limits für kleine Teams: Erst testen, bevor man teure Software kauft</h1>
+          <p class="article-lead">Viele kleine Teams kaufen oder mieten komplexe Projekt-Software, bevor sie sich überhaupt einig sind, was „In Arbeit“ bedeutet. Woher Kanban kommt, warum 4 Spalten genügen und weshalb das WIP-Limit Wunder wirkt.</p>
+          <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 6 Min. Lesezeit</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>1. Von Toyotas Signalkarten ins Fachbüro</h2><p>In den 1940er- und 1950er-Jahren entwickelte Taiichi Ohno bei Toyota physische Signalkarten (<em>Kanban</em>), damit immer nur dann nachproduziert wurde, wenn die nächste Station Kapazität hatte. David J. Anderson übertrug dieses Pull-Prinzip in den 2000er-Jahren auf Büro- und Service-Arbeit.</p><p>Die Grundregel bleibt zeitlos: <strong>Hör auf anzufangen, fang an fertigzumachen.</strong></p><h2>2. Warum einfach am ersten Tag besser ist als mächtige Software</h2><ul><li><strong>Vorteile:</strong> Keine Einarbeitung, klare Farben nach Dringlichkeit oder Team, sofortige Warnung bei zu viel paralleler Arbeit (WIP-Limit).</li><li><strong>Ehrliche Grenze:</strong> Ein leichtes Browser-Board ersetzt keine Cloud-Datenbank mit Live-Sync über viele PCs, ist aber perfekt für euer gemeinsames 15-Minuten-Daily am Monitor oder Beamer.</li></ul><h2>3. Wie Kanban und Scrum zusammenspielen</h2><p>In <em>The Number on the Wall</em> zwingt ein sichtbares Board mit strengem <strong>WIP-Limit</strong> das Team dazu, blockierte Fälle gemeinsam zu lösen, statt immer neue Aufgaben aufzumachen. Genau diese Klarheit macht Sprint-Ziele realistisch.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Sicher und 100 % lokal im Browser ausprobieren</h3>
+          <p>Ideal fürs 15-Minuten-Daily per Bildschirm-Teilen oder Beamer: Drag & Drop, 5 Kartenfarben, WIP-Warnung und firewall-sicheres Teilen per Link oder Excel-CSV.</p>
+          <a href="/tools/kanban-board/?lang=de" class="tool-cta-btn">Montagmorgen-Kanban-Board öffnen</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Begleiter zu „The Number on the Wall“</h3>
+          <p>Alle kostenlosen Werkzeuge und Praxis-Leitfäden basieren auf <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/de/#cheatsheet" class="tool-cta">Kostenloses 1-Seiten-Cheat-Sheet & Warteliste</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/de/news/">&larr; Zurück zu allen News & Leitfäden</a>
+          <a href="/tools/?lang=de">Alle 8 kostenlosen Tools öffnen &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a></p>
+    </div>
+  </footer>
+</body>
+</html>

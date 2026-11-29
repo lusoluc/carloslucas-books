@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams) | Carlos Lucas</title>
+  <meta name="description" content="Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/plantuml-mermaid-process-diagrams-explained/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/plantuml-mermaid-diagramas-proceso/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/plantuml-mermaid-diagramas-processo/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/plantuml-mermaid-process-diagrams-explained/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <meta property="og:title" content="PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)">
+  <meta property="og:description" content="Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)",
+    "description": "Woher PlantUML und Mermaid kommen, Vor- und Nachteile gegenüber Visio, alle 9 Diagrammtypen plus Swimlanes an Alltagsbeispielen erklärt und wie sie in Scrum helfen.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/de/news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)",
+        "item": "https://carloslucas.de/de/news/plantuml-mermaid-prozessdiagramme-erklaert/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 900px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3rem 3.2rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 68ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: #7E1519; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/de/">Das Buch</a>
+        <a href="/de/news/" aria-current="page">News</a>
+        <a href="/tools/?lang=de">Tools</a>
+        <a href="/de/#cheatsheet">Cheat Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Praxis-Leitfaden · Prozess- & UML-Diagramme</span>
+          <h1>PlantUML, Mermaid & alle 9 Diagrammtypen einfach erklärt (für Nicht-IT-Teams)</h1>
+          <p class="article-lead">Man muss nicht programmieren können, um saubere Prozessabläufe zu zeichnen. Erfahre, woher „Diagrams as Code“ (PlantUML und Mermaid) stammt, wofür welcher der 9 Diagrammtypen gedacht ist und wie Swimlanes Engpässe in Scrum aufdecken.</p>
+          <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 7 Min. Lesezeit</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>1. Woher PlantUML und Mermaid stammen</h2><p>Jahrzehntelang bedeutete Prozess-Zeichnen: Kästchen in Visio oder PowerPoint herumschieben, bis ein neuer Schritt zwanzig Pfeile zerschoss. 2009 entwickelte Arnaud Roques deshalb <strong>PlantUML</strong> nach dem Prinzip „Diagramme als Text“: Man schreibt kurze Zeilen wie <code>A -&gt; B : Anfrage</code> und das Layout entsteht automatisch.</p><p>2014 brachte Knut Sveidqvist mit <strong>Mermaid</strong> eine verwandte Text-Syntax direkt in Browser, Markdown-Notizen, Confluence und Notion. Beide Standards sind heute weit verbreitet, weil Textdateien leicht editierbar bleiben und nicht in teuren Spezialformaten eingesperrt sind.</p><h2>2. Vor- und Nachteile gegenüber klassischen Zeichenprogrammen</h2><ul><li><strong>Vorteile:</strong> Kein manuelles Pfeile-Zurechtrücken, extrem schnelle Änderungen im Workshop, klare Versionierbarkeit und direkte Wiederverwendung in Wikis.</li><li><strong>Nachteile:</strong> Reine Text-Syntax wirkt auf Fachabteilungen oft abschreckend. Zudem senden klassische PlantUML-Web-Editoren vertrauliche Prozessdaten an externe Server, sofern sie nicht 100 % lokal im Browser laufen.</li></ul><h2>3. Alle 9 Diagrammtypen plus Swimlanes im Überblick</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Diagrammtyp</th><th>Was wird gezeigt?</th><th>Praxisbeispiel außerhalb der IT</th></tr></thead><tbody><tr><td><strong>Aktivität (+ Swimlanes)</strong></td><td>Ablauf mit Ja/Nein-Entscheidungen, Wartezeiten und Abteilungs-Bahnen.</td><td>Reklamation über Service-Desk, Lager und Logistik.</td></tr><tr><td><strong>Sequenzdiagramm</strong></td><td>Wer sendet wann welche Information an wen.</td><td>Kunde &rarr; Service-Desk &rarr; Lager-Übergaben.</td></tr><tr><td><strong>Zustandsdiagramm</strong></td><td>Status-Lebenszyklus eines Vorgangs.</td><td>Bestellung: Neu &rarr; In Prüfung &rarr; Wartet &rarr; Erledigt.</td></tr><tr><td><strong>Anwendungsfall (Use Case)</strong></td><td>Welche Rollen welche Ziele im System verfolgen.</td><td>HR-Leitung und Bewerber im Onboarding-Portal.</td></tr><tr><td><strong>Klassendiagramm</strong></td><td>Aufbau von Geschäftsobjekten und Regeln.</td><td>Bestellung verknüpft mit Lieferant und Rechnung.</td></tr><tr><td><strong>Objektdiagramm</strong></td><td>Konkretes Beispiel mit echten Werten.</td><td>auftrag412 : Bestellung (Status = Offen, Tage = 3).</td></tr><tr><td><strong>Komponentendiagramm</strong></td><td>Bausteine und Schnittstellen eines Betriebs.</td><td>Web-Portal &rarr; Auftragsservice &rarr; ERP-Anbindung.</td></tr><tr><td><strong>Verteilungsdiagramm</strong></td><td>Wo Systeme und Daten technisch laufen.</td><td>Büro-Browser &rarr; Cloud &rarr; Archiv-Datenbank.</td></tr><tr><td><strong>Zeitverlauf (Timing)</strong></td><td>Zustandswechsel exakt entlang einer Zeitachse.</td><td>Eingangsprüfung bei 0 Min., 5 Min., 15 Min. und 1 Tag.</td></tr></tbody></table></div><h2>4. Die Brücke zu Scrum & „The Number on the Wall“</h2><p>In <em>The Number on the Wall</em> zeigt sich schnell: Teams scheitern selten an zu langsamem Arbeiten, sondern an unsichtbaren Wartezeiten und Übergaben zwischen Abteilungen.</p><p>Wenn man im Sprint Review oder in der Retrospektive <strong>Swimlanes</strong> nach Rollen und explizite <strong>Wartezeiten</strong> („1 Tag warten“) einzeichnet, sieht das gesamte Team sofort, wo Vorgänge liegen bleiben.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Sicher und 100 % lokal im Browser ausprobieren</h3>
+          <p>Probiere alle 9 Diagrammtypen, optionale Swimlanes nach Rolle, Wartezeiten (z. B. 1 Tag) und Intervall-Checks (alle 5 Min.) per Click & Drop direkt lokal im Browser aus.</p>
+          <a href="/tools/flow-builder/?lang=de" class="tool-cta-btn">Prozess- & UML-Flow-Builder öffnen</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Begleiter zu „The Number on the Wall“</h3>
+          <p>Alle kostenlosen Werkzeuge und Praxis-Leitfäden basieren auf <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/de/#cheatsheet" class="tool-cta">Kostenloses 1-Seiten-Cheat-Sheet & Warteliste</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/de/news/">&larr; Zurück zu allen News & Leitfäden</a>
+          <a href="/tools/?lang=de">Alle 8 kostenlosen Tools öffnen &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a></p>
+    </div>
+  </footer>
+</body>
+</html>

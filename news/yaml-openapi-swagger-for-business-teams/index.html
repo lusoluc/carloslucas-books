@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Is YAML & OpenAPI (Swagger)? How Business Teams Read API Specs Safely | Carlos Lucas</title>
+  <meta name="description" content="Where YAML and Swagger/OpenAPI came from, pros and cons vs. Excel specs, how non-IT teams read GET/POST endpoints and required fields, and how this prevents Scrum handoff delays.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/yaml-openapi-swagger-fuer-fachabteilungen/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/yaml-openapi-swagger-para-equipas/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
+  <meta property="og:title" content="What Is YAML & OpenAPI (Swagger)? How Business Teams Read API Specs Safely">
+  <meta property="og:description" content="Where YAML and Swagger/OpenAPI came from, pros and cons vs. Excel specs, how non-IT teams read GET/POST endpoints and required fields, and how this prevents Scrum handoff delays.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What Is YAML & OpenAPI (Swagger)? How Business Teams Read API Specs Safely",
+    "description": "Where YAML and Swagger/OpenAPI came from, pros and cons vs. Excel specs, how non-IT teams read GET/POST endpoints and required fields, and how this prevents Scrum handoff delays.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "What Is YAML & OpenAPI (Swagger)? How Business Teams Read API Specs Safely",
+        "item": "https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 900px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3rem 3.2rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 68ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: #7E1519; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">The Book</a>
+        <a href="/news/" aria-current="page">News</a>
+        <a href="/tools/?lang=en">Tools</a>
+        <a href="/#cheatsheet">Cheat Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Field Guide · Interfaces & Data</span>
+          <h1>What Is YAML & OpenAPI (Swagger)? How Business Teams Read API Specs Safely</h1>
+          <p class="article-lead">When IT sends a ".yaml" or "Swagger" file before an integration workshop, business leads often feel locked out. Here is what YAML and OpenAPI actually are, and how to read them as plain tables without writing code.</p>
+          <div class="article-meta">By Carlos Lucas &middot; 29 November 2026 &middot; 6 min read</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>1. A Short History: Why YAML and Swagger Exist</h2><p>In 2001, Clark Evans, Ingy dot Net, and Oren Ben-Kiki created <strong>YAML</strong> ("YAML Ain't Markup Language") so humans could read configuration files without XML angle brackets. In 2011, Tony Tam created <strong>Swagger</strong> (later standardized as <strong>OpenAPI</strong>) so teams could describe software interfaces in one structured YAML file.</p><p>Instead of mailing outdated Word or Excel tables around, both sides look at the same source of truth.</p><h2>2. Pros and Cons for Business Users</h2><ul><li><strong>Pros:</strong> One unambiguous list of every action (read, create, update, delete), exact field names, and which fields are mandatory (<code>required</code>).</li><li><strong>Cons:</strong> Raw YAML breaks on a single wrong space, uses technical <code>$ref</code> pointers, and pasting internal company files into public web editors can leak confidential interface details.</li></ul><h2>3. How to Read an OpenAPI File in 60 Seconds</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Technical Term</th><th>Business Meaning</th></tr></thead><tbody><tr><td><strong>GET</strong></td><td>Read-only lookup (e.g. check warehouse stock).</td></tr><tr><td><strong>POST</strong></td><td>Create a new record (e.g. submit a spare-part order).</td></tr><tr><td><strong>PUT / PATCH</strong></td><td>Change an existing record.</td></tr><tr><td><strong>DELETE</strong></td><td>Cancel or remove a record.</td></tr><tr><td><strong>required: true</strong></td><td>Mandatory field: the request fails if business leaves it blank.</td></tr></tbody></table></div><h2>4. Why This Matters in Scrum</h2><p>In Scrum, unclear interfaces violate the <strong>Definition of Ready</strong>: teams start a Sprint and stall on Day 4 because nobody checked which fields the supplier API actually requires. Reading the spec together in Backlog Refinement saves whole Sprints.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Try it safely in your browser</h3>
+          <p>Drop any .yaml or .json file into our hardened local reader (JSON_SCHEMA only, XSS-safe, 2 MB limit, zero server uploads) to inspect endpoints and required fields.</p>
+          <a href="/tools/yaml-reader/?lang=en" class="tool-cta-btn">Open Business YAML & OpenAPI Reader</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Companion to The Number on the Wall</h3>
+          <p>All free tools and field guides connect directly to <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/#cheatsheet" class="tool-cta">Get the free 1-page Scrum Cheat Sheet</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/news/">&larr; Back to all News & Guides</a>
+          <a href="/tools/?lang=en">Open all 8 Free Tools &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/">The Book</a> &middot; <a href="/news/">News</a> &middot; <a href="/tools/?lang=en">Tools</a></p>
+    </div>
+  </footer>
+</body>
+</html>
