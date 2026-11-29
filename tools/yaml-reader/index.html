@@ -199,7 +199,7 @@
       user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
     }
     .yr-editor-wrap .yr-textarea {
-      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: break-word; overflow-x: hidden;
     }
     .yr-textarea {
       width: 100%;
@@ -464,7 +464,7 @@
               <span class="yr-panel-title" id="lbl-editor">Raw YAML / OpenAPI Input (Max 2 MB)</span>
             </div>
             <div class="yr-dropzone" id="yr-dropzone">Drop a .yaml, .yml, or .json file here (stays 100% on your device)</div>
-            <div class="yr-editor-wrap"><div class="yr-gutter" id="yr-gutter" aria-hidden="true">1</div><textarea id="yr-input" class="yr-textarea" wrap="off" spellcheck="false" aria-label="YAML input"></textarea></div>
+            <div class="yr-editor-wrap"><div class="yr-gutter" id="yr-gutter" aria-hidden="true">1</div><textarea id="yr-input" class="yr-textarea" spellcheck="false" aria-label="YAML input"></textarea></div>
             <div class="yr-error-box" id="yr-error"></div>
           </div>
 
@@ -1017,15 +1017,48 @@
         }
       }
 
-      function updateYrGutter() {
-        var ta = document.getElementById('yr-input');
-        var gut = document.getElementById('yr-gutter');
-        var n = ta.value.split('\n').length;
-        var arr = [];
-        for (var i = 1; i <= n; i++) arr.push(String(i));
-        gut.textContent = arr.join('\n');
+            function syncWrappedGutter(taId, gutId) {
+        var ta = document.getElementById(taId);
+        var gut = document.getElementById(gutId);
+        if (!ta || !gut) return;
+        var cs = window.getComputedStyle(ta);
+        var mirror = document.getElementById(taId + '-mirror');
+        if (!mirror) {
+          mirror = document.createElement('div');
+          mirror.id = taId + '-mirror';
+          mirror.style.position = 'absolute';
+          mirror.style.visibility = 'hidden';
+          mirror.style.pointerEvents = 'none';
+          mirror.style.left = '-99999px';
+          mirror.style.top = '0';
+          mirror.style.whiteSpace = 'pre-wrap';
+          mirror.style.wordWrap = 'break-word';
+          mirror.style.overflowWrap = 'break-word';
+          mirror.style.boxSizing = 'border-box';
+          document.body.appendChild(mirror);
+        }
+        mirror.style.width = ta.clientWidth + 'px';
+        mirror.style.fontFamily = cs.fontFamily;
+        mirror.style.fontSize = cs.fontSize;
+        mirror.style.lineHeight = cs.lineHeight;
+        mirror.style.paddingLeft = cs.paddingLeft;
+        mirror.style.paddingRight = cs.paddingRight;
+
+        var lines = ta.value.split('\n');
+        var frag = document.createDocumentFragment();
+        for (var i = 0; i < lines.length; i++) {
+          mirror.textContent = lines[i] === '' ? ' ' : lines[i];
+          var h = mirror.getBoundingClientRect().height;
+          var d = document.createElement('div');
+          d.textContent = String(i + 1);
+          d.style.height = h + 'px';
+          frag.appendChild(d);
+        }
+        gut.innerHTML = '';
+        gut.appendChild(frag);
         gut.scrollTop = ta.scrollTop;
       }
+      function updateYrGutter() { syncWrappedGutter('yr-input', 'yr-gutter'); }
 
       function renderParsed() {
         updateYrGutter();
@@ -1153,6 +1186,7 @@
       document.getElementById('yr-input').addEventListener('scroll', function () {
         document.getElementById('yr-gutter').scrollTop = this.scrollTop;
       });
+      window.addEventListener('resize', updateYrGutter);
       document.getElementById('yr-search').addEventListener('input', renderParsed);
 
       document.getElementById('btn-open-file').addEventListener('click', function () {

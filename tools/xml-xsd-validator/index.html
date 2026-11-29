@@ -111,7 +111,7 @@
       user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
     }
     .xv-editor-wrap .xv-textarea {
-      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: break-word; overflow-x: hidden;
     }
     .xv-live-pill {
       font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; padding: 0.16rem 0.5rem;
@@ -213,7 +213,7 @@
             </div>
             <div class="xv-editor-wrap">
               <div class="xv-gutter" id="xml-gutter" aria-hidden="true">1</div>
-              <textarea id="in-xml" class="xv-textarea" wrap="off" spellcheck="false" aria-label="XML input"></textarea>
+              <textarea id="in-xml" class="xv-textarea" spellcheck="false" aria-label="XML input"></textarea>
             </div>
           </div>
 
@@ -221,7 +221,7 @@
             <div class="xv-panel-head">
               <span class="xv-panel-title" id="lbl-xsd">XSD Schema (Max 2 MB)</span>
             </div>
-            <div class="xv-editor-wrap"><div class="xv-gutter" id="xsd-gutter" aria-hidden="true">1</div><textarea id="in-xsd" class="xv-textarea" wrap="off" spellcheck="false" aria-label="XSD input"></textarea></div>
+            <div class="xv-editor-wrap"><div class="xv-gutter" id="xsd-gutter" aria-hidden="true">1</div><textarea id="in-xsd" class="xv-textarea" spellcheck="false" aria-label="XSD input"></textarea></div>
           </div>
         </div>
 
@@ -588,17 +588,48 @@
         wrap.appendChild(tbl);
       }
 
-      function updateGutter() {
-        [['in-xml', 'xml-gutter'], ['in-xsd', 'xsd-gutter']].forEach(function (pair) {
-          var ta = document.getElementById(pair[0]);
-          var gut = document.getElementById(pair[1]);
-          var lines = ta.value.split('\n').length;
-          var nums = [];
-          for (var i = 1; i <= lines; i++) nums.push(String(i));
-          gut.textContent = nums.join('\n');
-          gut.scrollTop = ta.scrollTop;
-        });
+            function syncWrappedGutter(taId, gutId) {
+        var ta = document.getElementById(taId);
+        var gut = document.getElementById(gutId);
+        if (!ta || !gut) return;
+        var cs = window.getComputedStyle(ta);
+        var mirror = document.getElementById(taId + '-mirror');
+        if (!mirror) {
+          mirror = document.createElement('div');
+          mirror.id = taId + '-mirror';
+          mirror.style.position = 'absolute';
+          mirror.style.visibility = 'hidden';
+          mirror.style.pointerEvents = 'none';
+          mirror.style.left = '-99999px';
+          mirror.style.top = '0';
+          mirror.style.whiteSpace = 'pre-wrap';
+          mirror.style.wordWrap = 'break-word';
+          mirror.style.overflowWrap = 'break-word';
+          mirror.style.boxSizing = 'border-box';
+          document.body.appendChild(mirror);
+        }
+        mirror.style.width = ta.clientWidth + 'px';
+        mirror.style.fontFamily = cs.fontFamily;
+        mirror.style.fontSize = cs.fontSize;
+        mirror.style.lineHeight = cs.lineHeight;
+        mirror.style.paddingLeft = cs.paddingLeft;
+        mirror.style.paddingRight = cs.paddingRight;
+
+        var lines = ta.value.split('\n');
+        var frag = document.createDocumentFragment();
+        for (var i = 0; i < lines.length; i++) {
+          mirror.textContent = lines[i] === '' ? ' ' : lines[i];
+          var h = mirror.getBoundingClientRect().height;
+          var d = document.createElement('div');
+          d.textContent = String(i + 1);
+          d.style.height = h + 'px';
+          frag.appendChild(d);
+        }
+        gut.innerHTML = '';
+        gut.appendChild(frag);
+        gut.scrollTop = ta.scrollTop;
       }
+      function updateGutter() { syncWrappedGutter('in-xml', 'xml-gutter'); syncWrappedGutter('in-xsd', 'xsd-gutter'); }
 
       function jumpToLine(lineNum) {
         var ta = document.getElementById('in-xml');
@@ -805,6 +836,7 @@
       document.getElementById('in-xsd').addEventListener('scroll', function () {
         document.getElementById('xsd-gutter').scrollTop = this.scrollTop;
       });
+      window.addEventListener('resize', updateGutter);
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 
       document.getElementById('btn-open-xml').addEventListener('click', function () { document.getElementById('file-xml').click(); });

@@ -125,7 +125,7 @@
       user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
     }
     .fb-editor-wrap .fb-textarea {
-      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: break-word; overflow-x: hidden;
     }
     .fb-textarea {
       font-family: var(--font-sans);
@@ -362,7 +362,7 @@
       user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
     }
     .fb-editor-wrap .fb-textarea {
-      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: break-word; overflow-x: hidden;
     }
     .fb-textarea {
       width: 100%;
@@ -527,7 +527,7 @@
             </div>
 
             <div id="pane-plantuml" class="fb-code-pane">
-              <div class="fb-editor-wrap"><div class="fb-gutter" id="puml-gutter" aria-hidden="true">1</div><textarea id="txt-puml" class="fb-textarea" wrap="off" aria-label="PlantUML source"></textarea></div>
+              <div class="fb-editor-wrap"><div class="fb-gutter" id="puml-gutter" aria-hidden="true">1</div><textarea id="txt-puml" class="fb-textarea" aria-label="PlantUML source"></textarea></div>
               <div class="fb-group">
                 <button type="button" class="fb-btn is-navy" id="btn-apply-puml">Apply PlantUML to Diagram</button>
                 <button type="button" class="fb-btn" id="btn-copy-puml">Copy PlantUML</button>
@@ -535,7 +535,7 @@
             </div>
 
             <div id="pane-mermaid" class="fb-code-pane">
-              <div class="fb-editor-wrap"><div class="fb-gutter" id="mmd-gutter" aria-hidden="true">1</div><textarea id="txt-mmd" class="fb-textarea" wrap="off" aria-label="Mermaid source"></textarea></div>
+              <div class="fb-editor-wrap"><div class="fb-gutter" id="mmd-gutter" aria-hidden="true">1</div><textarea id="txt-mmd" class="fb-textarea" aria-label="Mermaid source"></textarea></div>
               <div class="fb-group">
                 <button type="button" class="fb-btn is-navy" id="btn-apply-mmd">Apply Mermaid to Diagram</button>
                 <button type="button" class="fb-btn" id="btn-copy-mmd">Copy Mermaid</button>
@@ -1761,17 +1761,48 @@
         });
       }
 
-      function updateFbGutters() {
-        [['txt-puml', 'puml-gutter'], ['txt-mmd', 'mmd-gutter']].forEach(function (pair) {
-          var ta = document.getElementById(pair[0]);
-          var gut = document.getElementById(pair[1]);
-          var n = ta.value.split('\n').length;
-          var arr = [];
-          for (var i = 1; i <= n; i++) arr.push(String(i));
-          gut.textContent = arr.join('\n');
-          gut.scrollTop = ta.scrollTop;
-        });
+            function syncWrappedGutter(taId, gutId) {
+        var ta = document.getElementById(taId);
+        var gut = document.getElementById(gutId);
+        if (!ta || !gut) return;
+        var cs = window.getComputedStyle(ta);
+        var mirror = document.getElementById(taId + '-mirror');
+        if (!mirror) {
+          mirror = document.createElement('div');
+          mirror.id = taId + '-mirror';
+          mirror.style.position = 'absolute';
+          mirror.style.visibility = 'hidden';
+          mirror.style.pointerEvents = 'none';
+          mirror.style.left = '-99999px';
+          mirror.style.top = '0';
+          mirror.style.whiteSpace = 'pre-wrap';
+          mirror.style.wordWrap = 'break-word';
+          mirror.style.overflowWrap = 'break-word';
+          mirror.style.boxSizing = 'border-box';
+          document.body.appendChild(mirror);
+        }
+        mirror.style.width = ta.clientWidth + 'px';
+        mirror.style.fontFamily = cs.fontFamily;
+        mirror.style.fontSize = cs.fontSize;
+        mirror.style.lineHeight = cs.lineHeight;
+        mirror.style.paddingLeft = cs.paddingLeft;
+        mirror.style.paddingRight = cs.paddingRight;
+
+        var lines = ta.value.split('\n');
+        var frag = document.createDocumentFragment();
+        for (var i = 0; i < lines.length; i++) {
+          mirror.textContent = lines[i] === '' ? ' ' : lines[i];
+          var h = mirror.getBoundingClientRect().height;
+          var d = document.createElement('div');
+          d.textContent = String(i + 1);
+          d.style.height = h + 'px';
+          frag.appendChild(d);
+        }
+        gut.innerHTML = '';
+        gut.appendChild(frag);
+        gut.scrollTop = ta.scrollTop;
       }
+      function updateFbGutters() { syncWrappedGutter('txt-puml', 'puml-gutter'); syncWrappedGutter('txt-mmd', 'mmd-gutter'); }
 
       function syncCodeBoxes() {
         document.getElementById('txt-puml').value = toPlantUml();
