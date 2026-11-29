@@ -208,6 +208,28 @@
       margin-bottom: 1.8rem;
     }
     .backlink-note strong { color: var(--brand-navy); }
+    .bl-snippet-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      margin-top: 0.65rem;
+    }
+    .bl-code {
+      font-family: monospace;
+      font-size: 0.78rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 0.32rem 0.55rem;
+      border-radius: 3px;
+      color: var(--text-main);
+      word-break: break-all;
+    }
+    .bl-status {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
     @media (max-width: 760px) {
       .qr-workspace { grid-template-columns: 1fr; }
       .trust-grid { grid-template-columns: 1fr; }
@@ -305,6 +327,11 @@
           <div class="backlink-note" id="backlink-box">
             <strong id="bl-title">Share or link this free tool:</strong>
             <span id="bl-text">If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to <code>https://carloslucas.de/tools/qr-generator/</code> so others can find a safe, no-trap alternative too.</span>
+            <div class="bl-snippet-row">
+              <code class="bl-code" id="bl-code">&lt;a href="https://carloslucas.de/tools/qr-generator/"&gt;Free Safe QR Code Generator&lt;/a&gt;</code>
+              <button type="button" class="qr-pill" id="btn-copy-bl">Copy HTML Link</button>
+              <span class="bl-status" id="bl-status"></span>
+            </div>
           </div>
         </section>
 
@@ -355,6 +382,7 @@
           btnDl: function (f) { return 'Download QR Image (' + f.toUpperCase() + ')'; },
           safetyNote: '100% local in your browser. Your URL never leaves your device.',
           blTitle: 'Share or link this free tool:',
+          blBtn: 'Copy HTML Link', blCopied: 'Copied!', blAnchor: 'Free Safe QR Code Generator',
           blText: 'If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to https://carloslucas.de/tools/qr-generator/ so others can find a safe, no-trap alternative too.',
           meta: '800 × 860 px · Direct static link',
           errEmpty: 'Please enter a website URL starting with https:// or http://.',
@@ -386,6 +414,7 @@
           btnDl: function (f) { return 'QR-Bild herunterladen (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % lokal im Browser. Deine URL verlässt dein Gerät nicht.',
           blTitle: 'Teilen & Backlinks willkommen:',
+          blBtn: 'HTML-Link kopieren', blCopied: 'Kopiert!', blAnchor: 'Kostenloser sicherer QR-Code-Generator',
           blText: 'Wenn dir dieses kostenlose Werkzeug im Training, Blog oder Intranet hilft, freuen wir uns sehr über einen Backlink auf https://carloslucas.de/tools/qr-generator/, damit noch mehr Teams eine sichere Alternative ohne Abo-Falle finden.',
           meta: '800 × 860 px · Direkter statischer Link',
           errEmpty: 'Bitte gib eine Web-Adresse mit https:// oder http:// ein.',
@@ -417,6 +446,7 @@
           btnDl: function (f) { return 'Descargar imagen QR (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % local en tu navegador. Tu URL no sale de tu dispositivo.',
           blTitle: 'Comparte o enlaza esta herramienta:',
+          blBtn: 'Copiar enlace HTML', blCopied: '¡Copiado!', blAnchor: 'Generador de códigos QR seguro y gratuito',
           blText: 'Si este generador te resulta útil en tu taller, web o blog, agradecemos mucho un enlace (backlink) a https://carloslucas.de/tools/qr-generator/ para ayudar a otros equipos a evitar trampas de suscripción.',
           meta: '800 × 860 px · Enlace directo estático',
           errEmpty: 'Introduce una dirección web válida con https:// o http://.',
@@ -448,6 +478,7 @@
           btnDl: function (f) { return 'Descarregar imagem QR (' + f.toUpperCase() + ')'; },
           safetyNote: '100 % local no teu navegador. O teu endereço nunca sai do dispositivo.',
           blTitle: 'Partilha ou cria uma ligação:',
+          blBtn: 'Copiar ligação HTML', blCopied: 'Copiado!', blAnchor: 'Gerador de códigos QR seguro e gratuito',
           blText: 'Se este gerador ajudar a tua equipa, formação ou blogue, agradecemos muito um backlink para https://carloslucas.de/tools/qr-generator/ para que mais pessoas encontrem uma alternativa segura.',
           meta: '800 × 860 px · Ligação direta estática',
           errEmpty: 'Introduz um endereço web válido com https:// ou http://.',
@@ -597,6 +628,8 @@
         document.getElementById('tc3-p').textContent = t.tc3P;
         document.getElementById('bl-title').textContent = t.blTitle;
         document.getElementById('bl-text').textContent = t.blText;
+        document.getElementById('bl-code').textContent = '<a href="https://carloslucas.de/tools/qr-generator/">' + t.blAnchor + '</a>';
+        document.getElementById('btn-copy-bl').textContent = t.blBtn;
 
         document.getElementById('bridge-title').textContent = t.bridgeTitle;
         document.getElementById('bridge-body').innerHTML = t.bridgeBody;
@@ -629,6 +662,16 @@
           });
           renderQR();
         });
+      });
+
+      document.getElementById('btn-copy-bl').addEventListener('click', function () {
+        var snippet = document.getElementById('bl-code').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(snippet);
+        }
+        var st = document.getElementById('bl-status');
+        st.textContent = uiDict[state.lang].blCopied;
+        setTimeout(function () { st.textContent = ''; }, 2200);
       });
 
       document.getElementById('btn-download').addEventListener('click', function () {
