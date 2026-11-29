@@ -107,11 +107,11 @@
     }
     .xv-gutter {
       width: 38px; padding: 0.65rem 0.35rem; background: #FAF6F0; border-right: 1px solid var(--border-subtle);
-      font-family: monospace; font-size: 0.8rem; line-height: 1.45; color: #8C8375; text-align: right;
+      font-family: monospace; font-size: 0.8rem; line-height: 1.45; color: #ACA497; text-align: right;
       user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
     }
     .xv-editor-wrap .xv-textarea {
-      border: 0; border-radius: 0; flex: 1; min-width: 0;
+      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
     }
     .xv-live-pill {
       font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; padding: 0.16rem 0.5rem;
@@ -213,7 +213,7 @@
             </div>
             <div class="xv-editor-wrap">
               <div class="xv-gutter" id="xml-gutter" aria-hidden="true">1</div>
-              <textarea id="in-xml" class="xv-textarea" spellcheck="false" aria-label="XML input"></textarea>
+              <textarea id="in-xml" class="xv-textarea" wrap="off" spellcheck="false" aria-label="XML input"></textarea>
             </div>
           </div>
 
@@ -221,7 +221,7 @@
             <div class="xv-panel-head">
               <span class="xv-panel-title" id="lbl-xsd">XSD Schema (Max 2 MB)</span>
             </div>
-            <textarea id="in-xsd" class="xv-textarea" spellcheck="false" aria-label="XSD input"></textarea>
+            <div class="xv-editor-wrap"><div class="xv-gutter" id="xsd-gutter" aria-hidden="true">1</div><textarea id="in-xsd" class="xv-textarea" wrap="off" spellcheck="false" aria-label="XSD input"></textarea></div>
           </div>
         </div>
 
@@ -589,13 +589,15 @@
       }
 
       function updateGutter() {
-        var ta = document.getElementById('in-xml');
-        var gut = document.getElementById('xml-gutter');
-        var lines = ta.value.split('\n').length;
-        var nums = [];
-        for (var i = 1; i <= lines; i++) nums.push(String(i));
-        gut.textContent = nums.join('\n');
-        gut.scrollTop = ta.scrollTop;
+        [['in-xml', 'xml-gutter'], ['in-xsd', 'xsd-gutter']].forEach(function (pair) {
+          var ta = document.getElementById(pair[0]);
+          var gut = document.getElementById(pair[1]);
+          var lines = ta.value.split('\n').length;
+          var nums = [];
+          for (var i = 1; i <= lines; i++) nums.push(String(i));
+          gut.textContent = nums.join('\n');
+          gut.scrollTop = ta.scrollTop;
+        });
       }
 
       function jumpToLine(lineNum) {
@@ -799,6 +801,9 @@
       document.getElementById('in-xsd').addEventListener('input', scheduleLiveValidation);
       document.getElementById('in-xml').addEventListener('scroll', function () {
         document.getElementById('xml-gutter').scrollTop = this.scrollTop;
+      });
+      document.getElementById('in-xsd').addEventListener('scroll', function () {
+        document.getElementById('xsd-gutter').scrollTop = this.scrollTop;
       });
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 

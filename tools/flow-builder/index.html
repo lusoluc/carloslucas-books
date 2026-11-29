@@ -116,7 +116,18 @@
     .fb-swim-toggle.is-hidden {
       display: none;
     }
-    .fb-select, .fb-input, .fb-textarea {
+    .fb-select, .fb-input, .fb-editor-wrap {
+      display: flex; border: 1px solid var(--border-subtle); border-radius: 4px; background: #FFFFFF; overflow: hidden; margin-bottom: 0.55rem;
+    }
+    .fb-gutter {
+      width: 38px; padding: 0.44rem 0.35rem; background: #FAF6F0; border-right: 1px solid var(--border-subtle);
+      font-family: monospace; font-size: 0.82rem; line-height: 1.45; color: #ACA497; text-align: right;
+      user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
+    }
+    .fb-editor-wrap .fb-textarea {
+      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+    }
+    .fb-textarea {
       font-family: var(--font-sans);
       font-size: 0.86rem;
       padding: 0.44rem 0.62rem;
@@ -342,6 +353,17 @@
     }
     .fb-code-pane { display: none; }
     .fb-code-pane.is-visible { display: block; }
+    .fb-editor-wrap {
+      display: flex; border: 1px solid var(--border-subtle); border-radius: 4px; background: #FFFFFF; overflow: hidden; margin-bottom: 0.55rem;
+    }
+    .fb-gutter {
+      width: 38px; padding: 0.44rem 0.35rem; background: #FAF6F0; border-right: 1px solid var(--border-subtle);
+      font-family: monospace; font-size: 0.82rem; line-height: 1.45; color: #ACA497; text-align: right;
+      user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
+    }
+    .fb-editor-wrap .fb-textarea {
+      border: 0; border-radius: 0; margin-bottom: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+    }
     .fb-textarea {
       width: 100%;
       min-height: 310px;
@@ -505,7 +527,7 @@
             </div>
 
             <div id="pane-plantuml" class="fb-code-pane">
-              <textarea id="txt-puml" class="fb-textarea" aria-label="PlantUML source"></textarea>
+              <div class="fb-editor-wrap"><div class="fb-gutter" id="puml-gutter" aria-hidden="true">1</div><textarea id="txt-puml" class="fb-textarea" wrap="off" aria-label="PlantUML source"></textarea></div>
               <div class="fb-group">
                 <button type="button" class="fb-btn is-navy" id="btn-apply-puml">Apply PlantUML to Diagram</button>
                 <button type="button" class="fb-btn" id="btn-copy-puml">Copy PlantUML</button>
@@ -513,7 +535,7 @@
             </div>
 
             <div id="pane-mermaid" class="fb-code-pane">
-              <textarea id="txt-mmd" class="fb-textarea" aria-label="Mermaid source"></textarea>
+              <div class="fb-editor-wrap"><div class="fb-gutter" id="mmd-gutter" aria-hidden="true">1</div><textarea id="txt-mmd" class="fb-textarea" wrap="off" aria-label="Mermaid source"></textarea></div>
               <div class="fb-group">
                 <button type="button" class="fb-btn is-navy" id="btn-apply-mmd">Apply Mermaid to Diagram</button>
                 <button type="button" class="fb-btn" id="btn-copy-mmd">Copy Mermaid</button>
@@ -1739,9 +1761,22 @@
         });
       }
 
+      function updateFbGutters() {
+        [['txt-puml', 'puml-gutter'], ['txt-mmd', 'mmd-gutter']].forEach(function (pair) {
+          var ta = document.getElementById(pair[0]);
+          var gut = document.getElementById(pair[1]);
+          var n = ta.value.split('\n').length;
+          var arr = [];
+          for (var i = 1; i <= n; i++) arr.push(String(i));
+          gut.textContent = arr.join('\n');
+          gut.scrollTop = ta.scrollTop;
+        });
+      }
+
       function syncCodeBoxes() {
         document.getElementById('txt-puml').value = toPlantUml();
         document.getElementById('txt-mmd').value = toMermaid();
+        updateFbGutters();
       }
 
       function syncAll() {
@@ -1920,6 +1955,12 @@
           document.getElementById('pane-plantuml').classList.toggle('is-visible', target === 'plantuml');
           document.getElementById('pane-mermaid').classList.toggle('is-visible', target === 'mermaid');
         });
+      });
+
+      ['txt-puml', 'txt-mmd'].forEach(function (id) {
+        var el = document.getElementById(id);
+        el.addEventListener('input', updateFbGutters);
+        el.addEventListener('scroll', updateFbGutters);
       });
 
       document.getElementById('btn-apply-puml').addEventListener('click', function () {

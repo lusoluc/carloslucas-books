@@ -190,6 +190,17 @@
       border-color: var(--accent-red);
       background: #FDF4F4;
     }
+    .yr-editor-wrap {
+      display: flex; border: 1px solid var(--border-subtle); border-radius: 4px; background: #FFFFFF; overflow: hidden;
+    }
+    .yr-gutter {
+      width: 40px; padding: 0.65rem 0.4rem; background: #FAF6F0; border-right: 1px solid var(--border-subtle);
+      font-family: monospace; font-size: 0.81rem; line-height: 1.45; color: #ACA497; text-align: right;
+      user-select: none; overflow: hidden; white-space: pre; flex-shrink: 0;
+    }
+    .yr-editor-wrap .yr-textarea {
+      border: 0; border-radius: 0; flex: 1; min-width: 0; white-space: pre; overflow-x: auto;
+    }
     .yr-textarea {
       width: 100%;
       min-height: 440px;
@@ -453,7 +464,7 @@
               <span class="yr-panel-title" id="lbl-editor">Raw YAML / OpenAPI Input (Max 2 MB)</span>
             </div>
             <div class="yr-dropzone" id="yr-dropzone">Drop a .yaml, .yml, or .json file here (stays 100% on your device)</div>
-            <textarea id="yr-input" class="yr-textarea" spellcheck="false" aria-label="YAML input"></textarea>
+            <div class="yr-editor-wrap"><div class="yr-gutter" id="yr-gutter" aria-hidden="true">1</div><textarea id="yr-input" class="yr-textarea" wrap="off" spellcheck="false" aria-label="YAML input"></textarea></div>
             <div class="yr-error-box" id="yr-error"></div>
           </div>
 
@@ -1006,7 +1017,18 @@
         }
       }
 
+      function updateYrGutter() {
+        var ta = document.getElementById('yr-input');
+        var gut = document.getElementById('yr-gutter');
+        var n = ta.value.split('\n').length;
+        var arr = [];
+        for (var i = 1; i <= n; i++) arr.push(String(i));
+        gut.textContent = arr.join('\n');
+        gut.scrollTop = ta.scrollTop;
+      }
+
       function renderParsed() {
+        updateYrGutter();
         var raw = document.getElementById('yr-input').value;
         var errBox = document.getElementById('yr-error');
         var filter = document.getElementById('yr-search').value.trim().toLowerCase();
@@ -1128,6 +1150,9 @@
       });
 
       document.getElementById('yr-input').addEventListener('input', renderParsed);
+      document.getElementById('yr-input').addEventListener('scroll', function () {
+        document.getElementById('yr-gutter').scrollTop = this.scrollTop;
+      });
       document.getElementById('yr-search').addEventListener('input', renderParsed);
 
       document.getElementById('btn-open-file').addEventListener('click', function () {
