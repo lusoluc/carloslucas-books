@@ -84,6 +84,12 @@
         "position": 7,
         "url": "https://carloslucas.de/tools/flow-builder/",
         "name": "Click-and-Drop Process Flow Builder (PlantUML & Mermaid)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://carloslucas.de/tools/yaml-reader/",
+        "name": "Business-Friendly YAML & OpenAPI Reader"
       }
     ]
   },
@@ -132,6 +138,67 @@
       background: var(--brand-navy);
       color: var(--bg-card);
       border-color: var(--brand-navy);
+    }
+    .hub-index-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      padding: 1rem 1.2rem;
+      margin: 1.4rem 0 1.6rem 0;
+      border-radius: 3px;
+    }
+    .hub-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .hub-filter-pill {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.34rem 0.68rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .hub-filter-pill[aria-pressed="true"] {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FFFFFF;
+    }
+    .hub-index-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.4rem 1.2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    @media (max-width: 680px) {
+      .hub-index-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .hub-index-grid a {
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      text-decoration: none;
+      display: inline-block;
+      padding: 0.15rem 0;
+    }
+    .hub-index-grid a:hover {
+      color: var(--accent-red);
+      text-decoration: underline;
+    }
+    .tool-card-item.is-hidden {
+      display: none;
     }
     .tool-deck {
       display: grid;
@@ -235,13 +302,32 @@
           </div>
         </div>
 
-        <h1 id="hub-title">Seven Free Tools for Monday Morning</h1>
+        <h1 id="hub-title">Eight Free Tools for Monday Morning</h1>
         <p class="doc-lead" id="hub-lead">
           Built for teams outside software development. Zero cookies, zero logins, zero trackers. Everything runs locally in your browser in English, German, Spanish, and Portuguese.
         </p>
 
+        <nav class="hub-index-box" aria-label="Quick tool index">
+          <div class="hub-filter-bar" role="group" aria-label="Filter by category">
+            <button type="button" class="hub-filter-pill" data-cat="all" aria-pressed="true" id="f-all">All (8)</button>
+            <button type="button" class="hub-filter-pill" data-cat="scrum" aria-pressed="false" id="f-scrum">Scrum &amp; Meetings (3)</button>
+            <button type="button" class="hub-filter-pill" data-cat="flow" aria-pressed="false" id="f-flow">Planning &amp; Flows (2)</button>
+            <button type="button" class="hub-filter-pill" data-cat="files" aria-pressed="false" id="f-files">Files, QR &amp; API (3)</button>
+          </div>
+          <ol class="hub-index-grid">
+            <li><a href="#tool-1" id="idx-1">1. Scrum Exam Traps Quiz</a></li>
+            <li><a href="#tool-5" id="idx-5">5. MP3 Compressor &amp; MP4-to-MP3</a></li>
+            <li><a href="#tool-2" id="idx-2">2. Beyond-IT Retrospective Deck</a></li>
+            <li><a href="#tool-6" id="idx-6">6. Monday-Morning Kanban Board</a></li>
+            <li><a href="#tool-3" id="idx-3">3. 15-Minute Daily Timer</a></li>
+            <li><a href="#tool-7" id="idx-7">7. Process &amp; UML Flow Builder</a></li>
+            <li><a href="#tool-4" id="idx-4">4. Safe QR Code Generator</a></li>
+            <li><a href="#tool-8" id="idx-8">8. YAML &amp; OpenAPI Reader</a></li>
+          </ol>
+        </nav>
+
         <div class="tool-deck">
-          <section class="tool-card-item is-featured" aria-labelledby="t1-title">
+          <section id="tool-1" data-cat="scrum" class="tool-card-item is-featured" aria-labelledby="t1-title">
             <div class="tool-meta-row" id="t1-meta">Tool 1 · 50-Question Scenario Pool</div>
             <h2 id="t1-title">Scrum Exam Traps Quiz</h2>
             <p id="t1-desc">
@@ -257,7 +343,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t2-title">
+          <section id="tool-2" data-cat="scrum" class="tool-card-item" aria-labelledby="t2-title">
             <div class="tool-meta-row" id="t2-meta">Tool 2 · Sprint Retrospective Facilitator</div>
             <h2 id="t2-title">Beyond-IT Retrospective Card Deck</h2>
             <p id="t2-desc">
@@ -273,7 +359,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t3-title">
+          <section id="tool-3" data-cat="scrum" class="tool-card-item" aria-labelledby="t3-title">
             <div class="tool-meta-row" id="t3-meta">Tool 3 · Physical &amp; Remote Daily</div>
             <h2 id="t3-title">15-Minute Daily Timer "At the Wall"</h2>
             <p id="t3-desc">
@@ -289,7 +375,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t4-title">
+          <section id="tool-4" data-cat="files" class="tool-card-item" aria-labelledby="t4-title">
             <div class="tool-meta-row" id="t4-meta">Tool 4 · Zero-Trap QR Generator</div>
             <h2 id="t4-title">Safe QR Code Generator (PNG &amp; JPG)</h2>
             <p id="t4-desc">
@@ -305,7 +391,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t5-title">
+          <section id="tool-5" data-cat="files" class="tool-card-item" aria-labelledby="t5-title">
             <div class="tool-meta-row" id="t5-meta">Tool 5 · Private Audio Utility</div>
             <h2 id="t5-title">MP3 Compressor &amp; MP4-to-MP3 Converter</h2>
             <p id="t5-desc">
@@ -321,7 +407,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t6-title">
+          <section id="tool-6" data-cat="flow" class="tool-card-item" aria-labelledby="t6-title">
             <div class="tool-meta-row" id="t6-meta">Tool 6 · Daily &amp; Workshop Board</div>
             <h2 id="t6-title">Monday-Morning Kanban Board</h2>
             <p id="t6-desc">
@@ -337,7 +423,7 @@
             </div>
           </section>
 
-          <section class="tool-card-item" aria-labelledby="t7-title">
+          <section id="tool-7" data-cat="flow" class="tool-card-item" aria-labelledby="t7-title">
             <div class="tool-meta-row" id="t7-meta">Tool 7 · PlantUML &amp; Mermaid Flow Builder</div>
             <h2 id="t7-title">Click-and-Drop Process Flow Builder</h2>
             <p id="t7-desc">
@@ -350,6 +436,22 @@
             </ul>
             <div class="tool-actions">
               <a href="/tools/flow-builder/" class="tool-cta" id="t7-btn">Open Flow Builder</a>
+            </div>
+          </section>
+
+          <section id="tool-8" data-cat="files" class="tool-card-item" aria-labelledby="t8-title">
+            <div class="tool-meta-row" id="t8-meta">Tool 8 · Business-Friendly YAML &amp; OpenAPI Reader</div>
+            <h2 id="t8-title">YAML &amp; Swagger/OpenAPI Reader for Business Teams</h2>
+            <p id="t8-desc">
+              Turn complex YAML, Swagger, and OpenAPI files into clear tables and endpoint summaries in seconds. 100% local with strict JSON_SCHEMA parsing and XSS protection.
+            </p>
+            <ul class="tool-bullets" id="t8-list">
+              <li>Automatic API view (GET/POST/PUT/DELETE), required fields, and resolved $ref schemas</li>
+              <li>Searchable tree for any general YAML file plus YAML/JSON converter</li>
+              <li>Markdown summary export, print/PDF view, and zero server uploads</li>
+            </ul>
+            <div class="tool-actions">
+              <a href="/tools/yaml-reader/" class="tool-cta" id="t8-btn">Open YAML Reader</a>
             </div>
           </section>
         </div>
@@ -387,7 +489,7 @@
         en: {
           htmlLang: 'en',
           eyebrow: 'Scrum Beyond IT · Free Practical Tools',
-          title: 'Seven Free Tools for Monday Morning',
+          title: 'Eight Free Tools for Monday Morning',
           lead: 'Built for teams outside software development. Zero cookies, zero logins, zero trackers. Everything runs locally in your browser in English, German, Spanish, and Portuguese.',
           navBook: 'The Book',
           navNews: 'News',
@@ -456,6 +558,15 @@
             'Export crisp SVG or PNG, copy shareable ?f= link, or print'
           ],
           t7Btn: 'Open Flow Builder',
+          t8Meta: 'Tool 8 · Business-Friendly YAML & OpenAPI Reader',
+          t8Title: 'YAML & Swagger/OpenAPI Reader for Business Teams',
+          t8Desc: 'Turn complex YAML, Swagger, and OpenAPI files into clear tables and endpoint summaries in seconds. 100% local with strict JSON_SCHEMA parsing and XSS protection.',
+          t8List: [
+            'Automatic API view (GET/POST/PUT/DELETE), required fields, and resolved $ref schemas',
+            'Searchable tree for any general YAML file plus YAML/JSON converter',
+            'Markdown summary export, print/PDF view, and zero server uploads'
+          ],
+          t8Btn: 'Open YAML Reader',
           bridgeTitle: 'Companion to The Number on the Wall',
           bridgeBody: 'These tools are based on the Field Guide in <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>. The English First Edition launches shortly, with German, Spanish, and Portuguese editions planned.',
           bridgeLink: 'Get the free one-page Scrum Cheat Sheet',
@@ -466,7 +577,7 @@
         de: {
           htmlLang: 'de',
           eyebrow: 'Scrum außerhalb der IT · Kostenlose Praxis-Tools',
-          title: 'Sieben kostenlose Werkzeuge für Montagmorgen',
+          title: 'Acht kostenlose Werkzeuge für Montagmorgen',
           lead: 'Entwickelt für Teams außerhalb der Softwareentwicklung. Ohne Cookies, ohne Login, ohne Tracking. Alles läuft direkt in deinem Browser auf Deutsch, Englisch, Spanisch und Portugiesisch.',
           navBook: 'Das Buch',
           navNews: 'News',
@@ -536,6 +647,15 @@
             'Als gestochen scharfes SVG oder PNG speichern, per ?f=-Link teilen oder drucken'
           ],
           t7Btn: 'Flow-Builder öffnen',
+          t8Meta: 'Tool 8 · Fachlicher YAML- & OpenAPI-Reader',
+          t8Title: 'YAML- & Swagger/OpenAPI-Reader für Fachabteilungen',
+          t8Desc: 'Verwandelt unübersichtliche YAML-, Swagger- und OpenAPI-Dateien in Sekunden in klare Tabellen und verständliche Schnittstellen-Dokus. 100 % lokal mit JSON_SCHEMA- und XSS-Schutz.',
+          t8List: [
+            'Automatische API-Ansicht (GET/POST/PUT/DELETE), Pflichtfelder & aufgelöste $ref-Modelle',
+            'Durchsuchbarer Struktur-Baum für beliebige YAML-Dateien plus YAML/JSON-Konverter',
+            'Markdown-Export, Druck-/PDF-Ansicht und null Server-Uploads'
+          ],
+          t8Btn: 'YAML-Reader öffnen',
           bridgeTitle: 'Begleiter zu „The Number on the Wall“',
           bridgeBody: 'Diese Werkzeuge basieren auf dem Field Guide aus <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>. Die englische Erstausgabe erscheint in Kürze; eine deutsche Ausgabe ist geplant.',
           bridgeLink: 'Kostenloses 1-Seiten-Cheat-Sheet & Warteliste',
@@ -546,7 +666,7 @@
         es: {
           htmlLang: 'es',
           eyebrow: 'Scrum fuera de TI · Herramientas gratuitas',
-          title: 'Siete herramientas gratuitas para el lunes',
+          title: 'Ocho herramientas gratuitas para el lunes',
           lead: 'Pensadas para equipos ajenos al desarrollo de software. Sin cookies, sin registro y sin rastreadores. Todo funciona localmente en tu navegador en español, inglés, alemán y portugués.',
           navBook: 'El libro',
           navNews: 'Noticias',
@@ -615,6 +735,15 @@
             'Exporta SVG o PNG nítido, copia enlace ?f= o imprime'
           ],
           t7Btn: 'Abrir constructor de flujos',
+          t8Meta: 'Herramienta 8 · Lector YAML y OpenAPI',
+          t8Title: 'Lector YAML y Swagger/OpenAPI para Equipos',
+          t8Desc: 'Convierte archivos YAML, Swagger y OpenAPI complejos en tablas claras y resúmenes legibles en segundos. 100 % local con JSON_SCHEMA estricto y protección XSS.',
+          t8List: [
+            'Vista automática de API (GET/POST/PUT/DELETE), campos obligatorios y modelos $ref',
+            'Árbol buscable para cualquier YAML general más conversor YAML/JSON',
+            'Exportación Markdown, impresión PDF y cero subidas a servidores'
+          ],
+          t8Btn: 'Abrir lector YAML',
           bridgeTitle: 'Complemento de The Number on the Wall',
           bridgeBody: 'Estas herramientas parten de la guía práctica de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>. La primera edición en inglés sale muy pronto, con edición en español prevista.',
           bridgeLink: 'Descargar la hoja resumen gratuita de Scrum',
@@ -625,7 +754,7 @@
         pt: {
           htmlLang: 'pt',
           eyebrow: 'Scrum fora de TI · Ferramentas gratuitas',
-          title: 'Sete ferramentas gratuitas para segunda-feira',
+          title: 'Oito ferramentas gratuitas para segunda-feira',
           lead: 'Pensadas para equipas fora da área de software. Sem cookies, sem registo e sem rastreadores. Tudo corre localmente no teu navegador em português europeu, inglês, alemão e espanhol.',
           navBook: 'O livro',
           navNews: 'Notícias',
@@ -694,6 +823,15 @@
             'Exporta SVG ou PNG nítido, copia ligação ?f= ou imprime'
           ],
           t7Btn: 'Abrir construtor de fluxos',
+          t8Meta: 'Ferramenta 8 · Leitor YAML e OpenAPI',
+          t8Title: 'Leitor YAML e Swagger/OpenAPI para Equipas',
+          t8Desc: 'Transforma ficheiros YAML, Swagger e OpenAPI complexos em tabelas claras e resumos legíveis em segundos. 100 % local com JSON_SCHEMA estrito e proteção XSS.',
+          t8List: [
+            'Vista automática de API (GET/POST/PUT/DELETE), campos obrigatórios e modelos $ref',
+            'Árvore pesquisável para qualquer YAML geral mais conversor YAML/JSON',
+            'Exportação Markdown, impressão PDF e zero envios para servidores'
+          ],
+          t8Btn: 'Abrir leitor YAML',
           bridgeTitle: 'Complemento de The Number on the Wall',
           bridgeBody: 'Estas ferramentas baseiam-se no guia prático de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>. A primeira edição em inglês sai em breve, com edição em português prevista.',
           bridgeLink: 'Obter a folha resumo gratuita de Scrum',
@@ -779,6 +917,27 @@
         document.getElementById('t7-btn').textContent = c.t7Btn;
         document.getElementById('t7-btn').setAttribute('href', '/tools/flow-builder/?lang=' + lang);
 
+        document.getElementById('t8-meta').textContent = c.t8Meta;
+        document.getElementById('t8-title').textContent = c.t8Title;
+        document.getElementById('t8-desc').textContent = c.t8Desc;
+        document.getElementById('t8-list').innerHTML = c.t8List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
+        document.getElementById('t8-btn').textContent = c.t8Btn;
+        document.getElementById('t8-btn').setAttribute('href', '/tools/yaml-reader/?lang=' + lang);
+
+        var filterLabels = {
+          en: ['All (8)', 'Scrum & Meetings (3)', 'Planning & Flows (2)', 'Files, QR & API (3)'],
+          de: ['Alle (8)', 'Scrum & Meetings (3)', 'Planung & Flows (2)', 'Dateien, QR & API (3)'],
+          es: ['Todas (8)', 'Scrum y Reuniones (3)', 'Planificación y Flujos (2)', 'Archivos, QR y API (3)'],
+          pt: ['Todas (8)', 'Scrum e Reuniões (3)', 'Planeamento e Fluxos (2)', 'Ficheiros, QR e API (3)']
+        }[lang] || ['All (8)', 'Scrum & Meetings (3)', 'Planning & Flows (2)', 'Files, QR & API (3)'];
+        document.getElementById('f-all').textContent = filterLabels[0];
+        document.getElementById('f-scrum').textContent = filterLabels[1];
+        document.getElementById('f-flow').textContent = filterLabels[2];
+        document.getElementById('f-files').textContent = filterLabels[3];
+        for (var i = 1; i <= 8; i++) {
+          document.getElementById('idx-' + i).textContent = i + '. ' + c['t' + i + 'Title'];
+        }
+
         document.getElementById('book-bridge-title').textContent = c.bridgeTitle;
         document.getElementById('book-bridge-body').innerHTML = c.bridgeBody;
         document.getElementById('book-bridge-link').textContent = c.bridgeLink;
@@ -792,6 +951,19 @@
           url.searchParams.set('lang', lang);
           window.history.replaceState({}, '', url.toString());
           applyLang(lang);
+        });
+      });
+
+      document.querySelectorAll('.hub-filter-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var cat = this.getAttribute('data-cat');
+          document.querySelectorAll('.hub-filter-pill').forEach(function (p) {
+            p.setAttribute('aria-pressed', p === pill ? 'true' : 'false');
+          });
+          document.querySelectorAll('.tool-card-item').forEach(function (card) {
+            var show = cat === 'all' || card.getAttribute('data-cat') === cat;
+            card.classList.toggle('is-hidden', !show);
+          });
         });
       });
 
