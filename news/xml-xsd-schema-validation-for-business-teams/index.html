@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XML vs. XSD Schema Validation Explained for Business & Operations Teams | Carlos Lucas</title>
+  <meta name="description" content="Where XML (1998) and XSD (2001) came from, well-formed vs. schema-valid XML, pros and cons vs. CSV/JSON, and how catching missing fields before sending orders prevents Scrum bottlenecks.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/xml-xsd-schema-pruefung-fuer-fachabteilungen/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/validacion-xml-xsd-para-equipos-negocio/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/validacao-xml-xsd-para-equipas-negocio/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/">
+  <meta property="og:title" content="XML vs. XSD Schema Validation Explained for Business & Operations Teams">
+  <meta property="og:description" content="Where XML (1998) and XSD (2001) came from, well-formed vs. schema-valid XML, pros and cons vs. CSV/JSON, and how catching missing fields before sending orders prevents Scrum bottlenecks.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "XML vs. XSD Schema Validation Explained for Business & Operations Teams",
+    "description": "Where XML (1998) and XSD (2001) came from, well-formed vs. schema-valid XML, pros and cons vs. CSV/JSON, and how catching missing fields before sending orders prevents Scrum bottlenecks.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "XML vs. XSD Schema Validation Explained for Business & Operations Teams",
+        "item": "https://carloslucas.de/news/xml-xsd-schema-validation-for-business-teams/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 900px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3rem 3.2rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 68ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: #7E1519; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">The Book</a>
+        <a href="/news/" aria-current="page">News</a>
+        <a href="/tools/?lang=en">Tools</a>
+        <a href="/#cheatsheet">Cheat Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Field Guide · EDI, Invoices & Data Quality</span>
+          <h1>XML vs. XSD Schema Validation Explained for Business & Operations Teams</h1>
+          <p class="article-lead">Whether you deal with electronic invoices, supplier orders, or bank exports, sooner or later an IT system rejects a file saying "XSD validation failed." Here is what XML and XSD are, and how to check files safely without sending confidential data online.</p>
+          <div class="article-meta">By Carlos Lucas &middot; 29 November 2026 &middot; 6 min read</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>1. A Short History: Why XML and XSD Still Run Global Business</h2><p>In 1998, the World Wide Web Consortium (W3C) published <strong>XML (Extensible Markup Language)</strong> so companies could exchange structured orders and invoices across different IT systems. In 2001, the W3C added <strong>XSD (XML Schema Definition)</strong> as the strict rulebook defining which tags are mandatory, in what order they appear, and which data types (dates, integers, currencies) are allowed.</p><p>Even today, electronic invoicing, banking (SEPA), customs, and ERP integrations rely heavily on XML and XSD.</p><h2>2. Well-Formed vs. XSD-Valid: The Key Difference</h2><ul><li><strong>Well-formed XML:</strong> Every opening tag like <code>&lt;OrderId&gt;</code> has a matching closing tag <code>&lt;/OrderId&gt;</code>. Syntax is clean, but a required field could still be missing.</li><li><strong>XSD-valid XML:</strong> The file also obeys every business rule in the XSD contract (required elements, attributes, date format <code>YYYY-MM-DD</code>, and allowed list values).</li></ul><h2>3. Pros and Cons Compared to CSV or JSON</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Format</th><th>Strength</th><th>Weakness</th></tr></thead><tbody><tr><td><strong>XML + XSD</strong></td><td>Strict contract validation (types, order, required fields).</td><td>Verbose tags; cryptic errors without a clear validator.</td></tr><tr><td><strong>CSV</strong></td><td>Opens in Excel immediately.</td><td>No built-in type or required-field enforcement.</td></tr><tr><td><strong>JSON</strong></td><td>Lightweight for modern web APIs.</td><td>Needs separate JSON Schema or OpenAPI rules.</td></tr></tbody></table></div><h2>4. Why This Matters in Scrum & The Number on the Wall</h2><p>In <em>The Number on the Wall</em>, cross-team delays happen when incomplete work gets handed off and bounced back days later. Validating an XML order or invoice against its XSD rulebook <em>before</em> handoff eliminates multi-day supplier ping-pong.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Try it safely in your browser</h3>
+          <p>Test your XML files against any XSD schema 100% locally in your browser with XXE/DOCTYPE protection, a required-fields table, and plain-language errors.</p>
+          <a href="/tools/xml-xsd-validator/?lang=en" class="tool-cta-btn">Open XML vs. XSD Validator</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Companion to The Number on the Wall</h3>
+          <p>All free tools and field guides connect directly to <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/#cheatsheet" class="tool-cta">Get the free 1-page Scrum Cheat Sheet</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/news/">&larr; Back to all News & Guides</a>
+          <a href="/tools/?lang=en">Open all 8 Free Tools &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Carlos Lucas &middot; <a href="/">The Book</a> &middot; <a href="/news/">News</a> &middot; <a href="/tools/?lang=en">Tools</a></p>
+    </div>
+  </footer>
+</body>
+</html>
