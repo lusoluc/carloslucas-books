@@ -147,9 +147,11 @@
       color: var(--brand-navy);
       cursor: pointer;
     }
-    .fb-btn:hover {
-      border-color: var(--brand-navy);
-    }
+    .fb-btn:hover { border-color: var(--brand-navy); background: #F2EBE0; color: var(--brand-navy); }
+    .fb-btn.is-primary:hover { background: var(--accent-red-hover); border-color: var(--accent-red-hover); color: #FFFFFF; }
+    .fb-btn.is-navy:hover { background: #13203A; border-color: #13203A; color: #FFFFFF; }
+    .fb-tab:hover { border-color: var(--brand-navy); color: var(--brand-navy); }
+    .fb-tab.is-active:hover { background: #13203A; border-color: #13203A; color: #FFFFFF; }
     .fb-btn.is-primary {
       background: var(--accent-red);
       border-color: var(--accent-red);

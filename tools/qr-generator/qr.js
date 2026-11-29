@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Local ISO/IEC 18004 QR Code Encoder (Byte Mode, ECC Level M, Versions 1-10)
+   Local ISO/IEC 18004 QR Code Encoder (Byte Mode, ECC Level M & H, Versions 1-12)
    Zero dependencies, zero eval, zero network calls.
    ========================================================================== */
 (function (root) {
@@ -52,18 +52,36 @@
     return res.slice(data.length);
   }
 
-  // Version tables for ECC Level M: [totalCodewords, ecPerBlock, g1Blocks, g1Data, g2Blocks, g2Data]
-  var VER_M = {
-    1:  [26,  10, 1, 16, 0, 0],
-    2:  [44,  16, 1, 28, 0, 0],
-    3:  [70,  26, 1, 44, 0, 0],
-    4:  [100, 18, 2, 32, 0, 0],
-    5:  [134, 24, 2, 43, 0, 0],
-    6:  [172, 16, 4, 27, 0, 0],
-    7:  [196, 18, 4, 31, 0, 0],
-    8:  [242, 22, 2, 38, 2, 39],
-    9:  [292, 22, 3, 36, 2, 37],
-    10: [346, 26, 4, 43, 1, 44]
+  // Version tables: [totalCodewords, ecPerBlock, g1Blocks, g1Data, g2Blocks, g2Data]
+  var VER_TABLES = {
+    M: {
+      1:  [26,  10, 1, 16, 0, 0],
+      2:  [44,  16, 1, 28, 0, 0],
+      3:  [70,  26, 1, 44, 0, 0],
+      4:  [100, 18, 2, 32, 0, 0],
+      5:  [134, 24, 2, 43, 0, 0],
+      6:  [172, 16, 4, 27, 0, 0],
+      7:  [196, 18, 4, 31, 0, 0],
+      8:  [242, 22, 2, 38, 2, 39],
+      9:  [292, 22, 3, 36, 2, 37],
+      10: [346, 26, 4, 43, 1, 44],
+      11: [404, 30, 1, 50, 4, 51],
+      12: [466, 22, 6, 36, 2, 37]
+    },
+    H: {
+      1:  [26,  17, 1, 9,  0, 0],
+      2:  [44,  28, 1, 16, 0, 0],
+      3:  [70,  22, 2, 13, 0, 0],
+      4:  [100, 16, 4, 9,  0, 0],
+      5:  [134, 22, 2, 11, 2, 12],
+      6:  [172, 28, 4, 15, 0, 0],
+      7:  [196, 26, 4, 13, 1, 14],
+      8:  [242, 26, 4, 14, 2, 15],
+      9:  [292, 24, 4, 12, 4, 13],
+      10: [346, 28, 6, 15, 2, 16],
+      11: [404, 24, 3, 12, 8, 13],
+      12: [466, 28, 7, 14, 4, 15]
+    }
   };
 
   var ALIGN_POS = {
@@ -76,7 +94,9 @@
     7: [6, 22, 38],
     8: [6, 24, 42],
     9: [6, 26, 46],
-    10: [6, 28, 50]
+    10: [6, 28, 50],
+    11: [6, 30, 54],
+    12: [6, 32, 58]
   };
 
   function utf8Bytes(str) {
@@ -93,9 +113,10 @@
     return out;
   }
 
-  function pickVersion(byteLen) {
-    for (var v = 1; v <= 10; v++) {
-      var spec = VER_M[v];
+  function pickVersion(byteLen, ecc) {
+    var tbl = VER_TABLES[ecc] || VER_TABLES.M;
+    for (var v = 1; v <= 12; v++) {
+      var spec = tbl[v];
       var dataCap = spec[2] * spec[3] + spec[4] * spec[5];
       var headerBits = 4 + (v < 10 ? 8 : 16);
       var availBytes = Math.floor((dataCap * 8 - headerBits) / 8);
@@ -104,8 +125,9 @@
     return -1;
   }
 
-  function buildCodewords(bytes, version) {
-    var spec = VER_M[version];
+  function buildCodewords(bytes, version, ecc) {
+    var tbl = VER_TABLES[ecc] || VER_TABLES.M;
+    var spec = tbl[version];
     var dataCap = spec[2] * spec[3] + spec[4] * spec[5];
     var bits = [];
     function pushBits(val, len) {
@@ -280,7 +302,7 @@
     }
   }
 
-  function applyMaskAndFormat(grid, maskId) {
+  function applyMaskAndFormat(grid, maskId, ecc) {
     var size = grid.size;
     var m = grid.mat.map(function (row) { return row.slice(); });
     var fixed = grid.fixed;
@@ -301,8 +323,9 @@
       }
     }
 
-    // Format info for ECC M (00) + maskId (3 bits)
-    var fmtData = (0 << 3) | maskId;
+    // Format info: ECC M = 00 (0), ECC H = 10 (2) + maskId (3 bits)
+    var eccBits = ecc === 'H' ? 2 : 0;
+    var fmtData = (eccBits << 3) | maskId;
     var rem = fmtData << 10;
     for (var b = 14; b >= 10; b--) {
       if ((rem >>> b) & 1) rem ^= (0x537 << (b - 10));
@@ -347,26 +370,32 @@
     return score;
   }
 
-  function encodeQR(text) {
+  function encodeQR(text, eccLevel) {
+    var ecc = eccLevel === 'H' ? 'H' : 'M';
     var bytes = utf8Bytes(text);
-    var version = pickVersion(bytes.length);
-    if (version === -1) {
-      throw new Error('URL too long (max ~210 characters)');
+    var version = pickVersion(bytes.length, ecc);
+    if (version === -1 && ecc === 'H') {
+      ecc = 'M';
+      version = pickVersion(bytes.length, ecc);
     }
-    var codewords = buildCodewords(bytes, version);
+    if (version === -1) {
+      throw new Error('URL too long (max ~280 characters)');
+    }
+    var codewords = buildCodewords(bytes, version, ecc);
     var grid = createMatrix(version);
     placeData(grid, codewords);
 
     var bestMat = null;
     var bestScore = Infinity;
     for (var mask = 0; mask < 8; mask++) {
-      var cand = applyMaskAndFormat(grid, mask);
+      var cand = applyMaskAndFormat(grid, mask, ecc);
       var sc = penaltyScore(cand);
       if (sc < bestScore) {
         bestScore = sc;
         bestMat = cand;
       }
     }
+    bestMat.eccLevel = ecc;
     return bestMat;
   }
 
