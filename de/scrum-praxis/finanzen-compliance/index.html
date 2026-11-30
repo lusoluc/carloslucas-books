@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in Finanzen, Controlling &amp; Compliance: Prüfsicher im festen Monatstakt | Carlos Lucas</title>
+  <meta name="description" content="Wie Scrum in Finanzen, Controlling und Compliance trotz Monatsabschluss und Prüfpflicht klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/">
+  <meta property="og:title" content="Scrum in Finanzen, Controlling &amp; Compliance: Prüfsicher im festen Monatstakt">
+  <meta property="og:description" content="Wie Scrum in Finanzen, Controlling und Compliance trotz Monatsabschluss und Prüfpflicht klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in Finanzen, Controlling &amp; Compliance: Prüfsicher im festen Monatstakt">
+  <meta name="twitter:description" content="Wie Scrum in Finanzen, Controlling und Compliance trotz Monatsabschluss und Prüfpflicht klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in Finanzen, Controlling & Compliance: Prüfsicher im festen Monatstakt",
+    "description": "Wie Scrum in Finanzen, Controlling und Compliance trotz Monatsabschluss und Prüfpflicht klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-praxis/finanzen-compliance/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/de/scrum-klartext/#glossary",
+      "name": "Scrum im Klartext"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum im Klartext",
+        "item": "https://carloslucas.de/de/scrum-klartext/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Finanzen, Controlling & Compliance",
+        "item": "https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"
+      }
+    ]
+  }
+]</script>
+
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Brotkrümelnavigation">
+          <a href="/de/">Startseite</a> / <a href="/de/scrum-news/">News &amp; Praxis</a> / <a href="/de/scrum-klartext/">Scrum im Klartext</a> / <span>Finanzen, Controlling &amp; Compliance</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in der Praxis · Bereich 8 von 10</span>
+          <h1>Scrum in Finanzen, Controlling &amp; Compliance: Saubere Abschlüsse statt Monatsend-Hektik</h1>
+          <p class="article-lead">Kompakt in 5 klappbaren Bausteinen: Warum Verbesserungen in Buchhaltung und Controlling immer am Monatsabschluss scheitern, wie der Abschluss-Kalender zum Scrum-Takt wird und wie das Vier-Augen-Prinzip fest eingebaut bleibt.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Von Carlos Lucas · 30. November 2026 · 6 Min. Lesezeit · Finanzen, Controlling &amp; Compliance</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Alle 5 Abschnitte aufklappen</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animierte Whiteboard-Skizze · Finanz- &amp; Compliance-Board mit 4-Augen-Prüftor</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Animation pausieren</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animierte Whiteboard-Skizze: Finanz- und Compliance-Board mit Prüftor</title>
+            <desc id="svg-spoke-desc">Board für Finanzen und Compliance mit synchronisierten Abschluss- und Verbesserungs-Spuren sowie festem Vier-Augen- und GoBD-Prüftor vor Fertig.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <!-- Spaltenköpfe -->
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. OFFENE PAKETE</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. IN ARBEIT (MAX. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. 4-AUGEN / PRÜFUNG</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. REVISIONSFEST</text>
+
+            <!-- Spur 1 -->
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">SPUR 1 (65 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Verbesserung</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">E-Rechnung</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">&amp; Prozesse</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Konten-Mapping</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Regel dokumentieren</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">XSD-Vorabprüfung</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">12 Lieferanten testen</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Kostenstellen-Check</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">3 Fehlerquellen weg</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Prüfpfad GoBD</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">4-Augen-Check offen</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Beleg-Erinnerung</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Im Team aktiv</text>
+
+            <!-- Animierte Schutzlinie -->
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <!-- Spur 2 -->
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">SPUR 2 (35 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Fix-Zyklus</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Abschluss</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">FIX-BLOCK: Monatsabschluss</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Arbeitstag 1 bis 5</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Compliance-Regel: Keine Karte erreicht Spalte 4 ohne dokumentierte Vier-Augen-Prüfung und klaren Audit-Nachweis.</text>
+          </svg>
+          <figcaption class="sketch-caption">
+            <strong>Skizze:</strong> Statt gegen den Monatsabschluss zu arbeiten, trennt das Board Pflicht-Abschlussarbeiten sauber von Verbesserungs-Paketen und sichert jede Karte durch das Vier-Augen-Tor.
+          </figcaption>
+        </figure>
+
+        <!-- ABSCHNITT 1 -->
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Der reale Schmerzpunkt</span>
+              <span class="praxis-step-preview">Jeden Monat zwischen Tag 1 und Tag 8 bricht dieselbe Abschluss-Hektik aus, während Automatisierung und Fehlerbeseitigung ein ganzes Jahr liegen bleiben.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Dritter Arbeitstag im Monat in Finanzbuchhaltung und Controlling. Wieder fehlen zwölf Eingangsrechnungen aus Fachabteilungen, drei E-Rechnungen werfen XSD-Prüffehler und zwei manuelle Excel-Überleitungen müssen bis 17:00 Uhr von Hand korrigiert werden.</p>
+            <p>Alle wissen genau, welche drei Fehlerquellen diesen Stress jeden Monat neu erzeugen. Doch sobald der Abschluss raus ist, wartet schon der nächste Quartalsbericht oder die Wirtschaftsprüfung. Die geplanten Verbesserungen überwintern zwölf Monate lang auf einer Wunschliste.</p>
+            <p>In regulierten Finanz- und Compliance-Abteilungen wird Scrum oft abgelehnt, weil „Experimentieren“ nach Risiko klingt. Dabei geht es nicht um Leichtsinn, sondern um kleine, lückenlos geprüfte Verbesserungen zwischen zwei festen Abschluss-Zyklen.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 2 -->
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Ein konkretes 2-Wochen-Sprint-Beispiel</span>
+              <span class="praxis-step-preview">6-köpfiges Finanz- &amp; Compliance-Team: 3 wiederkehrende Abschluss-Fehler abstellen und E-Rechnungs-Vorprüfung für 12 Hauptlieferanten prüfen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Backlog ansehen</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretes Sprint-Ziel (Woche 1 und 2)</div>
+              <p>Bis zum nächsten Monatsabschluss sind unsere 3 häufigsten Rückfrage-Ursachen abgestellt und die lokale XML/XSD-Vorprüfung läuft für die 12 umsatzstärksten Lieferanten revisionssicher.</p>
+            </div>
+            <p>Der 2-Wochen-Takt richtet sich konsequent nach dem <strong>Monatsabschluss-Kalender</strong>: In der Abschluss-Woche gelten Pflichtaufgaben als geschützte Spur; in den ruhigeren Wochen davor laufen die Verbesserungs-Pakete mit 65 Prozent Kapazität.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Arbeitspaket im Backlog</th>
+                    <th>Was konkret getan wird</th>
+                    <th>Nachweislich „fertig“ am Ende von Woche 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Top-3-Fehlerquellen Monatsabschluss</strong></td>
+                    <td>Ursachen der letzten 3 Abschlüsse auswerten (fehlende Kostenstelle, falsches Steuerkennzeichen, späte Belege) und Vorprüfung einführen.</td>
+                    <td>Fehlerrückfragen im nächsten Abschluss sinken messbar um mindestens 50 Prozent.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. XSD-Vorprüfung 12 Hauptlieferanten</strong></td>
+                    <td>E-Rechnungs-Dateien der 12 größten Lieferanten lokal gegen das aktuelle XSD-Schema prüfen und Abweichungen melden.</td>
+                    <td>Alle 12 Musterdateien valide; 1-Seiten-Fehlerleitfaden im Team abgelegt.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. GoBD-Kurzcheck Freigabeweg</strong></td>
+                    <td>Prüfpfad für Rechnungen über 5.000 Euro mit interner Revision gegenlesen und auf 1 Seite aktualisieren.</td>
+                    <td>Revisionssicher dokumentiert und per Vier-Augen-Prinzip gegengezeichnet.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Automatische Beleg-Erinnerung</strong></td>
+                    <td>Kurze Vorab-Erinnerung 3 Arbeitstage vor Monatsende an alle Kostenstellen-Verantwortlichen einführen.</td>
+                    <td>Erster Versand erfolgt; fehlende Belege an Tag 1 deutlich reduziert.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Fix-Zyklus Monatsabschluss (35 %)</strong></td>
+                    <td>Verbindlich reservierte Tage für Buchungsschluss, Abgrenzungen und Berichtsversand.</td>
+                    <td>Monatsabschluss pünktlich an Tag 5 ohne Sonderschicht freigegeben.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Nachweislich fertig im <a href="/de/scrum-klartext/#sprint-review">Review</a>:</strong> Im Review prüft das Team gemeinsam mit der kaufmännischen Leitung echte Prüfergebnisse statt Absichtserklärungen: Welche XML-Dateien waren valide, wie viele Belege kamen pünktlich und wo hakt die Übergabe noch?</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 3 -->
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Die 3 größten Hürden vor Ort</span>
+              <span class="praxis-step-preview">Unverrückbare gesetzliche Fristen, strenge Nachweis- und Vier-Augen-Pflichten sowie berechtigte Vorsicht vor unausgereiften Änderungen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Hürden</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li>
+                <strong>Hürde 1: Der harte Monats- und Quartalskalender.</strong> Gesetzliche Meldefristen und Abschluss-Stichtage lassen sich nicht verhandeln. Ein blind übergestülpter 2-Wochen-Takt kollidiert sofort mit dem Buchungsschluss.
+              </li>
+              <li>
+                <strong>Hürde 2: Audit-Trail und Vier-Augen-Pflicht.</strong> Ohne saubere Dokumentation und dokumentierte Zweitprüfung ist eine Änderung im Finanzbereich nicht nutzbar, sondern ein Prüfungsrisiko.
+              </li>
+              <li>
+                <strong>Hürde 3: Angst vor dem Wort „agil“ im regulierten Umfeld.</strong> Prüfer und Compliance-Beauftragte verbinden „agil“ oft irrtümlich mit fehlender Dokumentation und spontanen Alleingängen.
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 4 -->
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Drei pragmatische Regel-Anpassungen</span>
+              <span class="praxis-step-preview">Sprints am Abschluss-Kalender ausrichten, Vier-Augen-Check fest in die Definition of Done einbauen und Änderungen erst an Altdaten testen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Regeln</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Anpassung 1: Abschluss-synchroner Sprint-Kalender</h3>
+              <p>Lege den Start jedes 2-Wochen-Sprints bewusst auf den Tag direkt nach dem Monatsabschluss. So konkurriert der Abschluss nicht mehr mit Verbesserungs-Paketen.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 2: Compliance-Check fest in der Definition of Done</h3>
+              <p>In die gemeinsame <a href="/de/scrum-klartext/#definition-of-done">Definition of Done</a> gehören genau zwei Pflichthaken: dokumentierte Vier-Augen-Prüfung und Ablage im revisionssicheren Ordner.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 3: Trockenlauf an realen Altdaten statt Big-Bang</h3>
+              <p>Neue Berichts- oder Prüfregeln werden im Sprint zuerst an zwei abgeschlossenen Vormonaten getestet, bevor sie im laufenden Buchungsbetrieb scharf geschaltet werden.</p>
+            </div>
+            <div class="note-box">
+              <strong>Montagmorgen-Test in 10 Minuten:</strong> Schreib nach dem nächsten Monatsabschluss in genau 20 Minuten die drei nervigsten wiederkehrenden Fehler auf drei Karten und löse bis zum nächsten Ersten konsequent nur diese drei statt ein Jahresprojekt zu starten.
+            </div>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 5 -->
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Weiterführende Begriffe &amp; Praxis-Werkzeuge</span>
+              <span class="praxis-step-preview">Direkte Anker zurück ins Scrum-Klartext-Glossar, passende kostenlose Browser-Tools und vertiefende Leitfäden.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; Tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Relevante Begriffe im Scrum-Klartext-Übersetzer (öffnen direkt aufgeklappt):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/de/scrum-klartext/#definition-of-done" class="hub-chip">Definition of Done</a>
+              <a href="/de/scrum-klartext/#retrospektive" class="hub-chip">Sprint Retrospektive</a>
+              <a href="/de/scrum-klartext/#empirie" class="hub-chip">Empirie</a>
+              <a href="/de/scrum-klartext/#transparenz" class="hub-chip">Transparenz</a>
+              <a href="/de/scrum-klartext/#impediment" class="hub-chip">Impediment</a>
+            </div>
+            <p><strong>Passende kostenlose Werkzeuge &amp; Leitfäden:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/xml-xsd-validator/?lang=de">XML-gegen-XSD-Schema-Prüfer (100 % lokal)</a>: Prüfe E-Rechnungen und Meldedateien komplett lokal im Browser ohne sensible Finanzdaten hochzuladen.</li>
+              <li><a href="/scrum-tools/yaml-reader/?lang=de">YAML- &amp; OpenAPI-Reader</a>: Prüfe Schnittstellen-Beschreibungen von Banken, ERP oder Steuerportalen im Klartext.</li>
+              <li><a href="/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/">Praxis-Leitfaden: XSD-Fehler bei E-Rechnungen schnell lokal beheben</a></li>
+              <li><a href="/scrum-tools/flow-builder/?lang=de">Prozess- &amp; UML-Flow-Builder</a>: Dokumentiere revisionssichere Freigabeketten sauber als Vektor-Grafik.</li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Scrum außerhalb der IT als Geschichte erleben</h3>
+              <p>
+                In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) erfährt ein ganz normales Hamburger Fach-Team am eigenen Leib, was passiert, wenn geschönte Statusberichte fallen und die echte Zahl endlich an der Wand hängt.
+              </p>
+              <div class="cta-row">
+                <a href="/de/" class="cta-btn-primary">Mehr über „The Number on the Wall“</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Weiterführende Navigation">
+          <a href="/de/scrum-klartext/">&larr; Scrum-Klartext-Übersetzer</a>
+          <a href="/de/scrum-praxis/oeffentlicher-dienst/">Nächster Bereich: 9. Öffentlicher Dienst &amp; Kommunen &rarr;</a>
+          <a href="/de/scrum-news/">Alle News &amp; Leitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? 'Kompaktansicht' : 'Alle 5 Abschnitte aufklappen';
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? 'Animation starten' : 'Animation pausieren';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

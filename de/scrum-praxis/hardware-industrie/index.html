@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in Hardware, Maschinenbau &amp; Industrie: Zurück zu den Wurzeln von 1986 | Carlos Lucas</title>
+  <meta name="description" content="Wie Scrum in Maschinenbau, Hardware und Industrie trotz physischer Bauteile klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+  <meta property="og:title" content="Scrum in Hardware, Maschinenbau &amp; Industrie: Zurück zu den Wurzeln von 1986">
+  <meta property="og:description" content="Wie Scrum in Maschinenbau, Hardware und Industrie trotz physischer Bauteile klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in Hardware, Maschinenbau &amp; Industrie: Zurück zu den Wurzeln von 1986">
+  <meta name="twitter:description" content="Wie Scrum in Maschinenbau, Hardware und Industrie trotz physischer Bauteile klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in Hardware, Maschinenbau & Industrie: Zurück zu den Wurzeln von 1986",
+    "description": "Wie Scrum in Maschinenbau, Hardware und Industrie trotz physischer Bauteile klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-praxis/hardware-industrie/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/de/scrum-klartext/#glossary",
+      "name": "Scrum im Klartext"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum im Klartext",
+        "item": "https://carloslucas.de/de/scrum-klartext/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hardware, Maschinenbau & Industrie",
+        "item": "https://carloslucas.de/de/scrum-praxis/hardware-industrie/"
+      }
+    ]
+  }
+]</script>
+
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Brotkrümelnavigation">
+          <a href="/de/">Startseite</a> / <a href="/de/scrum-news/">News &amp; Praxis</a> / <a href="/de/scrum-klartext/">Scrum im Klartext</a> / <span>Hardware, Maschinenbau &amp; Industrie</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in der Praxis · Bereich 7 von 10</span>
+          <h1>Scrum in Hardware, Maschinenbau &amp; Industrie: Agil entwickeln trotz langer Lieferzeiten</h1>
+          <p class="article-lead">Kompakt in 5 klappbaren Bausteinen: Warum genau Industrieunternehmen wie Honda und Canon 1986 Scrum inspirierten, wie Wissens-Inkremente lange Lieferzeiten überbrücken und wie frühe Muster teure Fehler sparen.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Von Carlos Lucas · 30. November 2026 · 6 Min. Lesezeit · Hardware, Maschinenbau &amp; Industrie</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Alle 5 Abschnitte aufklappen</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animierte Whiteboard-Skizze · Physischer Entwicklungs-Takt (Wissens-Inkremente)</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Animation pausieren</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animierte Whiteboard-Skizze: Hardware- und Maschinenbau-Sprint-Board</title>
+            <desc id="svg-spoke-desc">Entwicklungsboard für Hardware und Maschinenbau mit 4 Phasen (CAD/Auslegung, Muster/Prüfstand max. 2, Vorlauf-Beschaffung, Freigegeben) und Rückkopplung vom Prüfstand.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <!-- Spaltenköpfe -->
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. AUSLEGUNG / CAD</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. MUSTER / TEST (MAX. 2)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. TEILE-VORLAUF</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. GEPRÜFT / FREI</text>
+
+            <!-- Spur 1 -->
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">SPUR 1 (75 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Konstruktion</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Musterbau</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">&amp; Prüfstand</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Dichtung Gehäuse</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Toleranz prüfen</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">3D-Muster Deckel V2</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Montagetest heute</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Wärmetest Platine</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Prüfstand belegt</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Spritzguss-Angebot</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Vorlauf 6 Wochen</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Stückliste Baugruppe</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">QS-Abnahme OK</text>
+
+            <!-- Animierte Schutzlinie -->
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <!-- Spur 2 -->
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">SPUR 2 (25 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Langläufer</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Früh-Einkauf</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">FRÜHBESTELLUNG: Sensor</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">8 Wo. Lieferzeit fixiert</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Hardware-Prinzip: Jede 2-Wochen-Etappe prüft das größte technische Risiko so früh wie möglich am echten Modell oder Prüfstand.</text>
+          </svg>
+          <figcaption class="sketch-caption">
+            <strong>Skizze:</strong> Nicht jeder 2-Wochen-Sprint liefert eine fertige Maschine, sondern ein prüfbares Wissens-Inkrement (CAD-Check, 3D-Druck-Muster oder Prüfstands-Bericht), während Teile mit langem Vorlauf früh bestellt werden.
+          </figcaption>
+        </figure>
+
+        <!-- ABSCHNITT 1 -->
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Der reale Schmerzpunkt</span>
+              <span class="praxis-step-preview">Konstruktion, Elektronik, Musterbau und Einkauf arbeiten wie beim Staffellauf nacheinander, sodass Fehler erst beim teuren Serienwerkzeug auffallen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Neun Monate nach Projektstart im Sondermaschinenbau. Die Mechanik hat fertig konstruiert und übergibt die Zeichnungen an Elektronik und Einkauf. Erst jetzt fällt auf, dass der gewählte Sensor achtzehn Wochen Lieferzeit hat, der Kabelkanal zwei Millimeter zu eng sitzt und die Montage in der Werkstatt nur mit Spezialwerkzeug möglich ist.</p>
+            <p>Jetzt beginnt die teuerste Phase im Maschinenbau: Änderungsanträge, neue Frästeile, verschobene Prüfstand-Termine und hektische Sonderfahrten. Niemand hat schlecht gearbeitet, aber die Abteilungen haben monatelang nacheinander statt gemeinsam getestet.</p>
+            <p>Dabei entstand genau hier der Ursprung von Scrum: 1986 zeigten Takeuchi und Nonaka anhand von Honda, Canon und Fuji-Xerox, dass Hardware-Teams enorme Durchlaufzeiten sparen, wenn Konstruktion, Fertigung und Einkauf in kurzen, überlappenden Etappen gemeinsam am frühen Muster prüfen.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 2 -->
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Ein konkretes 2-Wochen-Sprint-Beispiel</span>
+              <span class="praxis-step-preview">8-köpfiges Entwicklungs-Team: Gehäusedeckel V2 als 3D-Druck-Muster montieren, Belastungstest fahren und kritische Langläufer-Teile früh fixieren.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Backlog ansehen</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretes Sprint-Ziel (Woche 1 und 2)</div>
+              <p>Bis Freitag nächster Woche ist der neue Gehäusedeckel V2 als 3D-Druck-Muster an der echten Baugruppe montiert, thermisch geprüft und die Vorserien-Stückliste für alle Langläufer-Teile freigegeben.</p>
+            </div>
+            <p>75 Prozent der Zeit laufen in das direkte Baugruppen-Muster und Prüfstands-Tests; 25 Prozent fließen gezielt in die <strong>Vorlauf-Spur</strong> für Teile mit mehrwöchiger Beschaffungszeit.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Arbeitspaket im Backlog</th>
+                    <th>Was konkret getan wird</th>
+                    <th>Nachweislich „fertig“ am Ende von Woche 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. 3D-Druck-Muster Gehäusedeckel V2</strong></td>
+                    <td>CAD-Änderung abschließen, Muster über Nacht drucken, Einbau gemeinsam mit Werkstatt prüfen.</td>
+                    <td>Deckel passt spaltfrei; Montagezeit unter 4 Minuten direkt an der Baugruppe bestätigt.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Thermischer Kurztest Elektronik</strong></td>
+                    <td>Platine im gedruckten Gehäuse 4 Stunden unter Volllast messen und Hitzepunkte protokollieren.</td>
+                    <td>Messprotokoll liegt vor; maximale Temperatur bleibt 12 Grad unter Grenzwert.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Langläufer-Check Stückliste</strong></td>
+                    <td>Alle Bauteile mit Lieferzeit &gt;4 Wochen identifizieren und mit Einkauf Alternativen prüfen.</td>
+                    <td>Kritische Sensoren sind reserviert; 0 unentdeckte Lieferzeit-Risiken für Vorserie.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. CE- &amp; Normen-Abgleich Baugruppe</strong></td>
+                    <td>Schutzart- und Kennzeichnungs-Anforderungen der geänderten Geometrie mit QS gegenprüfen.</td>
+                    <td>QS bestätigt Konformität schriftlich; keine Nacharbeit am späteren Werkzeug nötig.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Vorlauf-Spur Beschaffung (25 %)</strong></td>
+                    <td>Angebote und Werkzeug-Termine für Sprint +2 frühzeitig anstoßen.</td>
+                    <td>Alle Musterteile für die übernächste Prüfstands-Runde sind verbindlich bestellt.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Nachweislich fertig im <a href="/de/scrum-klartext/#sprint-review">Review</a>:</strong> Das Review findet nicht im Konferenzraum vor PowerPoint statt, sondern 25 Minuten direkt in der Musterwerkstatt am realen Bauteil: Konstruktion, Montage und Einkauf nehmen den Deckel gemeinsam in die Hand und entscheiden sofort über den nächsten Schritt.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 3 -->
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Die 3 größten Hürden vor Ort</span>
+              <span class="praxis-step-preview">Wochenlange Lieferzeiten physischer Teile, teure Serienwerkzeuge ohne „Undo“-Taste und strenge Normen-/CE-Nachweise.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Hürden</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li>
+                <strong>Hürde 1: Physische Bauteile dauern länger als zwei Wochen.</strong> Ein gefrästes Aluminium-Muster oder ein Spezialchip kommt nicht über Nacht. Wer Scrum starr als „fertiges Endprodukt alle 14 Tage“ liest, scheitert sofort.
+              </li>
+              <li>
+                <strong>Hürde 2: Hohe Änderungskosten nach Werkzeug-Freigabe.</strong> Sobald ein Spritzguss- oder Stanzwerkzeug bestellt ist, kostet jede späte Korrektur zehntausende Euro.
+              </li>
+              <li>
+                <strong>Hürde 3: Getrennte Welten zwischen Konstruktion, Einkauf und Fertigung.</strong> Fertigungs- und Beschaffungsprobleme werden oft erst gemeldet, wenn die Zeichnung längst „fertig“ gestempelt wurde.
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 4 -->
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Drei pragmatische Regel-Anpassungen</span>
+              <span class="praxis-step-preview">Wissens-Inkremente statt Endprodukt-Zwang, eigene Vorlauf-Spur für Langläufer-Teile und Review direkt am physischen Muster.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Regeln</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Anpassung 1: Prüfbares Wissens-Inkrement pro Sprint</h3>
+              <p>Ein <a href="/de/scrum-klartext/#inkrement">Inkrement</a> in der Hardware ist jedes überprüfbare Zwischenergebnis, das Risiko abbaut: eine Simulation, ein 3D-Druck-Muster, ein Werkstatt-Montagetest oder ein unterschriebener Prüfbericht.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 2: Vorlauf-Refinement zwei Sprints im Voraus</h3>
+              <p>Im <a href="/de/scrum-klartext/#refinement">Refinement</a> sitzt der Einkauf fest mit am Tisch und löst Teile mit langen Lieferzeiten zwei bis drei Sprints vor dem eigentlichen Prüfstands-Sprint aus.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 3: Review am Werkstück statt am Beamer</h3>
+              <p>Jedes Sprint Review prüft ein echtes Muster, eine Baugruppe oder reale Messdaten gemeinsam mit Fertigung und Qualitätssicherung. So fallen Montagefehler Wochen vor dem Werkzeugbau auf.</p>
+            </div>
+            <div class="note-box">
+              <strong>Montagmorgen-Test in 10 Minuten:</strong> Hole bei der nächsten Konstruktions-Zwischenprüfung eine Person aus der Montage und eine aus dem Einkauf für 20 Minuten direkt ans 3D-Modell oder Muster, bevor du die Zeichnung freigibst.
+            </div>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 5 -->
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Weiterführende Begriffe &amp; Praxis-Werkzeuge</span>
+              <span class="praxis-step-preview">Direkte Anker zurück ins Scrum-Klartext-Glossar, passende kostenlose Browser-Tools und vertiefende Leitfäden.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; Tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Relevante Begriffe im Scrum-Klartext-Übersetzer (öffnen direkt aufgeklappt):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/de/scrum-klartext/#herkunft" class="hub-chip">Herkunft 1986 (Honda &amp; Canon)</a>
+              <a href="/de/scrum-klartext/#inkrement" class="hub-chip">Inkrement</a>
+              <a href="/de/scrum-klartext/#sprint-review" class="hub-chip">Sprint Review</a>
+              <a href="/de/scrum-klartext/#empirie" class="hub-chip">Empirie</a>
+              <a href="/de/scrum-klartext/#refinement" class="hub-chip">Backlog Refinement</a>
+            </div>
+            <p><strong>Passende kostenlose Werkzeuge &amp; Leitfäden:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=de">Prozess- &amp; UML-Flow-Builder</a>: Dokumentiere Freigabe-, Prüfstands- und Änderungsabläufe mit Swimlanes und echten Wartezeiten.</li>
+              <li><a href="/scrum-tools/exam-traps/?lang=de">Scrum-Prüfungsfallen-Quiz (50 Szenarien)</a>: Teste praxisnah ohne IT-Jargon, wie sich klassische Projektreflexe von echtem Scrum unterscheiden.</li>
+              <li><a href="/de/scrum-klartext/#herkunft">Historischer Faktencheck: Warum Scrum 1986 bei Honda &amp; Canon entstand</a></li>
+              <li><a href="/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">Praxis-Leitfaden: Technische Abläufe ohne PowerPoint-Kästchen zeichnen</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Scrum außerhalb der IT als Geschichte erleben</h3>
+              <p>
+                In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) erfährt ein ganz normales Hamburger Fach-Team am eigenen Leib, was passiert, wenn geschönte Statusberichte fallen und die echte Zahl endlich an der Wand hängt.
+              </p>
+              <div class="cta-row">
+                <a href="/de/" class="cta-btn-primary">Mehr über „The Number on the Wall“</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Weiterführende Navigation">
+          <a href="/de/scrum-klartext/">&larr; Scrum-Klartext-Übersetzer</a>
+          <a href="/de/scrum-praxis/finanzen-compliance/">Nächster Bereich: 8. Finanzen, Controlling &amp; Compliance &rarr;</a>
+          <a href="/de/scrum-news/">Alle News &amp; Leitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? 'Kompaktansicht' : 'Alle 5 Abschnitte aufklappen';
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? 'Animation starten' : 'Animation pausieren';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -32,334 +32,8 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
 
-  <style>
-    main.doc-band {
-      padding: 3rem 0 4.5rem;
-    }
-
-    @media (max-width: 680px) {
-      main.doc-band {
-        padding: 2rem 0 3.2rem;
-      }
-    }
-
-    .news-lead {
-      font-size: 1.08rem;
-      line-height: 1.72;
-      color: var(--text-main);
-      max-width: 74ch;
-      margin-bottom: 1.75rem;
-    }
-
-    .site-nav a[aria-current="page"] {
-      color: var(--brand-navy);
-      font-weight: 600;
-      text-decoration: underline;
-      text-decoration-color: var(--accent-red);
-    }
-
-    .news-hub-box {
-      background: var(--bg-paper);
-      border: 1px solid var(--border-subtle);
-      border-top: 3px solid var(--brand-navy);
-      padding: 1.05rem 1.25rem;
-      margin: 1.5rem 0 1.85rem;
-      border-radius: 3px;
-    }
-
-    .news-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem 0.9rem;
-      margin-bottom: 0.95rem;
-      padding-bottom: 0.85rem;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .cat-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .cat-btn {
-      font-family: var(--font-sans);
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.34rem 0.6rem;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-card);
-      color: var(--text-main);
-      border-radius: 3px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .cat-btn:hover {
-      border-color: var(--brand-navy);
-      background: var(--bg-paper);
-      color: var(--brand-navy);
-    }
-
-    .cat-btn[aria-pressed="true"] {
-      background: var(--accent-red);
-      color: #FFFFFF;
-      border-color: var(--accent-red);
-    }
-
-    .cat-btn[aria-pressed="true"]:hover {
-      background: var(--accent-red-hover);
-      border-color: var(--accent-red-hover);
-      color: #FFFFFF;
-    }
-
-    .news-search-input {
-      font-family: var(--font-sans);
-      font-size: 0.86rem;
-      padding: 0.42rem 0.75rem;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-card);
-      color: var(--text-main);
-      border-radius: 3px;
-      min-width: 165px;
-      flex: 0 1 195px;
-    }
-
-    .news-search-input:focus {
-      outline: 2px solid var(--brand-navy);
-      outline-offset: 1px;
-      border-color: var(--brand-navy);
-    }
-
-    .news-toc-title {
-      font-family: var(--font-sans);
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent-red);
-      margin-bottom: 0.6rem;
-    }
-
-    .news-toc-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.42rem 1.4rem;
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: 0.85rem;
-      line-height: 1.45;
-    }
-
-    @media (max-width: 720px) {
-      .news-toc-list {
-        grid-template-columns: 1fr;
-      }
-      .news-search-input {
-        width: 100%;
-        flex: 1 1 100%;
-      }
-    }
-
-    .news-toc-list li {
-      margin: 0;
-    }
-
-    .news-toc-list a {
-      color: var(--brand-navy);
-      text-decoration: none;
-      font-weight: 700;
-    }
-
-    .news-toc-list a:hover {
-      color: var(--accent-red);
-      text-decoration: underline;
-    }
-
-    .news-toc-meta {
-      color: var(--text-muted);
-      font-size: 0.78rem;
-      font-weight: 400;
-      margin-left: 0.3rem;
-    }
-
-    .news-ledger {
-      display: grid;
-      gap: 1.4rem;
-      margin: 1.85rem 0;
-    }
-
-    .news-entry {
-      background: var(--bg-paper);
-      border: 1px solid var(--border-subtle);
-      border-left: 4px solid var(--brand-navy);
-      padding: 1.45rem 1.55rem;
-      border-radius: 2px;
-    }
-
-    .news-entry.is-featured {
-      border-left-color: var(--accent-red);
-      background: var(--bg-card);
-    }
-
-    .news-entry-meta {
-      font-family: var(--font-sans);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent-red);
-      margin-bottom: 0.45rem;
-      display: block;
-    }
-
-    .news-entry h2 {
-      margin-top: 0;
-      margin-bottom: 0.55rem;
-      font-size: clamp(1.28rem, 2.2vw, 1.48rem);
-      line-height: 1.26;
-    }
-
-    .news-entry h2 a {
-      color: var(--brand-navy);
-      text-decoration: none;
-    }
-
-    .news-entry h2 a:hover {
-      color: var(--accent-red);
-      text-decoration: underline;
-      text-decoration-color: var(--accent-red);
-    }
-
-    .news-entry p {
-      font-size: 0.98rem;
-      line-height: 1.66;
-      max-width: 76ch;
-      margin-bottom: 1.05rem;
-    }
-
-    .news-entry-link {
-      display: inline-block;
-      font-family: var(--font-sans);
-      font-size: 0.86rem;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 0.54rem 1.05rem;
-      border-radius: 3px;
-      background: var(--brand-navy);
-      color: #FFFFFF;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .news-entry-link:hover {
-      background: var(--accent-red);
-      color: #FFFFFF;
-      text-decoration: none;
-    }
-
-    .news-entry.is-featured .news-entry-link {
-      background: var(--accent-red);
-      color: #FFFFFF;
-    }
-
-    .news-entry.is-featured .news-entry-link:hover {
-      background: var(--accent-red-hover);
-      color: #FFFFFF;
-    }
-
-    .news-pagination {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin: 1.6rem 0 1.8rem;
-      padding-top: 1.1rem;
-      border-top: 1px solid var(--border-subtle);
-      font-family: var(--font-sans);
-    }
-
-    .pag-info {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    .pag-controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .pag-btn {
-      font-family: var(--font-sans);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 0.38rem 0.75rem;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-card);
-      color: var(--text-main);
-      border-radius: 3px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .pag-btn:hover:not(:disabled) {
-      border-color: var(--brand-navy);
-      background: var(--bg-paper);
-      color: var(--brand-navy);
-    }
-
-    .pag-btn[aria-current="page"] {
-      background: var(--brand-navy);
-      color: #FFFFFF;
-      border-color: var(--brand-navy);
-    }
-
-    .pag-btn[aria-current="page"]:hover:not(:disabled) {
-      background: var(--accent-red);
-      border-color: var(--accent-red);
-      color: #FFFFFF;
-    }
-
-    .pag-btn:disabled {
-      opacity: 0.45;
-      cursor: default;
-    }
-
-    .news-entry.is-paged-out {
-      display: none;
-    }
-
-    .news-empty {
-      background: var(--bg-paper);
-      border: 1px solid var(--border-subtle);
-      border-left: 4px solid var(--accent-red);
-      padding: 1.1rem 1.25rem;
-      font-family: var(--font-sans);
-      font-size: 0.92rem;
-      margin: 0.5rem 0;
-      display: none;
-    }
-
-    .news-empty.is-visible {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .news-entry.is-filtered-out {
-      display: none;
-    }
-  </style>
 
   <!-- Structured Data: CollectionPage -->
   <script type="application/ld+json">
@@ -433,6 +107,30 @@
         <p class="news-lead">
           Konkrete Praxisleitfäden und kompakte Monatsberichte für Teamleiter, Fachabteilungen und Praktiker, die Scrum außerhalb der Softwareentwicklung einsetzen. Kein täglicher Lärm, kein Berater-Deutsch, sondern bewährte Abläufe für echten Alltagsdruck.
         </p>
+
+        <section class="klartext-spotlight" aria-labelledby="klartext-spot-title">
+          <div class="klartext-spotlight-head">
+            <div>
+              <span class="eyebrow">Neu bei Scrum außerhalb der IT? · Schnell-Einstieg</span>
+              <h2 id="klartext-spot-title">Scrum im Klartext &amp; 10 konkrete Fachbereiche</h2>
+              <p>Alle 20 Scrum-Begriffe ohne IT-Jargon (je 3 Büro-Beispiele &amp; 3 Fallen zum Aufklappen) plus echte 2-Wochen-Sprint-Beispiele für zehn Nicht-IT-Abteilungen.</p>
+            </div>
+            <a href="/de/scrum-klartext/" class="klartext-cta-btn">Zum Klartext-Übersetzer</a>
+          </div>
+          <div class="klartext-chips-label">Direkt in deine Abteilung springen (10 Praxis-Leitfäden):</div>
+          <div class="klartext-spoke-chips">
+            <a href="/de/scrum-praxis/marketing/" class="klartext-spoke-chip">1. Marketing</a>
+            <a href="/de/scrum-praxis/hr-recruiting/" class="klartext-spoke-chip">2. HR &amp; Recruiting</a>
+            <a href="/de/scrum-praxis/operations-verwaltung/" class="klartext-spoke-chip">3. Operations</a>
+            <a href="/de/scrum-praxis/vertrieb/" class="klartext-spoke-chip">4. Vertrieb</a>
+            <a href="/de/scrum-praxis/einkauf-supply-chain/" class="klartext-spoke-chip">5. Einkauf</a>
+            <a href="/de/scrum-praxis/event-management/" class="klartext-spoke-chip">6. Events</a>
+            <a href="/de/scrum-praxis/hardware-industrie/" class="klartext-spoke-chip">7. Industrie</a>
+            <a href="/de/scrum-praxis/finanzen-compliance/" class="klartext-spoke-chip">8. Finanzen</a>
+            <a href="/de/scrum-praxis/oeffentlicher-dienst/" class="klartext-spoke-chip">9. Öff. Dienst</a>
+            <a href="/de/scrum-praxis/bildung-beratung/" class="klartext-spoke-chip">10. Bildung</a>
+          </div>
+        </section>
 
         <nav class="news-hub-box" aria-label="Artikelfilter und Schnellindex">
           <div class="news-controls" id="news-controls">
@@ -554,6 +252,95 @@
             </p>
             <a href="/de/scrum-news/scrum-30-personen-legacy-systeme/" class="news-entry-link">Kompletten Praxisleitfaden lesen</a>
           </article>
+
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Klartext-Hub · Glossar &amp; Herkunft · 30. November 2026 · 20 Begriffe</span>
+            <h2>
+              <a href="/de/scrum-klartext/">Scrum im Klartext: Alle 20 Kernbegriffe ohne Software-Jargon (mit je 3 Beispielen &amp; 3 Fallen)</a>
+            </h2>
+            <p>Rollen, Meetings, Arbeitsmittel und Grundregeln kompakt zum Aufklappen, animierte 5-Schritte-Skizze und der historische Faktencheck zu Honda &amp; Canon (1986).</p>
+            <a href="/de/scrum-klartext/" class="news-entry-link">Klartext-Übersetzer öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum operations">
+            <span class="news-entry-meta">Scrum in der Praxis · Operations &amp; Verwaltung · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/operations-verwaltung/">Scrum in Operations &amp; Verwaltung: Wenn das Tagesgeschäft jeden Plan frisst</a>
+            </h2>
+            <p>2-Wochen-Sprint-Beispiel für Auftragsabwicklung &amp; Backoffice, animiertes Zwei-Spuren-Board mit 70/30-Puffer, 3 Hürden und 3 pragmatische Regeln.</p>
+            <a href="/de/scrum-praxis/operations-verwaltung/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Marketing &amp; Kommunikation · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/marketing/">Scrum in Marketing &amp; Kommunikation: Schluss mit 14 halbfertigen Kampagnen</a>
+            </h2>
+            <p>Wie Scrum in Marketing und Kommunikation trotz spontaner Sonderwünsche klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 pragmatische Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/marketing/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · HR &amp; Recruiting · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/hr-recruiting/">Scrum in HR &amp; Recruiting: Schneller einstellen ohne Bewerber zu verlieren</a>
+            </h2>
+            <p>Wie Scrum in HR, Recruiting und Personalentwicklung funktioniert: 2-Wochen-Sprint-Beispiel, 3 Hürden mit Datenschutz, 3 pragmatische Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/hr-recruiting/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Vertrieb &amp; Business Development · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/vertrieb/">Scrum im Vertrieb: Komplexe Angebote in Tagen statt Wochen fertigstellen</a>
+            </h2>
+            <p>Wie Scrum im B2B-Vertrieb und Business Development trotz Reisetagen klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 pragmatische Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/vertrieb/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Einkauf &amp; Supply Chain · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/einkauf-supply-chain/">Scrum in Einkauf &amp; Supply Chain: Raus aus dem Dauer-Feuerlöschen</a>
+            </h2>
+            <p>Wie Scrum in Einkauf und Supply Chain trotz Lieferengpässen und EDI-Fehlern klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/einkauf-supply-chain/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Event- &amp; Messemanagement · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/event-management/">Scrum im Event- &amp; Messemanagement: Der Stichtag steht fest, der Stress nicht</a>
+            </h2>
+            <p>Wie Scrum im Event- und Messemanagement trotz harter Stichtage und vieler Gewerke klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/event-management/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Hardware, Maschinenbau &amp; Industrie · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/hardware-industrie/">Scrum in Hardware, Maschinenbau &amp; Industrie: Agil entwickeln trotz langer Lieferzeiten</a>
+            </h2>
+            <p>Wie Scrum in Maschinenbau, Hardware und Industrie trotz physischer Bauteile klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/hardware-industrie/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Finanzen, Controlling &amp; Compliance · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/finanzen-compliance/">Scrum in Finanzen, Controlling &amp; Compliance: Saubere Abschlüsse statt Monatsend-Hektik</a>
+            </h2>
+            <p>Wie Scrum in Finanzen, Controlling und Compliance trotz Monatsabschluss und Prüfpflicht klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/finanzen-compliance/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Öffentlicher Dienst &amp; Kommunen · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/oeffentlicher-dienst/">Scrum im Öffentlichen Dienst: Aktenstau abbauen ohne englische Modewörter</a>
+            </h2>
+            <p>Wie Scrum in Behörden, Kommunen und öffentlichem Dienst trotz Mitzeichnung und Rechtsbindung klappt: 2-Wochen-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/oeffentlicher-dienst/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
+          <article class="news-entry" data-category="klartext praxis scrum">
+            <span class="news-entry-meta">Scrum in der Praxis · Bildung, Forschung &amp; Beratung · 30. November 2026 · 6 Min. Lesezeit</span>
+            <h2>
+              <a href="/de/scrum-praxis/bildung-beratung/">Scrum in Bildung, Forschung &amp; Beratung: Vom ewigen Entwurf zum getesteten Ergebnis</a>
+            </h2>
+            <p>Wie Scrum in Bildung, Forschung und Beratung trotz Teilzeit und offenem Ausgang klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.</p>
+            <a href="/de/scrum-praxis/bildung-beratung/" class="news-entry-link">Praxis-Leitfaden öffnen</a>
+          </article>
         </section>
 
         <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
@@ -603,7 +390,7 @@
     (function () {
       'use strict';
       var PER_PAGE = 6;
-      var FILTER_GROUPS = [{"id": "all", "label": "Alle", "tags": []}, {"id": "guides", "label": "Tool-Guides", "tags": ["guide", "tools"]}, {"id": "scrum", "label": "Scrum & Meetings", "tags": ["scrum", "meetings"]}, {"id": "operations", "label": "Alltag & Flow", "tags": ["operations", "blueprint", "legacy"]}, {"id": "essays", "label": "Essays, KI & Audio", "tags": ["essay", "review", "ai", "audio", "video"]}];
+      var FILTER_GROUPS = [{"id": "all", "label": "Alle", "tags": []}, {"id": "klartext", "label": "Klartext & Bereiche", "tags": ["klartext", "praxis"]}, {"id": "guides", "label": "Tool-Guides", "tags": ["guide", "tools"]}, {"id": "scrum", "label": "Scrum & Meetings", "tags": ["scrum", "meetings"]}, {"id": "operations", "label": "Alltag & Flow", "tags": ["operations", "blueprint", "legacy"]}, {"id": "essays", "label": "Essays, KI & Audio", "tags": ["essay", "review", "ai", "audio", "video"]}];
       var entries = Array.prototype.slice.call(document.querySelectorAll(".news-ledger .news-entry"));
       var tocList = document.getElementById("news-toc-list");
       var pagNav = document.getElementById("news-pagination");

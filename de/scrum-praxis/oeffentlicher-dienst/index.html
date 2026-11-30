@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum im Öffentlichen Dienst &amp; in Kommunen: Weniger Rückstau ohne Modewörter | Carlos Lucas</title>
+  <meta name="description" content="Wie Scrum in Behörden, Kommunen und öffentlichem Dienst trotz Mitzeichnung und Rechtsbindung klappt: 2-Wochen-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+  <meta property="og:title" content="Scrum im Öffentlichen Dienst &amp; in Kommunen: Weniger Rückstau ohne Modewörter">
+  <meta property="og:description" content="Wie Scrum in Behörden, Kommunen und öffentlichem Dienst trotz Mitzeichnung und Rechtsbindung klappt: 2-Wochen-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum im Öffentlichen Dienst &amp; in Kommunen: Weniger Rückstau ohne Modewörter">
+  <meta name="twitter:description" content="Wie Scrum in Behörden, Kommunen und öffentlichem Dienst trotz Mitzeichnung und Rechtsbindung klappt: 2-Wochen-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum im Öffentlichen Dienst & in Kommunen: Weniger Rückstau ohne Modewörter",
+    "description": "Wie Scrum in Behörden, Kommunen und öffentlichem Dienst trotz Mitzeichnung und Rechtsbindung klappt: 2-Wochen-Beispiel, 3 Hürden, 3 Regeln und Skizze.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/de/scrum-klartext/#glossary",
+      "name": "Scrum im Klartext"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum im Klartext",
+        "item": "https://carloslucas.de/de/scrum-klartext/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Öffentlicher Dienst & Kommunen",
+        "item": "https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"
+      }
+    ]
+  }
+]</script>
+
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Brotkrümelnavigation">
+          <a href="/de/">Startseite</a> / <a href="/de/scrum-news/">News &amp; Praxis</a> / <a href="/de/scrum-klartext/">Scrum im Klartext</a> / <span>Öffentlicher Dienst &amp; Kommunen</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in der Praxis · Bereich 9 von 10</span>
+          <h1>Scrum im Öffentlichen Dienst: Aktenstau abbauen ohne englische Modewörter</h1>
+          <p class="article-lead">Kompakt in 5 klappbaren Bausteinen: Warum Anträge in Mitzeichnungsketten versickern, wie ein 14-Tage-Arbeitsblock im Amt funktioniert und wie deutsche Begriffe sofort Akzeptanz schaffen.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Von Carlos Lucas · 30. November 2026 · 6 Min. Lesezeit · Öffentlicher Dienst &amp; Kommunen</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Alle 5 Abschnitte aufklappen</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animierte Whiteboard-Skizze · Verwaltungs-Board auf klarem Deutsch</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Animation pausieren</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animierte Whiteboard-Skizze: Verwaltungs-Board für öffentlichen Dienst und Kommunen</title>
+            <desc id="svg-spoke-desc">Rein deutsch beschriftetes 4-Spalten-Board für Behörden (Eingang/Prüfung, In Bearbeitung max. 3, Mitzeichnung/Rückfrage, Bescheid raus) mit getrennter Spur für laufende Bürgeranliegen.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <!-- Spaltenköpfe -->
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. EINGANG / LISTE</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. IN BEARBEITUNG (MAX. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. MITZEICHNUNG / BÜRGER</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. BESCHEID RAUS</text>
+
+            <!-- Spur 1 -->
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">SPUR 1 (65 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Rückstau</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">&amp; Ablauf-</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Verbesserung</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Checkliste Förderantrag</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">1-Seiten-Entwurf</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Altrückstau 35 Akten</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">19 geprüft, 16 offen</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Online-Termincheck</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Pilot mit 20 Bürgern</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Vorgang #412 Bauamt</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Mitzeichnung seit 6 T.</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Musterbescheid neu</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Rechtsamt-OK da</text>
+
+            <!-- Animierte Schutzlinie -->
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <!-- Spur 2 -->
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">SPUR 2 (35 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Laufender</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Bürgerdienst</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">PFLICHTFALL: Eilantrag</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Fristgerecht diese Woche</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Amts-Regel: Klare deutsche Begriffe nutzen und Mitzeichnungs-Zeiten anderer Ämter offen mit Datum sichtbar machen.</text>
+          </svg>
+          <figcaption class="sketch-caption">
+            <strong>Skizze:</strong> Keine englischen Modewörter nötig: Das Board trennt Rückstau-Abbau (Spur 1) sauber von Pflicht-Bürgeranliegen (Spur 2) und macht Mitzeichnungs-Staus sofort sichtbar.
+          </figcaption>
+        </figure>
+
+        <!-- ABSCHNITT 1 -->
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Der reale Schmerzpunkt</span>
+              <span class="praxis-step-preview">Hunderte offene Anträge, fünfstufige Mitzeichnungsketten über mehrere Ämter und berechtigte Allergie gegen englische Berater-Sprache.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Montagmorgen in einem kommunalen Sachgebiet. Fünfunddreißig unvollständige Förder- oder Bauanträge liegen auf Wiedervorlage, weil jedes Mal andere Nachweise fehlen. Gleichzeitig wandert ein dringend benötigtes neues Antragsformular seit elf Wochen durch fünf Mitzeichnungs-Mappen zwischen Fachamt, Rechtsamt, Datenschutz und Personalrat.</p>
+            <p>Sobald jemand im Haus das Wort „Scrum“ oder „agiles Mindset“ ausspricht, schalten erfahrene Sachbearbeiter zu Recht ab: Behörden sind an Recht, Gesetz, Haushaltsrecht und Zuständigkeiten gebunden und haben weder Zeit noch Lust auf Silicon-Valley-Jargon.</p>
+            <p>Dabei hilft genau die nüchterne Mechanik hinter Scrum im öffentlichen Dienst enorm: eine ehrliche Übersicht aller offenen Rückstaus, feste 14-Tage-Etappen und endlich Sichtbarkeit darüber, an welchem Schreibtisch ein Vorgang wochenlang liegen bleibt.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 2 -->
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Ein konkretes 2-Wochen-Sprint-Beispiel</span>
+              <span class="praxis-step-preview">7-köpfiges Sachgebiets-Team: Rückstau von 35 unvollständigen Anträgen halbieren und eine verständliche 1-Seiten-Vorab-Checkliste für Bürger testen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Backlog ansehen</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretes Sprint-Ziel (Woche 1 und 2)</div>
+              <p>Bis Freitag nächster Woche ist der Altrückstau unvollständiger Förderanträge von 35 auf unter 18 gesenkt und die neue 1-Seiten-Checkliste wurde an 20 echten Bürgeranfragen erfolgreich erprobt.</p>
+            </div>
+            <p>Die Pflichtaufgaben im laufenden Bürger- und Antragsbetrieb bleiben unangetastet als feste <strong>35-Prozent-Spur</strong>. 65 Prozent fließen gezielt in den Abbau alter Rückstaus und bessere Standard-Abläufe.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Arbeitspaket im Backlog</th>
+                    <th>Was konkret getan wird</th>
+                    <th>Nachweislich „fertig“ am Ende von Woche 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Altrückstau 35 Anträge bereinigen</strong></td>
+                    <td>Fehlende Unterlagen gebündelt nach einem einheitlichen 1-Seiten-Schreiben anfordern und 18 entscheidungsreife Fälle abschließen.</td>
+                    <td>Mindestens 18 Bescheide rechtskonform versendet; offene Rückfragen klar terminiert.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Bürger-Checkliste (1 Seite Klartext)</strong></td>
+                    <td>Die 6 häufigsten fehlenden Nachweise verständlich ohne Amtsdeutsch auf eine Seite bringen.</td>
+                    <td>Auf der Gemeinde-Website und am Schalter getestet; Rückfragen sinken spürbar.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Mitzeichnungs-Laufzeit dokumentieren</strong></td>
+                    <td>Für 5 laufende Vorgänge transparent erfassen, an welcher Stelle sie wie viele Tage liegen.</td>
+                    <td>Faktenbasis für ein kurzes Klärungsgespräch mit der Amtsleitung liegt vor.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Textbausteine Standard-Nachforderung</strong></td>
+                    <td>3 klare Musterbriefe mit Rechtsamt abstimmen, damit Sachbearbeiter nicht jeden Brief neu tippen.</td>
+                    <td>Freigegebene Vorlagen im Fachverfahren hinterlegt und im Team genutzt.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Pflicht-Spur Bürgeranliegen (35 %)</strong></td>
+                    <td>Laufende Sprechstunden, fristgebundene Eilanträge und telefonische Bürgerauskünfte.</td>
+                    <td>Alle gesetzlichen Fristen eingehalten, ohne den Rückstau-Abbau zu blockieren.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Nachweislich fertig im <a href="/de/scrum-klartext/#sprint-review">Review</a>:</strong> In der 30-minütigen Rückschau am Ende des 14-Tage-Blocks schaut das Team gemeinsam mit der Sachgebietsleitung auf echte Zahlen: 19 Bescheide sind raus, und die Bürger-Checkliste hat direkt 14 unvollständige Anträge verhindert.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 3 -->
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Die 3 größten Hürden vor Ort</span>
+              <span class="praxis-step-preview">Rechts- und Haushaltsbindung, mehrstufige Mitzeichnungsketten über Ämtergrenzen hinweg und Ablehnung englischer Fachbegriffe.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Hürden</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li>
+                <strong>Hürde 1: Allergie gegen englische Berater-Sprache.</strong> Begriffe wie „Backlog Refinement“, „Product Owner“ oder „Sprint Retrospektive“ erzeugen im Amt oft sofortigen Widerstand, noch bevor der Nutzen klar ist.
+              </li>
+              <li>
+                <strong>Hürde 2: Mehrstufige Mitzeichnungen über Ämtergrenzen.</strong> Das eigene Sachgebiet arbeitet zügig, aber ein Vorgang liegt wochenlang bei Rechtsamt, Kämmerei oder Gremien.
+              </li>
+              <li>
+                <strong>Hürde 3: Gesetzliche Pflichten und strenge Zuständigkeiten.</strong> Im öffentlichen Dienst kann ein Team nicht eigenmächtig Gesetze, Haushaltstitel oder Beteiligungsrechte des Personalrats überspringen.
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 4 -->
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Drei pragmatische Regel-Anpassungen</span>
+              <span class="praxis-step-preview">100 % deutsche Alltagsbegriffe nutzen, Mitzeichnungen als feste Vorlauf-Schritte planen und Pflicht-Bürgerdienst klar abtrennen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Regeln</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Anpassung 1: Konsequent deutsche Begriffe im Amt</h3>
+              <p>Nutze statt englischer Etiketten klare Namen: <strong>14-Tage-Arbeitsblock</strong> statt Sprint, <strong>Auftragsliste</strong> statt Backlog, <strong>15-Minuten-Morgenrunde</strong> statt Daily, <strong>Arbeits-Rückblick</strong> statt Retrospektive.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 2: Mitzeichnung und Personalrat früh ins Boot holen</h3>
+              <p>Statt fertige Entwürfe am Ende in den Umlauf zu geben, werden Rechtsamt oder Personalrat schon nach Woche 1 für 15 Minuten am Rohentwurf beteiligt. Das halbiert spätere Korrekturschleifen.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 3: Rechtskonformität fest in die Fertig-Checkliste</h3>
+              <p>Jede Karte durchläuft dieselben rechtlichen Prüfschritte wie bisher, nur eben sichtbar, gebündelt und ohne wochenlange Liegezeiten in Umlaufmappen.</p>
+            </div>
+            <div class="note-box">
+              <strong>Montagmorgen-Test in 10 Minuten:</strong> Starte ohne das Wort „Scrum“ überhaupt zu nennen: Führe zwei Wochen lang eine stehende 15-Minuten-Morgenrunde an einer einfachen 4-Spalten-Tafel ein und zähle offen, wie viele Vorgänge auf Mitzeichnung warten.
+            </div>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 5 -->
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Weiterführende Begriffe &amp; Praxis-Werkzeuge</span>
+              <span class="praxis-step-preview">Direkte Anker zurück ins Scrum-Klartext-Glossar, passende kostenlose Browser-Tools und vertiefende Leitfäden.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; Tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Relevante Begriffe im Scrum-Klartext-Übersetzer (öffnen direkt aufgeklappt):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/de/scrum-klartext/#transparenz" class="hub-chip">Transparenz</a>
+              <a href="/de/scrum-klartext/#impediment" class="hub-chip">Impediment</a>
+              <a href="/de/scrum-klartext/#daily-scrum" class="hub-chip">Daily Scrum</a>
+              <a href="/de/scrum-klartext/#wip-limit" class="hub-chip">WIP-Limit</a>
+              <a href="/de/scrum-klartext/#definition-of-done" class="hub-chip">Definition of Done</a>
+            </div>
+            <p><strong>Passende kostenlose Werkzeuge &amp; Leitfäden:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=de">Prozess- &amp; UML-Flow-Builder (100 % lokal)</a>: Zeichne Antrags- und Mitzeichnungswege sauber mit Swimlanes nach Amt, ganz ohne Cloud-Upload (DSGVO-sicher).</li>
+              <li><a href="/scrum-tools/kanban-board/?lang=de">Montagmorgen-Kanban-Board</a>: Teste das 4-Spalten-Verwaltungsboard lokal im Browser ohne Installation oder IT-Freigabe.</li>
+              <li><a href="/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">Praxis-Leitfaden: Abläufe mit Wartezeiten sichtbar zeichnen</a></li>
+              <li><a href="/de/scrum-news/scrum-30-personen-legacy-systeme/">Praxis-Blueprint: Scrum mit großen Teams und alten Fachverfahren</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Scrum außerhalb der IT als Geschichte erleben</h3>
+              <p>
+                In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) erfährt ein ganz normales Hamburger Fach-Team am eigenen Leib, was passiert, wenn geschönte Statusberichte fallen und die echte Zahl endlich an der Wand hängt.
+              </p>
+              <div class="cta-row">
+                <a href="/de/" class="cta-btn-primary">Mehr über „The Number on the Wall“</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Weiterführende Navigation">
+          <a href="/de/scrum-klartext/">&larr; Scrum-Klartext-Übersetzer</a>
+          <a href="/de/scrum-praxis/bildung-beratung/">Nächster Bereich: 10. Bildung, Forschung &amp; Beratung &rarr;</a>
+          <a href="/de/scrum-news/">Alle News &amp; Leitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? 'Kompaktansicht' : 'Alle 5 Abschnitte aufklappen';
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? 'Animation starten' : 'Animation pausieren';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in Bildung, Forschung &amp; Beratung: Ergebnisse statt Perfektionismus-Stau | Carlos Lucas</title>
+  <meta name="description" content="Wie Scrum in Bildung, Forschung und Beratung trotz Teilzeit und offenem Ausgang klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-praxis/bildung-beratung/">
+  <meta property="og:title" content="Scrum in Bildung, Forschung &amp; Beratung: Ergebnisse statt Perfektionismus-Stau">
+  <meta property="og:description" content="Wie Scrum in Bildung, Forschung und Beratung trotz Teilzeit und offenem Ausgang klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in Bildung, Forschung &amp; Beratung: Ergebnisse statt Perfektionismus-Stau">
+  <meta name="twitter:description" content="Wie Scrum in Bildung, Forschung und Beratung trotz Teilzeit und offenem Ausgang klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in Bildung, Forschung & Beratung: Ergebnisse statt Perfektionismus-Stau",
+    "description": "Wie Scrum in Bildung, Forschung und Beratung trotz Teilzeit und offenem Ausgang klappt: 2-Wochen-Sprint-Beispiel, 3 Hürden, 3 Regeln und Skizze.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-praxis/bildung-beratung/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/de/scrum-klartext/#glossary",
+      "name": "Scrum im Klartext"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum im Klartext",
+        "item": "https://carloslucas.de/de/scrum-klartext/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Bildung, Forschung & Beratung",
+        "item": "https://carloslucas.de/de/scrum-praxis/bildung-beratung/"
+      }
+    ]
+  }
+]</script>
+
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Brotkrümelnavigation">
+          <a href="/de/">Startseite</a> / <a href="/de/scrum-news/">News &amp; Praxis</a> / <a href="/de/scrum-klartext/">Scrum im Klartext</a> / <span>Bildung, Forschung &amp; Beratung</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in der Praxis · Bereich 10 von 10</span>
+          <h1>Scrum in Bildung, Forschung &amp; Beratung: Vom ewigen Entwurf zum getesteten Ergebnis</h1>
+          <p class="article-lead">Kompakt in 5 klappbaren Bausteinen: Warum Lehrpläne, Studien und Kundenkonzepte erst in der Nacht vor Abgabe fertig werden, wie Recherche-Timeboxes helfen und wie frühe Probedurchläufe Qualität sichern.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Von Carlos Lucas · 30. November 2026 · 6 Min. Lesezeit · Bildung, Forschung &amp; Beratung</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Alle 5 Abschnitte aufklappen</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animierte Whiteboard-Skizze · Wissens- &amp; Kurs-Sprint-Board mit Timebox</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Animation pausieren</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animierte Whiteboard-Skizze: Wissens- und Kurs-Sprint-Board</title>
+            <desc id="svg-spoke-desc">4-Spalten-Board für Bildung, Forschung und Beratung (Fragestellung, Recherche-Timebox max. 2, Entwurf &amp; Review, Praxistest bestanden) plus Spur für feste Lehr- und Kundentermine.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <!-- Spaltenköpfe -->
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. FRAGESTELLUNG</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. RECHERCHE-TIMEBOX</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. ENTWURF / REVIEW</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. PRAXISTEST OK</text>
+
+            <!-- Spur 1 -->
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">SPUR 1 (70 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Konzepte,</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Module</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">&amp; Studien</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Modul 2 Übungen</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Lernziele klar</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Quellen-Check (6h)</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Limit: Mi 16:00</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Fallstudie Praxis</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">2 Seiten verdichten</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Skript Modul 1</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Peer-Review läuft</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">60-Min-Probetest</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">4 Teilnehmer-OK</text>
+
+            <!-- Animierte Schutzlinie -->
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <!-- Spur 2 -->
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">SPUR 2 (30 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Fix-Termine</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Lehre/Kunden</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">FIXBLOCK: Seminar-Tag</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Di &amp; Do geblockt</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Timebox-Regel: Jede offene Recherche endet nach maximal 6 Stunden mit einem 1-Seiten-Zwischenfazit statt endloser Literatur-Schleife.</text>
+          </svg>
+          <figcaption class="sketch-caption">
+            <strong>Skizze:</strong> Harte Recherche-Timeboxes verhindern endloses Quellen-Sammeln, während feste Praxistests schon nach zwei Wochen echtes Teilnehmer- oder Kunden-Feedback liefern.
+          </figcaption>
+        </figure>
+
+        <!-- ABSCHNITT 1 -->
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Der reale Schmerzpunkt</span>
+              <span class="praxis-step-preview">Kurse, Studien und Kundenkonzepte reifen monatelang im Verborgenen, bis in den letzten drei Nächten vor Abgabe hektisch alles zusammengeschrieben wird.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Vier Wochen vor Start eines neuen Weiterbildungs-Moduls oder Abgabe eines Forschungs- bzw. Beratungsberichts. Alle fünf Beteiligten haben dutzende Studien gelesen, vierzig Seiten Notizen gesammelt und drei verschiedene Gliederungen diskutiert. Doch es gibt noch kein einziges fertiges Kapitel, das ein Teilnehmer oder Kunde tatsächlich lesen könnte.</p>
+            <p>Weil nebenbei jeder eigene Seminare hält, Vorlesungen betreut oder in anderen Kundenmandaten steckt, finden gemeinsame Abstimmungen nur alle drei Wochen statt. Am Ende wird der komplette Text in zwei langen Nächten vor dem Stichtag zusammengeschustert, ohne dass je ein echter Probedurchlauf stattfand.</p>
+            <p>In wissensintensiven Bereichen scheitert klassische Planung nicht an fehlender Klugheit, sondern an zwei stillen Fallen: endlosem Perfektionismus bei der Recherche und dem Irrglauben, man könne ein Konzept erst zeigen, wenn alle hundert Seiten komplett poliert sind.</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 2 -->
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Ein konkretes 2-Wochen-Sprint-Beispiel</span>
+              <span class="praxis-step-preview">5-köpfiges Bildungs- &amp; Beratungsteam: Modul 1 (Skript, 2 Fallstudien, Checkliste) komplett fertigstellen und live mit 4 Test-Teilnehmern prüfen.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Backlog ansehen</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretes Sprint-Ziel (Woche 1 und 2)</div>
+              <p>Bis Freitag nächster Woche liegt Modul 1 unseres neuen Zertifikatskurses druckreif vor und wurde in einer echten 60-Minuten-Probeeinheit mit 4 Test-Teilnehmern erfolgreich geprüft.</p>
+            </div>
+            <p>70 Prozent der verfügbaren Projektzeit fließen gebündelt in ein fertiges Modul pro Sprint; 30 Prozent bleiben als klar markierte Fixblöcke für laufende Lehr-, Seminar- oder Kundentermine reserviert.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Arbeitspaket im Backlog</th>
+                    <th>Was konkret getan wird</th>
+                    <th>Nachweislich „fertig“ am Ende von Woche 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Recherche-Timebox Praxisbeispiele</strong></td>
+                    <td>Maximal 6 Stunden lang aktuelle Quellen und 3 echte Branchenfälle sichten, danach hart abbrechen und 1-Seiten-Fazit schreiben.</td>
+                    <td>1-Seiten-Auswahl mit Quellen steht am Tag 3; keine weitere offene Recherche.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Skript Modul 1 (max. 12 Seiten)</strong></td>
+                    <td>Kerninhalte in klarer Sprache ohne akademischen Ballast ausformulieren und gegenseitig gegenlesen.</td>
+                    <td>Komplett lektoriertes PDF liegt am Tag 7 bereit.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Zwei reale Übungs-Fallstudien</strong></td>
+                    <td>Zwei kurze Arbeitsblätter erstellen, die Teilnehmer in je 20 Minuten ohne Vortrag lösen können.</td>
+                    <td>Arbeitsblätter inklusive Muster-Leitfaden für Trainer fertig.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. 60-Minuten-Probedurchlauf (Review)</strong></td>
+                    <td>Modul 1 live mit 4 echten Test-Teilnehmern oder Kundenvertretern testen und die 3 unklarsten Stellen markieren.</td>
+                    <td>Live-Test durchgeführt; konkrete Korrekturliste direkt fürs nächste Backlog erfasst.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Fix-Spur Lehre &amp; Mandate (30 %)</strong></td>
+                    <td>Laufende Seminare, Vorlesungen, Gutachten und Bestandskunden-Termine.</td>
+                    <td>Alle festen Termine sauber eingehalten, ohne die 2 Fokus-Tage zu zerreißen.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Nachweislich fertig im <a href="/de/scrum-klartext/#sprint-review">Review</a>:</strong> Statt intern zwei Stunden über Formulierungsvorlieben zu streiten, zeigt die 60-Minuten-Probeeinheit sofort die Wahrheit: Welche Grafik zündet, wo steigen Teilnehmer aus und welche Übung braucht fünf Minuten mehr Zeit?</p>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 3 -->
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Die 3 größten Hürden vor Ort</span>
+              <span class="praxis-step-preview">Offener Ausgang von Recherchen, zersplitterte Teilzeit-/Mandats-Kalender und akademischer Perfektionismus.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Hürden</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li>
+                <strong>Hürde 1: Ergebnisoffene Forschung und Analyse.</strong> Bei einer Studie oder komplexen Kundenanalyse weiß man vorher nicht genau, was die Daten zeigen. Starre Stundenpläne passen dann nicht.
+              </li>
+              <li>
+                <strong>Hürde 2: Extrem zersplitterte Kalender.</strong> Lehrbeauftragte, Forschende und Berater arbeiten oft an drei Projekten parallel mit völlig unterschiedlichen Präsenztagen.
+              </li>
+              <li>
+                <strong>Hürde 3: Perfektionismus verhindert frühes Zeigen.</strong> Aus Angst vor unfertigen Entwürfen werden Konzepte monatelang zurückgehalten, bis für echte Korrekturen keine Zeit mehr bleibt.
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 4 -->
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Drei pragmatische Regel-Anpassungen</span>
+              <span class="praxis-step-preview">Harte Recherche-Timeboxes (max. 6h), zwei gemeinsame Fokus-Tage pro Woche und echte Mini-Probedurchläufe nach jedem Sprint.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 Regeln</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Anpassung 1: Strikte Recherche-Timeboxes</h3>
+              <p>Jede offene Literatur- oder Datenrecherche bekommt per <a href="/de/scrum-klartext/#timeboxing">Timeboxing</a> ein hartes Limit (z. B. 6 Stunden). Danach zählt ein sichtbares 1-Seiten-Zwischenfazit, auf dessen Basis das Team entscheidet, ob weiter vertieft wird.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 2: Zwei feste Fokus-Tage statt täglicher Präsenz</h3>
+              <p>Wenn das Team stark in Teilzeit oder Kundenmandaten arbeitet, ersetzt ein festes 2-mal-wöchentliches 15-Minuten-Board-Check-in das tägliche Treffen, flankiert von zwei geschützten Fokus-Halbtagen.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Anpassung 3: Früher Praxistest schlägt theoretische Politur</h3>
+              <p>Jeder 2-Wochen-Sprint endet mit einem echten Test an einer kleinen Zielgruppe (1 Kapitel, 1 Workshop-Block, 1 Kunden-Hypothese), bevor das nächste Modul geschrieben wird.</p>
+            </div>
+            <div class="note-box">
+              <strong>Montagmorgen-Test in 10 Minuten:</strong> Setze dir für deine nächste Ausarbeitung ein 4-Stunden-Zeitlimit für die erste Rohfassung eines einzigen Abschnitts und leg genau diesen Abschnitt am Freitag einem echten Leser aus der Zielgruppe vor.
+            </div>
+          </div>
+        </details>
+
+        <!-- ABSCHNITT 5 -->
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Weiterführende Begriffe &amp; Praxis-Werkzeuge</span>
+              <span class="praxis-step-preview">Direkte Anker zurück ins Scrum-Klartext-Glossar, passende kostenlose Browser-Tools und vertiefende Leitfäden.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; Tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Relevante Begriffe im Scrum-Klartext-Übersetzer (öffnen direkt aufgeklappt):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/de/scrum-klartext/#timeboxing" class="hub-chip">Timeboxing</a>
+              <a href="/de/scrum-klartext/#empirie" class="hub-chip">Empirie</a>
+              <a href="/de/scrum-klartext/#sprint-review" class="hub-chip">Sprint Review</a>
+              <a href="/de/scrum-klartext/#inkrement" class="hub-chip">Inkrement</a>
+              <a href="/de/scrum-klartext/#retrospektive" class="hub-chip">Sprint Retrospektive</a>
+            </div>
+            <p><strong>Passende kostenlose Werkzeuge &amp; Leitfäden:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/retro-cards/?lang=de">Retrospektive-Karten für Workshops &amp; Teams</a>: Strukturiere ehrliche Rückblicke nach Kursen, Projektphasen oder Kunden-Workshops ohne Standard-Floskeln.</li>
+              <li><a href="/scrum-tools/audio-converter/?lang=de">Lokaler MP3-Komprimierer &amp; MP4-zu-MP3-Konverter</a>: Verkleinere Interview-, Vorlesungs- oder Workshop-Aufnahmen 100 % lokal ohne Datenschutz-Upload.</li>
+              <li><a href="/scrum-tools/daily-timer/?lang=de">15-Minuten-Timer für Workshops &amp; Abstimmungen</a>: Halte Diskussionsrunden mit klarem Grün/Rot-Zeitpuffer fair im Rahmen.</li>
+              <li><a href="/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/">Praxis-Leitfaden: Sprachaufnahmen sicher lokal verkleinern</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Scrum außerhalb der IT als Geschichte erleben</h3>
+              <p>
+                In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) erfährt ein ganz normales Hamburger Fach-Team am eigenen Leib, was passiert, wenn geschönte Statusberichte fallen und die echte Zahl endlich an der Wand hängt.
+              </p>
+              <div class="cta-row">
+                <a href="/de/" class="cta-btn-primary">Mehr über „The Number on the Wall“</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Weiterführende Navigation">
+          <a href="/de/scrum-klartext/">&larr; Scrum-Klartext-Übersetzer</a>
+          <a href="/de/scrum-praxis/marketing/">Nächster Bereich: 1. Marketing &amp; Kommunikation &rarr;</a>
+          <a href="/de/scrum-news/">Alle News &amp; Leitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? 'Kompaktansicht' : 'Alle 5 Abschnitte aufklappen';
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? 'Animation starten' : 'Animation pausieren';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
