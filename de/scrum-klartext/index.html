@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum im Klartext: Rollen, Meetings, Begriffe &amp; Herkunft ohne IT-Jargon | Carlos Lucas</title>
+  <meta name="description" content="Der Scrum-Klartext-Übersetzer für Nicht-IT-Teams: alle Rollen, Meetings, Arbeitsmittel und Grundregeln mit Büro-Beispielen, typischen Fallen und Herkunft.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-klartext/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/de/scrum-klartext/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-klartext/">
+  <meta property="og:title" content="Scrum im Klartext: Rollen, Meetings, Begriffe &amp; Herkunft ohne IT-Jargon">
+  <meta property="og:description" content="Der Scrum-Klartext-Übersetzer für Nicht-IT-Teams: alle Rollen, Meetings, Arbeitsmittel und Grundregeln mit Büro-Beispielen, typischen Fallen und Herkunft.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum im Klartext: Ohne IT-Jargon erklärt">
+  <meta name="twitter:description" content="Rollen, Meetings, Arbeitsmittel und Grundregeln in 3 klaren Punkten: Im Klartext, im Büroalltag und typische Falle.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "@id": "https://carloslucas.de/de/scrum-klartext/#glossary",
+    "name": "Scrum im Klartext: Begriffe für Teams außerhalb der IT",
+    "description": "Praxisnahe Übersetzung aller wichtigen Scrum-Rollen, Meetings, Arbeitsmittel und Grundregeln für Fachabteilungen außerhalb der Softwareentwicklung.",
+    "inLanguage": "de",
+    "url": "https://carloslucas.de/de/scrum-klartext/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    },
+    "hasDefinedTerm": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Product Owner",
+        "url": "https://carloslucas.de/de/scrum-klartext/#product-owner",
+        "description": "Die eine Person, die entscheidet, was zuerst erledigt wird und was bewusst wartet."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Scrum Master",
+        "url": "https://carloslucas.de/de/scrum-klartext/#scrum-master",
+        "description": "Die Person, die dem Team Hindernisse aus dem Weg räumt und auf saubere Spielregeln achtet, ohne fachlich zu kommandieren."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Sprint",
+        "url": "https://carloslucas.de/de/scrum-klartext/#sprint",
+        "description": "Ein fest begrenzter Arbeitsabschnitt von meist ein bis zwei Wochen, an dessen Ende ein vorzeigbares Ergebnis steht."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Daily Scrum",
+        "url": "https://carloslucas.de/de/scrum-klartext/#daily-scrum",
+        "description": "Ein kurzes tägliches 15-Minuten-Treffen des Teams zur Abstimmung der nächsten 24 Stunden."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Product Backlog",
+        "url": "https://carloslucas.de/de/scrum-klartext/#product-backlog",
+        "description": "Die einzige, nach Wichtigkeit geordnete Auftragsliste für das gesamte Team."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Definition of Done",
+        "url": "https://carloslucas.de/de/scrum-klartext/#definition-of-done",
+        "description": "Die gemeinsame Checkliste, wann eine Aufgabe wirklich abgeschlossen ist und nicht nur fast fertig."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "WIP-Limit",
+        "url": "https://carloslucas.de/de/scrum-klartext/#wip-limit",
+        "description": "Eine feste Obergrenze dafür, wie viele Aufgaben gleichzeitig in Arbeit sein dürfen."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was ist Scrum im Klartext?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Scrum ist ein einfaches Arbeitsverfahren mit fester Taktung: Statt monatelang an unsichtbaren Plänen zu arbeiten, pflegt das Team eine klare Auftragsliste, arbeitet in kurzen Etappen von ein bis zwei Wochen, stimmt sich täglich 15 Minuten ab und prüft am Ende gemeinsam das echte Ergebnis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Woher kommt Scrum eigentlich?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Scrum stammt nicht aus der Softwareentwicklung. Die Grundlagen beschrieben Hirotaka Takeuchi und Ikujiro Nonaka 1986 in der Harvard Business Review anhand klassischer Industrieunternehmen wie Honda, Canon und Fuji-Xerox. Erst 1993 und 1995 überführten Jeff Sutherland und Ken Schwaber das Prinzip in ein festes Regelwerk."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Funktioniert Scrum auch außerhalb der IT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Gerade Abteilungen wie Operations, Verwaltung, Einkauf, HR, Marketing oder Finanzen profitieren von sichtbaren Rückstaus, klaren Prioritäten und kurzen Rückkopplungsschleifen, sofern die Begriffe alltagstauglich übersetzt und ein fester Puffer für echtes Tagesgeschäft eingeplant werden."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum im Klartext",
+        "item": "https://carloslucas.de/de/scrum-klartext/"
+      }
+    ]
+  }
+]</script>
+
+  <style>
+    .page-article .container { max-width: 1040px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3.1rem 3.5rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+
+    .article-header {
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .article-sheet h1 {
+      font-size: clamp(1.85rem, 3.4vw, 2.5rem);
+      line-height: 1.15;
+      margin-bottom: 0.95rem;
+      max-width: 32ch;
+    }
+    .article-lead {
+      font-size: 1.1rem;
+      line-height: 1.68;
+      color: var(--brand-navy);
+      max-width: 74ch;
+      margin-bottom: 1rem;
+    }
+    .article-meta {
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .klartext-index-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      border-radius: 3px;
+      padding: 1.15rem 1.35rem;
+      margin: 0 0 2.2rem;
+    }
+    .klartext-index-label {
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-red);
+      margin-bottom: 0.55rem;
+    }
+    .cat-jump-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      padding-bottom: 0.9rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .cat-jump-link {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.38rem 0.75rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: var(--bg-card);
+      color: var(--brand-navy);
+      text-decoration: none;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .cat-jump-link:hover {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .az-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.22rem;
+      align-items: center;
+    }
+    .az-chip {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      min-width: 1.58rem;
+      text-align: center;
+      padding: 0.24rem 0.28rem;
+      border-radius: 3px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--brand-navy);
+      text-decoration: none;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .az-chip:hover {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .az-chip.is-empty {
+      background: transparent;
+      border-color: transparent;
+      color: var(--text-muted);
+      opacity: 0.5;
+      cursor: default;
+    }
+
+    .sketch-figure {
+      margin: 2rem 0 2.4rem;
+      padding: 1.25rem 1.35rem 1.05rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-navy);
+      border-radius: 3px;
+    }
+    .sketch-figure svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 2px;
+    }
+    .sketch-caption {
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-top: 0.7rem;
+    }
+
+    .glossary-section {
+      margin-top: 2.6rem;
+      padding-top: 1.6rem;
+      border-top: 2px solid var(--brand-navy);
+    }
+    .glossary-section-head {
+      margin-bottom: 1.35rem;
+    }
+    .glossary-section h2 {
+      font-size: clamp(1.38rem, 2.4vw, 1.72rem);
+      line-height: 1.24;
+      color: var(--brand-navy);
+      margin: 0 0 0.45rem;
+    }
+    .glossary-section-intro {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      max-width: 74ch;
+      margin: 0;
+    }
+
+    .term-entry {
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1.15rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-navy);
+      border-radius: 2px;
+      scroll-margin-top: 1.25rem;
+    }
+    .term-entry h3 {
+      font-size: 1.22rem;
+      line-height: 1.28;
+      color: var(--brand-navy);
+      margin: 0 0 0.75rem;
+    }
+    .term-alias {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-left: 0.45rem;
+    }
+    .term-triad {
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.52rem;
+      max-width: 76ch;
+    }
+    .term-row {
+      display: grid;
+      grid-template-columns: 8.6rem minmax(0, 1fr);
+      gap: 0.35rem 0.85rem;
+      align-items: baseline;
+    }
+    @media (max-width: 640px) {
+      .term-row {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+      }
+    }
+    .term-row dt {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-navy);
+    }
+    .term-row.is-trap dt {
+      color: var(--accent-red);
+    }
+    .term-row dd {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.62;
+      color: var(--text-main);
+    }
+    .term-tool-bridge {
+      margin-top: 0.75rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border-subtle);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .term-tool-bridge a {
+      font-weight: 700;
+      color: var(--accent-red);
+      text-decoration: none;
+    }
+    .term-tool-bridge a:hover {
+      text-decoration: underline;
+    }
+
+    .origin-box {
+      margin-top: 2.8rem;
+      padding-top: 1.7rem;
+      border-top: 2px solid var(--accent-red);
+    }
+    .origin-box h2 {
+      font-size: clamp(1.38rem, 2.4vw, 1.72rem);
+      color: var(--brand-navy);
+      margin: 0 0 0.9rem;
+    }
+    .origin-box p {
+      max-width: 76ch;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+    .timeline-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 1.35rem;
+      border-left: 3px solid var(--accent-red);
+      padding-left: 1.2rem;
+      max-width: 76ch;
+    }
+    .timeline-list li {
+      margin-bottom: 0.85rem;
+      line-height: 1.64;
+    }
+    .timeline-year {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      color: var(--accent-red);
+      margin-right: 0.35rem;
+    }
+
+    .spokes-section {
+      margin-top: 2.8rem;
+      padding-top: 1.7rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .spokes-section h2 {
+      font-size: clamp(1.34rem, 2.3vw, 1.64rem);
+      color: var(--brand-navy);
+      margin: 0 0 0.55rem;
+    }
+    .spokes-intro {
+      max-width: 74ch;
+      margin-bottom: 1.25rem;
+      color: var(--text-muted);
+    }
+    .spokes-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem 1.4rem;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.8rem;
+      font-family: var(--font-sans);
+    }
+    @media (max-width: 720px) {
+      .spokes-list { grid-template-columns: 1fr; }
+    }
+    .spokes-list li {
+      padding: 0.75rem 0.95rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--border-subtle);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+    }
+    .spokes-list li.is-live {
+      background: var(--bg-card);
+      border-left-color: var(--accent-red);
+    }
+    .spokes-list a {
+      font-weight: 700;
+      color: var(--brand-navy);
+      text-decoration: none;
+    }
+    .spokes-list a:hover {
+      color: var(--accent-red);
+      text-decoration: underline;
+    }
+    .spoke-status {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      color: var(--text-muted);
+    }
+    .spoke-status.is-live {
+      color: var(--accent-red);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.1rem;
+    }
+    .cta-btn-primary {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.62rem 1.15rem;
+      background: var(--accent-red);
+      color: #FFFFFF;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: background-color 0.15s ease;
+    }
+    .cta-btn-primary:hover {
+      background: var(--accent-red-hover);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .cta-btn-secondary {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.62rem 1.15rem;
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: background-color 0.15s ease;
+    }
+    .cta-btn-secondary:hover {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .article-footer-nav {
+      margin-top: 2.2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Scrum außerhalb der IT · Klartext-Übersetzer</span>
+          <h1>Scrum im Klartext: Ohne Software-Jargon auf den Punkt gebracht</h1>
+          <p class="article-lead">
+            Viele Fachabteilungen schalten ab, sobald jemand von Artefakten, Inkrementen oder Velocity spricht. Dabei steckt hinter Scrum ein schlichtes, handwerkliches Arbeitsprinzip. Hier findest du alle 20 Kernbegriffe so übersetzt, wie man sie am Montagmorgen im Büro wirklich braucht.
+          </p>
+          <div class="article-meta">Von Carlos Lucas · Aktualisiert am 30. November 2026 · Begleit-Glossar zu <em>The Number on the Wall</em></div>
+        </header>
+
+        <nav class="klartext-index-box" aria-label="Schnellnavigation nach Kategorie und Alphabet">
+          <div class="klartext-index-label">Nach Kategorie springen</div>
+          <div class="cat-jump-row">
+            <a href="#kat-rollen" class="cat-jump-link">Rollen (4)</a>
+            <a href="#kat-meetings" class="cat-jump-link">Meetings (6)</a>
+            <a href="#kat-arbeitsmittel" class="cat-jump-link">Arbeitsmittel (5)</a>
+            <a href="#kat-grundregeln" class="cat-jump-link">Grundregeln (5)</a>
+            <a href="#herkunft" class="cat-jump-link">Herkunft (1986)</a>
+            <a href="#bereiche" class="cat-jump-link">10 Fachbereiche</a>
+          </div>
+
+          <div class="klartext-index-label">A bis Z Direkt-Sprung</div>
+          <div class="az-bar" aria-label="Alphabetische Sprungleiste">
+            <a href="#product-backlog" class="az-chip" title="Auftragsliste / Product Backlog">A</a>
+            <a href="#product-backlog" class="az-chip" title="Backlog">B</a>
+            <span class="az-chip is-empty" aria-hidden="true">C</span>
+            <a href="#daily-scrum" class="az-chip" title="Daily Scrum und Definition of Done">D</a>
+            <a href="#empirie" class="az-chip" title="Empirie">E</a>
+            <a href="#definition-of-done" class="az-chip" title="Fertig-Kriterien / Definition of Done">F</a>
+            <span class="az-chip is-empty" aria-hidden="true">G</span>
+            <a href="#impediment" class="az-chip" title="Hindernis / Impediment">H</a>
+            <a href="#inkrement" class="az-chip" title="Inkrement und Impediment">I</a>
+            <span class="az-chip is-empty" aria-hidden="true">J</span>
+            <span class="az-chip is-empty" aria-hidden="true">K</span>
+            <span class="az-chip is-empty" aria-hidden="true">L</span>
+            <span class="az-chip is-empty" aria-hidden="true">M</span>
+            <span class="az-chip is-empty" aria-hidden="true">N</span>
+            <span class="az-chip is-empty" aria-hidden="true">O</span>
+            <a href="#product-owner" class="az-chip" title="Product Owner und Product Backlog">P</a>
+            <span class="az-chip is-empty" aria-hidden="true">Q</span>
+            <a href="#retrospektive" class="az-chip" title="Retrospektive, Review und Refinement">R</a>
+            <a href="#sprint" class="az-chip" title="Sprint, Scrum Master, Stakeholder">S</a>
+            <a href="#timeboxing" class="az-chip" title="Timeboxing, Transparenz und Team">T</a>
+            <span class="az-chip is-empty" aria-hidden="true">U</span>
+            <span class="az-chip is-empty" aria-hidden="true">V</span>
+            <a href="#wip-limit" class="az-chip" title="WIP-Limit">W</a>
+            <span class="az-chip is-empty" aria-hidden="true">X</span>
+            <span class="az-chip is-empty" aria-hidden="true">Y</span>
+            <a href="#sprint-ziel" class="az-chip" title="Ziel / Sprint-Ziel">Z</a>
+          </div>
+        </nav>
+
+        <figure class="sketch-figure">
+          <svg viewBox="0 0 880 322" role="img" aria-labelledby="svg-hub-title svg-hub-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-hub-title">Whiteboard-Skizze: Der 2-Wochen-Scrum-Kreislauf auf einem Blick</title>
+            <desc id="svg-hub-desc">Handgezeichnete Whiteboard-Übersicht des Scrum-Takts außerhalb der IT: Auftragsliste links, Planung, 2-Wochen-Sprint mit täglicher 15-Minuten-Runde an der Wand, ehrliche Prüfung am Sprint-Ende und anschließende Prozess-Nachschärfung zurück zur Liste.</desc>
+
+            <!-- Dezente Whiteboard-Punkt-Linien -->
+            <rect x="8" y="8" width="864" height="306" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+            <text x="28" y="34" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#9B1B20">WHITEBOARD-SKIZZE · DER KOMPLETTE SCRUM-TAKT IN 5 SCHRITTEN</text>
+
+            <g transform="translate(0, 20)">
+              <!-- Schritt 1: Auftragsliste -->
+              <path d="M28 62 L166 60 L168 218 L26 220 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="42" y="84" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2A4A">1. AUFTRAGSLISTE</text>
+              <text x="42" y="100" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A5A5A">(Product Backlog)</text>
+              <line x1="42" y1="116" x2="152" y2="115" stroke="#9B1B20" stroke-width="2" stroke-linecap="round" />
+              <text x="42" y="135" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">1. Wichtigstes oben</text>
+              <line x1="42" y1="150" x2="146" y2="150" stroke="#1B2A4A" stroke-width="1.4" stroke-dasharray="4 3" />
+              <text x="42" y="168" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#2B2B2B">2. Nächste Aufgabe</text>
+              <line x1="42" y1="183" x2="146" y2="183" stroke="#1B2A4A" stroke-width="1.4" stroke-dasharray="4 3" />
+              <text x="42" y="201" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#5A5A5A">3. Wartet bewusst</text>
+
+              <!-- Pfeil 1 -> 2 -->
+              <path d="M174 138 Q195 135 210 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M203 132 L212 138 L203 144" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Schritt 2: Planung -->
+              <path d="M218 82 L338 80 L340 198 L216 196 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="230" y="106" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2A4A">2. PLANUNG</text>
+              <text x="230" y="122" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A5A5A">(Sprint Planning)</text>
+              <text x="230" y="148" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#2B2B2B">Was schaffen wir</text>
+              <text x="230" y="164" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#2B2B2B">in 2 Wochen?</text>
+              <text x="230" y="184" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">1 klares Sprint-Ziel</text>
+
+              <!-- Pfeil 2 -> 3 -->
+              <path d="M346 138 Q367 136 382 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M375 132 L384 138 L375 144" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Schritt 3: Sprint-Kreis + Daily-Schleife -->
+              <circle cx="486" cy="144" r="76" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="10 5" />
+              <text x="486" y="126" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2A4A">3. SPRINT</text>
+              <text x="486" y="144" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2B2B2B">1 bis 2 Wochen</text>
+              <text x="486" y="162" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#5A5A5A">ruhige Arbeit am Ziel</text>
+
+              <!-- Daily Schleife oben auf dem Sprint -->
+              <circle cx="486" cy="54" r="24" fill="#FFFFFF" stroke="#9B1B20" stroke-width="2.2" />
+              <text x="486" y="51" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9B1B20">DAILY</text>
+              <text x="486" y="63" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9" fill="#9B1B20">15 Min.</text>
+
+              <!-- Pfeil 3 -> 4 -->
+              <path d="M568 138 Q590 136 606 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M599 132 L608 138 L599 144" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Schritt 4: Review -->
+              <path d="M614 68 L730 66 L732 162 L612 164 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="626" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#9B1B20">4. REVIEW</text>
+              <text x="626" y="108" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Echtes Ergebnis</text>
+              <text x="626" y="123" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">vorzeigen statt</text>
+              <text x="626" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">grüne Ampeln.</text>
+
+              <!-- Pfeil 4 -> 5 -->
+              <path d="M736 116 Q748 116 756 116" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-linecap="round" />
+              <path d="M750 111 L758 116 L750 121" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Schritt 5: Retro -->
+              <path d="M762 68 L854 66 L856 164 L760 162 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="772" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2A4A">5. RETRO</text>
+              <text x="772" y="108" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">1 kleine</text>
+              <text x="772" y="123" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Verbesserung</text>
+              <text x="772" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">für Montag.</text>
+
+              <!-- Rückkopplungspfeil unten zurück zur Liste -->
+              <path d="M808 172 L808 258 L98 258 L98 228" fill="none" stroke="#9B1B20" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round" />
+              <path d="M92 235 L98 225 L104 235" fill="none" stroke="#9B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="454" y="276" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">Rückkopplung: Erkenntnisse aus Review &amp; Retro fließen direkt in den nächsten Takt ein</text>
+            </g>
+          </svg>
+          <figcaption class="sketch-caption">
+            <strong>Skizze:</strong> Der komplette Scrum-Takt für Fachabteilungen. Kein Hexenwerk, sondern eine feste Schleife aus geordneter Liste, kurzer Arbeitsphase, ehrlicher Zwischenprüfung und laufender Nachjustierung.
+          </figcaption>
+        </figure>
+
+        <!-- KATEGORIE 1: ROLLEN -->
+        <section class="glossary-section" id="kat-rollen" aria-labelledby="h-rollen">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Kategorie 1 · Wer entscheidet was?</span>
+            <h2 id="h-rollen">Rollen in Scrum</h2>
+            <p class="glossary-section-intro">
+              Scrum trennt bewusst drei Dinge, die im klassischen Büro oft auf einer einzigen überlasteten Schulter liegen: Was ist am wichtigsten? Wie setzen wir es um? Und wer sorgt dafür, dass der Ablauf nicht im Chaos untergeht?
+            </p>
+          </div>
+
+          <article class="term-entry" id="product-owner">
+            <h3>Product Owner <span class="term-alias">(Prioritäten-Verantwortliche)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die eine Person, die verbindlich entscheidet, was zuerst erledigt wird und was bewusst noch wartet.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>In der Auftragsabwicklung legt die Product Ownerin fest, dass erst die 15 gesperrten Großkunden-Rechnungen geklärt werden, bevor der neue Quartalsbericht gestartet wird.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Ein Gremium aus drei Abteilungsleitern will gemeinsam priorisieren, sodass am Ende wieder alles Priorität eins hat.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="scrum-master">
+            <h3>Scrum Master <span class="term-alias">(Ablauf-Kümmerer)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die Person, die dem Team Hindernisse aus dem Weg räumt und auf saubere Spielregeln achtet, ohne fachlich zu kommandieren.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Wenn die Fachabteilung seit drei Tagen auf eine fehlende Unterschrift aus der Rechtsabteilung wartet, klärt der Scrum Master diesen Flaschenhals direkt auf Führungsebene.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Die Rolle wird als Protokollführer, Kalendereinladungs-Sekretariat oder umbenannter klassischer Projektleiter missverstanden.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="team">
+            <h3>Scrum-Team <span class="term-alias">(Umsetzungs-Team, oft „Developers“)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die kleine Gruppe von meist drei bis neun Leuten, die gemeinsam alles an Bord hat, um Aufgaben von Anfang bis Ende abzuschließen.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Im Recruiting arbeiten Personalreferentin, Fachbereichs-Ansprechpartner und Vertrags-Sachbearbeitung gemeinsam an einer offenen Stelle, statt Mails im Pingpong hin und her zu werfen.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Alle Beteiligten bleiben zu 10 Prozent auf sechs Projekten gleichzeitig verteilt und arbeiten in Wahrheit doch wieder alleine vor sich hin.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="stakeholder">
+            <h3>Stakeholder <span class="term-alias">(Auftraggeber &amp; Betroffene)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Alle Menschen außerhalb des Teams, die das Ergebnis später nutzen, bezahlen oder mittragen müssen.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Bei einem neuen Onboarding-Prozess sind das der Betriebsrat, die Teamleitungen der Fachabteilungen und die frisch eingestellten Kolleginnen selbst.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Stakeholder erscheinen wochenlang zu keinem Zwischengespräch und werfen das fertige Ergebnis einen Tag vor Start komplett um.</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+
+        <!-- KATEGORIE 2: MEETINGS (EVENTS) -->
+        <section class="glossary-section" id="kat-meetings" aria-labelledby="h-meetings">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Kategorie 2 · Fester Takt statt Zufalls-Termine</span>
+            <h2 id="h-meetings">Meetings (Events) in Scrum</h2>
+            <p class="glossary-section-intro">
+              Viele Teams fürchten bei Scrum noch mehr Termine. In der Praxis ersetzen diese wenigen, streng zeitlich begrenzten Runden genau die ungeplanten Rückfragen und endlosen Status-Calls, die sonst den Tag zerreißen.
+            </p>
+          </div>
+
+          <article class="term-entry" id="sprint">
+            <h3>Sprint <span class="term-alias">(Feste Arbeitsetappe)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Ein fest begrenzter Arbeitsabschnitt von meist ein bis zwei Wochen, in dem das Team konzentriert ein klares Teilziel fertigstellt.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Statt ein Jahreskonzept für die Hausmesse sechs Monate im Verborgenen zu schreiben, liefert das Event-Team alle zwei Wochen prüfbare Bausteine wie Raumplan, Einladungstext und Budget-Freigabe.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Mitten in der laufenden Woche werden ständig neue Sonderwünsche eingeschleust, bis vom ursprünglichen Ziel nichts mehr übrig bleibt.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="sprint-planning">
+            <h3>Sprint Planning <span class="term-alias">(Etappen-Planung)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die kurze Startrunde zu Beginn jedes Sprints, in der das Team realistisch festlegt, was in den nächsten Tagen wirklich machbar ist.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Montagmorgen prüft das Einkaufsteam ehrlich, dass zwei Leute im Urlaub sind, und nimmt deshalb nur drei statt fünf Lieferanten-Verhandlungen fest in den Zwei-Wochen-Plan auf.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Es wird nach Wunschdenken geplant, als gäbe es weder Urlaub noch Krankheit noch ungeplante Anrufe im Tagesgeschäft.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="daily-scrum">
+            <h3>Daily Scrum <span class="term-alias">(15-Minuten-Morgenrunde)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Ein tägliches 15-Minuten-Treffen des Teams zur selben Uhrzeit, um Engpässe sofort zu erkennen und den heutigen Tag abzustimmen.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Um 9:00 Uhr schaut das Team gemeinsam aufs Board, sieht eine seit gestern blockierte Zollfreigabe und vereinbart noch im Stehen, wer heute direkt beim Spediteur anruft.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Alle lesen reihum der Führungskraft ihren Kalender vor, während Detaildiskussionen das Meeting auf 45 Minuten aufblähen.</dd>
+              </div>
+            </dl>
+            <div class="term-tool-bridge">
+              Direkt testen: <a href="/scrum-tools/daily-timer/?lang=de">15-Minuten-Daily-Timer mit Grün/Rot-Puffer</a> · <a href="/de/scrum-news/15-minuten-daily-ohne-statusbericht/">Praxis-Leitfaden lesen</a>
+            </div>
+          </article>
+
+          <article class="term-entry" id="sprint-review">
+            <h3>Sprint Review <span class="term-alias">(Ergebnis-Schau)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die gemeinsame Prüfung am Ende des Sprints, bei der das echte Ergebnis vorgezeigt und ehrliches Feedback für den nächsten Schritt eingesammelt wird.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Das Marketing-Team zeigt die fertige Broschüre im echten Probedruck statt einer PowerPoint mit „80 Prozent fertig“, und der Vertrieb bemerkt sofort eine fehlende Bestellnummer.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Das Review verkommt zu einer reinen Verkaufs-Show mit schönen Folien, auf der offene Probleme höflich weggelächelt werden.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="retrospektive">
+            <h3>Sprint Retrospektive <span class="term-alias">(Arbeitsweisen-Check)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Das geschützte Team-Gespräch nach dem Review, in dem nicht über Inhalte, sondern über die eigene Zusammenarbeit gesprochen wird.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Das Team stellt fest, dass unvollständige Kundenmails täglich eine Stunde kosten, und beschließt als einzige konkrete Maßnahme ab Montag eine kurze 4-Punkte-Rückfrage-Vorlage.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Jede Retrospektive endet mit zwölf frommen Wünschen auf einem Flipchart, von denen zwei Wochen später kein einziger umgesetzt wurde.</dd>
+              </div>
+            </dl>
+            <div class="term-tool-bridge">
+              Direkt testen: <a href="/scrum-tools/retro-cards/?lang=de">Retrospektive-Karten für Nicht-IT-Teams</a> · <a href="/de/scrum-news/retrospektiven-jenseits-was-lief-gut/">4 bessere Fragen für Montag</a>
+            </div>
+          </article>
+
+          <article class="term-entry" id="refinement">
+            <h3>Backlog Refinement <span class="term-alias">(Vorbereitung &amp; Zuschnitt)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die laufende Pflege der kommenden Aufgaben, damit große Brocken rechtzeitig in klare, machbare Stücke zerlegt werden.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Aus dem schwammigen Auftrag „Kunden-Jahresgespräche neu aufsetzen“ werden in 30 Minuten drei klare Pakete: Einladungsliste prüfen, Leitfaden kürzen, Pilottermin testen.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Niemand bereitet Aufgaben vorab vor, sodass das Team erst mitten im Sprint merkt, dass wichtige Zahlen oder Freigaben fehlen.</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+
+        <!-- KATEGORIE 3: ARBEITSMITTEL (ARTEFAKTE) -->
+        <section class="glossary-section" id="kat-arbeitsmittel" aria-labelledby="h-arbeitsmittel">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Kategorie 3 · Sichtbare Arbeit statt Bauchgefühl</span>
+            <h2 id="h-arbeitsmittel">Arbeitsmittel (Artefakte)</h2>
+            <p class="glossary-section-intro">
+              In Scrum braucht es keine 90-seitigen Projektordner. Fünf schlichte, für alle sichtbare Arbeitsmittel reichen aus, um Klarheit in volle Schreibtische zu bringen.
+            </p>
+          </div>
+
+          <article class="term-entry" id="product-backlog">
+            <h3>Product Backlog <span class="term-alias">(Geordnete Gesamt-Auftragsliste)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die eine zentrale, nach Wichtigkeit sortierte Liste aller offenen Aufgaben, Ideen und Verbesserungen für ein Team.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Statt vier paralleler Excel-Listen, Klebezetteln am Monitor und E-Mail-Ordnern sieht die ganze Abteilung an einer Stelle, was Platz eins, zwei und drei ist.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Das Backlog wird als unaufgeräumte Ideen-Müllhalde mit 400 Einträgen geführt, die niemand mehr pflegt oder aussortiert.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="sprint-backlog">
+            <h3>Sprint Backlog <span class="term-alias">(Aktueller 2-Wochen-Arbeitsplan)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Der überschaubare Ausschnitt aus der Gesamtliste, den sich das Team für den laufenden Sprint fest vorgenommen hat.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Die acht konkreten Karteikarten an der Bürowand oder am digitalen Board, die das Team zwischen diesem Montag und Freitag nächster Woche vollständig abschließen will.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Vorgesetzte kippen während des laufenden Sprints stillschweigend weitere Karten hinein, ohne im Gegenzug etwas herauszunehmen.</dd>
+              </div>
+            </dl>
+            <div class="term-tool-bridge">
+              Direkt testen: <a href="/scrum-tools/kanban-board/?lang=de">Montagmorgen-Kanban-Board (4 Spalten, ohne Login)</a>
+            </div>
+          </article>
+
+          <article class="term-entry" id="sprint-ziel">
+            <h3>Sprint-Ziel <span class="term-alias">(Der rote Faden der Etappe)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Ein einziger klarer Satz, warum dieser Sprint wichtig ist und welcher Zustand am Ende erreicht sein soll.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Statt „14 Einzeltickets abarbeiten“ lautet das Ziel: „Alle neuen Werkstudenten starten am 1. des Monats mit funktionierendem Zugang und fertigem Einarbeitungsplan.“</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Es gibt gar kein gemeinsames Ziel, sondern nur eine unzusammenhängende Einkaufsliste aus Einzelaufgaben, bei der niemand dem anderen hilft.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="inkrement">
+            <h3>Inkrement <span class="term-alias">(Vorzeigbares Teilergebnis)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Ein konkretes, nutzbares Stück Arbeit am Ende des Sprints, das ohne Nacharbeit eingesetzt oder geprüft werden kann.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Ein komplett unterschriebener Rahmenvertrag mit einem neuen Lieferanten statt eines Entwurfs, bei dem noch drei Paragrafen gelb markiert sind.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Halbfertige Entwürfe werden als erledigt gezählt und tauchen zwei Sprints später als versteckte Nacharbeit wieder auf.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="definition-of-done">
+            <h3>Definition of Done <span class="term-alias">(Gemeinsame Fertig-Checkliste)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Die schriftliche Vereinbarung im Team, welche Prüfschritte erfüllt sein müssen, bevor eine Aufgabe wirklich als fertig gilt.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Eine Rechnungskorrektur ist erst „fertig“, wenn sie im ERP verbucht, per Vier-Augen-Prinzip geprüft und die Bestätigung an den Kunden verschickt ist.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Jeder im Team versteht unter „fertig“ etwas anderes, sodass Kunden oder Nachbarabteilungen regelmäßig unvollständige Vorgänge bekommen.</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+
+        <!-- KATEGORIE 4: GRUNDREGELN -->
+        <section class="glossary-section" id="kat-grundregeln" aria-labelledby="h-grundregeln">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Kategorie 4 · Warum die Mechanik überhaupt trägt</span>
+            <h2 id="h-grundregeln">Grundregeln hinter Scrum</h2>
+            <p class="glossary-section-intro">
+              Wer nur Meetings kopiert, aber diese fünf Grundregeln ignoriert, bekommt lediglich mehr Termine ohne bessere Ergebnisse.
+            </p>
+          </div>
+
+          <article class="term-entry" id="transparenz">
+            <h3>Transparenz <span class="term-alias">(Die echte Zahl an der Wand)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Den tatsächlichen Stand der Arbeit ungeschönt sichtbar machen, inklusive Rückstau, Wartezeiten und Engpässen.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Statt den Wochenbericht für die Geschäftsführung auf Grün zu färben, hängt offen an der Wand, dass aktuell 38 Vorgänge überfällig sind.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Schlechte Nachrichten werden bestraft, woraufhin sofort wieder alle Probleme unter den Teppich gekehrt werden.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="empirie">
+            <h3>Empirie <span class="term-alias">(Prüfen statt raten)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Entscheidungen auf echte Beobachtungen aus den letzten Wochen stützen statt auf optimistische Jahresprognosen.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Wenn ein Team in den letzten drei Sprints jeweils rund zehn komplexe Förderanträge geschafft hat, plant es für den nächsten Sprint nicht plötzlich zwanzig ein.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Ein einmal vor neun Monaten beschlossener Projektplan wird verbissen verteidigt, obwohl die Realität ihn längst widerlegt hat.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="timeboxing">
+            <h3>Timeboxing <span class="term-alias">(Feste Zeitgrenze)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Jeder Termin und jeder Sprint hat eine harte Höchstdauer, die nicht einfach überzogen wird.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Das Daily endet pünktlich nach 15 Minuten; ein kniffliger Einzelfall wandert auf die Parkplatz-Liste und wird danach nur zu zweit geklärt.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Termine werden ohne Zeitdeckel „bis alles ausdiskutiert ist“ angesetzt und fressen die eigentliche Arbeitszeit des Teams auf.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="term-entry" id="wip-limit">
+            <h3>WIP-Limit <span class="term-alias">(Obergrenze für parallele Arbeit)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Eine feste Grenze dafür, wie viele Aufgaben gleichzeitig angefangen sein dürfen: Erst fertigmachen, dann Neues starten.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>In der Spalte „In Arbeit“ dürfen bei fünf Leuten maximal vier Karten gleichzeitig hängen; wer frei wird, hilft zuerst beim Abschließen eines offenen Vorgangs.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Alle beginnen zwanzig Vorgänge gleichzeitig, um beschäftigt zu wirken, aber kein einziger Kunde erhält zeitnah sein Ergebnis.</dd>
+              </div>
+            </dl>
+            <div class="term-tool-bridge">
+              Direkt testen: <a href="/de/scrum-news/montagmorgen-kanban-wip-limits/">Warum ein WIP-Limit Chaos schlägt</a> · <a href="/scrum-tools/kanban-board/?lang=de">Kanban-Board öffnen</a>
+            </div>
+          </article>
+
+          <article class="term-entry" id="impediment">
+            <h3>Impediment <span class="term-alias">(Echter Blocker)</span></h3>
+            <dl class="term-triad">
+              <div class="term-row">
+                <dt>Im Klartext</dt>
+                <dd>Ein Hindernis, das das Team aus eigener Kraft nicht lösen kann und das die Arbeit spürbar ausbremst.</dd>
+              </div>
+              <div class="term-row">
+                <dt>Im Büroalltag</dt>
+                <dd>Ein fehlendes Zugriffsrecht im Buchhaltungssystem oder eine ungeklärte Zuständigkeit zwischen Vertrieb und Rechtsabteilung.</dd>
+              </div>
+              <div class="term-row is-trap">
+                <dt>Typische Falle</dt>
+                <dd>Blockaden werden achselzuckend als „Das war hier schon immer so“ hingenommen, statt sie sichtbar zu eskalieren.</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+
+        <!-- HISTORISCHER ABSCHLUSS-BLOCK -->
+        <section class="origin-box" id="herkunft" aria-labelledby="h-herkunft">
+          <span class="eyebrow">Historischer Faktencheck</span>
+          <h2 id="h-herkunft">Woher kommt Scrum eigentlich? (Spoiler: Nicht aus der IT)</h2>
+          <p>
+            Wenn Führungskräfte in Verwaltung, Einkauf oder Industrie sagen „Scrum ist doch nur etwas für Softwareentwickler“, übersehen sie eine erstaunliche historische Ironie: Die Wurzeln von Scrum liegen komplett außerhalb der Softwarebranche.
+          </p>
+          <ul class="timeline-list">
+            <li>
+              <span class="timeline-year">1986:</span>
+              Die japanischen Ökonomen <strong>Hirotaka Takeuchi und Ikujiro Nonaka</strong> veröffentlichen in der <em>Harvard Business Review</em> den wegweisenden Aufsatz <em>„The New New Product Development Game“</em>. Sie untersuchten keine IT-Startups, sondern physische Produktentwicklung bei Unternehmen wie <strong>Honda, Canon, Fuji-Xerox, 3M und Hewlett-Packard</strong>.
+            </li>
+            <li>
+              <span class="timeline-year">Die Rugby-Metapher:</span>
+              Takeuchi und Nonaka beobachteten, dass erfolgreiche Teams nicht mehr wie beim Staffellauf arbeiten (Abteilung A gibt das fertige Dokument blind über den Zaun an Abteilung B). Stattdessen bewegen sie sich wie eine Mannschaft im Rugby-Gedränge (englisch: <em>Scrum</em>): Ein kleines, gemischtes Team trägt den Ball gemeinsam in kurzen Etappen nach vorne und passt sich unterwegs der Realität an.
+            </li>
+            <li>
+              <span class="timeline-year">1993 &amp; 1995:</span>
+              Erst sieben Jahre später griffen <strong>Jeff Sutherland</strong> (1993 bei der Easel Corporation) und <strong>Ken Schwaber</strong> (1995 gemeinsam auf der OOPSLA-Konferenz) diese Ideen auf und formten daraus das kompakte Regelwerk, das wir heute als Scrum kennen. Dass Scrum in den 2000er-Jahren vor allem durch IT-Teams bekannt wurde, war ein erfolgreicher Anwendungsfall, nicht sein Ursprung.
+            </li>
+          </ul>
+          <div class="note-box">
+            <strong>Was das für dein Team bedeutet:</strong> Du musst kein Software-Team kopieren, wenn du Scrum in einer Fachabteilung nutzt. Du holst das Prinzip schlicht wieder dorthin zurück, wo es 1986 entstanden ist: in echte betriebliche Abläufe unter Zeitdruck.
+          </div>
+        </section>
+
+        <!-- 10 BEREICHE (HUB -> SPOKES) -->
+        <section class="spokes-section" id="bereiche" aria-labelledby="h-bereiche">
+          <span class="eyebrow">Scrum in der Praxis · 10 Nicht-IT-Bereiche</span>
+          <h2 id="h-bereiche">Wie sieht Scrum konkret in deiner Abteilung aus?</h2>
+          <p class="spokes-intro">
+            Begriffe allein ändern noch keinen Montagmorgen. Deshalb zeigen wir hier für zehn konkrete Nicht-IT-Bereiche ohne allgemeine Phrasen, woran klassische Planung dort scheitert, wie ein echter 2-Wochen-Sprint aussieht und welche pragmatische Anpassung vor Ort trägt.
+          </p>
+
+          <ol class="spokes-list">
+            <li>
+              <span>1. Marketing &amp; Kommunikation</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>2. HR &amp; Recruiting</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li class="is-live">
+              <a href="/de/scrum-praxis/operations-verwaltung/">3. Operations &amp; Verwaltung</a>
+              <span class="spoke-status is-live">Jetzt lesen</span>
+            </li>
+            <li>
+              <span>4. Vertrieb &amp; Business Development</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>5. Einkauf &amp; Supply Chain</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>6. Event- &amp; Messemanagement</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>7. Hardware, Maschinenbau &amp; Industrie</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>8. Finanzen, Controlling &amp; Compliance</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>9. Öffentlicher Dienst &amp; Kommunen</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+            <li>
+              <span>10. Bildung, Forschung &amp; Beratung</span>
+              <span class="spoke-status">Folgt in Kürze</span>
+            </li>
+          </ol>
+
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Lieber als Geschichte statt als Lehrbuch erleben?</h3>
+              <p>
+                In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) kämpft ein Hamburger Ersatzteil-Team genau mit diesen Fragen: grüne Statusberichte bei brennendem Tagesgeschäft, volle Schreibtische und der erste ehrliche Schritt an der Wand.
+              </p>
+              <div class="cta-row">
+                <a href="/de/scrum-praxis/operations-verwaltung/" class="cta-btn-primary">Praxis-Beispiel: Operations &amp; Verwaltung</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <nav class="article-footer-nav" aria-label="Weiterführende Bereiche">
+          <a href="/de/">&larr; Zum Buch <em>The Number on the Wall</em></a>
+          <a href="/scrum-tools/?lang=de">Alle 9 kostenlosen Scrum-Tools &rarr;</a>
+          <a href="/de/scrum-news/">Alle News &amp; Praxisleitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
