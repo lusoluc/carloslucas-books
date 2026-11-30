@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
 
   <script type="application/ld+json">
   {
@@ -322,12 +322,20 @@
   <header class="site-header">
     <div class="container">
       <a href="/" class="brand">Carlos Lucas</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="/" id="nav-book">The Book</a>
-        <a href="/news/" id="nav-news">News</a>
-        <a href="/tools/" id="nav-tools" aria-current="page">Tools</a>
-        <a href="/cheatsheet" id="nav-sheet">Cheat Sheet</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" id="nav-book">The Book</a>
+          <a href="/tools/" id="nav-tools" aria-current="page">Tools</a>
+          <a href="/news/" id="nav-news">News</a>
+          <a href="/#cheatsheet" id="nav-sheet" class="nav-cta">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -336,12 +344,6 @@
       <article class="doc-sheet">
         <div class="tool-lang-bar">
           <span class="eyebrow" id="ui-eyebrow">Tool 3 · Physical &amp; Remote Daily</span>
-          <div class="lang-switcher" role="group" aria-label="Language switcher">
-            <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
-            <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
-            <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
-          </div>
         </div>
 
         <h1 id="ui-title">15-Minute Daily Timer "At the Wall"</h1>
@@ -425,11 +427,27 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <p class="footer-copy">&copy; 2026 Carlos Lucas &middot; <a href="/imprint">Imprint</a> &middot; <a href="/privacy">Privacy</a></p>
-        <p class="footer-links">
-          <a href="/">Home</a> &middot; <a href="/news/">News</a> &middot; <a href="/tools/">Tools</a> &middot; <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">Music: CINZA</a>
-        </p>
+      <div class="footer-row">
+        <span id="footer-copy">&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/" id="footer-book-link">The Book</a>
+          <a href="/tools/" id="footer-tools-link">Tools</a>
+          <a href="/news/">News</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="group" aria-label="Language switcher">
+          <span>Language:</span>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
       </div>
     </div>
   </footer>

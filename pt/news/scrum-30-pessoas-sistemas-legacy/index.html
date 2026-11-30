@@ -34,7 +34,7 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
 
   <style>
     .page-article .container { max-width: 920px; }
@@ -211,11 +211,20 @@
   <header class="site-header">
     <div class="container">
       <a href="/pt/" class="brand">Carlos Lucas</a>
-      <nav class="site-nav" aria-label="Navegação principal">
-        <a href="/pt/">Início</a>
-        <a href="/pt/news/">Notícias</a>
-        <a href="/cheatsheet">Folha prática</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/">O livro</a>
+          <a href="/tools/?lang=pt">Ferramentas</a>
+          <a href="/pt/news/" aria-current="page">Notícias</a>
+          <a href="/pt/#cheatsheet" class="nav-cta">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/news/scrum-30-people-legacy-systems/" lang="en">EN</a>
+          <a href="/de/news/scrum-30-personen-legacy-systeme/" lang="de">DE</a>
+          <a href="/es/news/scrum-30-personas-sistemas-legacy/" lang="es-ES">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -822,24 +831,27 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-row">
-        <span>© 2026 Carlos Lucas</span>
+        <span>&copy; 2026 Carlos Lucas</span>
         <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/tools/?lang=pt">Ferramentas</a>
           <a href="/pt/news/">Notícias</a>
-          <a href="/imprint">Imprint / Impressum</a>
-          <a href="/privacy">Privacy Policy / Datenschutz</a>
+          <a href="/imprint">Ficha legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
           <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
         </div>
       </div>
       <div class="footer-editions">
-        <div class="edition-links" aria-label="Idiomas do artigo">
-          <span>Idiomas do artigo:</span>
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
           <a href="/news/scrum-30-people-legacy-systems/" lang="en">EN</a>
           <a href="/de/news/scrum-30-personen-legacy-systeme/" lang="de">DE</a>
           <a href="/es/news/scrum-30-personas-sistemas-legacy/" lang="es-ES">ES</a>
           <span class="edition-current" aria-current="page">PT</span>
         </div>
-        <span>Disponível em inglês, alemão, espanhol (ES) e português (PT).</span>
+        <span>Primeira edição em inglês ativa. Edições em português, alemão e espanhol previstas.</span>
       </div>
     </div>
   </footer>

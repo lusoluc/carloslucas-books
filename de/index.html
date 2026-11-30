@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
 
   <!-- Structured Data: Person, Book, FAQPage -->
   <script type="application/ld+json">
@@ -129,15 +129,20 @@
   <header class="site-header">
     <div class="container">
       <a href="/de/" class="brand">Carlos Lucas</a>
-      <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="#das-buch">Das Buch</a>
-        <a href="#notiz-des-autors">Notiz des Autors</a>
-        <a href="#cheatsheet">Cheat Sheet</a>
-        <a href="/de/news/">News</a>
-        <a href="/tools/?lang=de">Tools</a>
-        <a href="#faq">Fragen</a>
-        <a href="#autor">Autor</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="#das-buch" aria-current="page">Das Buch</a>
+          <a href="/tools/?lang=de">Tools</a>
+          <a href="/de/news/">News</a>
+          <a href="#cheatsheet" class="nav-cta">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/" lang="es-ES">ES</a>
+          <a href="/pt/" lang="pt-PT">PT</a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -370,24 +375,27 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-row">
-        <span>© 2026 Carlos Lucas</span>
+        <span>&copy; 2026 Carlos Lucas</span>
         <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/tools/?lang=de">Tools</a>
           <a href="/de/news/">News</a>
           <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
           <a href="/privacy">Datenschutz</a>
           <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
         </div>
       </div>
       <div class="footer-editions">
-        <div class="edition-links" aria-label="Sprachausgaben">
-          <span>Sprachen:</span>
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
           <a href="/" lang="en">EN</a>
           <span class="edition-current" aria-current="page">DE</span>
           <a href="/es/" lang="es-ES">ES</a>
           <a href="/pt/" lang="pt-PT">PT</a>
         </div>
-        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Buchausgaben in Planung.</span>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
       </div>
     </div>
   </footer>

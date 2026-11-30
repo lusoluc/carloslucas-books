@@ -21,7 +21,7 @@
   <meta property="og:description" content="Wenn „Was lief gut, was lief schlecht?“ nach drei Sprints nur noch höfliches Schweigen erzeugt, bringen gezielte Nicht-IT-Retro-Karten wieder echte Lösungen.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
   <script type="application/ld+json">[
   {
     "@context": "https://schema.org",
@@ -103,12 +103,20 @@
   <header class="site-header">
     <div class="container">
       <a href="/de/" class="brand">Carlos Lucas</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="/de/">Das Buch</a>
-        <a href="/de/news/" aria-current="page">News</a>
-        <a href="/tools/?lang=de">Tools</a>
-        <a href="/de/#cheatsheet">Cheat Sheet</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/">Das Buch</a>
+          <a href="/tools/?lang=de">Tools</a>
+          <a href="/de/news/" aria-current="page">News</a>
+          <a href="/de/#cheatsheet" class="nav-cta">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/news/retrospectives-beyond-what-went-well/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/news/retrospectivas-mas-alla-que-salio-bien/" lang="es-ES">ES</a>
+          <a href="/pt/news/retrospetivas-alem-do-que-correu-bem/" lang="pt-PT">PT</a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -149,7 +157,29 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/de/">Das Buch</a> &middot; <a href="/de/news/">News</a> &middot; <a href="/tools/?lang=de">Tools</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/tools/?lang=de">Tools</a>
+          <a href="/de/news/">News</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/news/retrospectives-beyond-what-went-well/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/news/retrospectivas-mas-alla-que-salio-bien/" lang="es-ES">ES</a>
+          <a href="/pt/news/retrospetivas-alem-do-que-correu-bem/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
     </div>
   </footer>
 </body>

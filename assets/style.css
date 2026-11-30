@@ -122,16 +122,16 @@ input:focus-visible {
 .site-header .container {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 0.75rem 2rem;
-  padding-top: 1.55rem;
-  padding-bottom: 1.35rem;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1.35rem;
+  padding-bottom: 1.25rem;
 }
 
 .brand {
   font-family: var(--font-sans);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.88rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -143,11 +143,18 @@ input:focus-visible {
   color: var(--accent-red);
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.35rem;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.5rem 1.75rem;
+  gap: 0.5rem 1.35rem;
   font-family: var(--font-sans);
 }
 
@@ -155,13 +162,95 @@ input:focus-visible {
   color: var(--text-muted);
   text-decoration: none;
   font-size: 0.88rem;
+  font-weight: 600;
   letter-spacing: 0.02em;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--brand-navy);
+  font-weight: 700;
 }
 
 .site-nav a:hover {
   color: var(--brand-navy);
   text-decoration: underline;
   text-decoration-color: var(--accent-red);
+}
+
+.site-nav a.nav-cta {
+  background: var(--accent-red);
+  color: #FFFFFF;
+  padding: 0.34rem 0.78rem;
+  border-radius: 3px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a.nav-cta:hover {
+  background: var(--accent-red-hover);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.header-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--border-subtle);
+  font-family: var(--font-sans);
+}
+
+.header-lang a,
+.header-lang button,
+.header-lang button.lang-pill,
+.header-lang .lang-current {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.24rem 0.48rem;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: none;
+}
+
+.header-lang a:hover,
+.header-lang button:hover,
+.header-lang button.lang-pill:hover {
+  border-color: var(--brand-navy);
+  color: var(--brand-navy);
+  background: #F2EBE0;
+  text-decoration: none;
+}
+
+.header-lang .lang-current,
+.header-lang a[aria-current="page"],
+.header-lang button[aria-pressed="true"],
+.header-lang button.lang-pill[aria-pressed="true"] {
+  background: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: #FFFFFF;
+  cursor: default;
+}
+
+.header-lang button[aria-pressed="true"]:hover,
+.header-lang button.lang-pill[aria-pressed="true"]:hover {
+  background: #13203A;
+  border-color: #13203A;
+  color: #FFFFFF;
+}
+
+@media (max-width: 720px) {
+  .header-lang {
+    padding-left: 0;
+    border-left: 0;
+  }
 }
 
 /* Main */
@@ -924,23 +1013,52 @@ li {
 .edition-links {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
+  flex-wrap: wrap;
+  gap: 0.35rem;
 }
 
-.edition-links a {
+.edition-links a,
+.edition-links button,
+.edition-links button.lang-pill,
+.edition-current {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.22rem 0.48rem;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  background: transparent;
   color: var(--text-muted);
   text-decoration: none;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: none;
 }
 
-.edition-links a:hover {
-  color: var(--accent-red);
-  text-decoration: underline;
-}
-
-.edition-current {
-  font-weight: 700;
+.edition-links a:hover,
+.edition-links button:hover,
+.edition-links button.lang-pill:hover {
+  border-color: var(--brand-navy);
   color: var(--brand-navy);
+  background: #F2EBE0;
   text-decoration: none;
+}
+
+.edition-current,
+.edition-links a[aria-current="page"],
+.edition-links button[aria-pressed="true"],
+.edition-links button.lang-pill[aria-pressed="true"] {
+  background: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: #FFFFFF;
+}
+
+.edition-links button[aria-pressed="true"]:hover,
+.edition-links button.lang-pill[aria-pressed="true"]:hover {
+  background: #13203A;
+  border-color: #13203A;
+  color: #FFFFFF;
 }
 
 /* ==========================================================================

@@ -21,7 +21,7 @@
   <meta property="og:description" content="Adiós a mover cajas a mano: cómo funcionan PlantUML y Mermaid, para qué sirve cada uno de los 9 tipos de diagrama más Swimlanes y cómo probarlos en 60 segundos.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261128">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
   <script type="application/ld+json">[
   {
     "@context": "https://schema.org",
@@ -103,12 +103,20 @@
   <header class="site-header">
     <div class="container">
       <a href="/es/" class="brand">Carlos Lucas</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="/es/">El libro</a>
-        <a href="/es/news/" aria-current="page">Noticias</a>
-        <a href="/tools/?lang=es">Herramientas</a>
-        <a href="/es/#cheatsheet">Hoja resumen</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/">El libro</a>
+          <a href="/tools/?lang=es">Herramientas</a>
+          <a href="/es/news/" aria-current="page">Noticias</a>
+          <a href="/es/#cheatsheet" class="nav-cta">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <a href="/de/news/plantuml-mermaid-prozessdiagramme-erklaert/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -149,7 +157,29 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Carlos Lucas &middot; <a href="/es/">El libro</a> &middot; <a href="/es/news/">Noticias</a> &middot; <a href="/tools/?lang=es">Herramientas</a> &middot; <a href="/imprint#trademarks">Legal &amp; Trademarks</a></p>
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/tools/?lang=es">Herramientas</a>
+          <a href="/es/news/">Noticias</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <a href="/de/news/plantuml-mermaid-prozessdiagramme-erklaert/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+        </div>
+        <span>Primera edición en inglés activa. Ediciones en español, alemán y portugués previstas.</span>
+      </div>
     </div>
   </footer>
 </body>
