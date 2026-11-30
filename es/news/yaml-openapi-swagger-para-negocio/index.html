@@ -3,184 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar | Carlos Lucas</title>
-  <meta name="description" content="Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.">
-  <meta name="author" content="Carlos Lucas">
-  <meta name="date" content="2026-11-29">
-  <link rel="canonical" href="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
-  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
-  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/yaml-openapi-swagger-fuer-fachabteilungen/">
-  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
-  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/yaml-openapi-swagger-para-equipas/">
-  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/yaml-openapi-swagger-for-business-teams/">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Carlos Lucas">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:url" content="https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/">
-  <meta property="og:title" content="¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar">
-  <meta property="og:description" content="Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.">
-  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261129">
-  <script type="application/ld+json">[
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "¿TI te envió un archivo \".yaml\"? Cómo leer Swagger y OpenAPI sin saber programar",
-    "description": "Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
-    "inLanguage": "es-ES",
-    "author": {
-      "@type": "Person",
-      "@id": "https://carloslucas.de/#author",
-      "name": "Carlos Lucas"
-    },
-    "publisher": {
-      "@type": "Person",
-      "name": "Carlos Lucas",
-      "url": "https://carloslucas.de/"
-    },
-    "mainEntityOfPage": "https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/",
-    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Inicio",
-        "item": "https://carloslucas.de/es/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Noticias",
-        "item": "https://carloslucas.de/es/news/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "¿TI te envió un archivo \".yaml\"? Cómo leer Swagger y OpenAPI sin saber programar",
-        "item": "https://carloslucas.de/es/news/yaml-openapi-swagger-para-negocio/"
-      }
-    ]
-  }
-]</script>
-  <style>
-    .page-article .container { max-width: 900px; }
-    .page-article main { padding: 2.8rem 0 4.2rem; }
-    .article-sheet { padding: 3rem 3.2rem; }
-    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
-    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
-    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
-    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
-    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
-    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
-    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-    .article-prose p, .article-prose ul { max-width: 68ch; }
-    .article-prose li { margin-bottom: 0.5rem; }
-    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
-    .inline-try-note p { margin: 0; max-width: none; }
-    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
-    .inline-try-note a:hover { text-decoration: underline; }
-    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
-    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
-    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
-    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
-    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
-    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
-    .tool-cta-btn:hover { background: #7E1519; }
-    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
-  </style>
+  <title>Redirigiendo a la nueva dirección de Scrum | Carlos Lucas</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/">
+  <meta http-equiv="refresh" content="0; url=/es/scrum-news/yaml-openapi-swagger-para-negocio/">
+  <script>
+    (function () {
+      var target = "/es/scrum-news/yaml-openapi-swagger-para-negocio/" + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
-<body class="page-article">
-  <a href="#main-content" class="skip-link">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a href="/es/" class="brand">Carlos Lucas</a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Navegación principal">
-          <a href="/es/">El libro</a>
-          <a href="/tools/?lang=es">Herramientas</a>
-          <a href="/es/news/" aria-current="page">Noticias</a>
-          <a href="/es/#cheatsheet" class="nav-cta">Hoja resumen</a>
-        </nav>
-        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
-          <a href="/news/yaml-openapi-swagger-for-business-teams/" lang="en">EN</a>
-          <a href="/de/news/yaml-openapi-swagger-fuer-fachabteilungen/" lang="de">DE</a>
-          <span class="lang-current" aria-current="page">ES</span>
-          <a href="/pt/news/yaml-openapi-swagger-para-equipas/" lang="pt-PT">PT</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <div class="container">
-      <article class="doc-sheet article-sheet">
-        <header class="article-header">
-          <span class="eyebrow">Guía práctica · Interfaces y Datos</span>
-          <h1>¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar</h1>
-          <p class="article-lead">Cinco minutos antes de la reunión, TI envía un archivo llamado "pedidos-api.yaml". Lo abres y ves cientos de líneas con sangrías cuando solo querías saber qué campos son obligatorios. Así se lee en 60 segundos.</p>
-          <div class="article-meta">Por Carlos Lucas &middot; 29 de noviembre de 2026 &middot; 6 min de lectura</div>
-        </header>
-
-        <div class="article-prose">
-          <h2>Por qué ya no usan Word ni Excel</h2><p>Desde 2001 (<strong>YAML</strong>) y 2011 (<strong>Swagger / OpenAPI</strong>), los equipos describen integraciones en un único archivo para evitar documentos desactualizados.</p><h2>Cuatro palabras clave para negocio</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Término</th><th>Significado real</th></tr></thead><tbody><tr><td><strong>GET</strong></td><td>Solo consultar sin cambiar nada.</td></tr><tr><td><strong>POST</strong></td><td>Crear un registro nuevo.</td></tr><tr><td><strong>PUT / PATCH</strong></td><td>Modificar un dato existente.</td></tr><tr><td><strong>required: true</strong></td><td>Campo obligatorio sin el cual el sistema rechaza el envío.</td></tr></tbody></table></div><aside class="inline-try-note"><p>¿Tienes un archivo .yaml o .json ahora mismo? Ábrelo sin subir nada a internet: <a href="/tools/yaml-reader/?lang=es">Abrir Lector YAML y OpenAPI &rarr;</a></p></aside><h2>Ahorro real en Scrum</h2><p>Revisar juntos los campos obligatorios en el Refinamiento evita bloqueos a mitad del Sprint.</p>
-        </div>
-
-        <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Pruébalo en 60 segundos (100 % local, sin registro)</h3>
-          <p>Abre nuestro Lector YAML y OpenAPI con la plantilla de ejemplo y verás cada campo obligatorio marcado en rojo al instante.</p>
-          <a href="/tools/yaml-reader/?lang=es" class="tool-cta-btn">Abrir Lector YAML y OpenAPI</a>
-        </aside>
-
-        <aside class="index-card" aria-labelledby="book-bridge-title">
-          <div class="index-card-pin" aria-hidden="true"></div>
-          <h3 id="book-bridge-title">Complemento de The Number on the Wall</h3>
-          <p>Todas las herramientas gratuitas y guías parten de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
-          <a href="/es/#cheatsheet" class="tool-cta">Descargar la hoja resumen gratuita de Scrum</a>
-        </aside>
-
-        <nav class="article-footer-nav" aria-label="Related links">
-          <a href="/es/news/">&larr; Volver a Noticias y Guías</a>
-          <a href="/tools/?lang=es">Ver las 9 herramientas gratuitas &rarr;</a>
-        </nav>
-      </article>
-    </div>
+<body>
+  <main>
+    <p>Esta página se ha trasladado de forma permanente. Continuar a la nueva dirección: <a href="/es/scrum-news/yaml-openapi-swagger-para-negocio/">https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/</a></p>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-row">
-        <span>&copy; 2026 Carlos Lucas</span>
-        <div class="footer-links">
-          <a href="/es/">El libro</a>
-          <a href="/tools/?lang=es">Herramientas</a>
-          <a href="/es/news/">Noticias</a>
-          <a href="/imprint">Aviso legal</a>
-          <a href="/imprint#trademarks">Marcas y licencias</a>
-          <a href="/privacy">Privacidad</a>
-          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
-        </div>
-      </div>
-      <div class="footer-editions">
-        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
-          <span>Idioma:</span>
-          <a href="/news/yaml-openapi-swagger-for-business-teams/" lang="en">EN</a>
-          <a href="/de/news/yaml-openapi-swagger-fuer-fachabteilungen/" lang="de">DE</a>
-          <span class="edition-current" aria-current="page">ES</span>
-          <a href="/pt/news/yaml-openapi-swagger-para-equipas/" lang="pt-PT">PT</a>
-        </div>
-        <span>Primera edición en inglés activa. Ediciones en español, alemán y portugués previstas.</span>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>

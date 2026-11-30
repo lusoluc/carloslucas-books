@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias y Guías de Campo | Scrum más allá de TI | Carlos Lucas</title>
+  <meta name="description" content="Guías prácticas y resúmenes mensuales claros y prácticos sobre cómo aplicar Scrum fuera del desarrollo de software, por Carlos Lucas, autor de The Number on the Wall.">
+  <meta name="author" content="Carlos Lucas">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-news/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://carloslucas.de/es/scrum-news/">
+  <meta property="og:title" content="Noticias y Guías de Campo: Scrum más allá de TI | Carlos Lucas">
+  <meta property="og:description" content="Guías prácticas y resúmenes mensuales claros y prácticos sobre cómo aplicar Scrum fuera del desarrollo de software.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Number on the Wall: A Business Novel About Scrum Beyond IT de Carlos Lucas">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Noticias y Guías de Campo: Scrum más allá de TI | Carlos Lucas">
+  <meta name="twitter:description" content="Guías prácticas y resúmenes mensuales claros y prácticos sobre cómo aplicar Scrum fuera del desarrollo de software.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+
+  <style>
+    main.doc-band {
+      padding: 3rem 0 4.5rem;
+    }
+
+    @media (max-width: 680px) {
+      main.doc-band {
+        padding: 2rem 0 3.2rem;
+      }
+    }
+
+    .news-lead {
+      font-size: 1.08rem;
+      line-height: 1.72;
+      color: var(--text-main);
+      max-width: 74ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .site-nav a[aria-current="page"] {
+      color: var(--brand-navy);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--accent-red);
+    }
+
+    .news-hub-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      padding: 1.05rem 1.25rem;
+      margin: 1.5rem 0 1.85rem;
+      border-radius: 3px;
+    }
+
+    .news-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem 0.9rem;
+      margin-bottom: 0.95rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .cat-btn {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.34rem 0.6rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .cat-btn:hover {
+      border-color: var(--brand-navy);
+      background: var(--bg-paper);
+      color: var(--brand-navy);
+    }
+
+    .cat-btn[aria-pressed="true"] {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      border-color: var(--accent-red);
+    }
+
+    .cat-btn[aria-pressed="true"]:hover {
+      background: var(--accent-red-hover);
+      border-color: var(--accent-red-hover);
+      color: #FFFFFF;
+    }
+
+    .news-search-input {
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      padding: 0.42rem 0.75rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 3px;
+      min-width: 165px;
+      flex: 0 1 195px;
+    }
+
+    .news-search-input:focus {
+      outline: 2px solid var(--brand-navy);
+      outline-offset: 1px;
+      border-color: var(--brand-navy);
+    }
+
+    .news-toc-title {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-red);
+      margin-bottom: 0.6rem;
+    }
+
+    .news-toc-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.42rem 1.4rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 720px) {
+      .news-toc-list {
+        grid-template-columns: 1fr;
+      }
+      .news-search-input {
+        width: 100%;
+        flex: 1 1 100%;
+      }
+    }
+
+    .news-toc-list li {
+      margin: 0;
+    }
+
+    .news-toc-list a {
+      color: var(--brand-navy);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .news-toc-list a:hover {
+      color: var(--accent-red);
+      text-decoration: underline;
+    }
+
+    .news-toc-meta {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      font-weight: 400;
+      margin-left: 0.3rem;
+    }
+
+    .news-ledger {
+      display: grid;
+      gap: 1.4rem;
+      margin: 1.85rem 0;
+    }
+
+    .news-entry {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-navy);
+      padding: 1.45rem 1.55rem;
+      border-radius: 2px;
+    }
+
+    .news-entry.is-featured {
+      border-left-color: var(--accent-red);
+      background: var(--bg-card);
+    }
+
+    .news-entry-meta {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .news-entry h2 {
+      margin-top: 0;
+      margin-bottom: 0.55rem;
+      font-size: clamp(1.28rem, 2.2vw, 1.48rem);
+      line-height: 1.26;
+    }
+
+    .news-entry h2 a {
+      color: var(--brand-navy);
+      text-decoration: none;
+    }
+
+    .news-entry h2 a:hover {
+      color: var(--accent-red);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-red);
+    }
+
+    .news-entry p {
+      font-size: 0.98rem;
+      line-height: 1.66;
+      max-width: 76ch;
+      margin-bottom: 1.05rem;
+    }
+
+    .news-entry-link {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.54rem 1.05rem;
+      border-radius: 3px;
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .news-entry-link:hover {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .news-entry.is-featured .news-entry-link {
+      background: var(--accent-red);
+      color: #FFFFFF;
+    }
+
+    .news-entry.is-featured .news-entry-link:hover {
+      background: var(--accent-red-hover);
+      color: #FFFFFF;
+    }
+
+    .news-pagination {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin: 1.6rem 0 1.8rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border-subtle);
+      font-family: var(--font-sans);
+    }
+
+    .pag-info {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .pag-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pag-btn {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.38rem 0.75rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pag-btn:hover:not(:disabled) {
+      border-color: var(--brand-navy);
+      background: var(--bg-paper);
+      color: var(--brand-navy);
+    }
+
+    .pag-btn[aria-current="page"] {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      border-color: var(--brand-navy);
+    }
+
+    .pag-btn[aria-current="page"]:hover:not(:disabled) {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FFFFFF;
+    }
+
+    .pag-btn:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .news-entry.is-paged-out {
+      display: none;
+    }
+
+    .news-empty {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-red);
+      padding: 1.1rem 1.25rem;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      margin: 0.5rem 0;
+      display: none;
+    }
+
+    .news-empty.is-visible {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .news-entry.is-filtered-out {
+      display: none;
+    }
+  </style>
+
+  <!-- Structured Data: CollectionPage -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://carloslucas.de/es/scrum-news/#collection",
+  "name": "Noticias y Guías de Campo: Scrum más allá de TI",
+  "description": "Guías prácticas y resúmenes mensuales seleccionados sobre Scrum fuera de TI, publicados por Carlos Lucas.",
+  "url": "https://carloslucas.de/es/scrum-news/",
+  "inLanguage": "es-ES",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Carlos Lucas",
+    "url": "https://carloslucas.de/es/"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/",
+        "name": "Ladrones ocultos de tiempo en reuniones: Por qué el caos cuesta más que Scrum"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/",
+        "name": "Balance de Scrum 2026: Menos ruido en TI, más uso en otras áreas"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/",
+        "name": "Scrum con 30 personas, 12 sistemas legacy y urgencias diarias"
+      }
+    ]
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/es/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/" title="The Number on the Wall: Novela empresarial sobre Scrum fuera de TI">El libro</a>
+          <a href="/scrum-tools/?lang=es" title="Herramientas gratuitas de Scrum fuera de TI">Herramientas</a>
+          <a href="/es/scrum-news/" aria-current="page" title="Noticias y guías prácticas de Scrum">Noticias</a>
+          <a href="/es/#scrum-cheatsheet" class="nav-cta" title="Hoja resumen gratuita de Scrum en una página">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/scrum-news/" lang="en">EN</a>
+          <a href="/de/scrum-news/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-news/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <span class="eyebrow">Scrum más allá de TI · Archivo</span>
+        <h1>Noticias y Guías Prácticas</h1>
+        <p class="news-lead">
+          Guías prácticas y resúmenes mensuales claros y prácticos para responsables de operaciones, equipos de negocio y profesionales que aplican Scrum fuera del desarrollo de software. Sin ruido diario ni jerga de consultora, solo formas de trabajar probadas bajo presión real.
+        </p>
+
+        <nav class="news-hub-box" aria-label="Filtro de artículos e índice rápido">
+          <div class="news-controls" id="news-controls">
+            <div class="cat-pills" id="cat-pills" role="group" aria-label="Filtro por categoría"></div>
+            <input type="search" class="news-search-input" id="news-search" aria-label="Filtrar por palabra..." placeholder="Filtrar por palabra...">
+          </div>
+          <div class="news-toc-title">Índice rápido (Todos los artículos)</div>
+          <ol class="news-toc-list" id="news-toc-list"></ol>
+        </nav>
+
+        <section class="news-ledger" aria-label="Artículos y guías publicadas">
+          <div class="news-empty" id="news-empty">
+            <span>Ningún artículo coincide con el filtro.</span>
+            <button type="button" class="cat-btn" id="news-reset-btn">Restablecer</button>
+          </div>
+          <article class="news-entry is-featured" data-category="guide tools operations">
+            <span class="news-entry-meta">Guía práctica · EDI, Facturas y Datos · 29 de noviembre de 2026 · 6 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/">Viernes, 16:40: "Fallo de validación XSD": Cómo localizar y corregir errores XML al instante</a>
+            </h2>
+            <p>Por qué los portales de proveedores rechazan pedidos XML, diferencia entre bien formado y válido y cómo saltar directo a la línea exacta en tu navegador.</p>
+            <a href="/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+
+          <article class="news-entry" data-category="guide tools operations">
+            <span class="news-entry-meta">Guía práctica · Diagramas de Proceso y UML · 29 de noviembre de 2026 · 7 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/">Por qué desesperan las flechas en PowerPoint: PlantUML, Mermaid y los 9 tipos de diagrama sin jerga</a>
+            </h2>
+            <p>Adiós a mover cajas a mano: cómo funcionan PlantUML y Mermaid, para qué sirve cada uno de los 9 tipos de diagrama más Swimlanes y cómo probarlos en 60 segundos.</p>
+            <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools operations">
+            <span class="news-entry-meta">Guía práctica · Interfaces y Datos · 29 de noviembre de 2026 · 6 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/yaml-openapi-swagger-para-negocio/">¿TI te envió un archivo ".yaml"? Cómo leer Swagger y OpenAPI sin saber programar</a>
+            </h2>
+            <p>Por qué los equipos técnicos envían YAML en lugar de Excel, qué significan GET, POST y required para negocio y cómo abrirlo de forma segura.</p>
+            <a href="/es/scrum-news/yaml-openapi-swagger-para-negocio/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools scrum operations">
+            <span class="news-entry-meta">Guía práctica · Trabajo Visual y Flujo · 29 de noviembre de 2026 · 6 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/kanban-lunes-limites-wip/">¿38 tareas abiertas el lunes? Por qué un Kanban simple supera al software caro</a>
+            </h2>
+            <p>Cómo 4 columnas, colores por urgencia y un límite WIP frenan el caos de empezar tareas sin terminar las anteriores.</p>
+            <a href="/es/scrum-news/kanban-lunes-limites-wip/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools operations">
+            <span class="news-entry-meta">Guía práctica · Talleres e Impresión · 29 de noviembre de 2026 · 5 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/">Por qué muchos QR "gratis" caducan a los 14 días (y cómo crear códigos con logo en PNG, JPG y SVG)</a>
+            </h2>
+            <p>Evita la trampa de los enlaces intermedios: cómo funcionan los QR estáticos, por qué ECC H (30 %) protege tu logotipo y cómo exportar hasta 3200 px o SVG vectorial localmente.</p>
+            <a href="/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools scrum meetings">
+            <span class="news-entry-meta">Guía práctica · Eventos Scrum · 29 de noviembre de 2026 · 5 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/daily-15-minutos-sin-informe-estado/">Cómo una Daily de 15 minutos acaba durando 45 (y cómo recuperar el foco)</a>
+            </h2>
+            <p>Por qué las reuniones diarias se convierten en informes ante el jefe y cómo un margen verde/rojo más un aparcamiento After-Daily lo arreglan.</p>
+            <a href="/es/scrum-news/daily-15-minutos-sin-informe-estado/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools audio">
+            <span class="news-entry-meta">Guía práctica · Audio y Privacidad · 29 de noviembre de 2026 · 5 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/">¿Archivo demasiado grande? Reduce MP3 y extrae audio de MP4 sin subir llamadas a internet</a>
+            </h2>
+            <p>Por qué las grabaciones de reuniones superan el límite del correo, qué significa 64/96/128 kbps y cómo convertir localmente en tu navegador.</p>
+            <a href="/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools scrum meetings">
+            <span class="news-entry-meta">Guía práctica · Retrospectivas · 29 de noviembre de 2026 · 5 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/">Por qué ya nadie habla en tu Retrospectiva (y 4 enfoques que sí funcionan el lunes)</a>
+            </h2>
+            <p>Cuando "¿qué fue bien y qué fue mal?" solo produce silencio tras tres Sprints, las tarjetas enfocadas devuelven mejoras reales.</p>
+            <a href="/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+          <article class="news-entry" data-category="guide tools scrum">
+            <span class="news-entry-meta">Guía práctica · Certificación y Práctica Scrum · 29 de noviembre de 2026 · 6 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/trampas-examen-scrum-equipos-no-ti/">Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina)</a>
+            </h2>
+            <p>Cómo los hábitos de gestión tradicional chocan con las preguntas de PSM I y CSPO.</p>
+            <a href="/es/scrum-news/trampas-examen-scrum-equipos-no-ti/" class="news-entry-link">Leer guía y abrir herramienta</a>
+          </article>
+
+          <article class="news-entry" data-category="essay meetings scrum">
+            <span class="news-entry-meta">Ensayo práctico · 27 de noviembre de 2026 · Calculadora interactiva</span>
+            <h2>
+              <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/">Ladrones ocultos de tiempo en reuniones: Por qué el caos cuesta más que Scrum</a>
+            </h2>
+            <p>
+              Calcula cuánto tiempo roban los inicios con retraso, los cambios de contexto y los aplazamientos diarios frente a una cadencia Scrum fija.
+            </p>
+            <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/" class="news-entry-link">Abrir calculadora y ensayo</a>
+          </article>
+
+          <article class="news-entry" data-category="review ai operations scrum">
+            <span class="news-entry-meta">Balance anual · 27 de noviembre de 2026 · 10 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/scrum-resumen-anual-2026/">Balance de Scrum 2026: Menos ruido en TI, más uso en otras áreas</a>
+            </h2>
+            <p>
+              Análisis verificado entre Europa, Norteamérica, Sudamérica y Asia: por qué el Scrum de ceremonia retrocede en tecnología mientras crece en compras, RR. HH., operaciones y sector público, con lista de ajuste para 2027.
+            </p>
+            <a href="/es/scrum-news/scrum-resumen-anual-2026/" class="news-entry-link">Leer el balance anual 2026</a>
+          </article>
+
+          <article class="news-entry" data-category="blueprint operations legacy scrum">
+            <span class="news-entry-meta">Guía práctica · 26 de noviembre de 2026 · 12 min de lectura</span>
+            <h2>
+              <a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/">Scrum con 30 personas, 12 sistemas legacy y urgencias diarias</a>
+            </h2>
+            <p>
+              Cómo organizar una unidad híbrida de 30 personas entre negocio y tecnología sin quemar a tus pocos especialistas en sistemas legacy. Incluye tres diagramas interactivos, el filtro de tres preguntas contra falsas urgencias, el modelo de suplente 80/20 para vacaciones y bajas médicas, una ficha de emergencia de una página y una lista de siete pasos para el lunes por la mañana.
+            </p>
+            <a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/" class="news-entry-link">Leer la guía práctica completa</a>
+          </article>
+        </section>
+
+        <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
+          <span class="pag-info" id="pag-info"></span>
+          <div class="pag-controls" id="pag-controls"></div>
+        </nav>
+
+        <div class="note-box">
+          <strong>¿Prefieres la versión breve unas cinco veces al año?</strong><br>
+          Las nuevas guías prácticas y lo más relevante de cada mes se resumen en la lista de lectores junto con el <a href="/scrum-cheatsheet">One-Page Scrum Cheat Sheet</a> imprimible y gratuito (actualmente en inglés).
+        </div>
+
+        <a href="/es/" class="back-link">Volver a <em>The Number on the Wall</em></a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/scrum-tools/?lang=es">Herramientas</a>
+          <a href="/es/scrum-news/">Noticias</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/" lang="en">EN</a>
+          <a href="/de/scrum-news/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-news/" lang="pt-PT">PT</a>
+        </div>
+        <span>Primera edición en inglés activa. Ediciones en español, alemán y portugués previstas.</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      'use strict';
+      var PER_PAGE = 6;
+      var FILTER_GROUPS = [{"id": "all", "label": "Todos", "tags": []}, {"id": "guides", "label": "Guías de herramientas", "tags": ["guide", "tools"]}, {"id": "scrum", "label": "Scrum y reuniones", "tags": ["scrum", "meetings"]}, {"id": "operations", "label": "Operaciones y flujo", "tags": ["operations", "blueprint", "legacy"]}, {"id": "essays", "label": "Ensayos, IA y audio", "tags": ["essay", "review", "ai", "audio", "video"]}];
+      var entries = Array.prototype.slice.call(document.querySelectorAll(".news-ledger .news-entry"));
+      var tocList = document.getElementById("news-toc-list");
+      var pagNav = document.getElementById("news-pagination");
+      var pagInfo = document.getElementById("pag-info");
+      var pagControls = document.getElementById("pag-controls");
+      var searchInput = document.getElementById("news-search");
+      var emptyBox = document.getElementById("news-empty");
+      var resetBtn = document.getElementById("news-reset-btn");
+      var catWrap = document.getElementById("cat-pills");
+      if (!entries.length || !tocList || !pagNav || !catWrap) return;
+
+      var activeCat = "all";
+      var query = "";
+      var params = new URLSearchParams(window.location.search);
+      var currentPage = Math.max(1, parseInt(params.get("page"), 10) || 1);
+
+      entries.forEach(function (entry, idx) {
+        entry.id = "article-" + (idx + 1);
+      });
+
+      function matchesGroup(entry, groupId) {
+        if (groupId === "all") return true;
+        var grp = null;
+        for (var i = 0; i < FILTER_GROUPS.length; i++) {
+          if (FILTER_GROUPS[i].id === groupId) {
+            grp = FILTER_GROUPS[i];
+            break;
+          }
+        }
+        if (!grp || !grp.tags.length) return true;
+        var cats = (entry.getAttribute("data-category") || "").trim().split(/\s+/);
+        for (var j = 0; j < grp.tags.length; j++) {
+          if (cats.indexOf(grp.tags[j]) !== -1) return true;
+        }
+        return false;
+      }
+
+      function buildCatButtons() {
+        catWrap.innerHTML = "";
+        FILTER_GROUPS.forEach(function (grp) {
+          var count = entries.filter(function (e) { return matchesGroup(e, grp.id); }).length;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cat-btn";
+          btn.setAttribute("data-cat", grp.id);
+          btn.setAttribute("aria-pressed", activeCat === grp.id ? "true" : "false");
+          btn.textContent = grp.label + " (" + count + ")";
+          btn.addEventListener("click", function () {
+            activeCat = grp.id;
+            Array.prototype.slice.call(catWrap.querySelectorAll(".cat-btn")).forEach(function (b) {
+              b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+            });
+            render(1, true);
+          });
+          catWrap.appendChild(btn);
+        });
+      }
+
+      function getMatches() {
+        var q = query.trim().toLowerCase();
+        return entries.filter(function (entry) {
+          var catOk = matchesGroup(entry, activeCat);
+          var txtOk = !q || entry.textContent.toLowerCase().indexOf(q) !== -1;
+          return catOk && txtOk;
+        });
+      }
+
+      function render(page, updateUrl) {
+        var matches = getMatches();
+        var totalPages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
+        currentPage = Math.min(totalPages, Math.max(1, page));
+        var start = (currentPage - 1) * PER_PAGE;
+        var end = start + PER_PAGE;
+
+        entries.forEach(function (entry) {
+          entry.classList.add("is-filtered-out");
+          entry.classList.remove("is-paged-out");
+        });
+
+        matches.forEach(function (entry, mIdx) {
+          entry.classList.remove("is-filtered-out");
+          if (mIdx < start || mIdx >= end) {
+            entry.classList.add("is-paged-out");
+          }
+        });
+
+        emptyBox.classList.toggle("is-visible", matches.length === 0);
+
+        tocList.innerHTML = "";
+        matches.forEach(function (entry, mIdx) {
+          var link = entry.querySelector("h2 a");
+          var meta = entry.querySelector(".news-entry-meta");
+          var li = document.createElement("li");
+          var a = document.createElement("a");
+          a.href = "#" + entry.id;
+          a.textContent = (mIdx + 1) + ". " + (link ? link.textContent.trim() : ("Artículo" + " " + (mIdx + 1)));
+          a.addEventListener("click", function (e) {
+            e.preventDefault();
+            var targetPage = Math.floor(mIdx / PER_PAGE) + 1;
+            render(targetPage, true);
+            entry.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+          li.appendChild(a);
+          if (meta) {
+            var span = document.createElement("span");
+            span.className = "news-toc-meta";
+            span.textContent = "(" + meta.textContent.split("·")[0].trim() + ")";
+            li.appendChild(span);
+          }
+          tocList.appendChild(li);
+        });
+
+        pagInfo.textContent = matches.length ? ("Página" + " " + currentPage + " / " + totalPages) : "0 / 0";
+        pagControls.innerHTML = "";
+
+        var prevBtn = document.createElement("button");
+        prevBtn.type = "button";
+        prevBtn.className = "pag-btn";
+        prevBtn.textContent = "Anterior";
+        prevBtn.disabled = currentPage <= 1 || matches.length === 0;
+        prevBtn.addEventListener("click", function () { render(currentPage - 1, true); });
+        pagControls.appendChild(prevBtn);
+
+        for (var i = 1; i <= totalPages; i++) {
+          (function (pNum) {
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "pag-btn";
+            b.textContent = String(pNum);
+            if (pNum === currentPage) b.setAttribute("aria-current", "page");
+            b.disabled = matches.length === 0;
+            b.addEventListener("click", function () { render(pNum, true); });
+            pagControls.appendChild(b);
+          })(i);
+        }
+
+        var nextBtn = document.createElement("button");
+        nextBtn.type = "button";
+        nextBtn.className = "pag-btn";
+        nextBtn.textContent = "Siguiente";
+        nextBtn.disabled = currentPage >= totalPages || matches.length === 0;
+        nextBtn.addEventListener("click", function () { render(currentPage + 1, true); });
+        pagControls.appendChild(nextBtn);
+
+        if (updateUrl) {
+          var url = new URL(window.location.href);
+          if (currentPage === 1) url.searchParams.delete("page");
+          else url.searchParams.set("page", String(currentPage));
+          window.history.replaceState({}, "", url.toString());
+        }
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener("input", function () {
+          query = searchInput.value;
+          render(1, true);
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          activeCat = "all";
+          query = "";
+          if (searchInput) searchInput.value = "";
+          buildCatButtons();
+          render(1, true);
+        });
+      }
+
+      buildCatButtons();
+      render(currentPage, false);
+    })();
+  </script>
+</body>
+</html>

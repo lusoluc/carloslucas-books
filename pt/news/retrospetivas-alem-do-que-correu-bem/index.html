@@ -3,184 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais) | Carlos Lucas</title>
-  <meta name="description" content="Quando "o que correu bem e mal" só gera silêncio ao fim de três Sprints, cartões focados devolvem melhorias práticas.">
-  <meta name="author" content="Carlos Lucas">
-  <meta name="date" content="2026-11-29">
-  <link rel="canonical" href="https://carloslucas.de/pt/news/retrospetivas-alem-do-que-correu-bem/">
-  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/retrospectives-beyond-what-went-well/">
-  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/retrospektiven-jenseits-was-lief-gut/">
-  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/retrospectivas-mas-alla-que-salio-bien/">
-  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/retrospetivas-alem-do-que-correu-bem/">
-  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/retrospectives-beyond-what-went-well/">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Carlos Lucas">
-  <meta property="og:locale" content="pt_PT">
-  <meta property="og:url" content="https://carloslucas.de/pt/news/retrospetivas-alem-do-que-correu-bem/">
-  <meta property="og:title" content="Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)">
-  <meta property="og:description" content="Quando "o que correu bem e mal" só gera silêncio ao fim de três Sprints, cartões focados devolvem melhorias práticas.">
-  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261129">
-  <script type="application/ld+json">[
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)",
-    "description": "Quando \"o que correu bem e mal\" só gera silêncio ao fim de três Sprints, cartões focados devolvem melhorias práticas.",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
-    "inLanguage": "pt-PT",
-    "author": {
-      "@type": "Person",
-      "@id": "https://carloslucas.de/#author",
-      "name": "Carlos Lucas"
-    },
-    "publisher": {
-      "@type": "Person",
-      "name": "Carlos Lucas",
-      "url": "https://carloslucas.de/"
-    },
-    "mainEntityOfPage": "https://carloslucas.de/pt/news/retrospetivas-alem-do-que-correu-bem/",
-    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Início",
-        "item": "https://carloslucas.de/pt/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Notícias",
-        "item": "https://carloslucas.de/pt/news/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)",
-        "item": "https://carloslucas.de/pt/news/retrospetivas-alem-do-que-correu-bem/"
-      }
-    ]
-  }
-]</script>
-  <style>
-    .page-article .container { max-width: 900px; }
-    .page-article main { padding: 2.8rem 0 4.2rem; }
-    .article-sheet { padding: 3rem 3.2rem; }
-    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
-    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
-    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
-    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
-    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
-    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
-    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-    .article-prose p, .article-prose ul { max-width: 68ch; }
-    .article-prose li { margin-bottom: 0.5rem; }
-    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
-    .inline-try-note p { margin: 0; max-width: none; }
-    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
-    .inline-try-note a:hover { text-decoration: underline; }
-    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
-    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
-    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
-    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
-    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
-    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
-    .tool-cta-btn:hover { background: #7E1519; }
-    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
-  </style>
+  <title>A redirecionar para o novo endereço de Scrum | Carlos Lucas</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">
+  <meta http-equiv="refresh" content="0; url=/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">
+  <script>
+    (function () {
+      var target = "/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/" + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
-<body class="page-article">
-  <a href="#main-content" class="skip-link">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a href="/pt/" class="brand">Carlos Lucas</a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Navegação principal">
-          <a href="/pt/">O livro</a>
-          <a href="/tools/?lang=pt">Ferramentas</a>
-          <a href="/pt/news/" aria-current="page">Notícias</a>
-          <a href="/pt/#cheatsheet" class="nav-cta">Folha resumo</a>
-        </nav>
-        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
-          <a href="/news/retrospectives-beyond-what-went-well/" lang="en">EN</a>
-          <a href="/de/news/retrospektiven-jenseits-was-lief-gut/" lang="de">DE</a>
-          <a href="/es/news/retrospectivas-mas-alla-que-salio-bien/" lang="es-ES">ES</a>
-          <span class="lang-current" aria-current="page">PT</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <div class="container">
-      <article class="doc-sheet article-sheet">
-        <header class="article-header">
-          <span class="eyebrow">Guia prático · Retrospetivas</span>
-          <h1>Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)</h1>
-          <p class="article-lead">Desenhas duas colunas no quadro: "O que correu bem" e "O que correu mal". Ninguém pega numa nota. Ao fim de alguns Sprints, a pergunta genérica esgota-se. Eis como devolver vida à sala.</p>
-          <div class="article-meta">Por Carlos Lucas &middot; 29 de novembro de 2026 &middot; 5 min de leitura</div>
-        </header>
-
-        <div class="article-prose">
-          <h2>Porque esgota a pergunta clássica</h2><p>O silêncio não significa perfeição, mas cansaço perante listas vagas que nada mudam na segunda-feira.</p><h2>Quatro ângulos práticos</h2><ul><li><strong>Gargalos:</strong> Onde ficou o trabalho parado mais tempo?</li><li><strong>Reuniões:</strong> Que reunião podemos cortar para metade?</li><li><strong>Passagens:</strong> Que informação faltou entre equipas?</li><li><strong>Energia:</strong> O que desgastou mais a equipa?</li></ul><aside class="inline-try-note"><p>Tens Retrospetiva hoje? Retira em 10 segundos um formato direto sem jargão técnico: <a href="/tools/retro-cards/?lang=pt">Abrir Baralho de Retrospetivas &rarr;</a></p></aside>
-        </div>
-
-        <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Testa em 60 segundos (100 % local, sem registo)</h3>
-          <p>Abre o Baralho de Retrospetivas, escolhe o foco da equipa (gargalos, reuniões, passagens ou energia) e define 1 ou 2 ações reais.</p>
-          <a href="/tools/retro-cards/?lang=pt" class="tool-cta-btn">Abrir Baralho de Retrospetivas</a>
-        </aside>
-
-        <aside class="index-card" aria-labelledby="book-bridge-title">
-          <div class="index-card-pin" aria-hidden="true"></div>
-          <h3 id="book-bridge-title">Complemento de The Number on the Wall</h3>
-          <p>Todas as ferramentas gratuitas e guias práticos partem de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
-          <a href="/pt/#cheatsheet" class="tool-cta">Obter a folha resumo gratuita de Scrum</a>
-        </aside>
-
-        <nav class="article-footer-nav" aria-label="Related links">
-          <a href="/pt/news/">&larr; Voltar a Notícias e Guias</a>
-          <a href="/tools/?lang=pt">Abrir as 9 ferramentas gratuitas &rarr;</a>
-        </nav>
-      </article>
-    </div>
+<body>
+  <main>
+    <p>Esta página mudou permanentemente. Continuar para o novo endereço: <a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/</a></p>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-row">
-        <span>&copy; 2026 Carlos Lucas</span>
-        <div class="footer-links">
-          <a href="/pt/">O livro</a>
-          <a href="/tools/?lang=pt">Ferramentas</a>
-          <a href="/pt/news/">Notícias</a>
-          <a href="/imprint">Ficha legal</a>
-          <a href="/imprint#trademarks">Marcas e licenças</a>
-          <a href="/privacy">Privacidade</a>
-          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
-        </div>
-      </div>
-      <div class="footer-editions">
-        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
-          <span>Idioma:</span>
-          <a href="/news/retrospectives-beyond-what-went-well/" lang="en">EN</a>
-          <a href="/de/news/retrospektiven-jenseits-was-lief-gut/" lang="de">DE</a>
-          <a href="/es/news/retrospectivas-mas-alla-que-salio-bien/" lang="es-ES">ES</a>
-          <span class="edition-current" aria-current="page">PT</span>
-        </div>
-        <span>Primeira edição em inglês ativa. Edições em português, alemão e espanhol previstas.</span>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>

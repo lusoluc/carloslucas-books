@@ -3,184 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes) | Carlos Lucas</title>
-  <meta name="description" content="Avoid the 14-day redirect trap on printed handouts: how static QR codes work, why ECC Level H makes center logos safe, and how to export 3200 px PNG or vector SVG locally.">
-  <meta name="author" content="Carlos Lucas">
-  <meta name="date" content="2026-11-29">
-  <link rel="canonical" href="https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/">
-  <link rel="alternate" hreflang="en" href="https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/">
-  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/">
-  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/news/codigos-qr-seguros-png-jpg-svg-sin-trampas/">
-  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/">
-  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Carlos Lucas">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:url" content="https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/">
-  <meta property="og:title" content="Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)">
-  <meta property="og:description" content="Avoid the 14-day redirect trap on printed handouts: how static QR codes work, why ECC Level H makes center logos safe, and how to export 3200 px PNG or vector SVG locally.">
-  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261129">
-  <script type="application/ld+json">[
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Why \"Free\" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)",
-    "description": "Avoid the 14-day redirect trap on printed handouts: how static QR codes work, why ECC Level H makes center logos safe, and how to export 3200 px PNG or vector SVG locally.",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
-    "inLanguage": "en-GB",
-    "author": {
-      "@type": "Person",
-      "@id": "https://carloslucas.de/#author",
-      "name": "Carlos Lucas"
-    },
-    "publisher": {
-      "@type": "Person",
-      "name": "Carlos Lucas",
-      "url": "https://carloslucas.de/"
-    },
-    "mainEntityOfPage": "https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/",
-    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://carloslucas.de/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "News",
-        "item": "https://carloslucas.de/news/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Why \"Free\" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)",
-        "item": "https://carloslucas.de/news/safe-qr-codes-png-jpg-svg-without-traps/"
-      }
-    ]
-  }
-]</script>
-  <style>
-    .page-article .container { max-width: 900px; }
-    .page-article main { padding: 2.8rem 0 4.2rem; }
-    .article-sheet { padding: 3rem 3.2rem; }
-    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
-    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
-    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
-    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
-    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
-    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
-    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-    .article-prose p, .article-prose ul { max-width: 68ch; }
-    .article-prose li { margin-bottom: 0.5rem; }
-    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
-    .inline-try-note p { margin: 0; max-width: none; }
-    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
-    .inline-try-note a:hover { text-decoration: underline; }
-    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
-    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
-    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
-    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
-    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
-    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
-    .tool-cta-btn:hover { background: #7E1519; }
-    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
-  </style>
+  <title>Redirecting to new Scrum resource URL | Carlos Lucas</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">
+  <meta http-equiv="refresh" content="0; url=/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">
+  <script>
+    (function () {
+      var target = "/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/" + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
-<body class="page-article">
-  <a href="#main-content" class="skip-link">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a href="/" class="brand">Carlos Lucas</a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="/">The Book</a>
-          <a href="/tools/?lang=en">Tools</a>
-          <a href="/news/" aria-current="page">News</a>
-          <a href="/#cheatsheet" class="nav-cta">Cheat Sheet</a>
-        </nav>
-        <div class="header-lang" role="navigation" aria-label="Language switcher">
-          <span class="lang-current" aria-current="page">EN</span>
-          <a href="/de/news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/" lang="de">DE</a>
-          <a href="/es/news/codigos-qr-seguros-png-jpg-svg-sin-trampas/" lang="es-ES">ES</a>
-          <a href="/pt/news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/" lang="pt-PT">PT</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <div class="container">
-      <article class="doc-sheet article-sheet">
-        <header class="article-header">
-          <span class="eyebrow">Field Guide · Workshops & Print</span>
-          <h1>Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)</h1>
-          <p class="article-lead">You print 300 workshop handouts with a "free" QR code on the back. Two weeks later, someone scans it and sees: "Trial expired. Upgrade for 19 EUR/month." Here is how that trap works, why your own logo or rounded dots stay scannable with ECC Level H, and how to create permanent print-ready codes in 60 seconds.</p>
-          <div class="article-meta">By Carlos Lucas &middot; 29 November 2026 &middot; 6 min read</div>
-        </header>
-
-        <div class="article-prose">
-          <h2>How the 14-Day QR Trap Works (And Why Static Codes Never Break)</h2><p>When Masahiro Hara invented the QR ("Quick Response") code at Denso Wave in 1994, the data sat directly inside the black-and-white pattern. Many "free" websites today secretly encode <em>their own redirect shortlink</em> instead of your real URL. Fourteen days later, they switch off the redirect until you pay a monthly subscription.</p><p>With a <strong>true static QR code</strong>, your destination link is written straight into the pattern itself. It can never expire, tracks nobody, and keeps working even years after printing.</p><h2>Logos, Background Images & Styles Without Breaking Scannability</h2><p>Standard QR codes use 15% error recovery (ECC Level M). That is great for plain links, but if you place a company logo or book cover in the middle, you want <strong>ECC Level H (30% error recovery)</strong> plus a clean white protective frame so every phone camera still locks on immediately.</p><ul><li><strong>Center Logo or Subtle Background Image:</strong> Upload a PNG, JPG, WebP, or SVG locally from your device (zero server upload) and adjust background opacity if needed.</li><li><strong>Three Clean Module Styles:</strong> Classic squares, Rounded corners, or modern Dots, in Classic Black or Editorial Navy.</li><li><strong>Optional Short Label:</strong> Print a clear callout like "Scan for Cheat Sheet" right underneath the QR code.</li><li><strong>Live Scan & Contrast Check:</strong> Immediate readability check plus exact matrix size (e.g. 29 x 29 · ECC H) before you send anything to print.</li></ul><aside class="inline-try-note"><p>Want to test your own logo, rounded dots, and a short label under the code right now? Everything stays 100% on your device: <a href="/tools/qr-generator/?lang=en">Open Safe QR Code Generator &rarr;</a></p></aside><h2>PNG, JPG or Vector SVG: Which Export Should You Pick?</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Format / Size</th><th>Best Used For</th></tr></thead><tbody><tr><td><strong>PNG (800 / 1600 / 3200 px)</strong></td><td>PowerPoint slides, Word handouts, and high-res flyers.</td></tr><tr><td><strong>JPG (Compact)</strong></td><td>Small file size for emails or legacy portals.</td></tr><tr><td><strong>SVG (Vector)</strong></td><td>Print shops, roll-ups, and posters: stays razor-sharp at any size (including your embedded logo and label).</td></tr></tbody></table></div><h2>Where Teams Use This on Monday Morning</h2><p>Stick one permanent QR code with a clear label next to your physical Scrum or Kanban wall so colleagues walking past can scan straight into your digital board, Daily timer, or 1-page Cheat Sheet.</p>
-        </div>
-
-        <aside class="tool-callout" aria-labelledby="try-tool-title">
-          <h3 id="try-tool-title">Try it in 60 seconds (100% local, zero sign-up)</h3>
-          <p>Paste your https:// link into our Safe QR Generator, upload a logo (ECC Level H 30% switches on automatically), add a short label like "Scan for Handout", check the live contrast badge, and download 800/1600/3200 px PNG, JPG, or vector SVG.</p>
-          <a href="/tools/qr-generator/?lang=en" class="tool-cta-btn">Open Safe QR Code Generator</a>
-        </aside>
-
-        <aside class="index-card" aria-labelledby="book-bridge-title">
-          <div class="index-card-pin" aria-hidden="true"></div>
-          <h3 id="book-bridge-title">Companion to The Number on the Wall</h3>
-          <p>All free tools and field guides connect directly to <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
-          <a href="/#cheatsheet" class="tool-cta">Get the free 1-page Scrum Cheat Sheet</a>
-        </aside>
-
-        <nav class="article-footer-nav" aria-label="Related links">
-          <a href="/news/">&larr; Back to all News & Guides</a>
-          <a href="/tools/?lang=en">Open all 9 Free Tools &rarr;</a>
-        </nav>
-      </article>
-    </div>
+<body>
+  <main>
+    <p>This page has moved permanently. Continue to the new URL: <a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/</a></p>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-row">
-        <span>&copy; 2026 Carlos Lucas</span>
-        <div class="footer-links">
-          <a href="/">The Book</a>
-          <a href="/tools/?lang=en">Tools</a>
-          <a href="/news/">News</a>
-          <a href="/imprint">Imprint</a>
-          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
-          <a href="/privacy">Privacy</a>
-          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
-        </div>
-      </div>
-      <div class="footer-editions">
-        <div class="edition-links" role="navigation" aria-label="Language switcher">
-          <span>Language:</span>
-          <span class="edition-current" aria-current="page">EN</span>
-          <a href="/de/news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/" lang="de">DE</a>
-          <a href="/es/news/codigos-qr-seguros-png-jpg-svg-sin-trampas/" lang="es-ES">ES</a>
-          <a href="/pt/news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/" lang="pt-PT">PT</a>
-        </div>
-        <span>English edition active. German, Spanish, and Portuguese editions planned.</span>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>

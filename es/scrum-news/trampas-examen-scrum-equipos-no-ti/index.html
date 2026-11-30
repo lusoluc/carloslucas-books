@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina) | Carlos Lucas</title>
+  <meta name="description" content="Cómo los hábitos de gestión tradicional chocan con las preguntas de certificación Scrum (PSM I y CSPO) en equipos de negocio fuera de TI.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/">
+  <meta property="og:title" content="Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina)">
+  <meta property="og:description" content="Cómo los hábitos de gestión tradicional chocan con las preguntas de PSM I y CSPO.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum práctico fuera de TI por Carlos Lucas">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina)",
+    "description": "Cómo los hábitos de gestión tradicional chocan con las preguntas de PSM I y CSPO.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "es-ES",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://carloslucas.de/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Noticias",
+        "item": "https://carloslucas.de/es/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina)",
+        "item": "https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 1040px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3.1rem 3.5rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 78ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: var(--accent-red-hover); color: #FFFFFF; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/es/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/" title="The Number on the Wall: Novela empresarial sobre Scrum fuera de TI">El libro</a>
+          <a href="/scrum-tools/?lang=es" title="Herramientas gratuitas de Scrum fuera de TI">Herramientas</a>
+          <a href="/es/scrum-news/" aria-current="page" title="Noticias y guías prácticas de Scrum">Noticias</a>
+          <a href="/es/#scrum-cheatsheet" class="nav-cta" title="Hoja resumen gratuita de Scrum en una página">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Guía práctica · Certificación y Práctica Scrum</span>
+          <h1>Por qué perfiles con experiencia caen en las trampas del examen Scrum (4 reflejos de oficina)</h1>
+          <p class="article-lead">Llevas diez años dirigiendo equipos, haces un test de PSM I o CSPO y fallas tres seguidas. No falta experiencia: chocan tus reflejos clásicos de oficina con la Guía Scrum.</p>
+          <div class="article-meta">Por Carlos Lucas &middot; 29 de noviembre de 2026 &middot; 6 min de lectura</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>Cuatro reflejos clásicos que cuestan puntos</h2><ul><li><strong>1. Creer que el Scrum Master reparte tareas.</strong></li><li><strong>2. Meter urgencias en el Sprint sin el Product Owner.</strong></li><li><strong>3. Alargar el Sprint dos días para cerrar algo.</strong></li><li><strong>4. Convertir la Daily en un informe para jefes.</strong></li></ul>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Pruébalo en 60 segundos (100 % local, sin registro)</h3>
+          <p>Abre nuestro Test de 50 Trampas Scrum, lee la explicación inmediata y repite en un clic solo tus fallos.</p>
+          <a href="/scrum-tools/exam-traps/?lang=es" class="tool-cta-btn">Empezar Test de Trampas Scrum</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Complemento de The Number on the Wall</h3>
+          <p>Todas las herramientas gratuitas y guías parten de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/es/#scrum-cheatsheet" class="tool-cta">Descargar la hoja resumen gratuita de Scrum</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/es/scrum-news/">&larr; Volver a Noticias y Guías</a>
+          <a href="/scrum-tools/?lang=es">Ver las 9 herramientas gratuitas &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/scrum-tools/?lang=es">Herramientas</a>
+          <a href="/es/scrum-news/">Noticias</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/" lang="pt-PT">PT</a>
+        </div>
+        <span>Primera edición en inglés activa. Ediciones en español, alemán y portugués previstas.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

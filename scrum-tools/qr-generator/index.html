@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Safe QR Code Generator (PNG, JPG &amp; SVG, Logo &amp; Scan Check) | Carlos Lucas</title>
+  <meta name="description" content="Create permanent PNG, JPG, or vector SVG QR codes locally for Scrum workshops, handouts, and print. Center logo, ECC Level H, live scan check, and zero cookies.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/scrum-tools/qr-generator/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:url" content="https://carloslucas.de/scrum-tools/qr-generator/">
+  <meta property="og:title" content="Free Safe QR Code Generator (PNG, JPG &amp; SVG, Logo &amp; Scan Check) | Carlos Lucas">
+  <meta property="og:description" content="100% local browser QR code generator with logo/image overlay, rounded & dot styles, ECC Level H, live scan check, and PNG/JPG/SVG export.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Safe QR Code Generator (PNG, JPG & SVG)",
+    "url": "https://carloslucas.de/scrum-tools/qr-generator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT"],
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  }
+  </script>
+
+  <style>
+    .tool-lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .lang-switcher { display: inline-flex; gap: 0.35rem; flex-wrap: wrap; }
+    .lang-pill, .qr-pill, .qr-btn {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.4rem 0.78rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-paper);
+      color: var(--text-main);
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-pill:hover, .qr-pill:hover, .qr-btn:hover { border-color: var(--brand-navy); background: #F2EBE0; color: var(--brand-navy); }
+    .lang-pill[aria-pressed="true"]:hover, .qr-pill[aria-pressed="true"]:hover { background: #13203A; border-color: #13203A; color: #FFFFFF; }
+    .lang-pill[aria-pressed="true"], .qr-pill[aria-pressed="true"] {
+      background: var(--brand-navy);
+      color: var(--bg-card);
+      border-color: var(--brand-navy);
+    }
+    .qr-btn.is-primary {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: var(--bg-card);
+      font-size: 0.92rem;
+      padding: 0.62rem 1.25rem;
+    }
+    .qr-btn.is-primary:hover {
+      background: var(--accent-red-hover);
+      border-color: var(--accent-red-hover);
+    }
+    .qr-btn.is-subtle {
+      background: var(--bg-card);
+      color: var(--accent-red);
+      border-color: #E5B8B9;
+    }
+
+    .qr-workspace {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 1.6rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      padding: 1.5rem;
+      margin: 1.5rem 0 2.2rem;
+      align-items: start;
+    }
+    .qr-field-label {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      margin-bottom: 0.35rem;
+    }
+    .qr-url-input {
+      width: 100%;
+      box-sizing: border-box;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      padding: 0.56rem 0.74rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 3px;
+      margin-bottom: 0.45rem;
+    }
+    .qr-url-input:focus {
+      outline: 2px solid var(--brand-navy);
+      border-color: var(--brand-navy);
+    }
+    .qr-error {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      min-height: 1.1rem;
+      margin-bottom: 0.6rem;
+    }
+    .qr-opt-group { margin-bottom: 1rem; }
+    .qr-opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+    .qr-file-input { display: none; }
+    .qr-img-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      padding: 0.75rem 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .qr-img-controls {
+      margin-top: 0.65rem;
+      display: none;
+    }
+    .qr-img-controls.is-visible { display: block; }
+    .qr-range-row {
+      display: none;
+      align-items: center;
+      gap: 0.6rem;
+      margin-top: 0.55rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .qr-range-row.is-visible { display: flex; }
+    .qr-range-row input[type="range"] { flex: 1; }
+    .qr-img-name {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-left: 0.25rem;
+    }
+    .qr-safety-note {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-top: 0.85rem;
+    }
+    .qr-preview-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 1rem;
+    }
+    .qr-canvas {
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin: 0 auto;
+      border: 1px solid var(--border-subtle);
+    }
+    .qr-preview-meta {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.65rem;
+    }
+    .qr-scan-badge {
+      display: inline-block;
+      margin-top: 0.55rem;
+      padding: 0.34rem 0.68rem;
+      border-radius: 4px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--border-subtle);
+      background: #F3FAF6;
+      color: #1D6B44;
+      border-color: #B7DFC2;
+    }
+    .qr-scan-badge.is-warn {
+      background: #FFF9F0;
+      color: #A35700;
+      border-color: #E7C896;
+    }
+    .qr-scan-badge.is-fail {
+      background: #FDF4F4;
+      color: #9B1B20;
+      border-color: #E5B8B9;
+    }
+
+    .trust-section { margin: 2rem 0; }
+    .trust-section h2, .faq-section h2 {
+      font-size: 1.45rem;
+      color: var(--brand-navy);
+      margin-bottom: 0.85rem;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1.1rem 0 1.6rem;
+    }
+    .trust-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--accent-red);
+      padding: 1.1rem 1.15rem;
+    }
+    .trust-card h3 {
+      font-size: 1rem;
+      color: var(--brand-navy);
+      margin-bottom: 0.4rem;
+    }
+    .trust-card p {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text-main);
+      margin: 0;
+    }
+    .faq-section {
+      margin: 2rem 0;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .faq-item {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      padding: 0.8rem 1rem;
+      margin-bottom: 0.65rem;
+    }
+    .faq-item summary {
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      cursor: pointer;
+    }
+    .faq-item p {
+      margin: 0.55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text-main);
+    }
+
+    .backlink-note {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-navy);
+      padding: 1rem 1.2rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.58;
+      margin-bottom: 1.8rem;
+    }
+    .backlink-note strong { color: var(--brand-navy); }
+    .bl-snippet-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      margin-top: 0.65rem;
+    }
+    .bl-code {
+      font-family: monospace;
+      font-size: 0.78rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 0.32rem 0.55rem;
+      border-radius: 3px;
+      color: var(--text-main);
+      word-break: break-all;
+    }
+    .bl-status { font-size: 0.8rem; font-weight: 700; color: var(--brand-navy); }
+    @media (max-width: 760px) {
+      .qr-workspace { grid-template-columns: 1fr; }
+      .qr-preview-box { position: static; }
+      .trust-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <div class="tool-lang-bar">
+          <span class="eyebrow" id="ui-eyebrow">Tool 4 · Transparent &amp; Safe QR Generator</span>
+        </div>
+
+        <h1 id="ui-title">Free QR Code Generator Without Traps</h1>
+        <p class="doc-lead" id="ui-lead">
+          Turn any website URL into a crisp PNG, JPG, or vector SVG QR code in seconds, optionally with your own logo or background image, rounded/dot styles, ECC Level H (30%), and live scan check. 100% local, zero tracking, zero expiry.
+        </p>
+
+        <section class="qr-workspace" aria-label="QR Code Generator">
+          <div>
+            <label for="qr-url" class="qr-field-label" id="lbl-url">Website URL (https:// or http://)</label>
+            <input type="url" id="qr-url" class="qr-url-input" value="https://carloslucas.de" placeholder="https://example.com" autocomplete="off" spellcheck="false">
+            <div class="qr-error" id="qr-error" role="status" aria-live="polite"></div>
+
+            <div class="qr-opt-group">
+              <label for="qr-caption" class="qr-field-label" id="lbl-caption">Optional short label under QR code (e.g. "Scan for Handout")</label>
+              <input type="text" id="qr-caption" class="qr-url-input" maxlength="44" placeholder="Optional label (leave empty for none)">
+            </div>
+
+            <div class="qr-img-box">
+              <span class="qr-field-label" id="lbl-img">Optional logo or background image (stays 100% on your device)</span>
+              <div class="qr-opt-row">
+                <input type="file" id="qr-file" class="qr-file-input" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+                <button type="button" class="qr-btn" id="btn-pick-img">Add Logo / Image</button>
+                <button type="button" class="qr-btn is-subtle" id="btn-clear-img">Remove</button>
+                <span class="qr-img-name" id="qr-img-name"></span>
+              </div>
+              <div class="qr-img-controls" id="qr-img-controls">
+                <div class="qr-opt-row" role="group" aria-label="Image placement">
+                  <button type="button" class="qr-pill" data-imgmode="logo" aria-pressed="true" id="im-logo">Center Logo (Safe)</button>
+                  <button type="button" class="qr-pill" data-imgmode="bg" aria-pressed="false" id="im-bg">Background Image</button>
+                </div>
+                <div class="qr-range-row" id="qr-opacity-row">
+                  <span id="lbl-opacity">Background opacity:</span>
+                  <input type="range" id="qr-opacity" min="15" max="60" value="30">
+                  <strong id="qr-opacity-val">30%</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="qr-opt-group">
+              <span class="qr-field-label" id="lbl-style">Module style</span>
+              <div class="qr-opt-row" role="group" aria-label="Module style">
+                <button type="button" class="qr-pill" data-style="classic" aria-pressed="true" id="st-classic">Classic</button>
+                <button type="button" class="qr-pill" data-style="rounded" aria-pressed="false" id="st-rounded">Rounded</button>
+                <button type="button" class="qr-pill" data-style="dots" aria-pressed="false" id="st-dots">Dots</button>
+              </div>
+            </div>
+
+            <div class="qr-opt-group">
+              <span class="qr-field-label" id="lbl-color">Module colour &amp; Error correction</span>
+              <div class="qr-opt-row" role="group" aria-label="QR colour and ECC">
+                <button type="button" class="qr-pill" data-col="#111111" aria-pressed="true" id="col-black">Classic Black</button>
+                <button type="button" class="qr-pill" data-col="#1B2A4A" aria-pressed="false" id="col-navy">Editorial Navy</button>
+                <button type="button" class="qr-pill" data-ecc="M" aria-pressed="true" id="ecc-m">ECC M (15%)</button>
+                <button type="button" class="qr-pill" data-ecc="H" aria-pressed="false" id="ecc-h">ECC H (30% · Logo)</button>
+              </div>
+            </div>
+
+            <div class="qr-opt-group">
+              <span class="qr-field-label" id="lbl-format">Download format &amp; Resolution</span>
+              <div class="qr-opt-row" role="group" aria-label="Image format and size">
+                <button type="button" class="qr-pill" data-fmt="png" aria-pressed="true" id="fmt-png">PNG (Crisp)</button>
+                <button type="button" class="qr-pill" data-fmt="jpg" aria-pressed="false" id="fmt-jpg">JPG (Compact)</button>
+                <button type="button" class="qr-pill" data-fmt="svg" aria-pressed="false" id="fmt-svg">SVG (Vector)</button>
+                <button type="button" class="qr-pill" data-size="800" aria-pressed="true">800 px</button>
+                <button type="button" class="qr-pill" data-size="1600" aria-pressed="false">1600 px</button>
+                <button type="button" class="qr-pill" data-size="3200" aria-pressed="false">3200 px</button>
+              </div>
+            </div>
+
+            <button type="button" class="qr-btn is-primary" id="btn-download">Download QR Image (PNG)</button>
+
+            <p class="qr-safety-note" id="ui-safety-note">
+              100% local in your browser. Your URL and uploaded images never leave your device.
+            </p>
+          </div>
+
+          <div class="qr-preview-box">
+            <canvas id="qr-canvas" class="qr-canvas" width="800" height="860" aria-label="Generated QR code preview"></canvas>
+            <div class="qr-preview-meta" id="qr-meta">25 &times; 25 &middot; ECC M &middot; 800 &times; 860 px</div>
+            <div class="qr-scan-badge" id="qr-scan-badge" role="status" aria-live="polite">Scan check: High contrast (ready)</div>
+          </div>
+        </section>
+
+        <section class="trust-section" aria-labelledby="trust-heading">
+          <h2 id="trust-heading">Why Transparency Matters Here (Just Like in Scrum)</h2>
+          <p id="trust-intro">
+            Many "free" QR generators secretly wrap your link in their own redirect server and switch your printed QR codes off after 14 days unless you pay a monthly fee. That is the digital equivalent of a polite green status slide hiding a broken reality. This tool works differently:
+          </p>
+
+          <div class="trust-grid">
+            <div class="trust-card">
+              <h3 id="tc1-h">No Expiry, No Redirects</h3>
+              <p id="tc1-p">Your exact URL is encoded directly into the QR matrix. Even if this website ever went offline, your printed QR code still points straight to your target page forever.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc2-h">Zero Server &amp; Zero Malware Risk</h3>
+              <p id="tc2-p">No database, no external CDN scripts, no eval(), and no cookies. Only valid https:// or http:// links are accepted; javascript:, data:, or HTML inputs are blocked immediately.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc3-h">Logo-Safe ECC H &amp; Vector SVG</h3>
+              <p id="tc3-p">Adding a center logo automatically switches to ECC Level H (30% error recovery) with a protective quiet frame and live readability check.</p>
+            </div>
+          </div>
+
+          <div class="backlink-note" id="backlink-box">
+            <strong id="bl-title">Share or link this free tool:</strong>
+            <span id="bl-text">If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to <code>https://carloslucas.de/scrum-tools/qr-generator/</code> so others can find a safe, no-trap alternative too.</span>
+            <div class="bl-snippet-row">
+              <code class="bl-code" id="bl-code">&lt;a href="https://carloslucas.de/scrum-tools/qr-generator/"&gt;Free Safe QR Code Generator&lt;/a&gt;</code>
+              <button type="button" class="qr-pill" id="btn-copy-bl">Copy HTML Link</button>
+              <span class="bl-status" id="bl-status"></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Practical FAQ Before You Print</h2>
+          <details class="faq-item" open>
+            <summary id="fq1-q">Does the QR code ever expire or stop working?</summary>
+            <p id="fq1-a">No. Your link is written directly into the QR pattern with zero server redirect in between, so it works permanently and tracks nobody.</p>
+          </details>
+          <details class="faq-item">
+            <summary id="fq2-q">Can I change the destination URL after printing?</summary>
+            <p id="fq2-a">No, and that is the honest trade-off of a safe static QR code. Because no third-party redirect server sits in the middle, check your URL carefully before printing.</p>
+          </details>
+          <details class="faq-item">
+            <summary id="fq3-q">How do I know my logo or styled QR code will scan reliably?</summary>
+            <p id="fq3-a">The generator switches to ECC Level H (30% error correction) and checks contrast or decodes the canvas via your browser's QR reader. Always test a printed proof with two different phones before ordering 500 flyers.</p>
+          </details>
+          <details class="faq-item">
+            <summary id="fq4-q">Are my uploaded logos or photos sent to a server?</summary>
+            <p id="fq4-a">Never. Images are read locally in memory by your browser and discarded when you close the tab. You may freely use generated QR codes commercially (just ensure you own the rights to your uploaded logo).</p>
+          </details>
+        </section>
+
+        <aside class="index-card" aria-labelledby="bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="bridge-title">Transparency Starts With Small Habits</h3>
+          <p id="bridge-body">
+            That same principle drives <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767). When a spare-parts team in Hamburg stops hiding behind polite green reports, real work starts moving again.
+          </p>
+          <p>
+            <a href="/sample/" id="bridge-sample">Read Chapter 1 Sample</a> &middot;
+            <a href="/#scrum-cheatsheet" id="bridge-sheet">Get the Free Scrum Cheat Sheet</a> &middot;
+            <a href="/scrum-tools/" id="back-tools">All Free Tools</a>
+          </p>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span id="footer-copy">&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/" id="footer-book-link">The Book</a>
+          <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="group" aria-label="Language switcher">
+          <span>Language:</span>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/scrum-tools/qr-generator/qr.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var uiDict = {
+        en: {
+          htmlLang: 'en',
+          eyebrow: 'Tool 4 · Transparent & Safe QR Generator',
+          title: 'Free QR Code Generator Without Traps',
+          lead: 'Turn any website URL into a crisp PNG, JPG, or vector SVG QR code in seconds, optionally with your own logo or background image, rounded/dot styles, ECC Level H (30%), and live scan check. 100% local, zero tracking, zero expiry.',
+          navBook: 'The Book', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          lblUrl: 'Website URL (https:// or http://)',
+          lblCaption: 'Optional short label under QR code (e.g. "Scan for Handout")',
+          phCaption: 'Optional label (leave empty for none)',
+          lblImg: 'Optional logo or background image (stays 100% on your device)',
+          btnPickImg: 'Add Logo / Image', btnClearImg: 'Remove',
+          imLogo: 'Center Logo (Safe)', imBg: 'Background Image', lblOpacity: 'Background opacity:',
+          lblStyle: 'Module style', stClassic: 'Classic', stRounded: 'Rounded', stDots: 'Dots',
+          lblColor: 'Module colour & Error correction', colBlack: 'Classic Black', colNavy: 'Editorial Navy',
+          eccM: 'ECC M (15%)', eccH: 'ECC H (30% · Logo)',
+          lblFormat: 'Download format & Resolution', fmtPng: 'PNG (Crisp)', fmtJpg: 'JPG (Compact)', fmtSvg: 'SVG (Vector)',
+          btnDl: function (f) { return 'Download QR Image (' + f.toUpperCase() + ')'; },
+          safety: '100% local in your browser. Your URL and uploaded images never leave your device.',
+          scanVerified: 'Live scan check: Verified readable',
+          scanHigh: 'Scan check: High contrast (ready to test)',
+          scanWarn: 'Scan warning: Lower background opacity or use ECC H for safer scanning',
+          scanFail: 'Scan warning: Browser reader could not decode. Reduce opacity or switch to Classic.',
+          errEmpty: 'Please enter a valid website URL starting with https:// or http://.',
+          errProtocol: 'Blocked for safety: only https:// or http:// web addresses are allowed.',
+          errLong: 'URL is too long for reliable scanning (max ~280 characters).',
+          trustH: 'Why Transparency Matters Here (Just Like in Scrum)',
+          trustIntro: 'Many "free" QR generators secretly wrap your link in their own redirect server and switch your printed QR codes off after 14 days unless you pay a monthly fee. That is the digital equivalent of a polite green status slide hiding a broken reality. This tool works differently:',
+          tc1H: 'No Expiry, No Redirects', tc1P: 'Your exact URL is encoded directly into the QR matrix. Even if this website ever went offline, your printed QR code still points straight to your target page forever.',
+          tc2H: 'Zero Server & Zero Malware Risk', tc2P: 'No database, no external CDN scripts, no eval(), and no cookies. Only valid https:// or http:// links are accepted; javascript:, data:, or HTML inputs are blocked immediately.',
+          tc3H: 'Logo-Safe ECC H & Vector SVG', tc3P: 'Adding a center logo automatically switches to ECC Level H (30% error recovery) with a protective quiet frame and live readability check.',
+          blTitle: 'Share or link this free tool:',
+          blText: 'If this generator helps your team, workshop, or blog, we genuinely appreciate a backlink to <code>https://carloslucas.de/scrum-tools/qr-generator/</code> so others can find a safe, no-trap alternative too.',
+          blCopy: 'Copy HTML Link', blCopied: 'Copied!',
+          faqH: 'Practical FAQ Before You Print',
+          fq1Q: 'Does the QR code ever expire or stop working?', fq1A: 'No. Your link is written directly into the QR pattern with zero server redirect in between, so it works permanently and tracks nobody.',
+          fq2Q: 'Can I change the destination URL after printing?', fq2A: 'No, and that is the honest trade-off of a safe static QR code. Because no third-party redirect server sits in the middle, check your URL carefully before printing.',
+          fq3Q: 'How do I know my logo or styled QR code will scan reliably?', fq3A: 'The generator switches to ECC Level H (30% error correction) and checks contrast or decodes the canvas via your browser\'s QR reader. Always test a printed proof with two different phones before ordering 500 flyers.',
+          fq4Q: 'Are my uploaded logos or photos sent to a server?', fq4A: 'Never. Images are read locally in memory by your browser and discarded when you close the tab. You may freely use generated QR codes commercially (just ensure you own the rights to your uploaded logo).',
+          bridgeTitle: 'Transparency Starts With Small Habits',
+          bridgeBody: 'That same principle drives <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767). When a spare-parts team in Hamburg stops hiding behind polite green reports, real work starts moving again.',
+          bridgeSample: 'Read Chapter 1 Sample', bridgeSheet: 'Get the Free Scrum Cheat Sheet', backTools: 'All Free Tools',
+          bookHref: '/', newsHref: '/scrum-news/', sheetHref: '/#scrum-cheatsheet'
+        },
+        de: {
+          htmlLang: 'de',
+          eyebrow: 'Tool 4 · Transparenter & sicherer QR-Generator',
+          title: 'Kostenloser QR-Code-Generator ohne Abo-Falle',
+          lead: 'Verwandle jede Website-URL in Sekunden in einen scharfen PNG-, JPG- oder Vektor-SVG-QR-Code, optional mit eigenem Logo oder Hintergrundbild, Punkte-/Rund-Stil, ECC-Level H (30 %) und Live-Scan-Prüfung. 100 % lokal, ohne Tracking und ohne Ablaufdatum.',
+          navBook: 'Das Buch', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          lblUrl: 'Website-Adresse (https:// oder http://)',
+          lblCaption: 'Optionales kurzes Label unter dem QR-Code (z. B. „Cheat Sheet laden“)',
+          phCaption: 'Optionales Label (leer lassen für keins)',
+          lblImg: 'Optionales Logo oder Hintergrundbild (bleibt zu 100 % auf deinem Gerät)',
+          btnPickImg: 'Logo / Bild wählen', btnClearImg: 'Entfernen',
+          imLogo: 'Logo in der Mitte (Sicher)', imBg: 'Hintergrundbild', lblOpacity: 'Bild-Deckkraft:',
+          lblStyle: 'Punkt- & Modul-Stil', stClassic: 'Klassisch', stRounded: 'Abgerundet', stDots: 'Punkte',
+          lblColor: 'Farbe & Fehlerkorrektur', colBlack: 'Klassisch Schwarz', colNavy: 'Buch-Navy',
+          eccM: 'ECC M (15 %)', eccH: 'ECC H (30 % · Logo)',
+          lblFormat: 'Download-Format & Auflösung', fmtPng: 'PNG (Scharf)', fmtJpg: 'JPG (Kompakt)', fmtSvg: 'SVG (Vektor)',
+          btnDl: function (f) { return 'QR-Code herunterladen (' + f.toUpperCase() + ')'; },
+          safety: '100 % lokal im Browser. Deine URL und hochgeladene Bilder verlassen niemals dein Gerät.',
+          scanVerified: 'Live-Scan-Check: Lesbarkeit im Browser bestätigt',
+          scanHigh: 'Scan-Check: Hoher Kontrast (bereit zum Testen)',
+          scanWarn: 'Scan-Hinweis: Bild-Deckkraft senken oder ECC H aktivieren für sicheres Scannen',
+          scanFail: 'Scan-Warnung: Browser-Scanner konnte nicht lesen. Deckkraft senken oder Klassisch wählen.',
+          errEmpty: 'Bitte gib eine gültige Webadresse mit https:// oder http:// ein.',
+          errProtocol: 'Aus Sicherheitsgründen blockiert: Es sind nur https://- oder http://-Webadressen erlaubt.',
+          errLong: 'Die URL ist für zuverlässiges Scannen zu lang (max. ca. 280 Zeichen).',
+          trustH: 'Warum Transparenz hier zählt (genau wie in Scrum)',
+          trustIntro: 'Viele „kostenlose“ QR-Generatoren schalten heimlich einen eigenen Weiterleitungsserver dazwischen und sperren gedruckte QR-Codes nach 14 Tagen, bis man ein Abo abschließt. Das ist das digitale Gegenstück zu einer schöngefärbten grünen Status-Folie. Dieses Tool arbeitet anders:',
+          tc1H: 'Kein Ablaufdatum, keine Umleitung', tc1P: 'Deine exakte URL wird direkt in das QR-Muster kodiert. Selbst wenn diese Website irgendwann offline ginge, funktioniert dein gedruckter QR-Code dauerhaft weiter.',
+          tc2H: 'Null Server- & Schadcode-Risiko', tc2P: 'Keine Datenbank, keine externen Skripte, kein eval() und keine Cookies. Es werden ausschließlich gültige https://- oder http://-Adressen akzeptiert; javascript:- oder HTML-Eingaben werden sofort blockiert.',
+          tc3H: 'Logo-sicheres ECC H & Vektor-SVG', tc3P: 'Sobald du ein Logo hinzufügst, schaltet der Generator automatisch auf ECC-Level H (30 % Fehlerkorrektur) mit weißem Schutzrahmen und Live-Lesbarkeitsprüfung.',
+          blTitle: 'Dieses kostenlose Tool teilen oder verlinken:',
+          blText: 'Wenn dieser Generator deinem Team, Workshop oder Blog hilft, freuen wir uns sehr über einen Backlink auf <code>https://carloslucas.de/scrum-tools/qr-generator/</code>, damit auch andere eine sichere Alternative finden.',
+          blCopy: 'HTML-Link kopieren', blCopied: 'Kopiert!',
+          faqH: 'Praxis-FAQ vor dem Druck',
+          fq1Q: 'Läuft der QR-Code irgendwann ab?', fq1A: 'Nein. Dein Link steckt direkt im Muster ohne fremden Weiterleitungsserver. Er funktioniert dauerhaft und sammelt keinerlei Scan-Daten.',
+          fq2Q: 'Kann ich das Linkziel nach dem Druck noch ändern?', fq2A: 'Nein, das ist die ehrliche Kehrseite eines sicheren statischen QR-Codes. Prüfe die Zieladresse deshalb vor dem Druck genau.',
+          fq3Q: 'Woher weiß ich, dass mein Code mit Logo zuverlässig scannt?', fq3A: 'Bei Logos wird automatisch ECC-Level H (30 % Fehlertoleranz) aktiviert und die Lesbarkeit geprüft. Teste einen Probeausdruck trotzdem immer kurz mit zwei verschiedenen Smartphones.',
+          fq4Q: 'Werden meine hochgeladenen Logos oder Fotos an einen Server gesendet?', fq4A: 'Niemals. Bilder werden nur lokal im Arbeitsspeicher deines Browsers verarbeitet. Du darfst erstellte QR-Codes frei geschäftlich nutzen (achte nur auf die Rechte an deinem eigenen Logo).',
+          bridgeTitle: 'Transparenz beginnt im Kleinen',
+          bridgeBody: 'Genau dieses Prinzip trägt <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767). Erst wenn ein Ersatzteil-Team in Hamburg aufhört, sich hinter grünen Folien zu verstecken, kommt echte Arbeit wieder in Fluss.',
+          bridgeSample: 'Kapitel 1 kostenlos lesen (EN)', bridgeSheet: 'Kostenloses Scrum-Cheat-Sheet', backTools: 'Alle Praxis-Tools',
+          bookHref: '/de/', newsHref: '/de/scrum-news/', sheetHref: '/de/#scrum-cheatsheet'
+        },
+        es: {
+          htmlLang: 'es',
+          eyebrow: 'Herramienta 4 · Generador QR transparente y seguro',
+          title: 'Generador de códigos QR gratis sin trampas',
+          lead: 'Convierte cualquier enlace web en un código QR en PNG, JPG o SVG vectorial, con logotipo o imagen opcional, estilos redondeados/puntos, ECC H (30 %) y comprobación de lectura en vivo. 100 % local y sin caducidad.',
+          navBook: 'El libro', navNews: 'Noticias', navTools: 'Herramientas', navSheet: 'Hoja resumen',
+          lblUrl: 'Dirección web (https:// o http://)',
+          lblCaption: 'Etiqueta corta opcional bajo el QR (p. ej. "Escanear guía")',
+          phCaption: 'Etiqueta opcional (déjalo vacío para ninguna)',
+          lblImg: 'Logotipo o imagen de fondo opcional (100 % en tu equipo)',
+          btnPickImg: 'Añadir logo / imagen', btnClearImg: 'Quitar',
+          imLogo: 'Logo central (Seguro)', imBg: 'Imagen de fondo', lblOpacity: 'Opacidad fondo:',
+          lblStyle: 'Estilo de módulos', stClassic: 'Clásico', stRounded: 'Redondeado', stDots: 'Puntos',
+          lblColor: 'Color y Corrección de errores', colBlack: 'Negro clásico', colNavy: 'Azul editorial',
+          eccM: 'ECC M (15 %)', eccH: 'ECC H (30 % · Logo)',
+          lblFormat: 'Formato y Resolución', fmtPng: 'PNG (Nítido)', fmtJpg: 'JPG (Compacto)', fmtSvg: 'SVG (Vector)',
+          btnDl: function (f) { return 'Descargar QR (' + f.toUpperCase() + ')'; },
+          safety: '100 % local en tu navegador. Tu enlace e imágenes nunca salen de tu dispositivo.',
+          scanVerified: 'Lectura en vivo: Código verificado',
+          scanHigh: 'Comprobación: Alto contraste (listo para probar)',
+          scanWarn: 'Aviso: Baja la opacidad del fondo o usa ECC H para mejorar la lectura',
+          scanFail: 'Alerta: El lector no pudo decodificarlo. Reduce la opacidad o usa Clásico.',
+          errEmpty: 'Introduce una dirección web válida con https:// o http://.',
+          errProtocol: 'Bloqueado por seguridad: solo se permiten direcciones https:// o http://.',
+          errLong: 'La dirección es demasiado larga para una lectura fiable (máx. ~280 caracteres).',
+          trustH: 'Por qué importa la transparencia (igual que en Scrum)',
+          trustIntro: 'Muchos generadores gratuitos esconden su propio enlace de redirección y desactivan tus códigos impresos a los 14 días salvo que pagues una suscripción. Esta herramienta funciona distinto:',
+          tc1H: 'Sin caducidad ni redirecciones', tc1P: 'Tu URL exacta se codifica directamente en el QR. Aunque esta web dejara de existir, tus códigos impresos seguirán funcionando siempre.',
+          tc2H: 'Cero servidor y cero riesgo de malware', tc2P: 'Sin base de datos, sin scripts externos y sin cookies. Solo se aceptan direcciones https:// o http://.',
+          tc3H: 'ECC H para logos y SVG vectorial', tc3P: 'Al subir un logo central se activa ECC H (30 % de recuperación) con marco protector y verificación de lectura.',
+          blTitle: 'Comparte o enlaza esta herramienta:',
+          blText: 'Si te resulta útil, agradecemos un enlace a <code>https://carloslucas.de/scrum-tools/qr-generator/</code>.',
+          blCopy: 'Copiar enlace HTML', blCopied: '¡Copiado!',
+          faqH: 'Preguntas prácticas antes de imprimir',
+          fq1Q: '¿Caduca el código QR alguna vez?', fq1A: 'No. El enlace va directo en el dibujo sin intermediarios ni rastreo.',
+          fq2Q: '¿Puedo cambiar el enlace después de imprimir?', fq2A: 'No; esa es la contrapartida honesta de un QR estático seguro. Revisa bien el enlace antes de imprimir.',
+          fq3Q: '¿Cómo sé que escaneará bien con logotipo?', fq3A: 'Activamos ECC H (30 %) y comprobación automática. Aun así, prueba siempre una copia impresa con dos móviles.',
+          fq4Q: '¿Se suben mis imágenes a algún servidor?', fq4A: 'Nunca. Todo se procesa localmente en tu navegador y puedes usar los códigos comercialmente.',
+          bridgeTitle: 'La transparencia empieza en lo pequeño',
+          bridgeBody: 'Ese mismo principio impulsa <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).',
+          bridgeSample: 'Leer Capítulo 1 (EN)', bridgeSheet: 'Hoja resumen gratuita de Scrum', backTools: 'Todas las herramientas',
+          bookHref: '/es/', newsHref: '/es/scrum-news/', sheetHref: '/es/#scrum-cheatsheet'
+        },
+        pt: {
+          htmlLang: 'pt',
+          eyebrow: 'Ferramenta 4 · Gerador QR transparente e seguro',
+          title: 'Gerador de códigos QR gratuito sem armadilhas',
+          lead: 'Transforma qualquer ligação web num código QR em PNG, JPG ou SVG vetorial, com logótipo ou imagem opcional, estilos arredondados/pontos, ECC H (30 %) e verificação de leitura ao vivo. 100 % local e sem validade.',
+          navBook: 'O livro', navNews: 'Notícias', navTools: 'Ferramentas', navSheet: 'Folha resumo',
+          lblUrl: 'Endereço web (https:// ou http://)',
+          lblCaption: 'Etiqueta curta opcional por baixo do QR (ex.: "Ler folha resumo")',
+          phCaption: 'Etiqueta opcional (deixa vazio para nenhuma)',
+          lblImg: 'Logótipo ou imagem de fundo opcional (100 % no teu dispositivo)',
+          btnPickImg: 'Adicionar logo / imagem', btnClearImg: 'Remover',
+          imLogo: 'Logo ao centro (Seguro)', imBg: 'Imagem de fundo', lblOpacity: 'Opacidade fundo:',
+          lblStyle: 'Estilo dos módulos', stClassic: 'Clássico', stRounded: 'Arredondado', stDots: 'Pontos',
+          lblColor: 'Cor e Correção de erros', colBlack: 'Preto clássico', colNavy: 'Azul editorial',
+          eccM: 'ECC M (15 %)', eccH: 'ECC H (30 % · Logo)',
+          lblFormat: 'Formato e Resolução', fmtPng: 'PNG (Nítido)', fmtJpg: 'JPG (Compacto)', fmtSvg: 'SVG (Vetor)',
+          btnDl: function (f) { return 'Descarregar QR (' + f.toUpperCase() + ')'; },
+          safety: '100 % local no teu navegador. A ligação e as imagens nunca saem do teu dispositivo.',
+          scanVerified: 'Leitura ao vivo: Código verificado',
+          scanHigh: 'Verificação: Alto contraste (pronto a testar)',
+          scanWarn: 'Aviso: Reduz a opacidade do fundo ou usa ECC H para leitura segura',
+          scanFail: 'Alerta: O leitor não conseguiu descodificar. Reduz a opacidade ou usa Clássico.',
+          errEmpty: 'Introduz um endereço web válido com https:// ou http://.',
+          errProtocol: 'Bloqueado por segurança: apenas são permitidos endereços https:// ou http://.',
+          errLong: 'O endereço é demasiado longo para leitura fiável (máx. ~280 caracteres).',
+          trustH: 'Porque importa a transparência (tal como no Scrum)',
+          trustIntro: 'Muitos geradores gratuitos escondem uma ligação de redirecionamento e bloqueiam códigos impressos ao fim de 14 dias. Esta ferramenta funciona de forma direta:',
+          tc1H: 'Sem validade nem redirecionamentos', tc1P: 'A tua ligação fica gravada diretamente no código QR e funciona para sempre.',
+          tc2H: 'Zero servidor e zero risco de malware', tc2P: 'Sem base de dados, sem scripts externos e sem cookies. Apenas ligações https:// ou http://.',
+          tc3H: 'ECC H para logos e SVG vetorial', tc3P: 'Ao adicionar um logótipo central ativa-se ECC H (30 % de recuperação) com moldura protetora e verificação de leitura.',
+          blTitle: 'Partilha ou liga esta ferramenta:',
+          blText: 'Se te ajudar, agradecemos uma ligação para <code>https://carloslucas.de/scrum-tools/qr-generator/</code>.',
+          blCopy: 'Copiar ligação HTML', blCopied: 'Copiado!',
+          faqH: 'Perguntas práticas antes de imprimir',
+          fq1Q: 'O código QR expira alguma vez?', fq1A: 'Não. A ligação fica gravada diretamente no padrão sem intermediários nem rastreio.',
+          fq2Q: 'Posso alterar o destino depois de imprimir?', fq2A: 'Não; é a contrapartida honesta de um QR estático seguro. Confirma bem a ligação antes de imprimir.',
+          fq3Q: 'Como sei que vai ler bem com logótipo?', fq3A: 'Ativamos ECC H (30 %) e verificação automática. Testa sempre uma prova impressa com dois telemóveis.',
+          fq4Q: 'As minhas imagens são enviadas para servidores?', fq4A: 'Nunca. Tudo corre localmente no navegador e podes usar os códigos comercialmente.',
+          bridgeTitle: 'A transparência começa nos pequenos hábitos',
+          bridgeBody: 'O mesmo princípio orienta <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).',
+          bridgeSample: 'Ler Capítulo 1 (EN)', bridgeSheet: 'Obter a folha resumo gratuita', backTools: 'Todas as ferramentas',
+          bookHref: '/pt/', newsHref: '/pt/scrum-news/', sheetHref: '/pt/#scrum-cheatsheet'
+        }
+      };
+
+      var state = {
+        lang: 'en',
+        fmt: 'png',
+        size: 800,
+        color: '#111111',
+        style: 'classic',
+        ecc: 'M',
+        caption: '',
+        img: null,
+        imgDataUrl: '',
+        imgMode: 'logo',
+        bgOpacity: 0.30,
+        lastValidUrl: 'https://carloslucas.de',
+        lastMatrix: null
+      };
+
+      function validateUrl(raw) {
+        var trimmed = (raw || '').trim();
+        if (!trimmed) return { ok: false, reason: 'empty' };
+        if (/^(javascript|data|vbscript|file):/i.test(trimmed) || /[<>"']/.test(trimmed)) {
+          return { ok: false, reason: 'protocol' };
+        }
+        var parsed;
+        try { parsed = new URL(trimmed); } catch (e) { return { ok: false, reason: 'empty' }; }
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return { ok: false, reason: 'protocol' };
+        if (!parsed.hostname || parsed.hostname.indexOf('.') === -1) return { ok: false, reason: 'empty' };
+        return { ok: true, url: parsed.href };
+      }
+
+      function isFinderZone(r, c, count) {
+        if (r < 7 && c < 7) return true;
+        if (r < 7 && c >= count - 7) return true;
+        if (r >= count - 7 && c < 7) return true;
+        return false;
+      }
+
+      function drawRoundRect(ctx, x, y, w, h, rad) {
+        var r = Math.min(rad, w / 2, h / 2);
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      function drawToCanvas(canvas, matrix, targetW) {
+        var ctx = canvas.getContext('2d');
+        var hasCaption = !!state.caption.trim();
+        var extraH = hasCaption ? Math.round(targetW * 0.13) : Math.round(targetW * 0.075);
+        var W = targetW;
+        var H = targetW + extraH;
+        canvas.width = W;
+        canvas.height = H;
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, W, H);
+
+        var count = matrix.length;
+        var quiet = 4;
+        var totalModules = count + quiet * 2;
+        var qrBox = Math.round(W * 0.94);
+        var modSize = Math.floor(qrBox / totalModules);
+        var actualSize = modSize * totalModules;
+        var offsetX = Math.floor((W - actualSize) / 2);
+        var offsetY = Math.round(W * 0.03);
+        var innerX = offsetX + quiet * modSize;
+        var innerY = offsetY + quiet * modSize;
+        var innerSize = count * modSize;
+
+        // Optional background image mode
+        if (state.img && state.imgMode === 'bg') {
+          ctx.save();
+          ctx.globalAlpha = state.bgOpacity;
+          var iw = state.img.naturalWidth || state.img.width;
+          var ih = state.img.naturalHeight || state.img.height;
+          var sc = Math.max(innerSize / iw, innerSize / ih);
+          var dw = iw * sc, dh = ih * sc;
+          ctx.beginPath();
+          ctx.rect(innerX, innerY, innerSize, innerSize);
+          ctx.clip();
+          ctx.drawImage(state.img, innerX + (innerSize - dw) / 2, innerY + (innerSize - dh) / 2, dw, dh);
+          ctx.restore();
+
+          // Soft white halo behind finder patterns for reliable camera lock
+          ctx.fillStyle = 'rgba(255,255,255,0.88)';
+          var fp = 8 * modSize;
+          ctx.fillRect(innerX - modSize, innerY - modSize, fp + modSize, fp + modSize);
+          ctx.fillRect(innerX + (count - 8) * modSize, innerY - modSize, fp + modSize, fp + modSize);
+          ctx.fillRect(innerX - modSize, innerY + (count - 8) * modSize, fp + modSize, fp + modSize);
+        }
+
+        // Draw QR modules
+        ctx.fillStyle = state.color;
+        for (var r = 0; r < count; r++) {
+          for (var c = 0; c < count; c++) {
+            if (!matrix[r][c]) continue;
+            var x = innerX + c * modSize;
+            var y = innerY + r * modSize;
+            if (state.style === 'classic' || isFinderZone(r, c, count)) {
+              ctx.fillRect(x, y, modSize, modSize);
+            } else if (state.style === 'rounded') {
+              drawRoundRect(ctx, x, y, modSize, modSize, modSize * 0.34);
+            } else if (state.style === 'dots') {
+              ctx.beginPath();
+              ctx.arc(x + modSize / 2, y + modSize / 2, modSize * 0.44, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+        }
+
+        // Optional Center Logo mode (safe ~20% box with crisp white quiet frame)
+        if (state.img && state.imgMode === 'logo') {
+          var boxSize = Math.round(innerSize * 0.22);
+          var pad = Math.max(4, Math.round(modSize * 0.7));
+          var bx = Math.round(innerX + (innerSize - boxSize) / 2);
+          var by = Math.round(innerY + (innerSize - boxSize) / 2);
+          ctx.fillStyle = '#FFFFFF';
+          drawRoundRect(ctx, bx - pad, by - pad, boxSize + pad * 2, boxSize + pad * 2, pad * 1.4);
+
+          var lw = state.img.naturalWidth || state.img.width;
+          var lh = state.img.naturalHeight || state.img.height;
+          var ratio = Math.min(boxSize / lw, boxSize / lh);
+          var dlw = lw * ratio, dlh = lh * ratio;
+          ctx.drawImage(state.img, bx + (boxSize - dlw) / 2, by + (boxSize - dlh) / 2, dlw, dlh);
+        }
+
+        // Optional short label
+        var scale = W / 800;
+        if (hasCaption) {
+          ctx.fillStyle = '#1B2A4A';
+          ctx.font = '700 ' + Math.round(24 * scale) + 'px "Avenir Next", "Segoe UI", Arial, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(state.caption.trim(), W / 2, innerY + innerSize + Math.round(38 * scale));
+        }
+
+        // Subtle small book attribution aligned bottom-left
+        ctx.fillStyle = '#8A8A8A';
+        ctx.font = '600 ' + Math.round(13 * scale) + 'px "Avenir Next", "Segoe UI", Arial, sans-serif';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('powered by the book The Number on the Wall · ISBN: 9798146680767', innerX, H - Math.round(22 * scale));
+      }
+
+      function runScanCheck(canvas, expectedUrl) {
+        var badge = document.getElementById('qr-scan-badge');
+        var t = uiDict[state.lang];
+        badge.classList.remove('is-warn', 'is-fail');
+
+        var hasRisk = (state.img && state.imgMode === 'bg' && state.bgOpacity > 0.45) || (state.img && state.ecc === 'M');
+
+        if (typeof window.BarcodeDetector === 'function') {
+          try {
+            var detector = new window.BarcodeDetector({ formats: ['qr_code'] });
+            detector.detect(canvas).then(function (codes) {
+              if (codes && codes.length && codes[0].rawValue === expectedUrl) {
+                badge.textContent = t.scanVerified;
+              } else {
+                badge.classList.add('is-fail');
+                badge.textContent = t.scanFail;
+              }
+            }).catch(function () {
+              if (hasRisk) { badge.classList.add('is-warn'); badge.textContent = t.scanWarn; }
+              else { badge.textContent = t.scanHigh; }
+            });
+            return;
+          } catch (e) {}
+        }
+
+        if (hasRisk) {
+          badge.classList.add('is-warn');
+          badge.textContent = t.scanWarn;
+        } else {
+          badge.textContent = t.scanHigh;
+        }
+      }
+
+      function renderQR() {
+        var t = uiDict[state.lang];
+        var input = document.getElementById('qr-url');
+        var errBox = document.getElementById('qr-error');
+        var res = validateUrl(input.value);
+        if (!res.ok) {
+          errBox.textContent = res.reason === 'protocol' ? t.errProtocol : t.errEmpty;
+          return;
+        }
+        errBox.textContent = '';
+        state.lastValidUrl = res.url;
+
+        try {
+          var matrix = window.LOCAL_QR.encode(res.url, state.ecc);
+          state.lastMatrix = matrix;
+          var canvas = document.getElementById('qr-canvas');
+          drawToCanvas(canvas, matrix, 800);
+          var count = matrix.length;
+          var outW = state.fmt === 'svg' ? 'Vector SVG' : (state.size + ' px');
+          document.getElementById('qr-meta').textContent = count + ' × ' + count + ' · ECC ' + (matrix.eccLevel || state.ecc) + ' · ' + outW;
+          runScanCheck(canvas, res.url);
+        } catch (e) {
+          errBox.textContent = t.errLong;
+        }
+      }
+
+      function escXml(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function buildQrSvg(matrix) {
+        var hasCaption = !!state.caption.trim();
+        var W = 800;
+        var H = hasCaption ? 904 : 860;
+        var count = matrix.length;
+        var quiet = 4;
+        var totalModules = count + quiet * 2;
+        var modSize = Math.floor(752 / totalModules);
+        var actualSize = modSize * totalModules;
+        var offsetX = Math.floor((W - actualSize) / 2);
+        var offsetY = 24;
+        var innerX = offsetX + quiet * modSize;
+        var innerY = offsetY + quiet * modSize;
+        var innerSize = count * modSize;
+
+        var parts = [
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">',
+          '<metadata>Powered by The Number on the Wall (ISBN 9798146680767) - https://carloslucas.de/scrum-tools/qr-generator/</metadata>',
+          '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFFFF"/>'
+        ];
+
+        if (state.imgDataUrl && state.imgMode === 'bg') {
+          parts.push('<image href="' + state.imgDataUrl + '" x="' + innerX + '" y="' + innerY + '" width="' + innerSize + '" height="' + innerSize + '" preserveAspectRatio="xMidYMid slice" opacity="' + state.bgOpacity.toFixed(2) + '"/>');
+        }
+
+        for (var r = 0; r < count; r++) {
+          for (var c = 0; c < count; c++) {
+            if (!matrix[r][c]) continue;
+            var x = innerX + c * modSize;
+            var y = innerY + r * modSize;
+            if (state.style === 'classic' || isFinderZone(r, c, count)) {
+              parts.push('<rect x="' + x + '" y="' + y + '" width="' + modSize + '" height="' + modSize + '" fill="' + state.color + '"/>');
+            } else if (state.style === 'rounded') {
+              parts.push('<rect x="' + x + '" y="' + y + '" width="' + modSize + '" height="' + modSize + '" rx="' + (modSize * 0.34).toFixed(1) + '" fill="' + state.color + '"/>');
+            } else if (state.style === 'dots') {
+              parts.push('<circle cx="' + (x + modSize / 2).toFixed(1) + '" cy="' + (y + modSize / 2).toFixed(1) + '" r="' + (modSize * 0.44).toFixed(1) + '" fill="' + state.color + '"/>');
+            }
+          }
+        }
+
+        if (state.imgDataUrl && state.imgMode === 'logo') {
+          var boxSize = Math.round(innerSize * 0.22);
+          var pad = Math.max(4, Math.round(modSize * 0.7));
+          var bx = Math.round(innerX + (innerSize - boxSize) / 2);
+          var by = Math.round(innerY + (innerSize - boxSize) / 2);
+          parts.push('<rect x="' + (bx - pad) + '" y="' + (by - pad) + '" width="' + (boxSize + pad * 2) + '" height="' + (boxSize + pad * 2) + '" rx="' + Math.round(pad * 1.4) + '" fill="#FFFFFF"/>');
+          parts.push('<image href="' + state.imgDataUrl + '" x="' + bx + '" y="' + by + '" width="' + boxSize + '" height="' + boxSize + '" preserveAspectRatio="xMidYMid meet"/>');
+        }
+
+        if (hasCaption) {
+          parts.push('<text x="' + (W / 2) + '" y="' + (innerY + innerSize + 38) + '" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1B2A4A">' + escXml(state.caption.trim()) + '</text>');
+        }
+        parts.push('<text x="' + innerX + '" y="' + (H - 20) + '" font-family="sans-serif" font-size="13" font-weight="600" fill="#8A8A8A">powered by the book The Number on the Wall · ISBN: 9798146680767</text>');
+        parts.push('</svg>');
+        return parts.join('');
+      }
+
+      function setEccUi(ecc) {
+        state.ecc = ecc;
+        document.querySelectorAll('[data-ecc]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-ecc') === ecc ? 'true' : 'false');
+        });
+      }
+
+      function applyLang(lang) {
+        state.lang = uiDict[lang] ? lang : 'en';
+        var t = uiDict[state.lang];
+        document.documentElement.lang = t.htmlLang;
+
+        document.querySelectorAll('.lang-pill').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang') === state.lang ? 'true' : 'false');
+        });
+        document.getElementById('ui-eyebrow').textContent = t.eyebrow;
+        document.getElementById('ui-title').textContent = t.title;
+        document.getElementById('ui-lead').textContent = t.lead;
+        document.getElementById('nav-book').textContent = t.navBook;
+        document.getElementById('nav-book').setAttribute('href', t.bookHref);
+        document.getElementById('nav-news').textContent = t.navNews;
+        document.getElementById('nav-news').setAttribute('href', t.newsHref);
+        document.getElementById('nav-tools').textContent = t.navTools;
+        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-sheet').textContent = t.navSheet;
+        document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
+
+        document.getElementById('lbl-url').textContent = t.lblUrl;
+        document.getElementById('lbl-caption').textContent = t.lblCaption;
+        document.getElementById('qr-caption').placeholder = t.phCaption;
+        document.getElementById('lbl-img').textContent = t.lblImg;
+        document.getElementById('btn-pick-img').textContent = t.btnPickImg;
+        document.getElementById('btn-clear-img').textContent = t.btnClearImg;
+        document.getElementById('im-logo').textContent = t.imLogo;
+        document.getElementById('im-bg').textContent = t.imBg;
+        document.getElementById('lbl-opacity').textContent = t.lblOpacity;
+        document.getElementById('lbl-style').textContent = t.lblStyle;
+        document.getElementById('st-classic').textContent = t.stClassic;
+        document.getElementById('st-rounded').textContent = t.stRounded;
+        document.getElementById('st-dots').textContent = t.stDots;
+        document.getElementById('lbl-color').textContent = t.lblColor;
+        document.getElementById('col-black').textContent = t.colBlack;
+        document.getElementById('col-navy').textContent = t.colNavy;
+        document.getElementById('ecc-m').textContent = t.eccM;
+        document.getElementById('ecc-h').textContent = t.eccH;
+        document.getElementById('lbl-format').textContent = t.lblFormat;
+        document.getElementById('fmt-png').textContent = t.fmtPng;
+        document.getElementById('fmt-jpg').textContent = t.fmtJpg;
+        document.getElementById('fmt-svg').textContent = t.fmtSvg;
+        document.getElementById('btn-download').textContent = t.btnDl(state.fmt);
+        document.getElementById('ui-safety-note').textContent = t.safety;
+
+        document.getElementById('trust-heading').textContent = t.trustH;
+        document.getElementById('trust-intro').textContent = t.trustIntro;
+        document.getElementById('tc1-h').textContent = t.tc1H;
+        document.getElementById('tc1-p').textContent = t.tc1P;
+        document.getElementById('tc2-h').textContent = t.tc2H;
+        document.getElementById('tc2-p').textContent = t.tc2P;
+        document.getElementById('tc3-h').textContent = t.tc3H;
+        document.getElementById('tc3-p').textContent = t.tc3P;
+        document.getElementById('bl-title').textContent = t.blTitle;
+        document.getElementById('bl-text').innerHTML = t.blText;
+        document.getElementById('btn-copy-bl').textContent = t.blCopy;
+
+        document.getElementById('faq-heading').textContent = t.faqH;
+        document.getElementById('fq1-q').textContent = t.fq1Q;
+        document.getElementById('fq1-a').textContent = t.fq1A;
+        document.getElementById('fq2-q').textContent = t.fq2Q;
+        document.getElementById('fq2-a').textContent = t.fq2A;
+        document.getElementById('fq3-q').textContent = t.fq3Q;
+        document.getElementById('fq3-a').textContent = t.fq3A;
+        document.getElementById('fq4-q').textContent = t.fq4Q;
+        document.getElementById('fq4-a').textContent = t.fq4A;
+
+        document.getElementById('bridge-title').textContent = t.bridgeTitle;
+        document.getElementById('bridge-body').innerHTML = t.bridgeBody;
+        document.getElementById('bridge-sample').textContent = t.bridgeSample;
+        document.getElementById('bridge-sheet').textContent = t.bridgeSheet;
+        document.getElementById('bridge-sheet').setAttribute('href', t.sheetHref);
+        document.getElementById('back-tools').textContent = t.backTools;
+        document.getElementById('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+
+        renderQR();
+      }
+
+      document.getElementById('qr-url').addEventListener('input', renderQR);
+      document.getElementById('qr-caption').addEventListener('input', function () {
+        state.caption = this.value;
+        renderQR();
+      });
+
+      document.getElementById('btn-pick-img').addEventListener('click', function () {
+        document.getElementById('qr-file').click();
+      });
+      document.getElementById('qr-file').addEventListener('change', function () {
+        var f = this.files && this.files[0];
+        if (!f || f.size > 5 * 1024 * 1024) return;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          var dataUrl = ev.target.result;
+          var img = new Image();
+          img.onload = function () {
+            state.img = img;
+            state.imgDataUrl = dataUrl;
+            document.getElementById('qr-img-name').textContent = f.name;
+            document.getElementById('qr-img-controls').classList.add('is-visible');
+            setEccUi('H');
+            renderQR();
+          };
+          img.src = dataUrl;
+        };
+        reader.readAsDataURL(f);
+      });
+      document.getElementById('btn-clear-img').addEventListener('click', function () {
+        state.img = null;
+        state.imgDataUrl = '';
+        document.getElementById('qr-file').value = '';
+        document.getElementById('qr-img-name').textContent = '';
+        document.getElementById('qr-img-controls').classList.remove('is-visible');
+        renderQR();
+      });
+
+      document.querySelectorAll('[data-imgmode]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.imgMode = btn.getAttribute('data-imgmode');
+          document.querySelectorAll('[data-imgmode]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          document.getElementById('qr-opacity-row').classList.toggle('is-visible', state.imgMode === 'bg');
+          renderQR();
+        });
+      });
+
+      document.getElementById('qr-opacity').addEventListener('input', function () {
+        state.bgOpacity = parseInt(this.value, 10) / 100;
+        document.getElementById('qr-opacity-val').textContent = this.value + '%';
+        renderQR();
+      });
+
+      document.querySelectorAll('[data-style]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.style = btn.getAttribute('data-style');
+          document.querySelectorAll('[data-style]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          renderQR();
+        });
+      });
+
+      document.querySelectorAll('[data-col]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.color = btn.getAttribute('data-col');
+          document.querySelectorAll('[data-col]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          renderQR();
+        });
+      });
+
+      document.querySelectorAll('[data-ecc]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setEccUi(btn.getAttribute('data-ecc'));
+          renderQR();
+        });
+      });
+
+      document.querySelectorAll('[data-fmt]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.fmt = btn.getAttribute('data-fmt');
+          document.querySelectorAll('[data-fmt]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          document.getElementById('btn-download').textContent = uiDict[state.lang].btnDl(state.fmt);
+          renderQR();
+        });
+      });
+
+      document.querySelectorAll('[data-size]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.size = parseInt(btn.getAttribute('data-size'), 10) || 800;
+          document.querySelectorAll('[data-size]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          renderQR();
+        });
+      });
+
+      document.getElementById('btn-copy-bl').addEventListener('click', function () {
+        var snippet = document.getElementById('bl-code').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(snippet);
+        }
+        var st = document.getElementById('bl-status');
+        st.textContent = uiDict[state.lang].blCopied;
+        setTimeout(function () { st.textContent = ''; }, 2200);
+      });
+
+      document.getElementById('btn-download').addEventListener('click', function () {
+        if (!state.lastMatrix) return;
+        var link = document.createElement('a');
+        if (state.fmt === 'svg') {
+          var blob = new Blob([buildQrSvg(state.lastMatrix)], { type: 'image/svg+xml;charset=utf-8' });
+          link.download = 'qr-code-carloslucas.svg';
+          link.href = URL.createObjectURL(blob);
+          link.click();
+          return;
+        }
+        var expCanvas = document.createElement('canvas');
+        drawToCanvas(expCanvas, state.lastMatrix, state.size);
+        var mime = state.fmt === 'jpg' ? 'image/jpeg' : 'image/png';
+        var ext = state.fmt === 'jpg' ? 'jpg' : 'png';
+        link.download = 'qr-code-carloslucas-' + state.size + 'px.' + ext;
+        link.href = expCanvas.toDataURL(mime, 0.95);
+        link.click();
+      });
+
+      document.querySelectorAll('.lang-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang');
+          var url = new URL(window.location.href);
+          url.searchParams.set('lang', lang);
+          window.history.replaceState({}, '', url.toString());
+          applyLang(lang);
+        });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initLang = params.get('lang');
+      applyLang(uiDict[initLang] ? initLang : 'en');
+    })();
+  </script>
+</body>
+</html>

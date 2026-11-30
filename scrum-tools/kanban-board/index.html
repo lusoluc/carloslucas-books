@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Daily &amp; Workshop Kanban Board (Drag &amp; Drop, WIP Limits) | Carlos Lucas</title>
+  <meta name="description" content="Simple drag-and-drop Kanban board for Daily Scrum stand-ups, screen-sharing, and workshops. Colour-coded cards, WIP limit alerts, CSV export, and zero cookies.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/scrum-tools/kanban-board/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:url" content="https://carloslucas.de/scrum-tools/kanban-board/">
+  <meta property="og:title" content="Free Daily &amp; Workshop Kanban Board | Carlos Lucas">
+  <meta property="og:description" content="Colour-coded drag-and-drop Kanban board with WIP limit alerts, non-IT templates, CSV export, and shareable links.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Daily & Workshop Kanban Board",
+    "url": "https://carloslucas.de/scrum-tools/kanban-board/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "All",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT"],
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --col-navy: #1B2A4A;
+      --col-red: #9B1B20;
+      --col-green: #2E6B4E;
+      --col-amber: #B45309;
+      --col-slate: #5A5A5A;
+    }
+    .kb-wide .container { max-width: 1120px; }
+    .tool-lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .lang-switcher { display: inline-flex; gap: 0.35rem; flex-wrap: wrap; }
+    .lang-pill, .kb-pill, .kb-btn {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.4rem 0.75rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-paper);
+      color: var(--text-main);
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-pill:hover, .kb-pill:hover { border-color: var(--brand-navy); }
+    .lang-pill[aria-pressed="true"], .kb-pill[aria-pressed="true"] {
+      background: var(--brand-navy);
+      color: var(--bg-card);
+      border-color: var(--brand-navy);
+    }
+    .kb-btn.is-primary {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: var(--bg-card);
+    }
+    .kb-btn:hover { border-color: var(--brand-navy); background: #F2EBE0; color: var(--brand-navy); }
+    .kb-btn.is-primary:hover { background: var(--accent-red-hover); border-color: var(--accent-red-hover); color: #FFFFFF; }
+    .kb-btn.is-navy:hover { background: #13203A; border-color: #13203A; color: #FFFFFF; }
+    .kb-btn.is-navy {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: var(--bg-card);
+    }
+
+    .kb-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      padding: 0.9rem 1.1rem;
+      margin: 1.25rem 0 0.9rem;
+    }
+    .kb-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .kb-select {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.36rem 0.55rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--brand-navy);
+      border-radius: 3px;
+    }
+    .kb-add-bar {
+      display: grid;
+      grid-template-columns: 1.6fr 0.7fr auto auto;
+      gap: 0.55rem;
+      align-items: center;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      padding: 0.85rem 1.1rem;
+      margin-bottom: 1rem;
+    }
+    .kb-input {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      padding: 0.48rem 0.65rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 3px;
+      width: 100%;
+    }
+    .color-dots {
+      display: inline-flex;
+      gap: 0.35rem;
+      align-items: center;
+    }
+    .c-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+      padding: 0;
+    }
+    .c-dot[aria-pressed="true"] {
+      border-color: var(--text-main);
+      transform: scale(1.12);
+    }
+    .c-navy { background: var(--col-navy); }
+    .c-red { background: var(--col-red); }
+    .c-green { background: var(--col-green); }
+    .c-amber { background: var(--col-amber); }
+    .c-slate { background: var(--col-slate); }
+
+    .kb-board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.9rem;
+      margin-bottom: 1.8rem;
+      align-items: start;
+    }
+    .kb-col {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-radius: 2px;
+      padding: 0.75rem;
+      min-height: 290px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .kb-col.is-over {
+      border-color: var(--brand-navy);
+      background: var(--bg-ivory);
+    }
+    .kb-col-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.55rem;
+      margin-bottom: 0.65rem;
+      border-bottom: 2px solid var(--brand-navy);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .kb-col.is-wip-over .kb-col-head {
+      border-bottom-color: var(--accent-red);
+      color: var(--accent-red);
+    }
+    .kb-wip-warn {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      margin-bottom: 0.5rem;
+      display: none;
+    }
+    .kb-col.is-wip-over .kb-wip-warn { display: block; }
+
+    .kb-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 5px solid var(--col-navy);
+      padding: 0.7rem 0.75rem;
+      margin-bottom: 0.6rem;
+      border-radius: 2px;
+      cursor: grab;
+      box-shadow: 0 1px 2px rgba(27, 42, 74, 0.05);
+    }
+    .kb-card:active { cursor: grabbing; }
+    .kb-card.is-dragging { opacity: 0.45; }
+    .kb-card[data-color="navy"] { border-left-color: var(--col-navy); }
+    .kb-card[data-color="red"] { border-left-color: var(--col-red); }
+    .kb-card[data-color="green"] { border-left-color: var(--col-green); }
+    .kb-card[data-color="amber"] { border-left-color: var(--col-amber); }
+    .kb-card[data-color="slate"] { border-left-color: var(--col-slate); }
+
+    .kb-card-title {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+    }
+    .kb-card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+    .kb-card-actions {
+      display: inline-flex;
+      gap: 0.25rem;
+    }
+    .kb-mini-btn {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.14rem 0.38rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-paper);
+      color: var(--text-main);
+      border-radius: 2px;
+      cursor: pointer;
+    }
+    .kb-mini-btn:hover { border-color: var(--brand-navy); }
+
+    .kb-status-msg {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .kb-import-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.6rem;
+      display: none;
+    }
+    .kb-import-box.is-visible { display: block; }
+    .kb-textarea {
+      width: 100%;
+      min-height: 86px;
+      font-family: monospace;
+      font-size: 0.8rem;
+      padding: 0.5rem;
+      border: 1px solid var(--border-subtle);
+      margin: 0.5rem 0;
+    }
+
+    .trust-section { margin: 2rem 0; }
+    .trust-section h2 { font-size: 1.45rem; color: var(--brand-navy); margin-bottom: 0.75rem; }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1rem 0 1.6rem;
+    }
+    .trust-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--accent-red);
+      padding: 1.05rem 1.15rem;
+    }
+    .trust-card h3 { font-size: 1rem; color: var(--brand-navy); margin-bottom: 0.35rem; }
+    .trust-card p { font-family: var(--font-sans); font-size: 0.87rem; line-height: 1.55; margin: 0; }
+
+    @media (max-width: 900px) {
+      .kb-board { grid-template-columns: repeat(2, 1fr); }
+      .kb-add-bar { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .kb-board { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .site-header, .site-footer, .tool-lang-bar, .kb-toolbar, .kb-add-bar, .kb-import-box, .kb-card-actions, .trust-section, .index-card {
+        display: none !important;
+      }
+      .doc-sheet { box-shadow: none; border: none; padding: 0; }
+      .kb-board { grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+    }
+    .kb-lbl {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="kb-wide">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <div class="tool-lang-bar">
+          <span class="eyebrow" id="ui-eyebrow">Tool 6 · Daily &amp; Workshop Kanban Board</span>
+        </div>
+
+        <h1 id="ui-title">Monday-Morning Kanban Board for Small Teams</h1>
+        <p class="doc-lead" id="ui-lead">
+          Built for your 15-minute Daily on screen-share, workshops, and team walls before buying complex software. Honest note: this board has no server or multi-user live sync; share updates via a 1-click link, CSV (Excel), or clipboard text.
+        </p>
+
+        <div class="kb-toolbar">
+          <div class="kb-group">
+            <label for="sel-template" class="kb-lbl" id="lbl-tpl">Template:</label>
+            <select id="sel-template" class="kb-select">
+              <option value="service" id="tpl-service">Spare Parts &amp; Service</option>
+              <option value="procurement" id="tpl-proc">Procurement &amp; Supply</option>
+              <option value="hr" id="tpl-hr">HR &amp; Recruiting</option>
+              <option value="empty" id="tpl-empty">Empty Board</option>
+            </select>
+            <label for="sel-wip" class="kb-lbl" id="lbl-wip">WIP limit:</label>
+            <select id="sel-wip" class="kb-select">
+              <option value="2">2</option>
+              <option value="3" selected>3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="99">Off</option>
+            </select>
+          </div>
+
+          <div class="kb-group">
+            <button type="button" class="kb-btn is-navy" id="btn-share">Copy Board Link</button>
+            <button type="button" class="kb-btn" id="btn-csv">Export CSV</button>
+            <button type="button" class="kb-btn" id="btn-toggle-import">Import Text / CSV</button>
+            <button type="button" class="kb-btn" id="btn-print">Print</button>
+            <span class="kb-status-msg" id="kb-status"></span>
+          </div>
+        </div>
+
+        <div class="kb-import-box" id="kb-import-box">
+          <label for="kb-import-text" class="kb-lbl" id="lbl-import">Paste CSV (Column;Title;Owner;Color) to restore a board without file blockers:</label>
+          <textarea id="kb-import-text" class="kb-textarea" placeholder="doing;Confirm compressor shipment;George;red"></textarea>
+          <button type="button" class="kb-btn is-primary" id="btn-run-import">Load Into Board</button>
+        </div>
+
+        <form class="kb-add-bar" id="kb-add-form">
+          <input type="text" class="kb-input" id="in-card-title" placeholder="New card (e.g. Clear 38 overdue cruise requests)" required>
+          <input type="text" class="kb-input" id="in-card-owner" placeholder="Owner / Team">
+          <div class="color-dots" role="group" aria-label="Card colour">
+            <button type="button" class="c-dot c-navy" data-pick="navy" aria-pressed="true" title="Standard"></button>
+            <button type="button" class="c-dot c-red" data-pick="red" aria-pressed="false" title="Urgent / Blocker"></button>
+            <button type="button" class="c-dot c-green" data-pick="green" aria-pressed="false" title="Smooth / Service"></button>
+            <button type="button" class="c-dot c-amber" data-pick="amber" aria-pressed="false" title="Waiting / Review"></button>
+            <button type="button" class="c-dot c-slate" data-pick="slate" aria-pressed="false" title="Routine"></button>
+          </div>
+          <button type="submit" class="kb-btn is-primary" id="btn-add-card">Add Card</button>
+        </form>
+
+        <section class="kb-board" id="kb-board" aria-label="Kanban Board">
+          <div class="kb-col" data-col="todo">
+            <div class="kb-col-head"><span id="col-todo-lbl">Backlog</span><span id="cnt-todo">0</span></div>
+            <div class="kb-list" id="list-todo"></div>
+          </div>
+          <div class="kb-col" data-col="doing" id="col-doing-box">
+            <div class="kb-col-head"><span id="col-doing-lbl">In Progress</span><span id="cnt-doing">0 / 3</span></div>
+            <div class="kb-wip-warn" id="wip-warn">WIP limit exceeded: finish started work first.</div>
+            <div class="kb-list" id="list-doing"></div>
+          </div>
+          <div class="kb-col" data-col="waiting">
+            <div class="kb-col-head"><span id="col-wait-lbl">Waiting On...</span><span id="cnt-waiting">0</span></div>
+            <div class="kb-list" id="list-waiting"></div>
+          </div>
+          <div class="kb-col" data-col="done">
+            <div class="kb-col-head"><span id="col-done-lbl">Done</span><span id="cnt-done">0</span></div>
+            <div class="kb-list" id="list-done"></div>
+          </div>
+        </section>
+
+        <section class="trust-section" aria-labelledby="trust-heading">
+          <h2 id="trust-heading">Why Start Here Before Buying Complex Software?</h2>
+          <div class="trust-grid">
+            <div class="trust-card">
+              <h3 id="tc1-h">Honest Scope (Screen-Share &amp; Wall)</h3>
+              <p id="tc1-p">No cloud database, no login, and no simultaneous multi-PC sync. Designed for your 15-minute Daily on screen-share or whiteboard before spending budget on enterprise tools.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc2-h">Colour + WIP Limit = Instant Clarity</h3>
+              <p id="tc2-p">Drag cards across columns, mark urgent bottlenecks in red, and let the WIP limit warn you when too many tasks are started at once.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc3-h">Firewall-Safe Save &amp; Share</h3>
+              <p id="tc3-p">Zero cookies and zero tracking. Share a snapshot link in team chat, export a standard Excel CSV, or paste plain text without triggering IT security blockers.</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="index-card" aria-labelledby="bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="bridge-title">Pair This Board With a 15-Minute Daily</h3>
+          <p id="bridge-body">
+            In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), one honest board on the wall ends months of polite green status reports.
+          </p>
+          <p>
+            <a href="/scrum-tools/daily-timer/" id="bridge-timer">Open 15-Min Daily Timer</a> &middot;
+            <a href="/sample/" id="bridge-sample">Read Chapter 1 Sample</a> &middot;
+            <a href="/scrum-tools/" id="back-tools">All Free Tools</a>
+          </p>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span id="footer-copy">&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/" id="footer-book-link">The Book</a>
+          <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="group" aria-label="Language switcher">
+          <span>Language:</span>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var COLS = ['todo', 'doing', 'waiting', 'done'];
+      var COLORS = ['navy', 'red', 'green', 'amber', 'slate'];
+
+      var templates = {
+        service: {
+          en: [
+            { col: 'doing', title: '38 overdue cruise spare-part requests', owner: 'George', color: 'red' },
+            { col: 'doing', title: 'Confirm compressor dispatch for Bay of Biscay', owner: 'Claire', color: 'green' },
+            { col: 'waiting', title: 'Supplier customs clearance #412', owner: 'Logistics', color: 'amber' },
+            { col: 'todo', title: 'Update Friday afternoon handoff checklist', owner: 'Amanda', color: 'navy' },
+            { col: 'done', title: 'Flag VIP ship downtime on main board', owner: 'Janet', color: 'slate' }
+          ],
+          de: [
+            { col: 'doing', title: '38 überfällige Kreuzfahrt-Ersatzteilanfragen', owner: 'George', color: 'red' },
+            { col: 'doing', title: 'Kompressor-Versand für Biskaya bestätigen', owner: 'Claire', color: 'green' },
+            { col: 'waiting', title: 'Zollfreigabe Lieferant #412', owner: 'Logistik', color: 'amber' },
+            { col: 'todo', title: 'Freitag-Übergabeliste aktualisieren', owner: 'Amanda', color: 'navy' },
+            { col: 'done', title: 'VIP-Schiffsausfall offen ans Board pinnen', owner: 'Janet', color: 'slate' }
+          ],
+          es: [
+            { col: 'doing', title: '38 pedidos urgentes de repuestos atrasados', owner: 'George', color: 'red' },
+            { col: 'doing', title: 'Confirmar envío de compresor al Golfo de Vizcaya', owner: 'Claire', color: 'green' },
+            { col: 'waiting', title: 'Despacho de aduana proveedor #412', owner: 'Logística', color: 'amber' },
+            { col: 'todo', title: 'Actualizar lista de relevo del viernes', owner: 'Amanda', color: 'navy' },
+            { col: 'done', title: 'Visibilizar incidencia VIP en el tablero', owner: 'Janet', color: 'slate' }
+          ],
+          pt: [
+            { col: 'doing', title: '38 pedidos urgentes de peças em atraso', owner: 'George', color: 'red' },
+            { col: 'doing', title: 'Confirmar envio do compressor para a Biscaia', owner: 'Claire', color: 'green' },
+            { col: 'waiting', title: 'Desalfandegamento fornecedor #412', owner: 'Logística', color: 'amber' },
+            { col: 'todo', title: 'Atualizar lista de passagem de sexta-feira', owner: 'Amanda', color: 'navy' },
+            { col: 'done', title: 'Assinalar paragem VIP no quadro', owner: 'Janet', color: 'slate' }
+          ]
+        },
+        procurement: {
+          en: [
+            { col: 'doing', title: 'Compare 3 packaging supplier quotes', owner: 'Anna', color: 'navy' },
+            { col: 'waiting', title: 'Contract clause sign-off', owner: 'Legal', color: 'red' },
+            { col: 'todo', title: 'Renew annual safety audit checklist', owner: 'Max', color: 'slate' },
+            { col: 'done', title: 'Close Q4 freight tender', owner: 'Anna', color: 'green' }
+          ],
+          de: [
+            { col: 'doing', title: '3 Angebote für Verpackungs-Lieferanten vergleichen', owner: 'Anna', color: 'navy' },
+            { col: 'waiting', title: 'Vertragsklausel freigeben lassen', owner: 'Recht', color: 'red' },
+            { col: 'todo', title: 'Jährliche Sicherheits-Checkliste prüfen', owner: 'Max', color: 'slate' },
+            { col: 'done', title: 'Fracht-Ausschreibung Q4 abschließen', owner: 'Anna', color: 'green' }
+          ],
+          es: [
+            { col: 'doing', title: 'Comparar 3 ofertas de embalaje', owner: 'Ana', color: 'navy' },
+            { col: 'waiting', title: 'Firma de cláusula contractual', owner: 'Legal', color: 'red' },
+            { col: 'todo', title: 'Revisar lista anual de seguridad', owner: 'Luis', color: 'slate' },
+            { col: 'done', title: 'Cerrar licitación de transporte Q4', owner: 'Ana', color: 'green' }
+          ],
+          pt: [
+            { col: 'doing', title: 'Comparar 3 propostas de embalagem', owner: 'Ana', color: 'navy' },
+            { col: 'waiting', title: 'Aprovação de cláusula contratual', owner: 'Jurídico', color: 'red' },
+            { col: 'todo', title: 'Rever lista anual de segurança', owner: 'Rui', color: 'slate' },
+            { col: 'done', title: 'Fechar concurso de transporte Q4', owner: 'Ana', color: 'green' }
+          ]
+        },
+        hr: {
+          en: [
+            { col: 'doing', title: 'Schedule final interview for Service Lead', owner: 'Sarah', color: 'green' },
+            { col: 'waiting', title: 'Workstation setup for Monday starter', owner: 'IT Desk', color: 'amber' },
+            { col: 'todo', title: 'Simplify 1-page onboarding plan', owner: 'Tom', color: 'navy' },
+            { col: 'done', title: 'Publish plain-language job ad', owner: 'Sarah', color: 'slate' }
+          ],
+          de: [
+            { col: 'doing', title: 'Abschlussgespräch Teamleitung Service planen', owner: 'Sarah', color: 'green' },
+            { col: 'waiting', title: 'Arbeitsplatz für Start am Montag einrichten', owner: 'IT-Desk', color: 'amber' },
+            { col: 'todo', title: '1-Seiten-Einarbeitungsplan entschlacken', owner: 'Tom', color: 'navy' },
+            { col: 'done', title: 'Stellenanzeige ohne Floskeln veröffentlichen', owner: 'Sarah', color: 'slate' }
+          ],
+          es: [
+            { col: 'doing', title: 'Cerrar entrevista final de responsable de servicio', owner: 'Sara', color: 'green' },
+            { col: 'waiting', title: 'Preparar equipo para incorporación del lunes', owner: 'Soporte', color: 'amber' },
+            { col: 'todo', title: 'Simplificar plan de bienvenida en 1 página', owner: 'Tomás', color: 'navy' },
+            { col: 'done', title: 'Publicar oferta sin tecnicismos', owner: 'Sara', color: 'slate' }
+          ],
+          pt: [
+            { col: 'doing', title: 'Agendar entrevista final de chefia de serviço', owner: 'Sara', color: 'green' },
+            { col: 'waiting', title: 'Preparar posto de trabalho para segunda-feira', owner: 'Suporte', color: 'amber' },
+            { col: 'todo', title: 'Simplificar plano de integração em 1 página', owner: 'Tomás', color: 'navy' },
+            { col: 'done', title: 'Publicar anúncio sem jargão', owner: 'Sara', color: 'slate' }
+          ]
+        },
+        empty: { en: [], de: [], es: [], pt: [] }
+      };
+
+      var uiDict = {
+        en: {
+          htmlLang: 'en', eyebrow: 'Tool 6 · Daily & Workshop Kanban Board',
+          title: 'Monday-Morning Kanban Board for Small Teams',
+          lead: 'Built for your 15-minute Daily on screen-share, workshops, and team walls before buying complex software. Honest note: this board has no server or multi-user live sync; share updates via a 1-click link, CSV (Excel), or clipboard text.',
+          navBook: 'The Book', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/', newsHref: '/scrum-news/', sheetHref: '/#scrum-cheatsheet',
+          lblTpl: 'Template:', tplService: 'Spare Parts & Service', tplProc: 'Procurement & Supply', tplHr: 'HR & Recruiting', tplEmpty: 'Empty Board',
+          lblWip: 'WIP limit:', btnShare: 'Copy Board Link', btnCsv: 'Export CSV', btnImp: 'Import Text / CSV', btnPrint: 'Print',
+          copied: 'Board link copied!',
+          lblImport: 'Paste CSV (Column;Title;Owner;Color) to restore a board without file blockers:', btnRunImp: 'Load Into Board',
+          phTitle: 'New card (e.g. Clear 38 overdue cruise requests)', phOwner: 'Owner / Team', btnAdd: 'Add Card',
+          colTodo: 'Backlog', colDoing: 'In Progress', colWait: 'Waiting On...', colDone: 'Done',
+          wipWarn: 'WIP limit exceeded: finish started work first.',
+          trustH: 'Why Start Here Before Buying Complex Software?',
+          tc1H: 'Honest Scope (Screen-Share & Wall)', tc1P: 'No cloud database, no login, and no simultaneous multi-PC sync. Designed for your 15-minute Daily on screen-share or whiteboard before spending budget on enterprise tools.',
+          tc2H: 'Colour + WIP Limit = Instant Clarity', tc2P: 'Drag cards across columns, mark urgent bottlenecks in red, and let the WIP limit warn you when too many tasks are started at once.',
+          tc3H: 'Firewall-Safe Save & Share', tc3P: 'Zero cookies and zero tracking. Share a snapshot link in team chat, export a standard Excel CSV, or paste plain text without triggering IT security blockers.',
+          bridgeTitle: 'Pair This Board With a 15-Minute Daily',
+          bridgeBody: 'In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), one honest board on the wall ends months of polite green status reports.',
+          bridgeTimer: 'Open 15-Min Daily Timer', bridgeSample: 'Read Chapter 1 Sample', backTools: 'All Free Tools'
+        },
+        de: {
+          htmlLang: 'de', eyebrow: 'Tool 6 · Daily- & Workshop-Kanban-Board',
+          title: 'Montagmorgen-Kanban-Board für kleine Teams',
+          lead: 'Gebaut für euer 15-Minuten-Daily per Bildschirm-Teilen, Workshops und die Teamwand, bevor ihr teure Software mietet. Ehrlicher Hinweis: Dieses Board hat keinen Server und keinen Live-Sync zwischen mehreren PCs; Übergabe läuft per 1-Klick-Link, Excel-CSV oder Text.',
+          navBook: 'Das Buch', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/de/', newsHref: '/de/scrum-news/', sheetHref: '/de/#scrum-cheatsheet',
+          lblTpl: 'Vorlage:', tplService: 'Ersatzteile & Service', tplProc: 'Einkauf & Beschaffung', tplHr: 'HR & Recruiting', tplEmpty: 'Leeres Board',
+          lblWip: 'WIP-Limit:', btnShare: 'Board-Link kopieren', btnCsv: 'CSV-Export (Excel)', btnImp: 'Text / CSV laden', btnPrint: 'Drucken',
+          copied: 'Board-Link kopiert!',
+          lblImport: 'CSV-Zeilen einfügen (Spalte;Titel;Person;Farbe) ohne Datei-Download:', btnRunImp: 'Ins Board laden',
+          phTitle: 'Neue Karte (z. B. 38 offene Schiffsanfragen klären)', phOwner: 'Person / Team', btnAdd: 'Karte anlegen',
+          colTodo: 'Offen (Backlog)', colDoing: 'In Arbeit', colWait: 'Wartet auf ...', colDone: 'Fertig (Done)',
+          wipWarn: 'WIP-Limit überschritten: erst Angefangenes beenden.',
+          trustH: 'Warum einfach starten statt sofort Software mieten?',
+          tc1H: 'Ehrlicher Rahmen (Daily & Teamwand)', tc1P: 'Keine Cloud-Datenbank, kein Login, kein gleichzeitiges Live-Tippen von verschiedenen PCs. Ideal für euer 15-Minuten-Daily per Screen-Share oder Beamer.',
+          tc2H: 'Farben + WIP-Limit = Sofort-Überblick', tc2P: 'Ziehe Karten per Drag & Drop in die nächste Spalte, markiere Engpässe rot und nutze das WIP-Limit gegen zu viel Parallel-Arbeit.',
+          tc3H: 'Firewall-sicher teilen & sichern', tc3P: 'Keine Cookies, kein Tracking, kein .json-Download. Teile den Stand per Link im Chat, exportiere eine normale Excel-CSV oder kopiere reinen Text.',
+          bridgeTitle: 'Perfekt zusammen mit dem 15-Minuten-Daily',
+          bridgeBody: 'In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) beendet ein einziges ehrliches Board an der Wand monatelange grüne Scheinberichte.',
+          bridgeTimer: '15-Minuten Daily-Timer öffnen', bridgeSample: 'Kapitel 1 Leseprobe (EN)', backTools: 'Alle kostenlosen Tools'
+        },
+        es: {
+          htmlLang: 'es', eyebrow: 'Herramienta 6 · Tablero Kanban para Daily y talleres',
+          title: 'Tablero Kanban sencillo para equipos pequeños',
+          lead: 'Pensado para tu Daily de 15 minutos compartiendo pantalla o en talleres antes de pagar software complejo. Aviso honesto: no tiene servidor ni sincronización simultánea; comparte avances por enlace, CSV (Excel) o texto.',
+          navBook: 'El libro', navNews: 'Noticias', navTools: 'Herramientas', navSheet: 'Hoja resumen',
+          bookHref: '/es/', newsHref: '/es/scrum-news/', sheetHref: '/es/#scrum-cheatsheet',
+          lblTpl: 'Plantilla:', tplService: 'Repuestos y servicio', tplProc: 'Compras y suministro', tplHr: 'RR. HH. y selección', tplEmpty: 'Tablero vacío',
+          lblWip: 'Límite WIP:', btnShare: 'Copiar enlace', btnCsv: 'Exportar CSV', btnImp: 'Importar CSV / texto', btnPrint: 'Imprimir',
+          copied: '¡Enlace copiado!',
+          lblImport: 'Pega líneas CSV (Columna;Título;Responsable;Color):', btnRunImp: 'Cargar en el tablero',
+          phTitle: 'Nueva tarjeta (ej. Desbloquear 38 pedidos)', phOwner: 'Responsable / Área', btnAdd: 'Añadir tarjeta',
+          colTodo: 'Pendiente', colDoing: 'En curso', colWait: 'En espera de...', colDone: 'Hecho (Done)',
+          wipWarn: 'Límite WIP superado: termina lo empezado primero.',
+          trustH: '¿Por qué empezar aquí antes de contratar software?',
+          tc1H: 'Uso honesto (pantalla compartida y pared)', tc1P: 'Sin base de datos en la nube ni sincronización simultánea. Ideal para la Daily de 15 minutos compartiendo pantalla o en pizarra.',
+          tc2H: 'Colores + límite WIP = claridad inmediata', tc2P: 'Arrastra tarjetas entre columnas, marca bloqueos en rojo y evita abrir diez frentes a la vez.',
+          tc3H: 'Seguro ante cortafuegos', tc3P: 'Sin cookies ni rastreo. Comparte por enlace, exporta CSV compatible con Excel o copia texto limpio.',
+          bridgeTitle: 'Combínalo con una Daily de 15 minutos',
+          bridgeBody: 'En <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), un tablero honesto en la pared acaba con meses de informes maquillados.',
+          bridgeTimer: 'Abrir temporizador Daily', bridgeSample: 'Leer Capítulo 1 (EN)', backTools: 'Todas las herramientas'
+        },
+        pt: {
+          htmlLang: 'pt', eyebrow: 'Ferramenta 6 · Quadro Kanban para Daily e workshops',
+          title: 'Quadro Kanban simples para pequenas equipas',
+          lead: 'Feito para a Daily de 15 minutos em partilha de ecrã ou workshops antes de comprar software complexo. Nota honesta: não tem servidor nem sincronização simultânea; partilha o estado por ligação, CSV (Excel) ou texto.',
+          navBook: 'O livro', navNews: 'Notícias', navTools: 'Ferramentas', navSheet: 'Folha resumo',
+          bookHref: '/pt/', newsHref: '/pt/scrum-news/', sheetHref: '/pt/#scrum-cheatsheet',
+          lblTpl: 'Modelo:', tplService: 'Peças e apoio', tplProc: 'Compras e logística', tplHr: 'RH e recrutamento', tplEmpty: 'Quadro vazio',
+          lblWip: 'Limite WIP:', btnShare: 'Copiar ligação', btnCsv: 'Exportar CSV', btnImp: 'Importar CSV / texto', btnPrint: 'Imprimir',
+          copied: 'Ligação copiada!',
+          lblImport: 'Cola linhas CSV (Coluna;Título;Responsável;Cor):', btnRunImp: 'Carregar no quadro',
+          phTitle: 'Novo cartão (ex. Resolver 38 pedidos atrasados)', phOwner: 'Responsável / Área', btnAdd: 'Adicionar cartão',
+          colTodo: 'Por fazer', colDoing: 'Em curso', colWait: 'À espera de...', colDone: 'Concluído (Done)',
+          wipWarn: 'Limite de WIP excedido: fecha primeiro o que já começou.',
+          trustH: 'Porque começar aqui antes de contratar software?',
+          tc1H: 'Âmbito honesto (partilha de ecrã e parede)', tc1P: 'Sem base de dados na nuvem nem sincronização simultânea. Ideal para a Daily de 15 minutos em videochamada ou projetor.',
+          tc2H: 'Cores + limite WIP = clareza imediata', tc2P: 'Arrasta cartões entre colunas, marca bloqueios a vermelho e evita abrir dez tarefas ao mesmo tempo.',
+          tc3H: 'Seguro perante firewalls', tc3P: 'Sem cookies nem rastreio. Partilha por ligação, exporta CSV para Excel ou cola texto simples.',
+          bridgeTitle: 'Combina este quadro com uma Daily de 15 minutos',
+          bridgeBody: 'Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), um quadro honesto na parede acaba com meses de relatórios pintados de verde.',
+          bridgeTimer: 'Abrir temporizador Daily', bridgeSample: 'Ler Capítulo 1 (EN)', backTools: 'Todas as ferramentas'
+        }
+      };
+
+      var state = { lang: 'en', wip: 3, pickColor: 'navy', cards: [], dragId: null, nextId: 1 };
+
+      function cloneCards(list) {
+        return list.map(function (c) {
+          return { id: state.nextId++, col: c.col, title: c.title, owner: c.owner || '', color: c.color || 'navy' };
+        });
+      }
+
+      function encodeBoardToUrl() {
+        var payload = JSON.stringify({ w: state.wip, c: state.cards.map(function (x) { return [x.col, x.title, x.owner, x.color]; }) });
+        var bytes = new TextEncoder().encode(payload);
+        var bin = '';
+        for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function decodeBoardFromUrl(b64) {
+        var norm = b64.replace(/-/g, '+').replace(/_/g, '/');
+        var bin = atob(norm);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        var obj = JSON.parse(new TextDecoder().decode(bytes));
+        if (obj && Array.isArray(obj.c)) {
+          state.wip = parseInt(obj.w, 10) || 3;
+          document.getElementById('sel-wip').value = String(state.wip);
+          state.cards = obj.c.map(function (arr) {
+            return {
+              id: state.nextId++,
+              col: COLS.indexOf(arr[0]) !== -1 ? arr[0] : 'todo',
+              title: String(arr[1] || '').slice(0, 140),
+              owner: String(arr[2] || '').slice(0, 40),
+              color: COLORS.indexOf(arr[3]) !== -1 ? arr[3] : 'navy'
+            };
+          });
+          return true;
+        }
+        return false;
+      }
+
+      function renderBoard() {
+        COLS.forEach(function (col) {
+          var listEl = document.getElementById('list-' + col);
+          listEl.innerHTML = '';
+          var colCards = state.cards.filter(function (c) { return c.col === col; });
+
+          if (col === 'doing') {
+            var wipText = state.wip >= 99 ? String(colCards.length) : (colCards.length + ' / ' + state.wip);
+            document.getElementById('cnt-doing').textContent = wipText;
+            document.getElementById('col-doing-box').classList.toggle('is-wip-over', state.wip < 99 && colCards.length > state.wip);
+          } else {
+            document.getElementById('cnt-' + col).textContent = String(colCards.length);
+          }
+
+          colCards.forEach(function (card) {
+            var el = document.createElement('div');
+            el.className = 'kb-card';
+            el.setAttribute('draggable', 'true');
+            el.setAttribute('data-id', String(card.id));
+            el.setAttribute('data-color', card.color);
+
+            el.addEventListener('dragstart', function (e) {
+              state.dragId = card.id;
+              el.classList.add('is-dragging');
+              if (e.dataTransfer) {
+                e.dataTransfer.effectAllowed = 'move';
+                e.dataTransfer.setData('text/plain', String(card.id));
+              }
+            });
+            el.addEventListener('dragend', function () {
+              state.dragId = null;
+              el.classList.remove('is-dragging');
+            });
+
+            var titleDiv = document.createElement('div');
+            titleDiv.className = 'kb-card-title';
+            titleDiv.textContent = card.title;
+            el.appendChild(titleDiv);
+
+            var foot = document.createElement('div');
+            foot.className = 'kb-card-foot';
+
+            var ownerSpan = document.createElement('span');
+            ownerSpan.textContent = card.owner || '';
+            foot.appendChild(ownerSpan);
+
+            var acts = document.createElement('span');
+            acts.className = 'kb-card-actions';
+
+            var colIdx = COLS.indexOf(card.col);
+            if (colIdx > 0) {
+              var prevB = document.createElement('button');
+              prevB.type = 'button';
+              prevB.className = 'kb-mini-btn';
+              prevB.textContent = '<';
+              prevB.setAttribute('aria-label', 'Move left');
+              prevB.addEventListener('click', function () { card.col = COLS[colIdx - 1]; renderBoard(); });
+              acts.appendChild(prevB);
+            }
+
+            var colB = document.createElement('button');
+            colB.type = 'button';
+            colB.className = 'kb-mini-btn';
+            colB.textContent = '●';
+            colB.setAttribute('aria-label', 'Cycle colour');
+            colB.addEventListener('click', function () {
+              card.color = COLORS[(COLORS.indexOf(card.color) + 1) % COLORS.length];
+              renderBoard();
+            });
+            acts.appendChild(colB);
+
+            if (colIdx < COLS.length - 1) {
+              var nextB = document.createElement('button');
+              nextB.type = 'button';
+              nextB.className = 'kb-mini-btn';
+              nextB.textContent = '>';
+              nextB.setAttribute('aria-label', 'Move right');
+              nextB.addEventListener('click', function () { card.col = COLS[colIdx + 1]; renderBoard(); });
+              acts.appendChild(nextB);
+            }
+
+            var delB = document.createElement('button');
+            delB.type = 'button';
+            delB.className = 'kb-mini-btn';
+            delB.textContent = '×';
+            delB.setAttribute('aria-label', 'Delete card');
+            delB.addEventListener('click', function () {
+              state.cards = state.cards.filter(function (c) { return c.id !== card.id; });
+              renderBoard();
+            });
+            acts.appendChild(delB);
+
+            foot.appendChild(acts);
+            el.appendChild(foot);
+            listEl.appendChild(el);
+          });
+        });
+      }
+
+      document.querySelectorAll('.kb-col').forEach(function (colEl) {
+        colEl.addEventListener('dragover', function (e) {
+          e.preventDefault();
+          colEl.classList.add('is-over');
+        });
+        colEl.addEventListener('dragleave', function () {
+          colEl.classList.remove('is-over');
+        });
+        colEl.addEventListener('drop', function (e) {
+          e.preventDefault();
+          colEl.classList.remove('is-over');
+          var targetCol = colEl.getAttribute('data-col');
+          var id = state.dragId || (e.dataTransfer ? parseInt(e.dataTransfer.getData('text/plain'), 10) : null);
+          var card = state.cards.find(function (c) { return c.id === id; });
+          if (card && targetCol) {
+            card.col = targetCol;
+            renderBoard();
+          }
+        });
+      });
+
+      function applyLang(lang) {
+        state.lang = uiDict[lang] ? lang : 'en';
+        var t = uiDict[state.lang];
+        document.documentElement.lang = t.htmlLang;
+
+        document.querySelectorAll('.lang-pill').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang') === state.lang ? 'true' : 'false');
+        });
+        document.getElementById('ui-eyebrow').textContent = t.eyebrow;
+        document.getElementById('ui-title').textContent = t.title;
+        document.getElementById('ui-lead').textContent = t.lead;
+        document.getElementById('nav-book').textContent = t.navBook;
+        document.getElementById('nav-book').setAttribute('href', t.bookHref);
+        document.getElementById('nav-news').textContent = t.navNews;
+        document.getElementById('nav-news').setAttribute('href', t.newsHref);
+        document.getElementById('nav-tools').textContent = t.navTools;
+        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-sheet').textContent = t.navSheet;
+        document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
+
+        document.getElementById('lbl-tpl').textContent = t.lblTpl;
+        document.getElementById('tpl-service').textContent = t.tplService;
+        document.getElementById('tpl-proc').textContent = t.tplProc;
+        document.getElementById('tpl-hr').textContent = t.tplHr;
+        document.getElementById('tpl-empty').textContent = t.tplEmpty;
+        document.getElementById('lbl-wip').textContent = t.lblWip;
+        document.getElementById('btn-share').textContent = t.btnShare;
+        document.getElementById('btn-csv').textContent = t.btnCsv;
+        document.getElementById('btn-toggle-import').textContent = t.btnImp;
+        document.getElementById('btn-print').textContent = t.btnPrint;
+        document.getElementById('lbl-import').textContent = t.lblImport;
+        document.getElementById('btn-run-import').textContent = t.btnRunImp;
+
+        document.getElementById('in-card-title').placeholder = t.phTitle;
+        document.getElementById('in-card-owner').placeholder = t.phOwner;
+        document.getElementById('btn-add-card').textContent = t.btnAdd;
+
+        document.getElementById('col-todo-lbl').textContent = t.colTodo;
+        document.getElementById('col-doing-lbl').textContent = t.colDoing;
+        document.getElementById('col-wait-lbl').textContent = t.colWait;
+        document.getElementById('col-done-lbl').textContent = t.colDone;
+        document.getElementById('wip-warn').textContent = t.wipWarn;
+
+        document.getElementById('trust-heading').textContent = t.trustH;
+        document.getElementById('tc1-h').textContent = t.tc1H;
+        document.getElementById('tc1-p').textContent = t.tc1P;
+        document.getElementById('tc2-h').textContent = t.tc2H;
+        document.getElementById('tc2-p').textContent = t.tc2P;
+        document.getElementById('tc3-h').textContent = t.tc3H;
+        document.getElementById('tc3-p').textContent = t.tc3P;
+
+        document.getElementById('bridge-title').textContent = t.bridgeTitle;
+        document.getElementById('bridge-body').innerHTML = t.bridgeBody;
+        document.getElementById('bridge-timer').textContent = t.bridgeTimer;
+        document.getElementById('bridge-timer').setAttribute('href', '/scrum-tools/daily-timer/?lang=' + state.lang);
+        document.getElementById('bridge-sample').textContent = t.bridgeSample;
+        document.getElementById('back-tools').textContent = t.backTools;
+        document.getElementById('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+      }
+
+      document.querySelectorAll('[data-pick]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.pickColor = btn.getAttribute('data-pick');
+          document.querySelectorAll('[data-pick]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+        });
+      });
+
+      document.getElementById('kb-add-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var title = document.getElementById('in-card-title').value.trim();
+        var owner = document.getElementById('in-card-owner').value.trim();
+        if (!title) return;
+        state.cards.unshift({ id: state.nextId++, col: 'todo', title: title, owner: owner, color: state.pickColor });
+        document.getElementById('in-card-title').value = '';
+        document.getElementById('in-card-owner').value = '';
+        renderBoard();
+      });
+
+      document.getElementById('sel-template').addEventListener('change', function () {
+        var key = this.value;
+        state.cards = cloneCards(templates[key][state.lang] || templates[key].en);
+        renderBoard();
+      });
+
+      document.getElementById('sel-wip').addEventListener('change', function () {
+        state.wip = parseInt(this.value, 10) || 3;
+        renderBoard();
+      });
+
+      document.getElementById('btn-share').addEventListener('click', function () {
+        var url = new URL(window.location.href);
+        url.searchParams.set('lang', state.lang);
+        url.searchParams.set('b', encodeBoardToUrl());
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url.toString());
+        }
+        var st = document.getElementById('kb-status');
+        st.textContent = uiDict[state.lang].copied;
+        setTimeout(function () { st.textContent = ''; }, 2400);
+      });
+
+      document.getElementById('btn-csv').addEventListener('click', function () {
+        var rows = ['Column;Title;Owner;Color'];
+        state.cards.forEach(function (c) {
+          rows.push([c.col, c.title.replace(/;/g, ','), c.owner.replace(/;/g, ','), c.color].join(';'));
+        });
+        var blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8' });
+        var link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'kanban-board-carloslucas.csv';
+        link.click();
+      });
+
+      document.getElementById('btn-toggle-import').addEventListener('click', function () {
+        document.getElementById('kb-import-box').classList.toggle('is-visible');
+      });
+
+      document.getElementById('btn-run-import').addEventListener('click', function () {
+        var raw = document.getElementById('kb-import-text').value.trim();
+        if (!raw) return;
+        var parsed = [];
+        raw.split(/\r?\n/).forEach(function (line) {
+          var parts = line.split(';');
+          if (parts.length < 2 || parts[0].toLowerCase() === 'column') return;
+          var col = COLS.indexOf(parts[0].trim().toLowerCase()) !== -1 ? parts[0].trim().toLowerCase() : 'todo';
+          var title = (parts[1] || '').trim();
+          var owner = (parts[2] || '').trim();
+          var color = COLORS.indexOf((parts[3] || '').trim().toLowerCase()) !== -1 ? parts[3].trim().toLowerCase() : 'navy';
+          if (title) parsed.push({ id: state.nextId++, col: col, title: title, owner: owner, color: color });
+        });
+        if (parsed.length > 0) {
+          state.cards = parsed;
+          renderBoard();
+          document.getElementById('kb-import-box').classList.remove('is-visible');
+        }
+      });
+
+      document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
+
+      document.querySelectorAll('.lang-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang');
+          var url = new URL(window.location.href);
+          url.searchParams.set('lang', lang);
+          window.history.replaceState({}, '', url.toString());
+          applyLang(lang);
+        });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initLang = params.get('lang');
+      applyLang(uiDict[initLang] ? initLang : 'en');
+
+      var bParam = params.get('b');
+      if (!bParam || !decodeBoardFromUrl(bParam)) {
+        state.cards = cloneCards(templates.service[state.lang]);
+      }
+      renderBoard();
+    })();
+  </script>
+</body>
+</html>

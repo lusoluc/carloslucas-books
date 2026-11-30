@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt | Carlos Lucas</title>
+  <meta name="description" content="Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML, Mermaid und alle 9 Diagrammtypen plus Swimlanes Scrum- und Fachabteilungen Arbeit sparen.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <meta property="og:title" content="Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt">
+  <meta property="og:description" content="Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML und Mermaid funktionieren, wofür alle 9 Diagrammtypen plus Swimlanes gut sind und wie du sie in 60 Sekunden ohne Code testest.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt",
+    "description": "Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML und Mermaid funktionieren, wofür alle 9 Diagrammtypen plus Swimlanes gut sind und wie du sie in 60 Sekunden ohne Code testest.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt",
+        "item": "https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 1040px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3.1rem 3.5rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 78ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: var(--accent-red-hover); color: #FFFFFF; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Praxis-Leitfaden · Prozess- & UML-Diagramme</span>
+          <h1>Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid & alle 9 Diagrammtypen menschlich erklärt</h1>
+          <p class="article-lead">Du hast zwei Stunden lang Kästchen und Pfeile in PowerPoint ausgerichtet. Dann sagt jemand in der Runde: „Können wir da in der Mitte noch eine Freigabe einfügen?“ Zack, zwanzig Pfeile sind zerschossen. Genau aus diesem Ärger heraus entstanden PlantUML und Mermaid.</p>
+          <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 7 Min. Lesezeit</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>Montagmorgen in PowerPoint vs. „Diagramme als Text“</h2><p>2009 hatte der französische Entwickler Arnaud Roques genug vom ewigen Kästchen-Schieben und erfand <strong>PlantUML</strong>. Seine Idee war verblüffend einfach: Man beschreibt die Schritte als schlichten Text, und der Computer kümmert sich automatisch um saubere Linien. 2014 zog Knut Sveidqvist mit <strong>Mermaid</strong> nach, damit solche Diagramme direkt in Webseiten, Wikis und Markdown-Notizen erscheinen.</p><p>Für Fachabteilungen heißt das: Nie wieder schiefe Pfeile, und eine Änderung während eines Meetings dauert zehn Sekunden statt eines halben Nachmittags.</p><h2>Ehrlich abgewogen: Was bringt es, wo hakt es?</h2><ul><li><strong>Das gewinnst du:</strong> Immer saubere Abstände, blitzschnelle Änderungen im Workshop und keine teuren Lizenz-Dateien, die niemand öffnen kann.</li><li><strong>Hier stolpern Einsteiger:</strong> Vor einem leeren Textfenster PlantUML-Befehle tippen zu müssen schreckt Nicht-ITler ab. Außerdem schicken viele Online-Editoren vertrauliche Firmenabläufe an fremde Server. Darum haben wir die Klick-Oberfläche direkt davor gebaut, komplett lokal im Browser.</li></ul><aside class="inline-try-note"><p>Du willst direkt sehen, wie sich ein Ablauf beim Klicken selbst zeichnet? Probiere Swimlanes und eine 1-Tag-Wartezeit sofort aus: <a href="/scrum-tools/flow-builder/?lang=de">Prozess- & UML-Flow-Builder testen &rarr;</a></p></aside><h2>Alle 9 Diagrammtypen plus Swimlanes (ohne IT-Chinesisch)</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Diagrammtyp</th><th>Welche Frage beantwortet es?</th><th>Beispiel aus dem Büroalltag</th></tr></thead><tbody><tr><td><strong>Aktivität (+ Swimlanes)</strong></td><td>Was passiert Schritt für Schritt und welche Abteilung ist dran?</td><td>Eine Reklamation wandert von Service-Desk über Lager zu Logistik.</td></tr><tr><td><strong>Sequenzdiagramm</strong></td><td>Wer fragt wen, und wer wartet auf welche Antwort?</td><td>Kunde &rarr; Service-Desk &rarr; Lager prüft Teil #412.</td></tr><tr><td><strong>Zustandsdiagramm</strong></td><td>Welche Status durchläuft ein Vorgang bis zum Abschluss?</td><td>Neu &rarr; In Prüfung &rarr; Wartet 1 Tag &rarr; Erledigt.</td></tr><tr><td><strong>Anwendungsfall (Use Case)</strong></td><td>Wer nutzt ein System mit welchem Ziel?</td><td>Bewerber und HR-Leitung im Onboarding-Portal.</td></tr><tr><td><strong>Klassendiagramm</strong></td><td>Welche Geschäftsregeln verbinden unsere Stammdaten?</td><td>Eine Bestellung gehört immer zu einem Lieferanten und einer Rechnung.</td></tr><tr><td><strong>Objektdiagramm</strong></td><td>Wie sieht ein konkreter Einzelfall heute mit echten Zahlen aus?</td><td>auftrag412 : Bestellung mit Status = Offen und Tage = 3.</td></tr><tr><td><strong>Komponentendiagramm</strong></td><td>Welche Bereiche oder Systeme greifen ineinander?</td><td>Web-Portal &rarr; Auftragsservice &rarr; ERP-Anbindung.</td></tr><tr><td><strong>Verteilungsdiagramm</strong></td><td>Wo liegen und laufen unsere Werkzeuge technisch?</td><td>Büro-Browser &rarr; Cloud &rarr; Archiv-Datenbank.</td></tr><tr><td><strong>Zeitverlauf (Timing)</strong></td><td>Was passiert genau bei Minute 0, Minute 5 und Tag 1?</td><td>Eingangs-Check alle 5 Min. vs. Abholung nach 1 Tag.</td></tr></tbody></table></div><h2>Was das mit Scrum & „The Number on the Wall“ zu tun hat</h2><p>In <em>The Number on the Wall</em> merken George und Janet schnell: Ihre Leute arbeiten nicht zu langsam. Die Arbeit versickert in unsichtbaren Lücken zwischen Abteilungen, weil ein Vorgang zwei Tage unbemerkt auf dem falschen Schreibtisch liegt.</p><p>Sobald du <strong>Swimlanes</strong> nach Abteilungen einschaltest und ehrliche <strong>Wartezeiten</strong> („1 Tag warten“) einfügst, sieht jeder im Sprint Review oder in der Retrospektive auf einen Blick, wo die Zeit wirklich verloren geht.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">In 60 Sekunden selbst testen (100 % lokal, ohne Login)</h3>
+          <p>Öffne unseren Click-&-Drop-Builder, setze den Haken bei „Swimlanes (nach Rolle)“ und klicke auf „+ Warten (1 Tag)“ oder „+ Frequenz (5 Min.)“. Schau zu, wie Grafik und PlantUML-Code live entstehen, ohne dass Daten deinen Rechner verlassen.</p>
+          <a href="/scrum-tools/flow-builder/?lang=de" class="tool-cta-btn">Prozess- & UML-Flow-Builder testen</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Begleiter zu „The Number on the Wall“</h3>
+          <p>Alle kostenlosen Werkzeuge und Praxis-Leitfäden basieren auf <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/de/#scrum-cheatsheet" class="tool-cta">Kostenloses 1-Seiten-Cheat-Sheet & Warteliste</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/de/scrum-news/">&larr; Zurück zu allen News & Leitfäden</a>
+          <a href="/scrum-tools/?lang=de">Alle 9 kostenlosen Tools öffnen &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

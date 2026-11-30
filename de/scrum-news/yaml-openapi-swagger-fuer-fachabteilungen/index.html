@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen | Carlos Lucas</title>
+  <meta name="description" content="Warum Entwickler YAML statt Excel schicken, was GET, POST und required bedeuten und wie Scrum- und Fachabteilungen OpenAPI-Dateien sicher lokal lesen.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/">
+  <meta property="og:title" content="Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen">
+  <meta property="og:description" content="Warum Entwickler YAML statt Excel verschicken, was GET, POST und required für deinen Fachbereich wirklich bedeuten und wie du Dateien sicher lokal liest.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praxisnahes Scrum außerhalb der IT von Carlos Lucas">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261129">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen",
+    "description": "Warum Entwickler YAML statt Excel verschicken, was GET, POST und required für deinen Fachbereich wirklich bedeuten und wie du Dateien sicher lokal liest.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen",
+        "item": "https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"
+      }
+    ]
+  }
+]</script>
+  <style>
+    .page-article .container { max-width: 1040px; }
+    .page-article main { padding: 2.8rem 0 4.2rem; }
+    .article-sheet { padding: 3.1rem 3.5rem; }
+    @media (max-width: 680px) { .article-sheet { padding: 1.75rem 1.25rem; } }
+    .article-header { padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); }
+    .article-sheet h1 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); line-height: 1.15; margin-bottom: 0.95rem; }
+    .article-lead { font-size: 1.1rem; line-height: 1.65; color: var(--brand-navy); margin-bottom: 1rem; }
+    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); }
+    .article-prose h2 { font-size: clamp(1.3rem, 2.3vw, 1.6rem); margin-top: 2.2rem; margin-bottom: 0.85rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+    .article-prose p, .article-prose ul { max-width: 78ch; }
+    .article-prose li { margin-bottom: 0.5rem; }
+    .inline-try-note { margin: 1.5rem 0; padding: 0.95rem 1.15rem; background: #FFFDF9; border: 1px solid var(--border-subtle); border-left: 4px solid var(--brand-navy); border-radius: 3px; font-family: var(--font-sans); font-size: 0.92rem; }
+    .inline-try-note p { margin: 0; max-width: none; }
+    .inline-try-note a { font-weight: 700; color: var(--accent-red); text-decoration: none; }
+    .inline-try-note a:hover { text-decoration: underline; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1.35rem 0 1.75rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.5; background: var(--bg-card); }
+    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.85rem; border-bottom: 1px solid var(--border-subtle); }
+    .editorial-table th { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-navy); background: var(--bg-paper); }
+    .tool-callout { margin: 2.2rem 0; padding: 1.4rem 1.5rem; background: var(--bg-paper); border: 1px solid var(--border-subtle); border-left: 5px solid var(--accent-red); border-radius: 3px; }
+    .tool-callout h3 { margin: 0 0 0.5rem 0; color: var(--brand-navy); font-size: 1.08rem; }
+    .tool-callout p { margin: 0 0 0.9rem 0; font-size: 0.94rem; }
+    .tool-cta-btn { display: inline-block; font-family: var(--font-sans); font-size: 0.86rem; font-weight: 700; padding: 0.6rem 1.05rem; background: var(--accent-red); color: #FFFFFF; text-decoration: none; border-radius: 3px; }
+    .tool-cta-btn:hover { background: var(--accent-red-hover); color: #FFFFFF; }
+    .article-footer-nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--font-sans); font-size: 0.88rem; font-weight: 700; }
+  </style>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/?lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/scrum-news/yaml-openapi-swagger-for-business-teams/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/yaml-openapi-swagger-para-negocio/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Praxis-Leitfaden · Schnittstellen & Daten</span>
+          <h1>Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger & OpenAPI ohne Code verstehen</h1>
+          <p class="article-lead">Fünf Minuten vor dem Abstimmungs-Call landet eine Datei namens „bestell-api.yaml“ in deinem Postfach. Du öffnest sie, siehst hunderte eingerückte Zeilen und denkst: „Ich wollte doch nur wissen, welche Felder Pflicht sind!“ Genau dafür gibt es einen viel einfacheren Weg.</p>
+          <div class="article-meta">Von Carlos Lucas &middot; 29. November 2026 &middot; 6 Min. Lesezeit</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>Warum dir die IT keine Excel-Liste mehr schickt</h2><p>2001 entstand <strong>YAML</strong>, damit Datenstrukturen ohne sperrige Klammern lesbar bleiben. 2011 machte <strong>Swagger</strong> (heute <strong>OpenAPI</strong>) daraus den weltweiten Standard-Vertrag für Schnittstellen.</p><p>Der Vorteil: Es gibt genau eine verbindliche Wahrheit statt drei veralteter Word-Dateien. Der Nachteil: Für Nicht-ITler sieht rohes YAML trotzdem aus wie Programmcode, und vertrauliche Schnittstellen gehören nicht in öffentliche Web-Editoren.</p><h2>Vier Begriffe, mit denen du jede OpenAPI-Datei sofort verstehst</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Was dort steht</th><th>Was es für deinen Fachbereich bedeutet</th></tr></thead><tbody><tr><td><strong>GET</strong> (Grün)</td><td>Nur nachschauen (z. B. „Ist Teil #412 auf Lager?“). Es wird nichts verändert.</td></tr><tr><td><strong>POST</strong> (Blau)</td><td>Etwas Neues anlegen (z. B. „Neue Ersatzteil-Bestellung absenden“).</td></tr><tr><td><strong>PUT / PATCH</strong> (Gelb)</td><td>Einen bestehenden Vorgang ändern (z. B. Liefertermin anpassen).</td></tr><tr><td><strong>required: true</strong> (Rot)</td><td>Pflichtfeld: Wenn ihr das leer lasst, lehnt das System den Vorgang sofort ab.</td></tr></tbody></table></div><aside class="inline-try-note"><p>Liegt gerade eine .yaml- oder .json-Datei in deinem Postfach? Schau sie dir direkt als klare Tabelle an (100 % lokal): <a href="/scrum-tools/yaml-reader/?lang=de">Fachlichen YAML- & OpenAPI-Reader öffnen &rarr;</a></p></aside><h2>Warum das in Scrum ganze Sprints rettet</h2><p>Nichts bremst ein Team mehr aus als an Tag 6 eines Sprints zu merken, dass ein Pflichtfeld für die Kostenstelle fehlt, das niemand abgefragt hat. Wer die Pflichtfelder schon im Refinement gemeinsam prüft, spart sich tagelange Rückfragen.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">In 60 Sekunden selbst testen (100 % lokal, ohne Login)</h3>
+          <p>Öffne unseren YAML- & OpenAPI-Reader und klicke auf die Vorlage „Ersatzteil-Bestell-API“. Sieh sofort, wie aus trockenen Textzeilen klare Endpunkt-Karten mit roten „Pflichtfeld“-Markierungen werden.</p>
+          <a href="/scrum-tools/yaml-reader/?lang=de" class="tool-cta-btn">Fachlichen YAML- & OpenAPI-Reader öffnen</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Begleiter zu „The Number on the Wall“</h3>
+          <p>Alle kostenlosen Werkzeuge und Praxis-Leitfäden basieren auf <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/de/#scrum-cheatsheet" class="tool-cta">Kostenloses 1-Seiten-Cheat-Sheet & Warteliste</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Related links">
+          <a href="/de/scrum-news/">&larr; Zurück zu allen News & Leitfäden</a>
+          <a href="/scrum-tools/?lang=de">Alle 9 kostenlosen Tools öffnen &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/?lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/scrum-news/yaml-openapi-swagger-for-business-teams/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/yaml-openapi-swagger-para-negocio/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/" lang="pt-PT">PT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische und portugiesische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
