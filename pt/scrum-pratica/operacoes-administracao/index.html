@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum em Operações e Administração: Exemplo real de tramitação e backoffice | Carlos Lucas</title>
+  <meta name="description" content="Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/">
+  <meta property="og:title" content="Scrum em Operações e Administração: Exemplo real de tramitação e backoffice">
+  <meta property="og:description" content="Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum prático fora de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum em Operações e Administração: Exemplo real de tramitação e backoffice">
+  <meta name="twitter:description" content="Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum em Operações e Administração: Exemplo real de tramitação e backoffice",
+    "description": "Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "pt-PT",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/pt/scrum-claro/#glossary",
+      "name": "Scrum em claro"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "O livro",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum em claro",
+        "item": "https://carloslucas.de/pt/scrum-claro/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Operações e Administração",
+        "item": "https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/?lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-practice/operations-admin/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/operations-verwaltung/" lang="de">DE</a>
+          <a href="/es/scrum-practica/operaciones-administracion/" lang="es-ES">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/pt/">O livro</a> / <a href="/pt/scrum-news/">Notícias</a> / <a href="/pt/scrum-claro/">Scrum em claro</a> / <span>Operações e Administração</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum na prática · Área 3 de 10</span>
+          <h1>Scrum em Operações e Administração: Quando as urgências devoram qualquer plano</h1>
+          <p class="article-lead">Em 5 blocos desdobráveis: porque falham os planos mensais na tramitação, como funciona um Sprint operativo de 2 semanas e como um quadro 70/30 trava interrupções.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Por Carlos Lucas · 30 de novembro de 2026 · 6 min de leitura · Operações e Administração</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Desdobrar os 5 blocos</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Esboço animado · Quadro de duas pistas para Operações</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pausar animação</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Esboço animado de quadro: Quadro de duas pistas para operações e administração</title>
+            <desc id="svg-spoke-desc">Quadro de 4 colunas (Por fazer, Em curso máx. 3, Aguarda terceiros, Concluído) dividido em Pista 1 (70% planeado) e Pista 2 (30% urgências) com regra 1 entra = 1 sai.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. POR FAZER</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. EM CURSO (MÁX. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. AGUARDA TERCEIROS</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. CONCLUÍDO</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">PISTA 1 (70 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Trabalho</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">planeado</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">e atrasos</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Ficha alfândega</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Testar substituto</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">18 Notas crédito</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">11 fechadas, 7 ab.</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Aprovação &gt;500 EUR</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">3 casos piloto</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Campos vendas</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Espera 2 dias</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Regra EDI pronta</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">4 olhos OK</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">PISTA 2 (30 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Margem</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Urgências</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">URGENTE: Expedição</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Cliente Norte hoje</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Regra de proteção: Se a Pista 2 encher, vigora em todo o quadro «1 urgência entra = 1 cartão da Pista 1 sai».</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Esboço:</strong> Trabalho planeado (Pista 1) e urgências reais do dia (Pista 2) ficam visivelmente separados; a coluna 3 mostra esperas externas.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. O ponto de dor real</span>
+              <span class="praxis-step-preview">42 processos a meio na segunda de manhã, toda a equipa a 110 % e ganha sempre quem telefona mais alto.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalhes</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Segunda-feira às 8:30 na gestão de encomendas e administração. Quarenta e dois processos começados enchem sete secretárias: notas de crédito bloqueadas, seis reclamações sem guia de remessa, registos no ERP, três mensagens de vendas e um mapa urgente para a direção. Todos saltam de um foco para outro a cada vinte minutos.</p>
+            <p>Mesmo assim, às 11:00 liga um cliente-chave furioso por uma nota de crédito aberta há três semanas, e a limpeza de fornecedores duplicados prometida em janeiro desliza pela quarta vez.</p>
+            <p>Planos mensais falham em operações porque ignoram que convivem sempre dois mundos: reduzir atrasos e atender imprevistos diários. Enquanto ambos se esconderem em caixas de email privadas, manda o telefone mais ruidoso.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Um exemplo concreto de Sprint de 2 semanas</span>
+              <span class="praxis-step-preview">Equipa operativa de 8 pessoas: baixar 18 notas de crédito em atraso para zero e cortar aprovações de reclamações de 9 para 2 dias.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Ver backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Objetivo concreto do Sprint (Semanas 1 e 2)</div>
+              <p>Na próxima sexta-feira as 18 notas de crédito em atraso ficam contabilizadas e o novo circuito para reclamações acima de 500 euros corre sem telefonemas de cobrança.</p>
+            </div>
+            <p>A equipa assume apenas <strong>70 % do tempo líquido</strong> no <a href="/pt/scrum-claro/#sprint-backlog">Sprint Backlog</a>, deixando 30 % livres para urgências reais do dia.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Pacote no Backlog</th>
+                    <th>O que é feito em concreto</th>
+                    <th>Comprovadamente «concluído» na semana 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Fechar 18 notas de crédito</strong></td>
+                    <td>Agrupar causas, esclarecer diferenças e registar os 18 processos no ERP.</td>
+                    <td>Lista de pendentes a 0 casos &gt;14 dias; contabilidade confirma.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Circuito reclamações &gt;500 EUR</strong></td>
+                    <td>Definir fluxo numa página: quem verifica, documentos obrigatórios e prazo de aprovação.</td>
+                    <td>Guia afixado no escritório; 3 casos reais fechados sem telefonemas.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Campos obrigatórios vendas</strong></td>
+                    <td>Fixar 4 dados mínimos antes de qualquer encomenda entrar no backoffice (n.º pedido, morada, Incoterms, contacto).</td>
+                    <td>Acordado com direção comercial e ativo no formulário.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Folha de substituição alfândega</strong></td>
+                    <td>Resumir as 5 verificações críticas da especialista numa folha A4 e testá-la.</td>
+                    <td>Substituto despacha 2 envios reais sem erros.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Margem imprevistos diários (30 %)</strong></td>
+                    <td>Capacidade reservada para bloqueios de expedição, erros EDI e chamadas urgentes.</td>
+                    <td>Urgências resolvidas no próprio dia sem partir os 4 pacotes acima.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Comprovadamente feito na <a href="/pt/scrum-claro/#sprint-review">Revisão</a>:</strong> Sem percentagens maquilhadas: 18 notas de crédito a zero, prazo de reclamação reduzido de 9 para 2 dias e substituição real em alfândega pronta para férias.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Os 3 maiores entraves no terreno</span>
+              <span class="praxis-step-preview">Pedidos diretos a furar o quadro, monopólios de conhecimento e tempos de espera escondidos no email.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 entraves</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Entrave 1: Pedidos diretos fora do quadro.</strong> Uma chefia ou comercial liga ao contacto habitual («Vês isto em meia hora?»). Três por dia afundam o Sprint.</li>
+              <li><strong>Entrave 2: Conhecimento preso numa só pessoa.</strong> Alfândega ou regras antigas do ERP vivem numa só cabeça; uma ausência trava metade da unidade.</li>
+              <li><strong>Entrave 3: Esperas ocultas em emails privados.</strong> Cerca de 40 % do tempo perde-se à espera de respostas externas que ninguém vê até o cliente reclamar.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Três adaptações pragmáticas das regras</span>
+              <span class="praxis-step-preview">Margem 70/30 com «1 entra = 1 sai», coluna «Aguarda terceiros» com data e uma folha de substituição por Sprint.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 regras</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Adaptação 1: Margem fixa 70/30 + «1 entra = 1 sai»</h3>
+              <p>Planeia 70 % e guarda 30 % para imprevistos. Se transbordar, o <a href="/pt/scrum-claro/#product-owner">Product Owner</a> decide à vista que cartão planeado sai.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptação 2: Coluna própria «Aguarda terceiros»</h3>
+              <p>Todo o cartão pendente de outra área leva data na coluna 3. Na <a href="/pt/scrum-claro/#daily-scrum">Daily de 15 minutos</a> salta logo à vista o que espera há mais de 48 horas.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptação 3: Uma folha de substituição por Sprint</h3>
+              <p>Em vez de um manual de 80 páginas, documenta um processo crítico por Sprint numa só folha e testa-o em real.</p>
+            </div>
+            <div class="note-box">
+              <strong>Teste de 10 minutos na segunda:</strong> Conta hoje todos os processos a meio na caixa de entrada da equipa, escreve o número real na parede e limita a coluna «Em curso» com um <a href="/pt/scrum-claro/#wip-limit">limite WIP</a> de 3 pacotes.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Termos-chave e ferramentas práticas</span>
+              <span class="praxis-step-preview">Acessos diretos ao tradutor Scrum em claro, ferramentas locais gratuitas e guias complementares.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Ligações e guias</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Termos relevantes em Scrum em claro (abrem desdobrados):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/pt/scrum-claro/#sprint-ziel" class="hub-chip">Objetivo do Sprint</a>
+              <a href="/pt/scrum-claro/#product-backlog" class="hub-chip">Product Backlog</a>
+              <a href="/pt/scrum-claro/#daily-scrum" class="hub-chip">Daily Scrum</a>
+              <a href="/pt/scrum-claro/#wip-limit" class="hub-chip">Limite WIP</a>
+              <a href="/pt/scrum-claro/#definition-of-done" class="hub-chip">Definition of Done</a>
+              <a href="/pt/scrum-claro/#transparenz" class="hub-chip">Transparência</a>
+            </div>
+            <p><strong>Ferramentas gratuitas e guias relacionados:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/kanban-board/?lang=pt">Quadro Kanban de segunda-feira (100 % local)</a>: Monta o quadro de 4 colunas com alertas WIP em dois minutos.</li>
+              <li><a href="/scrum-tools/flow-builder/?lang=pt">Construtor de fluxos e processos</a>: Desenha o teu circuito de aprovação com pistas por papel e esperas visíveis.</li>
+              <li><a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/">Guia avançado: Scrum com 30 pessoas, 12 sistemas legacy e urgências</a></li>
+              <li><a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">38 tarefas na segunda? Porque um quadro simples vence software caro</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Vive o Scrum fora de TI como história</h3>
+              <p>Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa de peças sobresselentes em Hamburgo descobre o que muda quando caem os relatórios a verde e a cifra real vai para a parede.</p>
+              <div class="cta-row">
+                <a href="/pt/" class="cta-btn-primary">Conhecer The Number on the Wall</a>
+                <a href="/pt/#scrum-cheatsheet" class="cta-btn-secondary">Folha resumo gratuita (1 página)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegação principal">
+          <a href="/pt/scrum-claro/">&larr; Scrum em claro</a>
+          <a href="/pt/scrum-pratica/vendas/">Próxima área: 4. Vendas e Desenvolvimento de Negócio &rarr;</a>
+          <a href="/pt/scrum-news/">Todas as notícias e guias &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/?lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/scrum-claro/">Scrum em claro</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-practice/operations-admin/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/operations-verwaltung/" lang="de">DE</a>
+          <a href="/es/scrum-practica/operaciones-administracion/" lang="es-ES">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+        </div>
+        <span>Edição inglesa ativa. Edições em alemão, espanhol e português previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Vista compacta" : "Desdobrar os 5 blocos";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Ativar animação" : "Pausar animação";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

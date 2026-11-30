@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in Procurement &amp; Supply Chain: End Constant Firefighting | Carlos Lucas</title>
+  <meta name="description" content="How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+  <meta property="og:title" content="Scrum in Procurement &amp; Supply Chain: End Constant Firefighting">
+  <meta property="og:description" content="How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in Procurement &amp; Supply Chain: End Constant Firefighting">
+  <meta name="twitter:description" content="How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in Procurement & Supply Chain: End Constant Firefighting",
+    "description": "How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-practice/procurement-supply-chain/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/scrum-plain-english/#glossary",
+      "name": "Scrum in Plain English"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum in Plain English",
+        "item": "https://carloslucas.de/scrum-plain-english/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Procurement & Supply Chain",
+        "item": "https://carloslucas.de/scrum-practice/procurement-supply-chain/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/?lang=en" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/einkauf-supply-chain/" lang="de">DE</a>
+          <a href="/es/scrum-practica/compras-cadena-suministro/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <a href="/scrum-plain-english/">Scrum in Plain English</a> / <span>Procurement &amp; Supply Chain</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in Practice · Area 5 of 10</span>
+          <h1>Scrum in Procurement &amp; Supply Chain: Protect Strategic Sourcing From Daily Fires</h1>
+          <p class="article-lead">Compact in 5 collapsible blocks: why dual-sourcing always loses to daily expediting, how long tenders fit 2-week increments, and how a 60/40 board restores supply resilience.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">By Carlos Lucas · 30 November 2026 · 6 min read · Procurement &amp; Supply Chain</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Expand all 5 blocks</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animated Whiteboard Sketch · Procurement &amp; Supply Chain Board (60/40)</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pause animation</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animated Whiteboard Sketch: Procurement and Supply Chain Board</title>
+            <desc id="svg-spoke-desc">Two-track procurement board splitting 60% strategic sourcing milestones from 40% urgent expediting buffer plus visible Waiting on Supplier column.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. SPEC READY</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. NEGOTIATING (MAX 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. WAITING SUPPLIER</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. SIGNED / LIVE</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">TRACK 1 (60%)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Strategic</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Dual-Source</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">&amp; Contracts</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Q3 Packaging</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Volumes verified</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Backup Valve</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">3 quotes compared</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Steel Framework</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Price clause check</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">RFQ Assembly X</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Due Wed 12:00</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">XML Schema Check</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Portal upload OK</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">TRACK 2 (40%)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Expediting</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Shortages/EDI</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">SHORTAGE: Haulier</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Backup truck today</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Focus Rule: Strategic dual-sourcing (Track 1) is no longer silently eaten by daily expediting (Track 2).</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Sketch:</strong> Long tenders slice cleanly into 2-week milestones (Track 1), while urgent shortages and rejected XML orders stay contained in Track 2.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. The Real Pain Point</span>
+              <span class="praxis-step-preview">Sudden shortages, rejected XML orders on supplier portals, and critical dual-sourcing delayed for eight straight months.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Friday 3:40 PM in procurement. A supplier portal rejects an urgent batch order with a cryptic XSD error, a carrier reports a four-day delay on a key component, and production calls every hour asking for updates.</p>
+            <p>While the team fights fires all week, the root cause stays untouched: three critical parts still rely on single-source suppliers and four legacy framework contracts roll over unchallenged.</p>
+            <p>Traditional sourcing plans collapse when multi-month tenders sit unprotected next to reactive expediting. The moment one delivery slips, every strategic initiative stops dead.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. A Concrete 2-Week Sprint Example</span>
+              <span class="praxis-step-preview">6-person procurement team: bring 2 single-source risks to comparable shortlists and eliminate the top 5 XML portal order errors.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">View backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Concrete Sprint Goal (Weeks 1 and 2)</div>
+              <p>By next Friday our top two single-source parts have three comparable backup quotes each and the top 5 supplier-portal XML errors are stopped locally before upload.</p>
+            </div>
+            <p>Because supply disruptions are genuinely high, the team splits honestly into <strong>60 percent strategic sourcing packages</strong> and <strong>40 percent operational expediting buffer</strong>.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Backlog Work Package</th>
+                    <th>What Happens in Practice</th>
+                    <th>Verifiably &#x27;Done&#x27; End of Week 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Dual-Source Part A (Shortlist)</strong></td>
+                    <td>Confirm spec with engineering, issue 5 RFQs, build side-by-side landed-cost comparison.</td>
+                    <td>Comparison sheet ready for final negotiation.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Dual-Source Part B (Samples)</strong></td>
+                    <td>Order first-article samples from two preferred vendors and book lab inspection.</td>
+                    <td>Both sample orders confirmed; quality test slot booked.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Local XML/XSD Order Pre-Check</strong></td>
+                    <td>Analyse top 5 portal rejections and add local browser schema check before submission.</td>
+                    <td>Last 10 purchase orders accepted on first portal upload.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Contract Renewal Radar</strong></td>
+                    <td>Gather all framework contracts expiring within 6 months into one risk-ranked backlog.</td>
+                    <td>Complete 1-page renewal order visible to leadership.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Expediting Buffer (40%)</strong></td>
+                    <td>Protected hours for late carriers, missing parts, and invoice mismatches.</td>
+                    <td>Zero line stoppages; every acute delay escalated same day.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Verifiably done in the <a href="/scrum-plain-english/#sprint-review">Review</a>:</strong> Procurement, production planning, and quality inspect real artefacts in 30 minutes: the landed-cost comparison for Part A is reviewed live so final talks launch next Monday.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. The 3 Biggest Hurdles on the Ground</span>
+              <span class="praxis-step-preview">Supplier lead times exceeding two weeks, daily expediting swallowing strategy hours, and messy handovers between ERP and portals.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 hurdles</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Hurdle 1: External supplier timelines beat two weeks.</strong> Qualifying a tooling vendor takes months, not ten days, making teams think Scrum cannot fit purchasing.</li>
+              <li><strong>Hurdle 2: Expediting starves strategic sourcing.</strong> Solving tomorrow&#x27;s missing bolt kills next quarter&#x27;s dual-sourcing, guaranteeing fresh fires in ninety days.</li>
+              <li><strong>Hurdle 3: Incomplete internal requisitions.</strong> Stakeholders send vague requests without volumes or target dates, forcing buyers to chase basics for days.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Three Pragmatic Rule Adaptations</span>
+              <span class="praxis-step-preview">Slice long tenders into 2-week milestones, ring-fence 60/40 tracks with rotation, and put hard vendor deadlines in Column 3.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 rules</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Adaptation 1: Slice Tenders into Inspectable Milestones</h3>
+              <p>Turn a 12-week tender into clear <a href="/scrum-plain-english/#inkrement">Increments</a>: Sprint 1 spec, Sprint 2 shortlist, Sprint 3 sample pass, Sprint 4 contract.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 2: Protected 60/40 Split with Rotation</h3>
+              <p>Two buyers work shielded on Track 1 (sourcing and contracts) while peers cover Track 2 (expediting), rotating every Sprint.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 3: Column 3 &#x27;Waiting on Supplier&#x27; with Due Dates</h3>
+              <p>Every RFQ card carries a follow-up date. Overdue vendors get a direct call right after the Daily.</p>
+            </div>
+            <div class="note-box">
+              <strong>10-Minute Monday Test:</strong> Pull every open RFQ older than five days into one visible column and validate your next three XML orders locally before uploading to the portal.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Related Terms &amp; Practical Tools</span>
+              <span class="praxis-step-preview">Direct jumps back to the Plain-English glossary, free local browser tools, and related field guides.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Related terms in the Scrum Plain-English Translator (open expanded):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/scrum-plain-english/#inkrement" class="hub-chip">Increment</a>
+              <a href="/scrum-plain-english/#refinement" class="hub-chip">Backlog Refinement</a>
+              <a href="/scrum-plain-english/#impediment" class="hub-chip">Impediment</a>
+              <a href="/scrum-plain-english/#product-backlog" class="hub-chip">Product Backlog</a>
+              <a href="/scrum-plain-english/#wip-limit" class="hub-chip">WIP Limit</a>
+            </div>
+            <p><strong>Matching free browser tools &amp; field guides:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/xml-xsd-validator/?lang=en">XML vs. XSD Schema Validator (100% local)</a>: Catch rejected EDI orders and e-invoice errors on the exact line without uploading files.</li>
+              <li><a href="/scrum-tools/yaml-reader/?lang=en">YAML &amp; OpenAPI Reader for Business Teams</a>: Inspect supplier API files in plain English without coding.</li>
+              <li><a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/">Friday 4:40 PM: XSD Validation Failed (Field Guide)</a></li>
+              <li><a href="/scrum-tools/flow-builder/?lang=en">Process &amp; UML Flow Builder</a>: Map requisition and approval flows cleanly with swimlanes.</li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum Beyond IT as a Story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), an ordinary Hamburg spare-parts team discovers what changes when green status slides drop and the real number goes on the wall.</p>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Primary navigation">
+          <a href="/scrum-plain-english/">&larr; Scrum in Plain English</a>
+          <a href="/scrum-practice/event-management/">Next area: 6. Event Management &rarr;</a>
+          <a href="/scrum-news/">All News &amp; Field Guides &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/?lang=en">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/einkauf-supply-chain/" lang="de">DE</a>
+          <a href="/es/scrum-practica/compras-cadena-suministro/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" lang="pt-PT">PT</a>
+        </div>
+        <span>English edition active. German, Spanish, and Portuguese editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Compact view" : "Expand all 5 blocks";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Play animation" : "Pause animation";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

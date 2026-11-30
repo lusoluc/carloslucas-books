@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum en Educación, Investigación y Consultoría: Del borrador eterno al piloto | Carlos Lucas</title>
+  <meta name="description" content="Cómo aplicar Scrum en formación, investigación y consultoría pese a agendas partidas: ejemplo de Sprint de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://carloslucas.de/es/scrum-practica/educacion-investigacion/">
+  <meta property="og:title" content="Scrum en Educación, Investigación y Consultoría: Del borrador eterno al piloto">
+  <meta property="og:description" content="Cómo aplicar Scrum en formación, investigación y consultoría pese a agendas partidas: ejemplo de Sprint de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum práctico fuera de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum en Educación, Investigación y Consultoría: Del borrador eterno al piloto">
+  <meta name="twitter:description" content="Cómo aplicar Scrum en formación, investigación y consultoría pese a agendas partidas: ejemplo de Sprint de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum en Educación, Investigación y Consultoría: Del borrador eterno al piloto",
+    "description": "Cómo aplicar Scrum en formación, investigación y consultoría pese a agendas partidas: ejemplo de Sprint de 2 semanas, 3 frenos, 3 reglas y esquema.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "es-ES",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/es/scrum-practica/educacion-investigacion/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/es/scrum-claro/#glossary",
+      "name": "Scrum en claro"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "El libro",
+        "item": "https://carloslucas.de/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum en claro",
+        "item": "https://carloslucas.de/es/scrum-claro/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Educación, Investigación y Consultoría",
+        "item": "https://carloslucas.de/es/scrum-practica/educacion-investigacion/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/es/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/" title="The Number on the Wall: Novela empresarial sobre Scrum fuera de TI">El libro</a>
+          <a href="/scrum-tools/?lang=es" title="Herramientas gratuitas de Scrum fuera de TI">Herramientas</a>
+          <a href="/es/scrum-news/" aria-current="page" title="Noticias y guías prácticas de Scrum">Noticias</a>
+          <a href="/es/#scrum-cheatsheet" class="nav-cta" title="Hoja resumen gratuita de Scrum en una página">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/scrum-practice/education-research/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/bildung-beratung/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/educacao-investigacao/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/es/">El libro</a> / <a href="/es/scrum-news/">Noticias</a> / <a href="/es/scrum-claro/">Scrum en claro</a> / <span>Educación, Investigación y Consultoría</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum en la práctica · Área 10 de 10</span>
+          <h1>Scrum en Educación, Investigación y Consultoría: Vencer el perfeccionismo con pruebas tempranas</h1>
+          <p class="article-lead">En 5 bloques desplegables: por qué cursos, estudios e informes se escriben la última noche, cómo ayudan los topes de búsqueda y por qué un piloto de 60 minutos mejora todo.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Por Carlos Lucas · 30 de noviembre de 2026 · 6 min de lectura · Educación, Investigación y Consultoría</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Desplegar los 5 bloques</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Esquema animado · Tablero de conocimiento y cursos con tope de tiempo</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pausar animación</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Esquema animado de pizarra: Tablero para educación, investigación y consultoría</title>
+            <desc id="svg-spoke-desc">Tablero de 4 columnas (Pregunta, Tope de investigación máx. 2, Borrador/Revisión, Piloto OK) más carril fijo de docencia y clientes.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. PREGUNTA</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. TOPE BÚSQUEDA</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. BORRADOR / REV.</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. PILOTO OK</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">CARRIL 1 (70 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Cursos,</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">módulos</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">y estudios</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Casos Módulo 2</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Objetivos claros</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Fuentes (6h)</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Corte mié 16h</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Caso práctico</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Resumir a 2 pág.</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Guion Módulo 1</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Revisión pares</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Piloto 60 min</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">4 alumnos OK</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">CARRIL 2 (30 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Fechas fijas</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Clases/Clientes</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">FIJO: Seminario</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Mar y jue ocupados</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Regla de tiempo: Toda investigación abierta cierra tras máximo 6 horas con un resumen de 1 página.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Esquema:</strong> Topes firmes de investigación cortan lecturas infinitas, mientras pilotos reales de 60 minutos traen opinión útil en dos semanas.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. El punto de dolor real</span>
+              <span class="praxis-step-preview">Programas, estudios e informes maduran en silencio durante meses hasta montarse a toda prisa en dos madrugadas antes de entregar.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalles</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Cuatro semanas antes de estrenar un curso o entregar un informe de investigación o consultoría. Cinco personas han leído decenas de artículos y acumulado cuarenta páginas de notas, pero no existe ni un solo capítulo cerrado que un alumno o cliente pueda probar.</p>
+            <p>Como cada cual compagina clases, tutorías o proyectos distintos, el grupo solo se reúne cada tres semanas y termina cosiendo todo la víspera sin haber hecho una sola prueba en vivo.</p>
+            <p>En áreas de conocimiento no falla el talento, sino dos trampas silenciosas: investigar sin tope de tiempo y no enseñar nada hasta creerlo perfecto.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Un ejemplo concreto de Sprint de 2 semanas</span>
+              <span class="praxis-step-preview">Equipo de 5 personas: cerrar por completo el Módulo 1 y probarlo en vivo 60 minutos con 4 participantes reales.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Ver backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Objetivo concreto del Sprint (Semanas 1 y 2)</div>
+              <p>El próximo viernes el Módulo 1 del curso queda listo para imprimir y se ha validado en una sesión piloto real de 60 minutos con 4 participantes.</p>
+            </div>
+            <p>El 70 % del tiempo de proyecto se concentra en cerrar un módulo completo por Sprint; el 30 % queda bloqueado para docencia y clientes fijos.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Paquete en el Backlog</th>
+                    <th>Qué se hace en concreto</th>
+                    <th>Comprobablemente «terminado» en semana 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Búsqueda acotada (6 horas)</strong></td>
+                    <td>Revisar fuentes y elegir 3 casos reales en un máximo estricto de 6 horas y redactar 1 página de síntesis.</td>
+                    <td>Síntesis con fuentes lista el día 3 sin lecturas abiertas.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Guion Módulo 1 (máx. 12 pág.)</strong></td>
+                    <td>Redactar en lenguaje directo y cruzar revisión entre compañeros.</td>
+                    <td>PDF corregido listo el día 7.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Dos ejercicios prácticos</strong></td>
+                    <td>Diseñar dos casos breves de 20 minutos sin exposición magistral.</td>
+                    <td>Fichas de trabajo y guía del formador cerradas.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Piloto en vivo de 60 min (Review)</strong></td>
+                    <td>Probar el módulo con 4 alumnos o clientes reales y anotar las 3 dudas clave.</td>
+                    <td>Piloto hecho; ajustes concretos pasados al siguiente Backlog.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Carril fijo docencia y clientes (30 %)</strong></td>
+                    <td>Clases, seminarios y reuniones ya comprometidas.</td>
+                    <td>Agenda cumplida sin romper los dos medios días de foco.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Comprobablemente hecho en la <a href="/es/scrum-claro/#sprint-review">Review</a>:</strong> En vez de discutir redacción dos horas entre colegas, el piloto de 60 minutos muestra la realidad: qué gráfico aclara, dónde se pierde el grupo y qué ejercicio necesita cinco minutos más.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Los 3 mayores obstáculos sobre el terreno</span>
+              <span class="praxis-step-preview">Resultados inciertos en investigación, agendas partidas en varios proyectos y perfeccionismo que frena entregas.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 frenos</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Obstáculo 1: Investigaciones de resultado abierto.</strong> En un estudio o diagnóstico no se sabe de antemano qué aparecerá, y un guion rígido se rompe.</li>
+              <li><strong>Obstáculo 2: Agendas muy fragmentadas.</strong> Docentes, investigadores y consultores reparten la semana entre varios encargos sin jornadas completas comunes.</li>
+              <li><strong>Obstáculo 3: Perfeccionismo que retrasa la crítica.</strong> Guardar borradores hasta que parezcan perfectos oculta errores hasta que ya no hay margen.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Tres ajustes pragmáticos de las reglas</span>
+              <span class="praxis-step-preview">Topes de búsqueda de 6 horas, dos chequeos semanales de 15 minutos y mini-piloto real en cada Sprint.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 reglas</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Ajuste 1: Topes firmes de investigación</h3>
+              <p>Limita cada búsqueda con <a href="/es/scrum-claro/#timeboxing">timeboxing</a> (por ejemplo 6 horas) y cierra siempre con 1 página de conclusiones para decidir si seguir.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 2: Dos chequeos de 15 minutos por semana</h3>
+              <p>Si el equipo trabaja a tiempo parcial, sustituye la reunión diaria por dos chequeos fijos a la semana y dos medias jornadas protegidas.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 3: Mini-piloto real antes de pulir todo</h3>
+              <p>Cierra cada Sprint de 2 semanas probando un capítulo, ejercicio o hipótesis con público real antes de escribir el siguiente.</p>
+            </div>
+            <div class="note-box">
+              <strong>Prueba de 10 minutos el lunes:</strong> Pon un tope de 4 horas al borrador de tu próximo apartado y dáselo a leer el viernes a una persona real del público objetivo.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Términos clave y herramientas prácticas</span>
+              <span class="praxis-step-preview">Accesos directos al traductor Scrum en claro, herramientas locales gratuitas y guías relacionadas.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Enlaces y guías</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Términos clave en Scrum en claro (se abren desplegados):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/es/scrum-claro/#timeboxing" class="hub-chip">Timeboxing</a>
+              <a href="/es/scrum-claro/#empirie" class="hub-chip">Empirismo</a>
+              <a href="/es/scrum-claro/#sprint-review" class="hub-chip">Sprint Review</a>
+              <a href="/es/scrum-claro/#inkrement" class="hub-chip">Incremento</a>
+              <a href="/es/scrum-claro/#retrospektive" class="hub-chip">Retrospectiva</a>
+            </div>
+            <p><strong>Herramientas gratuitas y guías complementarias:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/retro-cards/?lang=es">Baraja de Retrospectiva para talleres y equipos</a>: Cierra cursos o proyectos con mejoras concretas sin frases gastadas.</li>
+              <li><a href="/scrum-tools/audio-converter/?lang=es">Compresor MP3 y conversor MP4 a MP3 local</a>: Reduce grabaciones de entrevistas o clases 100 % en local sin subir audios.</li>
+              <li><a href="/scrum-tools/daily-timer/?lang=es">Temporizador de 15 minutos para talleres</a>: Controla turnos de debate de forma justa con margen verde/rojo.</li>
+              <li><a href="/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/">Guía práctica: Comprimir grabaciones de voz en local</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Vive Scrum fuera de TI como una historia real</h3>
+              <p>En <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), un equipo de repuestos de Hamburgo descubre qué cambia cuando caen los informes en verde y cuelgan la cifra real en la pared.</p>
+              <div class="cta-row">
+                <a href="/es/" class="cta-btn-primary">Descubre The Number on the Wall</a>
+                <a href="/es/#scrum-cheatsheet" class="cta-btn-secondary">Hoja resumen gratuita (1 página)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegación principal">
+          <a href="/es/scrum-claro/">&larr; Scrum en claro</a>
+          <a href="/es/scrum-practica/marketing/">Siguiente área: 1. Marketing y Comunicación &rarr;</a>
+          <a href="/es/scrum-news/">Todas las noticias y guías &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/scrum-tools/?lang=es">Herramientas</a>
+          <a href="/es/scrum-news/">Noticias</a>
+          <a href="/es/scrum-claro/">Scrum en claro</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-practice/education-research/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/bildung-beratung/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/educacao-investigacao/" lang="pt-PT">PT</a>
+        </div>
+        <span>Edición inglesa activa. Ediciones en alemán, español y portugués previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Vista compacta" : "Desplegar los 5 bloques";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Activar animación" : "Pausar animación";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

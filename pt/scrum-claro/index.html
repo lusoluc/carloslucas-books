@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum em claro: Papéis, reuniões, termos e origem sem jargão técnico | Carlos Lucas</title>
+  <meta name="description" content="Tradutor de Scrum em português claro para equipas fora de TI: 20 termos essenciais com 3 exemplos de escritório e 3 armadilhas típicas, desdobráveis e origem.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-claro/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-claro/">
+  <meta property="og:title" content="Scrum em claro: Direto ao assunto e sem jargão informático">
+  <meta property="og:description" content="Tradutor de Scrum em português claro para equipas fora de TI: 20 termos essenciais com 3 exemplos de escritório e 3 armadilhas típicas, desdobráveis e origem.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum prático fora de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum em claro: Direto ao assunto e sem jargão informático">
+  <meta name="twitter:description" content="Tradutor de Scrum em português claro para equipas fora de TI: 20 termos essenciais com 3 exemplos de escritório e 3 armadilhas típicas, desdobráveis e origem.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "@id": "https://carloslucas.de/pt/scrum-claro/#glossary",
+    "name": "Scrum em claro: Direto ao assunto e sem jargão informático",
+    "description": "Tradutor de Scrum em português claro para equipas fora de TI: 20 termos essenciais com 3 exemplos de escritório e 3 armadilhas típicas, desdobráveis e origem.",
+    "inLanguage": "pt-PT",
+    "url": "https://carloslucas.de/pt/scrum-claro/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    },
+    "hasDefinedTerm": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Product Owner",
+        "url": "https://carloslucas.de/pt/scrum-claro/#product-owner",
+        "description": "A única pessoa com autoridade para decidir o que avança primeiro e o que fica conscientemente em espera."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Scrum Master",
+        "url": "https://carloslucas.de/pt/scrum-claro/#scrum-master",
+        "description": "Quem desbloqueia entraves e protege as regras do jogo sem dar ordens técnicas à equipa."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Sprint",
+        "url": "https://carloslucas.de/pt/scrum-claro/#sprint",
+        "description": "Um período fechado de uma a duas semanas em que a equipa conclui um objetivo claro e verificável."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Daily Scrum",
+        "url": "https://carloslucas.de/pt/scrum-claro/#daily-scrum",
+        "description": "Um encontro diário de 15 minutos à mesma hora para detetar bloqueios cedo e alinhar o dia."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Product Backlog",
+        "url": "https://carloslucas.de/pt/scrum-claro/#product-backlog",
+        "description": "A única lista partilhada e ordenada por importância com todas as tarefas e melhorias da equipa."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Definition of Done",
+        "url": "https://carloslucas.de/pt/scrum-claro/#definition-of-done",
+        "description": "O acordo escrito da equipa sobre que verificações cada tarefa exige antes de ser dada como pronta."
+      },
+      {
+        "@type": "DefinedTerm",
+        "name": "Limite WIP",
+        "url": "https://carloslucas.de/pt/scrum-claro/#wip-limit",
+        "description": "Um limite fixo de tarefas abertas em simultâneo: parar de começar e começar a acabar."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "O livro",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum em claro",
+        "item": "https://carloslucas.de/pt/scrum-claro/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/?lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-plain-english/" lang="en">EN</a>
+          <a href="/de/scrum-klartext/" lang="de">DE</a>
+          <a href="/es/scrum-claro/" lang="es-ES">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Scrum fora de TI · Tradutor em claro</span>
+          <h1>Scrum em claro: Direto ao assunto e sem jargão informático</h1>
+          <p class="article-lead">Os 20 termos essenciais numa vista calma e prática. Cada cartão mostra de imediato uma frase clara e desdobra num clique <strong>3 exemplos reais de escritório</strong> e <strong>3 armadilhas habituais</strong>.</p>
+          <div class="article-meta">Por Carlos Lucas · Atualizado a 30 de novembro de 2026 · Glossário de apoio de <em>The Number on the Wall</em></div>
+        </header>
+
+        <nav class="klartext-index-box" aria-label="Filtrar por categoria ou desdobrar tudo">
+          <div class="klartext-index-label">Filtrar por categoria ou desdobrar tudo</div>
+          <div class="filter-toolbar">
+            <div class="cat-filter-row" role="group" aria-label="Filtrar por categoria ou desdobrar tudo">
+              <button type="button" class="cat-filter-btn" data-filter="all" aria-pressed="true">Todos (20)</button>
+              <button type="button" class="cat-filter-btn" data-filter="rollen" aria-pressed="false">Papéis (4)</button>
+              <button type="button" class="cat-filter-btn" data-filter="meetings" aria-pressed="false">Reuniões (6)</button>
+              <button type="button" class="cat-filter-btn" data-filter="arbeitsmittel" aria-pressed="false">Ferramentas (5)</button>
+              <button type="button" class="cat-filter-btn" data-filter="grundregeln" aria-pressed="false">Regras base (5)</button>
+            </div>
+            <button type="button" class="expand-all-btn" id="expand-all-btn" aria-expanded="false">Desdobrar os 20</button>
+          </div>
+
+          <div class="klartext-index-label">Salto rápido de A a Z (abre o termo automaticamente)</div>
+          <div class="az-bar" aria-label="Salto rápido de A a Z (abre o termo automaticamente)">
+            <span class="az-chip is-empty" aria-hidden="true">A</span>
+            <a href="#product-backlog" class="az-chip" title="Backlog">B</a>
+            <span class="az-chip is-empty" aria-hidden="true">C</span>
+            <a href="#daily-scrum" class="az-chip" title="Daily Scrum e Definition of Done">D</a>
+            <a href="#empirie" class="az-chip" title="Empirismo e Equipa">E</a>
+            <span class="az-chip is-empty" aria-hidden="true">F</span>
+            <span class="az-chip is-empty" aria-hidden="true">G</span>
+            <span class="az-chip is-empty" aria-hidden="true">H</span>
+            <a href="#inkrement" class="az-chip" title="Incremento e Impedimento">I</a>
+            <span class="az-chip is-empty" aria-hidden="true">J</span>
+            <span class="az-chip is-empty" aria-hidden="true">K</span>
+            <a href="#wip-limit" class="az-chip" title="Limite WIP">L</a>
+            <span class="az-chip is-empty" aria-hidden="true">M</span>
+            <span class="az-chip is-empty" aria-hidden="true">N</span>
+            <a href="#sprint-ziel" class="az-chip" title="Objetivo do Sprint">O</a>
+            <a href="#product-owner" class="az-chip" title="Product Owner e Product Backlog">P</a>
+            <span class="az-chip is-empty" aria-hidden="true">Q</span>
+            <a href="#retrospektive" class="az-chip" title="Retrospetiva, Revisão e Refinamento">R</a>
+            <a href="#sprint" class="az-chip" title="Sprint, Scrum Master e Stakeholders">S</a>
+            <a href="#timeboxing" class="az-chip" title="Timeboxing e Transparência">T</a>
+            <span class="az-chip is-empty" aria-hidden="true">U</span>
+            <span class="az-chip is-empty" aria-hidden="true">V</span>
+            <a href="#wip-limit" class="az-chip" title="WIP Limit">W</a>
+            <span class="az-chip is-empty" aria-hidden="true">X</span>
+            <span class="az-chip is-empty" aria-hidden="true">Y</span>
+            <span class="az-chip is-empty" aria-hidden="true">Z</span>
+          </div>
+        </nav>
+
+        <figure class="sketch-figure" id="hub-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Esboço animado de quadro · O ciclo completo de Scrum em 5 passos</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pausar animação</button>
+          </div>
+          <svg viewBox="0 0 880 310" role="img" aria-labelledby="svg-hub-title svg-hub-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-hub-title">Esboço animado de quadro: O ciclo de Scrum em 2 semanas</title>
+            <desc id="svg-hub-desc">Esboço animado de quadro do ritmo de Scrum fora de TI: lista priorizada, planeamento, Sprint de 2 semanas com círculo diário de 15 minutos, revisão honesta e retorno de aprendizagem para a lista.</desc>
+
+            <rect x="8" y="8" width="864" height="294" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <g transform="translate(0, 10)">
+              <g class="svg-step-1">
+                <path d="M28 56 L166 54 L168 212 L26 214 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <text x="42" y="78" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">1. LISTA PRIORIZADA</text>
+                <text x="42" y="94" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A5A5A">(Product Backlog)</text>
+                <line x1="42" y1="110" x2="152" y2="109" stroke="#9B1B20" stroke-width="2" stroke-linecap="round" />
+                <text x="42" y="129" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">1. O essencial no topo</text>
+                <line x1="42" y1="144" x2="146" y2="144" stroke="#1B2A4A" stroke-width="1.4" stroke-dasharray="4 3" />
+                <text x="42" y="162" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">2. Próxima tarefa</text>
+                <line x1="42" y1="177" x2="146" y2="177" stroke="#1B2A4A" stroke-width="1.4" stroke-dasharray="4 3" />
+                <text x="42" y="195" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A5A5A">3. Espera de propósito</text>
+              </g>
+
+              <path class="svg-flow-line" d="M174 132 L210 132" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-dasharray="6 4" stroke-linecap="round" />
+              <path d="M203 126 L212 132 L203 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <g class="svg-step-2">
+                <path d="M218 76 L338 74 L340 192 L216 190 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <text x="230" y="100" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">2. PLANEAMENTO</text>
+                <text x="230" y="116" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">(Sprint Planning)</text>
+                <text x="230" y="142" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">O que fechamos</text>
+                <text x="230" y="158" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">em duas semanas?</text>
+                <text x="230" y="178" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">1 objetivo claro</text>
+              </g>
+
+              <path class="svg-flow-line" d="M346 132 L382 132" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-dasharray="6 4" stroke-linecap="round" />
+              <path d="M375 126 L384 132 L375 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <g class="svg-step-3">
+                <circle cx="486" cy="138" r="76" fill="#FAF6F0" />
+                <circle class="svg-sprint-ring" cx="486" cy="138" r="76" fill="none" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="10 6" />
+                <text x="486" y="120" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2A4A">3. SPRINT</text>
+                <text x="486" y="138" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2B2B2B">1 a 2 semanas</text>
+                <text x="486" y="156" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#5A5A5A">foco sem ruído</text>
+                <circle class="svg-daily-pulse" cx="486" cy="48" r="24" fill="#FFFFFF" stroke="#9B1B20" stroke-width="2.2" />
+                <text x="486" y="45" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9B1B20">DAILY</text>
+                <text x="486" y="57" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9" fill="#9B1B20">15 min</text>
+              </g>
+
+              <path class="svg-flow-line" d="M568 132 L606 132" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-dasharray="6 4" stroke-linecap="round" />
+              <path d="M599 126 L608 132 L599 138" fill="none" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <g class="svg-step-4">
+                <path d="M614 62 L730 60 L732 156 L612 158 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <text x="626" y="84" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20">4. REVISÃO</text>
+                <text x="626" y="102" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Mostrar trabalho</text>
+                <text x="626" y="117" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">real em vez de</text>
+                <text x="626" y="132" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">semáforos verdes.</text>
+              </g>
+
+              <path class="svg-flow-line" d="M736 110 L756 110" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-dasharray="5 3" stroke-linecap="round" />
+              <path d="M750 105 L758 110 L750 115" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <g class="svg-step-5">
+                <path d="M762 62 L854 60 L856 158 L760 156 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <text x="772" y="84" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">5. RETRO</text>
+                <text x="772" y="102" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">1 melhoria</text>
+                <text x="772" y="117" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">concreta para</text>
+                <text x="772" y="132" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">segunda-feira.</text>
+              </g>
+
+              <path class="svg-flow-line" d="M808 166 L808 250 L98 250 L98 222" fill="none" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="7 5" stroke-linecap="round" />
+              <path d="M92 229 L98 219 L104 229" fill="none" stroke="#9B1B20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="454" y="272" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">Retorno: o que se aprende na Revisão e na Retro entra direto no ciclo seguinte</text>
+            </g>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Esboço:</strong> O ritmo completo de Scrum em movimento sereno. Clica em qualquer termo abaixo para abrir 3 exemplos de escritório e 3 armadilhas reais.</figcaption>
+        </figure>
+
+        <section class="glossary-section" id="kat-rollen" data-sec="rollen" aria-labelledby="h-rollen">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Categoria 1 · Quem decide o quê?</span>
+            <h2 id="h-rollen">Papéis no Scrum</h2>
+            <p class="glossary-section-intro">O Scrum separa de propósito três responsabilidades que costumam esmagar uma só chefia sobrecarregada: o que vem primeiro, como se executa e quem protege o ritmo da equipa.</p>
+          </div>
+
+          <details class="term-accordion" id="product-owner" data-cat="rollen">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Product Owner</span>
+                  <span class="term-alias">(Responsável pelas prioridades)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> A única pessoa com autoridade para decidir o que avança primeiro e o que fica conscientemente em espera.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Operações: decide fechar 15 notas de crédito bloqueadas de clientes-chave antes de iniciar o novo relatório trimestral.</li>
+                <li>RH e recrutamento: coloca duas vagas urgentes de produção à frente da reformulação da página de carreiras.</li>
+                <li>Marketing: retira dois folhetos secundários do plano para o catálogo de feira seguir para gráfica a tempo.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Um comité de três diretores tenta priorizar em conjunto e tudo volta a ser prioridade máxima.</li>
+                <li>Mantém uma lista organizada, mas as chefias continuam a enfiar pedidos urgentes pelas costas do quadro.</li>
+                <li>Imiscui-se em cada passo operacional em vez de se focar na ordem clara e no objetivo.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="scrum-master" data-cat="rollen">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Scrum Master</span>
+                  <span class="term-alias">(Guardião do ritmo)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Quem desbloqueia entraves e protege as regras do jogo sem dar ordens técnicas à equipa.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Administração: escala junto da direção um atraso de três dias à espera de assinatura do jurídico.</li>
+                <li>Compras: corta aos 15 minutos um debate longo sobre preços na Daily e remete-o para duas pessoas logo a seguir.</li>
+                <li>Apoio ao cliente: ajuda a equipa a registar urgências diárias numa pista visível em vez de esconder horas extra.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>É confundido com quem tira atas, marca reuniões no calendário ou prepara a sala.</li>
+                <li>O chefe clássico muda o cartão para Scrum Master na segunda-feira, mas continua a distribuir tarefas à voz.</li>
+                <li>Faz palestras longas cheias de anglicismos sem remover um único bloqueio do quotidiano.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="team" data-cat="rollen">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Equipa Scrum</span>
+                  <span class="term-alias">(Equipa de execução)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Um grupo pequeno de três a nove pessoas com tudo o que precisa para fechar tarefas do início ao fim.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Recrutamento: técnica de RH, chefia da área e gestão contratual fecham vagas juntos sem trocas intermináveis de emails.</li>
+                <li>Eventos: convites, planta do espaço, audiovisual e acreditações ficam numa equipa coesa em vez de quatro silos.</li>
+                <li>Peças sobresselentes: tramitação, armazém e reclamações olham para o mesmo quadro para limpar atrasos.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Cada pessoa está dividida a 10 % por seis projetos diferentes e ninguém colabora de facto.</li>
+                <li>Rebatiza-se um departamento inteiro de 22 pessoas como uma equipa única e nenhuma Daily cabe em 15 minutos.</li>
+                <li>Aprovações críticas ficam fora da equipa e metade dos cartões apodrece em espera.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="stakeholder" data-cat="rollen">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Stakeholders</span>
+                  <span class="term-alias">(Interessados e afetados)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Todas as pessoas fora da equipa que usam, financiam ou dependem do resultado final.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Integração de pessoal: comissão de trabalhadores, chefias e recém-chegados testam o novo fluxo ao fim de duas semanas.</li>
+                <li>Vendas e marketing: três comerciais revêm a tabela de preços na Revisão antes de imprimir 2.000 cópias.</li>
+                <li>Administração: contabilidade valida o formulário de despesas antes do arranque para evitar devoluções.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Faltam a todas as revisões durante meses e deitam abaixo o resultado na véspera do lançamento.</li>
+                <li>Telefonam diretamente a um elemento da equipa para furar a fila com um pedido pessoal.</li>
+                <li>Só aparecem diretores e nunca quem realmente vai usar o processo todos os dias.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="glossary-section" id="kat-meetings" data-sec="meetings" aria-labelledby="h-meetings">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Categoria 2 · Cadência fixa em vez de chamadas soltas</span>
+            <h2 id="h-meetings">Reuniões (Eventos) no Scrum</h2>
+            <p class="glossary-section-intro">Muitas equipas temem mais reuniões. Bem usadas, estas poucas rondas com tempo fechado substituem as interrupções que partem o dia.</p>
+          </div>
+
+          <details class="term-accordion" id="sprint" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Sprint</span>
+                  <span class="term-alias">(Bloco fixo de trabalho)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Um período fechado de uma a duas semanas em que a equipa conclui um objetivo claro e verificável.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Feira: em vez de desaparecer seis meses, a equipa fecha peças verificáveis quinzenalmente (planta, prova gráfica, guião).</li>
+                <li>Operações: leva a zero uma fila de 18 notas de crédito atrasadas em dez dias úteis.</li>
+                <li>Finanças: testa uma nova lista de fecho mensal em três centros de custo reais e documenta o ganho.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Entram pedidos súbitos a meio da semana até nada sobrar do objetivo inicial.</li>
+                <li>Alonga-se o Sprint mais quatro dias sempre que algo atrasa, destruindo a cadência.</li>
+                <li>Estica-se para cinco ou seis semanas e os problemas só aparecem tarde demais.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="sprint-planning" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Sprint Planning</span>
+                  <span class="term-alias">(Planeamento da etapa)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> A conversa curta no arranque do Sprint para acordar com realismo o que cabe nas próximas duas semanas.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Compras: desconta honestamente dois dias de férias na segunda-feira e assume três negociações em vez de cinco.</li>
+                <li>Operações: reserva 30 % para imprevistos diários antes de escolher pacotes de melhoria.</li>
+                <li>Marketing: identifica logo na segunda-feira que visto jurídico precisa na quarta para não travar a campanha.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Planeia-se a 100 % como se não houvesse férias, baixas nem chamadas de clientes.</li>
+                <li>A chefia impõe a carga de cima para baixo sem perguntar a quem executa.</li>
+                <li>Arrasta-se quatro horas porque ninguém preparou nem clarificou as tarefas antes.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="daily-scrum" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Daily Scrum</span>
+                  <span class="term-alias">(Ronda diária de 15 minutos)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Um encontro diário de 15 minutos à mesma hora para detetar bloqueios cedo e alinhar o dia.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Logística: às 9:00 veem uma retenção alfandegária no quadro e combinam logo quem liga ao transitário.</li>
+                <li>RH: duas colegas percebem em dois minutos que estão a editar o mesmo modelo de contrato.</li>
+                <li>Comunicação: um fotógrafo desmarca de véspera e a equipa redistribui tarefas antes das 9:15.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Todos recitam a agenda à chefia à vez em vez de desbloquear o quadro em equipa.</li>
+                <li>Um caso particular sequestra a sala e transforma 15 minutos numa chamada de 45.</li>
+                <li>Relata-se o que se fez ontem enquanto se esconde educadamente onde está o verdadeiro bloqueio.</li>
+                  </ul>
+                </div>
+              </div>
+            <div class="term-tool-bridge">Experimenta agora: <a href="/scrum-tools/daily-timer/?lang=pt">Temporizador Daily de 15 min</a> · <a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/">Ler guia prático</a></div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="sprint-review" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Sprint Review</span>
+                  <span class="term-alias">(Revisão do resultado real)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> A verificação no fim do Sprint em que se mostra trabalho realmente concluído e se recolhe opinião franca.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Marketing: põe na mesa a prova impressa real em vez de um diapositivo com «80 % feito», e vendas deteta logo uma referência em falta.</li>
+                <li>Administração: submete um pedido real de despesas ao vivo com um talão em vez de enviar um PDF por email.</li>
+                <li>Compras: analisa a tabela comparativa de propostas com a direção fabril para avançar para negociação.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Vira teatro de diapositivos onde atrasos são disfarçados por receio de críticas.</li>
+                <li>Passa a monólogo de uma hora sem espaço para comentários reais do negócio.</li>
+                <li>Decisores faltam à Revisão e reclamam por email quatro semanas depois.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="retrospektive" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Retrospetiva do Sprint</span>
+                  <span class="term-alias">(Afinar o modo de trabalho)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Conversa protegida da equipa após a Revisão focada apenas em melhorar a forma de trabalhar.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Apoio ao cliente: nota que emails incompletos roubam uma hora por dia e lança na segunda um modelo simples de 4 pontos.</li>
+                <li>Operações: combina com vendas uma janela fixa das 14 às 15 h para proteger a concentração da manhã.</li>
+                <li>Contabilidade: cria um aviso dois dias antes do fecho ao ver faturas atrasadas todos os meses.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Termina com doze boas intenções num quadro que ninguém aplica quinze dias depois.</li>
+                <li>Repete «o que correu bem e mal» até instalar-se um silêncio cortês.</li>
+                <li>Chefias assistem e encaram qualquer reparo honesto como falha pessoal.</li>
+                  </ul>
+                </div>
+              </div>
+            <div class="term-tool-bridge">Experimenta agora: <a href="/scrum-tools/retro-cards/?lang=pt">Baralho de Retrospetiva fora de TI</a> · <a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">4 perguntas melhores para segunda</a></div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="refinement" data-cat="meetings">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Refinamento do Backlog</span>
+                  <span class="term-alias">(Preparar e fatiar)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Manutenção contínua das tarefas seguintes para dividir blocos grandes em peças claras a tempo.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>RH: parte «Rever avaliações anuais» em 30 minutos em três peças claras: encurtar guia, convite e piloto.</li>
+                <li>Compras: confirma antes do Sprint que três fornecedores ainda têm contrato-quadro válido.</li>
+                <li>Eventos: divide «Catering» cedo em número de convidados, três orçamentos e alergias.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Ninguém prepara tarefas e a meio do Sprint faltam dados ou aprovações essenciais.</li>
+                <li>Detalham-se ao pormenor temas que só entram daqui a quatro meses.</li>
+                <li>O Product Owner escreve tudo sozinho sem ouvir o conhecimento prático da equipa.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="glossary-section" id="kat-arbeitsmittel" data-sec="arbeitsmittel" aria-labelledby="h-arbeitsmittel">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Categoria 3 · Trabalho visível em vez de palpite</span>
+            <h2 id="h-arbeitsmittel">Elementos de trabalho (Artefactos)</h2>
+            <p class="glossary-section-intro">Não precisas de dossiês de 90 páginas. Cinco elementos simples e visíveis chegam para pôr ordem em secretárias cheias.</p>
+          </div>
+
+          <details class="term-accordion" id="product-backlog" data-cat="arbeitsmittel">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Product Backlog</span>
+                  <span class="term-alias">(Lista única ordenada)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> A única lista partilhada e ordenada por importância com todas as tarefas e melhorias da equipa.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Administração: substitui quatro folhas de cálculo, notas coladas no ecrã e pastas de email por uma ordem clara.</li>
+                <li>Marketing: junta campanhas, ajustes no site, feira e gráfica numa só fila visível.</li>
+                <li>Compras: ordena renovações, fontes alternativas e preços por risco real e não por quem gritou por último.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Transforma-se num depósito com 400 ideias antigas que ninguém limpa nem lê.</li>
+                <li>Mantêm-se listas paralelas nas gavetas das chefias, deixando o quadro pela metade.</li>
+                <li>Tudo leva etiqueta «urgente» e a priorização deixa de servir para nada.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="sprint-backlog" data-cat="arbeitsmittel">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Sprint Backlog</span>
+                  <span class="term-alias">(Plano atual de 2 semanas)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> O recorte realista da lista geral que a equipa assume concluir durante o Sprint ativo.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Operações: os oito cartões na parede que a equipa vai fechar entre esta segunda e a próxima sexta.</li>
+                <li>Recrutamento: quatro vagas prioritárias acompanhadas passo a passo até à segunda entrevista.</li>
+                <li>Controlo de gestão: três correções de relatório verificadas antes do fecho mensal.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Chefias colocam cartões novos a meio do Sprint sem retirar nenhum em troca.</li>
+                <li>É montado na segunda de manhã e ninguém volta a mexer-lhe durante duas semanas.</li>
+                <li>Cada cartão leva nome fixo no dia um e desaparece a entreajuda na equipa.</li>
+                  </ul>
+                </div>
+              </div>
+            <div class="term-tool-bridge">Experimenta agora: <a href="/scrum-tools/kanban-board/?lang=pt">Quadro Kanban de segunda-feira (4 colunas, sem registo)</a></div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="sprint-ziel" data-cat="arbeitsmittel">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Objetivo do Sprint</span>
+                  <span class="term-alias">(O fio condutor)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Uma frase clara que explica porque este Sprint importa e que estado real tem de existir no final.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>RH: «As quatro novas entradas começam no dia 1 com portátil, acessos e plano de acolhimento prontos.»</li>
+                <li>Operações: «As 18 notas de crédito em atraso ficam lançadas e a nova aprovação cabe numa folha.»</li>
+                <li>Vendas: «Os 25 clientes-chave inativos têm proposta anual atualizada e data de acompanhamento.»</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Não existe objetivo comum, apenas uma lista solta onde ninguém ajuda o colega.</li>
+                <li>É tão vago («continuar a melhorar processos») que ninguém sabe se foi cumprido.</li>
+                <li>Enfiam-se cinco objetivos diferentes em dez dias e não se conclui nenhum.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="inkrement" data-cat="arbeitsmittel">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Incremento</span>
+                  <span class="term-alias">(Resultado utilizável)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Uma peça concreta e pronta a usar no fim do Sprint, sem retrabalho escondido.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Compras: um contrato-quadro assinado com fornecedor alternativo em vez de um rascunho marcado a amarelo.</li>
+                <li>Administração: um formulário testado e ativo na intranet que qualquer colega usa na segunda-feira.</li>
+                <li>Marketing: três casos de cliente publicados na web e em PDF em vez de seis rascunhos a meio.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Rascunhos incompletos contam como feitos e regressam dois Sprints depois como retrabalho.</li>
+                <li>Só saem apresentações e «preparação» sem nada palpável para clientes ou colegas.</li>
+                <li>O trabalho pronto dorme semanas numa gaveta porque ninguém planeou a assinatura final.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="definition-of-done" data-cat="arbeitsmittel">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Definition of Done</span>
+                  <span class="term-alias">(Lista comum de «Concluído»)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> O acordo escrito da equipa sobre que verificações cada tarefa exige antes de ser dada como pronta.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Finanças: uma nota de crédito só está pronta quando registada no ERP, revista a quatro olhos e confirmada ao cliente.</li>
+                <li>Marketing: uma página só está pronta após rever texto, direitos de imagem, ligações e ecrã móvel.</li>
+                <li>RH: uma vaga só está fechada com validação da área, comissão e anúncio publicado.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Cada pessoa define «pronto» à sua maneira e passam processos incompletos a outra área.</li>
+                <li>É um documento burocrático de duas páginas que todos ignoram em silêncio.</li>
+                <li>Com pressa na sexta saltam-se verificações e na segunda regressa o dobro das correções.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="glossary-section" id="kat-grundregeln" data-sec="grundregeln" aria-labelledby="h-grundregeln">
+          <div class="glossary-section-head">
+            <span class="eyebrow">Categoria 4 · Porque o sistema aguenta</span>
+            <h2 id="h-grundregeln">Regras de base por trás do Scrum</h2>
+            <p class="glossary-section-intro">Copiar reuniões ignorando estas cinco regras só enche a agenda sem melhorar resultados.</p>
+          </div>
+
+          <details class="term-accordion" id="transparenz" data-cat="grundregeln">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Transparência</span>
+                  <span class="term-alias">(O número real na parede)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Mostrar o estado verdadeiro do trabalho sem maquilhagem, incluindo atrasos, esperas e bloqueios.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Operações: em vez de pintar o relatório semanal a verde, fica visível na parede que há 38 processos atrasados.</li>
+                <li>Administração: cada cartão tem data de entrada para detetar logo um processo parado há 14 dias.</li>
+                <li>Vendas: propostas perdidas e objeções repetidas ficam à vista para toda a equipa aprender.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Más notícias são punidas e todos os problemas voltam para debaixo do tapete.</li>
+                <li>Confunde-se com vigiar pessoas em vez de tornar visíveis os bloqueios do fluxo.</li>
+                <li>Os números-chave ficam enterrados em cinco folhas de cálculo que ninguém abre.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="empirie" data-cat="grundregeln">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Empirismo</span>
+                  <span class="term-alias">(Verificar em vez de adivinhar)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Decidir com base em factos das últimas semanas em vez de previsões anuais otimistas.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Setor público: se a unidade fechou cerca de dez processos complexos por Sprint, não planeia vinte de repente.</li>
+                <li>Eventos: testa um email de convite com 50 contactos dois dias antes de enviar para 2.000.</li>
+                <li>Apoio: dimensiona a margem diária pelos picos reais de chamadas das últimas seis semanas.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Defender teimosamente um plano de há nove meses que a realidade já desmentiu.</li>
+                <li>Exigir «mais disciplina» em vez de reduzir carga após um Sprint sobrecarregado.</li>
+                <li>Deixar a voz mais alta da sala vencer os dados reais do quadro.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="timeboxing" data-cat="grundregeln">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Timeboxing</span>
+                  <span class="term-alias">(Limite rígido de tempo)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Cada reunião e cada Sprint tem uma duração máxima firme que não desliza sem controlo.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Daily Scrum: fecha pontualmente aos 15 minutos; um caso complexo passa a dois elementos logo após.</li>
+                <li>Compras: limita a 45 minutos a triagem de propostas em vez de debater a tarde inteira.</li>
+                <li>Retrospetiva: fecha uma melhoria concreta para segunda em 45 minutos sem andar às voltas.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Reuniões sem hora de fim («até esgotar o tema») que consomem o tempo real de entrega.</li>
+                <li>Chegar cinco minutos atrasado e encurtar ou esticar sistematicamente cada encontro.</li>
+                <li>Confundir limite de tempo com pressa quando na verdade protege o foco.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="wip-limit" data-cat="grundregeln">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Limite WIP</span>
+                  <span class="term-alias">(Teto de trabalho em paralelo)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Um limite fixo de tarefas abertas em simultâneo: parar de começar e começar a acabar.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Tramitação: máximo quatro cartões «Em curso» para cinco pessoas; quem fica livre ajuda a concluir.</li>
+                <li>Marketing: máximo duas campanhas grandes ao mesmo tempo em vez de sete rascunhos eternos.</li>
+                <li>RH: conclui e envia cinco respostas a candidatos antes de abrir vinte currículos novos.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Todos abrem vinte tarefas para parecer ocupados enquanto ninguém recebe trabalho concluído.</li>
+                <li>O número fica só de enfeite na coluna e é ignorado mal sobe a pressão.</li>
+                <li>Define-se tão alto (15 tarefas para quatro pessoas) que não produz qualquer efeito.</li>
+                  </ul>
+                </div>
+              </div>
+            <div class="term-tool-bridge">Experimenta agora: <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">Porque um limite WIP trava o caos</a> · <a href="/scrum-tools/kanban-board/?lang=pt">Abrir quadro Kanban</a></div>
+            </div>
+          </details>
+
+          <details class="term-accordion" id="impediment" data-cat="grundregeln">
+            <summary class="term-summary">
+              <div class="term-summary-main">
+                <div class="term-heading-line">
+                  <span class="term-name">Impedimento</span>
+                  <span class="term-alias">(Bloqueio real)</span>
+                </div>
+                <span class="term-klartext-preview"><strong>Em claro:</strong> Um obstáculo que a equipa não consegue remover sozinha e que trava visivelmente a entrega.</span>
+              </div>
+              <span class="term-toggle-badge" aria-hidden="true">3 exemplos e 3 armadilhas</span>
+            </summary>
+            <div class="term-body">
+              <div class="term-columns">
+                <div class="term-col">
+                  <h4>No dia a dia de escritório (3 exemplos)</h4>
+                  <ul>
+                <li>Finanças: uma permissão em falta no ERP bloqueia quatro dias o registo de novos fornecedores.</li>
+                <li>Vendas e jurídico: uma cláusula por esclarecer retém três contratos prontos a assinar.</li>
+                <li>Operações: uma impressora de etiquetas avariada custa quarenta minutos manuais todas as tardes.</li>
+                  </ul>
+                </div>
+                <div class="term-col is-trap">
+                  <h4>Armadilhas típicas (3 falhas reais)</h4>
+                  <ul>
+                <li>Aceita-se com resignação («aqui sempre foi assim») em vez de escalar de forma visível.</li>
+                <li>Vai parar a uma lista infinita sem responsável nem data de resposta.</li>
+                <li>Chama-se bloqueio a uma dúvida menor que se resolve num telefonema de dois minutos.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="origin-box" id="herkunft" aria-labelledby="h-herkunft">
+          <span class="eyebrow">Facto histórico verificado</span>
+          <h2 id="h-herkunft">De onde vem o Scrum afinal? (Pista: Não nasceu na informática)</h2>
+          <p>Quando chefias em operações, compras ou finanças dizem «o Scrum é só para programadores», esquecem uma ironia histórica: as raízes do Scrum ficam completamente fora do software.</p>
+          <ul class="timeline-list">
+            <li><span class="timeline-year">1986:</span> Os investigadores japoneses <strong>Hirotaka Takeuchi e Ikujiro Nonaka</strong> publicam na <em>Harvard Business Review</em> o artigo <em>«The New New Product Development Game»</em>. Não estudaram empresas de software, mas sim desenvolvimento físico na <strong>Honda, Canon, Fuji-Xerox, 3M e Hewlett-Packard</strong>.</li>
+            <li><span class="timeline-year">A metáfora do râguebi:</span> Em vez de uma estafeta rígida (o departamento A atira o processo por cima do muro ao B), uma pequena equipa avança como uma formação de râguebi (<em>scrum</em>): leva a bola em conjunto em etapas curtas e ajusta-se à realidade.</li>
+            <li><span class="timeline-year">1993 e 1995:</span> Sete anos depois, <strong>Jeff Sutherland</strong> (1993 na Easel Corporation) e <strong>Ken Schwaber</strong> (1995 juntos na conferência OOPSLA) transformaram esses princípios num guia leve. A adoção posterior em informática foi um caso de sucesso, nunca a sua origem.</li>
+          </ul>
+          <div class="note-box"><strong>O que isto significa para a tua equipa:</strong> Não precisas de imitar um departamento informático para usar Scrum no negócio. Estás apenas a devolvê-lo ao sítio onde nasceu em 1986: trabalho real sob prazos reais.</div>
+        </section>
+
+        <section class="spokes-section" id="bereiche" aria-labelledby="h-bereiche">
+          <span class="eyebrow">Scrum na prática · 10 áreas fora de TI</span>
+          <h2 id="h-bereiche">Como funciona o Scrum no teu departamento?</h2>
+          <p class="spokes-intro">Definições sozinhas não mudam segunda-feira de manhã. Explora dez guias práticos exclusivos fora de TI com um Sprint real de duas semanas, três entraves locais e três adaptações pragmáticas.</p>
+
+          <ol class="spokes-list">
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/marketing/">1. Marketing e Comunicação</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/rh-recrutamento/">2. RH e Recrutamento</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/operacoes-administracao/">3. Operações e Administração</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/vendas/">4. Vendas e Desenvolvimento de Negócio</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/">5. Compras e Cadeia de Abastecimento</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/gestao-eventos/">6. Gestão de Eventos e Feiras</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/hardware-industria/">7. Hardware, Engenharia e Indústria</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/financas-conformidade/">8. Finanças, Controlo e Conformidade</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/setor-publico/">9. Setor Público e Autarquias</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+            <li class="is-live">
+              <a href="/pt/scrum-pratica/educacao-investigacao/">10. Educação, Investigação e Consultoria</a>
+              <span class="spoke-status is-live">Ler guia</span>
+            </li>
+          </ol>
+
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Preferes viver isto como história em vez de manual?</h3>
+              <p>Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa de peças sobresselentes em Hamburgo enfrenta o mesmo caos: relatórios a verde enquanto os atrasos crescem e o primeiro número real pregado na parede.</p>
+              <div class="cta-row">
+                <a href="/pt/scrum-pratica/operacoes-administracao/" class="cta-btn-primary">Guia prático: Operações e Administração</a>
+                <a href="/pt/#scrum-cheatsheet" class="cta-btn-secondary">Folha resumo gratuita (1 página)</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <nav class="article-footer-nav" aria-label="Navegação principal">
+          <a href="/pt/">&larr; Voltar a <em>The Number on the Wall</em></a>
+          <a href="/scrum-tools/?lang=pt">As 9 ferramentas gratuitas de Scrum &rarr;</a>
+          <a href="/pt/scrum-news/">Todas as notícias e guias &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/?lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/scrum-claro/">Scrum em claro</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-plain-english/" lang="en">EN</a>
+          <a href="/de/scrum-klartext/" lang="de">DE</a>
+          <a href="/es/scrum-claro/" lang="es-ES">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+        </div>
+        <span>Edição inglesa ativa. Edições em alemão, espanhol e português previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.cat-filter-btn'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('.glossary-section'));
+      var detailsList = Array.prototype.slice.call(document.querySelectorAll('.term-accordion'));
+      var expandBtn = document.getElementById('expand-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('hub-sketch');
+      var azLinks = Array.prototype.slice.call(document.querySelectorAll('a.az-chip'));
+      var allExpanded = false;
+
+      function applyFilter(cat) {
+        filterBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-filter') === cat ? 'true' : 'false');
+        });
+        sections.forEach(function (sec) {
+          var show = cat === 'all' || sec.getAttribute('data-sec') === cat;
+          sec.classList.toggle('is-hidden', !show);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { applyFilter(btn.getAttribute('data-filter')); });
+      });
+
+      if (expandBtn) {
+        expandBtn.addEventListener('click', function () {
+          allExpanded = !allExpanded;
+          detailsList.forEach(function (d) {
+            if (allExpanded) d.setAttribute('open', '');
+            else d.removeAttribute('open');
+          });
+          expandBtn.textContent = allExpanded ? "Fechar tudo" : "Desdobrar os 20";
+          expandBtn.setAttribute('aria-expanded', allExpanded ? 'true' : 'false');
+        });
+      }
+
+      function openTargetHash(hashStr) {
+        if (!hashStr || hashStr.charAt(0) !== '#') return;
+        var el = document.getElementById(hashStr.slice(1));
+        if (el && el.classList.contains('term-accordion')) {
+          applyFilter('all');
+          el.setAttribute('open', '');
+        }
+      }
+
+      azLinks.forEach(function (link) {
+        link.addEventListener('click', function () { openTargetHash(link.getAttribute('href')); });
+      });
+      window.addEventListener('hashchange', function () { openTargetHash(window.location.hash); });
+      if (window.location.hash) openTargetHash(window.location.hash);
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Ativar animação" : "Pausar animação";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

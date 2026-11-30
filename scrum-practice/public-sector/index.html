@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in the Public Sector: Cut Case Backlogs Without Buzzwords | Carlos Lucas</title>
+  <meta name="description" content="How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/scrum-practice/public-sector/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-practice/public-sector/">
+  <meta property="og:title" content="Scrum in the Public Sector: Cut Case Backlogs Without Buzzwords">
+  <meta property="og:description" content="How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in the Public Sector: Cut Case Backlogs Without Buzzwords">
+  <meta name="twitter:description" content="How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in the Public Sector: Cut Case Backlogs Without Buzzwords",
+    "description": "How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-practice/public-sector/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/scrum-plain-english/#glossary",
+      "name": "Scrum in Plain English"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum in Plain English",
+        "item": "https://carloslucas.de/scrum-plain-english/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Public Sector & Local Government",
+        "item": "https://carloslucas.de/scrum-practice/public-sector/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/?lang=en" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/oeffentlicher-dienst/" lang="de">DE</a>
+          <a href="/es/scrum-practica/sector-publico/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/setor-publico/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <a href="/scrum-plain-english/">Scrum in Plain English</a> / <span>Public Sector &amp; Local Government</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in Practice · Area 9 of 10</span>
+          <h1>Scrum in the Public Sector: Clear Application Backlogs Without Corporate Jargon</h1>
+          <p class="article-lead">Compact in 5 collapsible blocks: why citizen applications stall in multi-office sign-off loops, how a 14-day work block runs cleanly, and how plain everyday labels win staff over.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">By Carlos Lucas · 30 November 2026 · 6 min read · Public Sector &amp; Local Government</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Expand all 5 blocks</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animated Whiteboard Sketch · Plain-Language Public-Sector Board</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pause animation</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animated Whiteboard Sketch: Plain-Language Board for Public Administration</title>
+            <desc id="svg-spoke-desc">4-column public-sector board using plain everyday headings (Inbox/Queue, In Review max 3, Co-Sign/Citizen Query, Issued) plus dedicated statutory citizen-service track.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. CASE QUEUE</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. IN REVIEW (MAX 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. CO-SIGN / CITIZEN</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. DECISION OUT</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">TRACK 1 (65%)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Backlog</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">&amp; Service</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Fixes</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Grant 1-Pager</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Plain-text draft</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">35 Stalled Cases</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">19 cleared, 16 left</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Online Pre-Check</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">20-citizen pilot</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">File #412 Planning</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Co-sign wait 6d</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Notice Template</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Legal OK signed</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">TRACK 2 (35%)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Statutory</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Citizen Desk</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">STATUTORY: Urgent Case</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Due this week</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Public-Service Rule: Use plain local terms and make inter-departmental co-sign waits visible with dates.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Sketch:</strong> No Silicon Valley jargon required: Track 1 clears old case backlogs while Track 2 protects statutory citizen services and Column 3 exposes inter-office sign-off waits.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. The Real Pain Point</span>
+              <span class="praxis-step-preview">Stalled grant and planning applications, five-desk co-signature chains, and healthy scepticism toward corporate buzzwords.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Monday morning in a municipal service unit. Thirty-five incomplete grant or planning applications sit on follow-up because citizens keep missing different attachments. Meanwhile, a badly needed simpler application form has circulated through five desks (legal, finance, privacy, staff council) for eleven weeks.</p>
+            <p>The second someone mentions &#x27;agile mindset&#x27; or &#x27;Scrum artefacts&#x27;, seasoned civil servants rightly switch off. Public bodies answer to statute, budgets, and formal accountability, not consultancy slogans.</p>
+            <p>Yet the quiet mechanics underneath Scrum fit public administration remarkably well: an honest count of stalled cases, crisp 14-day blocks, and visibility into which desk holds a file for weeks.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. A Concrete 2-Week Sprint Example</span>
+              <span class="praxis-step-preview">7-person municipal team: halve a backlog of 35 incomplete grant applications and pilot a plain 1-page pre-check for citizens.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">View backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Concrete Sprint Goal (Weeks 1 and 2)</div>
+              <p>By next Friday the stalled grant backlog drops from 35 to under 18 and our plain-English 1-page checklist has been tested with 20 real citizen enquiries.</p>
+            </div>
+            <p>Statutory citizen duties remain fully protected on a <strong>35 percent lane</strong>; 65 percent targets backlog reduction and clearer standard letters.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Backlog Work Package</th>
+                    <th>What Happens in Practice</th>
+                    <th>Verifiably &#x27;Done&#x27; End of Week 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Clear 35 Stalled Grant Files</strong></td>
+                    <td>Send one clear follow-up checklist for missing evidence and close at least 18 ready cases.</td>
+                    <td>At least 18 compliant decisions issued; remaining queries dated.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Plain 1-Page Citizen Checklist</strong></td>
+                    <td>List the top 6 commonly missing documents in plain language without officialese.</td>
+                    <td>Tested at counter and online; incomplete submissions drop immediately.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Log Co-Sign Wait Times</strong></td>
+                    <td>Track honestly how many days 5 live files spend at each sign-off desk.</td>
+                    <td>Factual 1-page evidence ready for a constructive director discussion.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. 3 Standard Follow-Up Letters</strong></td>
+                    <td>Agree three crisp legal-checked templates so officers stop retyping letters from scratch.</td>
+                    <td>Templates live in case system and actively used by staff.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Statutory Citizen Track (35%)</strong></td>
+                    <td>Front-desk appointments, statutory urgent filings, and phone enquiries.</td>
+                    <td>All legal deadlines met with zero backlog spillover.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Verifiably done in the <a href="/scrum-plain-english/#sprint-review">Review</a>:</strong> In the 30-minute end-of-block review with the head of service, real figures speak for themselves: 19 decisions issued and 14 incomplete filings prevented by the new 1-page guide.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. The 3 Biggest Hurdles on the Ground</span>
+              <span class="praxis-step-preview">Statutory and budget constraints, multi-office co-signature delays, and resistance to imported jargon.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 hurdles</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Hurdle 1: Allergy to corporate jargon.</strong> Terms like &#x27;Product Owner&#x27; or &#x27;Backlog Refinement&#x27; trigger instant pushback before anyone sees the practical benefit.</li>
+              <li><strong>Hurdle 2: Cross-department sign-off queues.</strong> Your unit moves quickly, yet files sit weeks waiting on legal, treasury, or committees.</li>
+              <li><strong>Hurdle 3: Strict legal and budget boundaries.</strong> Public units cannot bypass statutory rules, budget lines, or staff-council rights.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Three Pragmatic Rule Adaptations</span>
+              <span class="praxis-step-preview">Plain everyday labels, early 15-minute legal/council check-ins, and statutory compliance embedded in the checklist.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 rules</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Adaptation 1: Drop the Jargon Completely</h3>
+              <p>Use plain terms staff respect: <strong>14-day work block</strong> instead of Sprint, <strong>case queue</strong> instead of Backlog, <strong>15-minute morning check-in</strong> instead of Daily.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 2: Early 15-Minute Co-Sign Preview</h3>
+              <p>Show legal or staff council the rough outline after week 1 instead of a finished binder at month 3, cutting revision loops in half.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 3: Keep Statutory Rigour Intact</h3>
+              <p>Every legal check remains unchanged in the shared checklist, simply visible and batched instead of lost in circulating folders.</p>
+            </div>
+            <div class="note-box">
+              <strong>10-Minute Monday Test:</strong> Without saying 'Scrum' once, run a standing 15-minute morning check-in beside a plain four-column board for two weeks and count openly how many files await co-signature.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Related Terms &amp; Practical Tools</span>
+              <span class="praxis-step-preview">Direct jumps back to the Plain-English glossary, free local browser tools, and related field guides.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Related terms in the Scrum Plain-English Translator (open expanded):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/scrum-plain-english/#transparenz" class="hub-chip">Transparency</a>
+              <a href="/scrum-plain-english/#impediment" class="hub-chip">Impediment</a>
+              <a href="/scrum-plain-english/#daily-scrum" class="hub-chip">Daily Scrum</a>
+              <a href="/scrum-plain-english/#wip-limit" class="hub-chip">WIP Limit</a>
+              <a href="/scrum-plain-english/#definition-of-done" class="hub-chip">Definition of Done</a>
+            </div>
+            <p><strong>Matching free browser tools &amp; field guides:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=en">Process &amp; UML Flow Builder (100% local)</a>: Map multi-office approval chains with swimlanes without uploading data to any cloud.</li>
+              <li><a href="/scrum-tools/kanban-board/?lang=en">Monday-Morning Kanban Board</a>: Run a zero-install, zero-cookie 4-column board directly in your browser.</li>
+              <li><a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/">Field Guide: Drawing workflows with visible waiting times</a></li>
+              <li><a href="/scrum-news/scrum-30-people-legacy-systems/">Field Blueprint: Organising larger units with legacy systems</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum Beyond IT as a Story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), an ordinary Hamburg spare-parts team discovers what changes when green status slides drop and the real number goes on the wall.</p>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Primary navigation">
+          <a href="/scrum-plain-english/">&larr; Scrum in Plain English</a>
+          <a href="/scrum-practice/education-research/">Next area: 10. Education, Research &amp; Consulting &rarr;</a>
+          <a href="/scrum-news/">All News &amp; Field Guides &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/?lang=en">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/oeffentlicher-dienst/" lang="de">DE</a>
+          <a href="/es/scrum-practica/sector-publico/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/setor-publico/" lang="pt-PT">PT</a>
+        </div>
+        <span>English edition active. German, Spanish, and Portuguese editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Compact view" : "Expand all 5 blocks";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Play animation" : "Pause animation";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

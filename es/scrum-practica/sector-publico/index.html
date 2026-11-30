@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum en el Sector Público: Reducir expedientes atrasados sin anglicismos | Carlos Lucas</title>
+  <meta name="description" content="Cómo aplicar Scrum en ayuntamientos y sector público con marco legal y firmas cruzadas: ejemplo de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-practica/sector-publico/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://carloslucas.de/es/scrum-practica/sector-publico/">
+  <meta property="og:title" content="Scrum en el Sector Público: Reducir expedientes atrasados sin anglicismos">
+  <meta property="og:description" content="Cómo aplicar Scrum en ayuntamientos y sector público con marco legal y firmas cruzadas: ejemplo de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum práctico fuera de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum en el Sector Público: Reducir expedientes atrasados sin anglicismos">
+  <meta name="twitter:description" content="Cómo aplicar Scrum en ayuntamientos y sector público con marco legal y firmas cruzadas: ejemplo de 2 semanas, 3 frenos, 3 reglas y esquema.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum en el Sector Público: Reducir expedientes atrasados sin anglicismos",
+    "description": "Cómo aplicar Scrum en ayuntamientos y sector público con marco legal y firmas cruzadas: ejemplo de 2 semanas, 3 frenos, 3 reglas y esquema.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "es-ES",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/es/scrum-practica/sector-publico/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/es/scrum-claro/#glossary",
+      "name": "Scrum en claro"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "El libro",
+        "item": "https://carloslucas.de/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum en claro",
+        "item": "https://carloslucas.de/es/scrum-claro/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sector Público y Administración",
+        "item": "https://carloslucas.de/es/scrum-practica/sector-publico/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/es/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/" title="The Number on the Wall: Novela empresarial sobre Scrum fuera de TI">El libro</a>
+          <a href="/scrum-tools/?lang=es" title="Herramientas gratuitas de Scrum fuera de TI">Herramientas</a>
+          <a href="/es/scrum-news/" aria-current="page" title="Noticias y guías prácticas de Scrum">Noticias</a>
+          <a href="/es/#scrum-cheatsheet" class="nav-cta" title="Hoja resumen gratuita de Scrum en una página">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/scrum-practice/public-sector/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/oeffentlicher-dienst/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/setor-publico/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/es/">El libro</a> / <a href="/es/scrum-news/">Noticias</a> / <a href="/es/scrum-claro/">Scrum en claro</a> / <span>Sector Público y Administración</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum en la práctica · Área 9 de 10</span>
+          <h1>Scrum en el Sector Público: Desatascar expedientes sin palabras de moda</h1>
+          <p class="article-lead">En 5 bloques desplegables: por qué se eternizan expedientes en cadenas de firma, cómo funciona un bloque de 14 días en la administración y cómo el lenguaje claro gana al equipo.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Por Carlos Lucas · 30 de noviembre de 2026 · 6 min de lectura · Sector Público y Administración</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Desplegar los 5 bloques</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Esquema animado · Tablero administrativo en español claro</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pausar animación</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Esquema animado de pizarra: Tablero para sector público y ayuntamientos</title>
+            <desc id="svg-spoke-desc">Tablero de 4 columnas en español llano (Entrada, En trámite máx. 3, Firma/Ciudadano, Resolución) más carril de atención obligatoria.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. ENTRADA</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. EN TRÁMITE (MÁX. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. FIRMA / CIUDADANO</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. RESOLUCIÓN</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">CARRIL 1 (65 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Atrasos</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">y mejora</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">de trámites</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Guía subvención</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Borrador 1 pág.</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">35 Expedientes</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">19 listos, 16 pend.</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Cita previa web</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Piloto 20 vecinos</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Exp. #412 Obras</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">En firma 6 días</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Plantilla oficio</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Jurídico OK</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">CARRIL 2 (35 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Atención</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">obligatoria</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">PLAZO LEGAL: Urgente</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Vence esta semana</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Regla administrativa: Usar nombres cotidianos en español y fechar claramente cada firma pendiente entre áreas.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Esquema:</strong> Sin jerga importada: el Carril 1 despeja atrasos históricos, el Carril 2 protege la atención ciudadana y la columna 3 visibiliza firmas paradas.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. El punto de dolor real</span>
+              <span class="praxis-step-preview">Expedientes incompletos acumulados, cadenas de cinco firmas entre concejalías y rechazo lógico a modas en inglés.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalles</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Lunes por la mañana en un servicio municipal. Treinta y cinco solicitudes de ayudas o licencias siguen en subsanación porque cada ciudadano olvida un documento distinto. Mientras, un formulario simplificado lleva once semanas circulando entre cinco áreas para visto bueno.</p>
+            <p>En cuanto alguien habla de «mentalidad ágil» o «artefactos Scrum», el personal funcionario desconecta con razón: la administración se rige por ley, presupuesto y procedimiento, no por eslóganes.</p>
+            <p>Sin embargo, la mecánica sobria de Scrum encaja muy bien: contar abiertamente el atasco real, trabajar en ciclos de 14 días y ver en qué mesa se detiene cada firma.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Un ejemplo concreto de Sprint de 2 semanas</span>
+              <span class="praxis-step-preview">Unidad de 7 personas: bajar a la mitad 35 expedientes parados y probar una hoja de requisitos clara con 20 ciudadanos.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Ver backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Objetivo concreto del Sprint (Semanas 1 y 2)</div>
+              <p>El próximo viernes el atasco de solicitudes incompletas baja de 35 a menos de 18 y la nueva lista de 1 página se ha probado con 20 consultas ciudadanas reales.</p>
+            </div>
+            <p>La atención obligatoria y plazos legales quedan protegidos en un <strong>35 % fijo</strong>; el 65 % se enfoca en despejar atrasos y simplificar modelos.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Paquete en el Backlog</th>
+                    <th>Qué se hace en concreto</th>
+                    <th>Comprobablemente «terminado» en semana 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Desatascar 35 expedientes</strong></td>
+                    <td>Agrupar requerimientos con una carta clara de 1 página y resolver al menos 18 listos.</td>
+                    <td>Mínimo 18 resoluciones emitidas conforme a norma.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Lista ciudadana de 1 página</strong></td>
+                    <td>Resumir los 6 documentos que más faltan en español llano sin tecnicismos.</td>
+                    <td>Probada en ventanilla y web; bajan los expedientes incompletos.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Medir esperas de firma</strong></td>
+                    <td>Registrar cuántos días pasa cada uno de 5 expedientes en cada servicio.</td>
+                    <td>Base de hechos para desbloquear cuellos en dirección.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Tres modelos de requerimiento</strong></td>
+                    <td>Validar tres plantillas claras con asesoría jurídica para evitar redactar de cero.</td>
+                    <td>Activas en el gestor de expedientes y en uso diario.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Carril atención ciudadana (35 %)</strong></td>
+                    <td>Citas presenciales, registros urgentes y consultas de plazo legal.</td>
+                    <td>Plazos cumplidos sin frenar la reducción del atasco.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Comprobablemente hecho en la <a href="/es/scrum-claro/#sprint-review">Review</a>:</strong> En 30 minutos con la jefatura de servicio hablan los datos: 19 resoluciones notificadas y 14 subsanaciones evitadas gracias a la guía de una página.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Los 3 mayores obstáculos sobre el terreno</span>
+              <span class="praxis-step-preview">Rigidez legal y presupuestaria, firmas cruzadas entre servicios y rechazo a términos en inglés.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 frenos</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Obstáculo 1: Rechazo a anglicismos de consultoría.</strong> Palabras como «Product Owner» o «Refinement» generan barreras antes de probar el método.</li>
+              <li><strong>Obstáculo 2: Firmas cruzadas entre departamentos.</strong> Tu unidad avanza rápido, pero el expediente espera semanas en intervención o jurídico.</li>
+              <li><strong>Obstáculo 3: Marco legal y presupuestario estricto.</strong> No se pueden saltar trámites legales, partidas ni órganos de representación.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Tres ajustes pragmáticos de las reglas</span>
+              <span class="praxis-step-preview">Vocabulario 100 % en español llano, consulta temprana de 15 minutos con jurídico y rigor legal intacto.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 reglas</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Ajuste 1: Nombres cotidianos en español</h3>
+              <p>Usa términos claros: <strong>bloque de 14 días</strong> en vez de Sprint, <strong>lista de trabajo</strong> en vez de Backlog y <strong>ronda de 15 minutos</strong> en vez de Daily.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 2: Contraste temprano de 15 minutos</h3>
+              <p>Enseña el borrador a jurídico o intervención al acabar la semana 1 en vez de mandar un expediente cerrado al tercer mes.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 3: Rigor legal intacto en la lista de control</h3>
+              <p>Cada control normativo sigue exactamente igual, pero visible y sin carpetas olvidadas semanas.</p>
+            </div>
+            <div class="note-box">
+              <strong>Prueba de 10 minutos el lunes:</strong> Sin pronunciar «Scrum», haz durante dos semanas una ronda de pie de 15 minutos ante un tablero de 4 columnas y cuenta cuántas carpetas esperan firma externa.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Términos clave y herramientas prácticas</span>
+              <span class="praxis-step-preview">Accesos directos al traductor Scrum en claro, herramientas locales gratuitas y guías relacionadas.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Enlaces y guías</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Términos clave en Scrum en claro (se abren desplegados):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/es/scrum-claro/#transparenz" class="hub-chip">Transparencia</a>
+              <a href="/es/scrum-claro/#impediment" class="hub-chip">Impedimento</a>
+              <a href="/es/scrum-claro/#daily-scrum" class="hub-chip">Daily Scrum</a>
+              <a href="/es/scrum-claro/#wip-limit" class="hub-chip">Límite WIP</a>
+              <a href="/es/scrum-claro/#definition-of-done" class="hub-chip">Definition of Done</a>
+            </div>
+            <p><strong>Herramientas gratuitas y guías complementarias:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=es">Constructor de flujos (100 % local)</a>: Dibuja circuitos de tramitación con carriles por área sin subir datos a ninguna nube.</li>
+              <li><a href="/scrum-tools/kanban-board/?lang=es">Tablero Kanban de lunes</a>: Prueba el tablero de 4 columnas directo en tu navegador sin instalación.</li>
+              <li><a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/">Guía práctica: Dibujar procesos con esperas visibles</a></li>
+              <li><a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/">Guía avanzada: Organizar unidades grandes con sistemas antiguos</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Vive Scrum fuera de TI como una historia real</h3>
+              <p>En <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), un equipo de repuestos de Hamburgo descubre qué cambia cuando caen los informes en verde y cuelgan la cifra real en la pared.</p>
+              <div class="cta-row">
+                <a href="/es/" class="cta-btn-primary">Descubre The Number on the Wall</a>
+                <a href="/es/#scrum-cheatsheet" class="cta-btn-secondary">Hoja resumen gratuita (1 página)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegación principal">
+          <a href="/es/scrum-claro/">&larr; Scrum en claro</a>
+          <a href="/es/scrum-practica/educacion-investigacion/">Siguiente área: 10. Educación, Investigación y Consultoría &rarr;</a>
+          <a href="/es/scrum-news/">Todas las noticias y guías &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/scrum-tools/?lang=es">Herramientas</a>
+          <a href="/es/scrum-news/">Noticias</a>
+          <a href="/es/scrum-claro/">Scrum en claro</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-practice/public-sector/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/oeffentlicher-dienst/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/setor-publico/" lang="pt-PT">PT</a>
+        </div>
+        <span>Edición inglesa activa. Ediciones en alemán, español y portugués previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Vista compacta" : "Desplegar los 5 bloques";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Activar animación" : "Pausar animación";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

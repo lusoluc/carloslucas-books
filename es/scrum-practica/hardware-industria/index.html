@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum en Hardware e Industria: De vuelta al origen industrial de 1986 | Carlos Lucas</title>
+  <meta name="description" content="Cómo aplicar Scrum en ingeniería, hardware e industria con piezas físicas y plazos largos: ejemplo de Sprint, 3 frenos, 3 reglas y esquema.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/es/scrum-practica/hardware-industria/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://carloslucas.de/es/scrum-practica/hardware-industria/">
+  <meta property="og:title" content="Scrum en Hardware e Industria: De vuelta al origen industrial de 1986">
+  <meta property="og:description" content="Cómo aplicar Scrum en ingeniería, hardware e industria con piezas físicas y plazos largos: ejemplo de Sprint, 3 frenos, 3 reglas y esquema.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum práctico fuera de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum en Hardware e Industria: De vuelta al origen industrial de 1986">
+  <meta name="twitter:description" content="Cómo aplicar Scrum en ingeniería, hardware e industria con piezas físicas y plazos largos: ejemplo de Sprint, 3 frenos, 3 reglas y esquema.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum en Hardware e Industria: De vuelta al origen industrial de 1986",
+    "description": "Cómo aplicar Scrum en ingeniería, hardware e industria con piezas físicas y plazos largos: ejemplo de Sprint, 3 frenos, 3 reglas y esquema.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "es-ES",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/es/scrum-practica/hardware-industria/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/es/scrum-claro/#glossary",
+      "name": "Scrum en claro"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "El libro",
+        "item": "https://carloslucas.de/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum en claro",
+        "item": "https://carloslucas.de/es/scrum-claro/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hardware, Ingeniería e Industria",
+        "item": "https://carloslucas.de/es/scrum-practica/hardware-industria/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/es/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="/es/" title="The Number on the Wall: Novela empresarial sobre Scrum fuera de TI">El libro</a>
+          <a href="/scrum-tools/?lang=es" title="Herramientas gratuitas de Scrum fuera de TI">Herramientas</a>
+          <a href="/es/scrum-news/" aria-current="page" title="Noticias y guías prácticas de Scrum">Noticias</a>
+          <a href="/es/#scrum-cheatsheet" class="nav-cta" title="Hoja resumen gratuita de Scrum en una página">Hoja resumen</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Selector de idioma">
+          <a href="/scrum-practice/hardware-manufacturing/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/hardware-industrie/" lang="de">DE</a>
+          <span class="lang-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/hardware-industria/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/es/">El libro</a> / <a href="/es/scrum-news/">Noticias</a> / <a href="/es/scrum-claro/">Scrum en claro</a> / <span>Hardware, Ingeniería e Industria</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum en la práctica · Área 7 de 10</span>
+          <h1>Scrum en Hardware e Industria: Agilidad real pese a plazos largos de piezas</h1>
+          <p class="article-lead">En 5 bloques desplegables: por qué Honda y Canon inspiraron Scrum en 1986, cómo los incrementos de conocimiento salvan plazos largos y cómo probar piezas antes del molde.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Por Carlos Lucas · 30 de noviembre de 2026 · 6 min de lectura · Hardware, Ingeniería e Industria</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Desplegar los 5 bloques</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Esquema animado · Ciclo físico de ingeniería (Incrementos de conocimiento)</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pausar animación</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Esquema animado de pizarra: Tablero de hardware e industria</title>
+            <desc id="svg-spoke-desc">Tablero de desarrollo físico (CAD, Maqueta/Banco máx. 2, Piezas plazo largo, Validado) con carril de compra anticipada.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. DISEÑO / CAD</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. MAQUETA / BANCO</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. PIEZAS LENTAS</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. VALIDADO</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">CARRIL 1 (75 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Diseño,</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">prototipo</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">y ensayos</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Junta carcasa</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Revisar holgura</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Tapa 3D V2</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Prueba taller hoy</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Ensayo térmico</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Banco reservado</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Oferta molde</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Plazo 6 semanas</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Lista BOM</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Calidad OK</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">CARRIL 2 (25 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Plazo largo</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Compra previa</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">PEDIDO PREVIO: Sensor</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">8 sem. reservadas</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Principio industrial: Cada bloque de 2 semanas prueba el mayor riesgo técnico en una maqueta o banco real.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Esquema:</strong> Cada Sprint de 2 semanas entrega un incremento comprobable (CAD, prototipo 3D o ensayo en banco) mientras las piezas lentas se piden dos Sprints antes.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. El punto de dolor real</span>
+              <span class="praxis-step-preview">Diseño, electrónica, taller y compras trabajan en relevos lentos y descubren fallos solo cuando el molde ya está fabricado.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalles</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Nueve meses tras arrancar una máquina nueva. Mecánica entrega planos a electrónica y compras. Solo entonces aparece un sensor con 18 semanas de plazo, un canal de cable dos milímetros estrecho y un montaje imposible en taller sin útil especial.</p>
+            <p>Empieza la fase más cara de la industria: cambios de plano, piezas mecanizadas a la basura y envíos urgentes. Nadie trabajó mal, pero cada departamento probó por separado y tarde.</p>
+            <p>Precisamente aquí nació Scrum: en 1986 Takeuchi y Nonaka mostraron con Honda, Canon y Fuji-Xerox que solapar diseño, taller y compras sobre maquetas tempranas recorta meses de desarrollo.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Un ejemplo concreto de Sprint de 2 semanas</span>
+              <span class="praxis-step-preview">Equipo de 8 personas: probar tapa V2 en impresión 3D sobre conjunto real, medir temperatura y asegurar piezas lentas.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Ver backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Objetivo concreto del Sprint (Semanas 1 y 2)</div>
+              <p>El próximo viernes la tapa V2 impresa en 3D queda probada en montaje real, ensayada térmicamente y con las piezas lentas de la lista BOM reservadas.</p>
+            </div>
+            <p>El 75 % se centra en maqueta física y banco de pruebas; el 25 % corre un <strong>carril anticipado de compras</strong> dos Sprints por delante.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Paquete en el Backlog</th>
+                    <th>Qué se hace en concreto</th>
+                    <th>Comprobablemente «terminado» en semana 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Maqueta 3D Tapa V2</strong></td>
+                    <td>Ajustar CAD, imprimir de noche y probar montaje mano a mano con taller.</td>
+                    <td>Encaje sin holgura y tiempo de montaje menor a 4 minutos confirmado.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Prueba térmica electrónica</strong></td>
+                    <td>Medir placa 4 horas a plena carga dentro de la carcasa impresa.</td>
+                    <td>Acta de ensayo archivada; pico 12 grados bajo el límite.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Revisión piezas plazo largo</strong></td>
+                    <td>Detectar componentes &gt;4 semanas y buscar alternativas con compras.</td>
+                    <td>Sensores críticos reservados; 0 sorpresas para preserie.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Control CE y normativa</strong></td>
+                    <td>Contrastar estanqueidad y marcado con calidad antes del molde.</td>
+                    <td>Calidad confirma conformidad por escrito.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Carril compras anticipadas (25 %)</strong></td>
+                    <td>Lanzar ofertas y muestras necesarias para el Sprint +2.</td>
+                    <td>Piezas del próximo ciclo de ensayos pedidas formalmente.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Comprobablemente hecho en la <a href="/es/scrum-claro/#sprint-review">Review</a>:</strong> La Review dura 25 minutos junto al banco del taller en vez de frente al proyector: diseño, montaje y compras tocan la pieza real y deciden al momento.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. Los 3 mayores obstáculos sobre el terreno</span>
+              <span class="praxis-step-preview">Plazos de semanas en piezas físicas, costes enormes al tocar moldes y barreras entre oficina técnica y taller.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 frenos</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Obstáculo 1: Una pieza física tarda más de dos semanas.</strong> Un molde o sensor especial no llega en 48 horas; leer Scrum de forma literal fracasa.</li>
+              <li><strong>Obstáculo 2: Costes altísimos tras cerrar utillaje.</strong> Corregir un molde de inyección ya mecanizado cuesta decenas de miles de euros.</li>
+              <li><strong>Obstáculo 3: Distancia entre plano, compras y montaje.</strong> Los problemas de fabricación saltan cuando el plano ya se dio por «terminado».</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Tres ajustes pragmáticos de las reglas</span>
+              <span class="praxis-step-preview">Incrementos de conocimiento comprobables, compras dos Sprints por delante y revisión sobre pieza real.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 reglas</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Ajuste 1: Incremento de conocimiento por Sprint</h3>
+              <p>Un <a href="/es/scrum-claro/#inkrement">Incremento</a> industrial es cualquier prueba que reduce riesgo: simulación, maqueta 3D, ensayo de montaje o informe de banco.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 2: Refinamiento anticipado con compras</h3>
+              <p>Compras participa en el <a href="/es/scrum-claro/#refinement">Refinamiento</a> para lanzar piezas lentas dos o tres Sprints antes.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Ajuste 3: Review en el taller, no en diapositivas</h3>
+              <p>Cada Review inspecciona maqueta o medición real con taller y calidad semanas antes de fabricar moldes.</p>
+            </div>
+            <div class="note-box">
+              <strong>Prueba de 10 minutos el lunes:</strong> Invita 20 minutos a un técnico de montaje y a alguien de compras a tu próxima revisión de CAD con una maqueta 3D antes de liberar el plano.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Términos clave y herramientas prácticas</span>
+              <span class="praxis-step-preview">Accesos directos al traductor Scrum en claro, herramientas locales gratuitas y guías relacionadas.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Enlaces y guías</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Términos clave en Scrum en claro (se abren desplegados):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/es/scrum-claro/#herkunft" class="hub-chip">Origen 1986 (Honda y Canon)</a>
+              <a href="/es/scrum-claro/#inkrement" class="hub-chip">Incremento</a>
+              <a href="/es/scrum-claro/#sprint-review" class="hub-chip">Sprint Review</a>
+              <a href="/es/scrum-claro/#empirie" class="hub-chip">Empirismo</a>
+              <a href="/es/scrum-claro/#refinement" class="hub-chip">Refinamiento</a>
+            </div>
+            <p><strong>Herramientas gratuitas y guías complementarias:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=es">Constructor de flujos y procesos</a>: Documenta cambios de ingeniería y ensayos con carriles y tiempos de espera.</li>
+              <li><a href="/scrum-tools/exam-traps/?lang=es">Test de trampas Scrum (50 escenarios)</a>: Comprueba sin jerga de software dónde chocan los hábitos clásicos con Scrum.</li>
+              <li><a href="/es/scrum-claro/#herkunft">Dato histórico: por qué Scrum nació en Honda y Canon en 1986</a></li>
+              <li><a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/">Guía práctica: Diagramas técnicos sin mover cajas a mano</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Vive Scrum fuera de TI como una historia real</h3>
+              <p>En <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), un equipo de repuestos de Hamburgo descubre qué cambia cuando caen los informes en verde y cuelgan la cifra real en la pared.</p>
+              <div class="cta-row">
+                <a href="/es/" class="cta-btn-primary">Descubre The Number on the Wall</a>
+                <a href="/es/#scrum-cheatsheet" class="cta-btn-secondary">Hoja resumen gratuita (1 página)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegación principal">
+          <a href="/es/scrum-claro/">&larr; Scrum en claro</a>
+          <a href="/es/scrum-practica/finanzas-cumplimiento/">Siguiente área: 8. Finanzas, Control y Cumplimiento &rarr;</a>
+          <a href="/es/scrum-news/">Todas las noticias y guías &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/es/">El libro</a>
+          <a href="/scrum-tools/?lang=es">Herramientas</a>
+          <a href="/es/scrum-news/">Noticias</a>
+          <a href="/es/scrum-claro/">Scrum en claro</a>
+          <a href="/imprint">Aviso legal</a>
+          <a href="/imprint#trademarks">Marcas y licencias</a>
+          <a href="/privacy">Privacidad</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Selector de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-practice/hardware-manufacturing/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/hardware-industrie/" lang="de">DE</a>
+          <span class="edition-current" aria-current="page">ES</span>
+          <a href="/pt/scrum-pratica/hardware-industria/" lang="pt-PT">PT</a>
+        </div>
+        <span>Edición inglesa activa. Ediciones en alemán, español y portugués previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Vista compacta" : "Desplegar los 5 bloques";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Activar animación" : "Pausar animación";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

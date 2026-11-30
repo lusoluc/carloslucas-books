@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum in Hardware &amp; Manufacturing: Back to Its 1986 Industrial Roots | Carlos Lucas</title>
+  <meta name="description" content="How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-practice/hardware-manufacturing/">
+  <meta property="og:title" content="Scrum in Hardware &amp; Manufacturing: Back to Its 1986 Industrial Roots">
+  <meta property="og:description" content="How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum in Hardware &amp; Manufacturing: Back to Its 1986 Industrial Roots">
+  <meta name="twitter:description" content="How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum in Hardware & Manufacturing: Back to Its 1986 Industrial Roots",
+    "description": "How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-practice/hardware-manufacturing/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/scrum-plain-english/#glossary",
+      "name": "Scrum in Plain English"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum in Plain English",
+        "item": "https://carloslucas.de/scrum-plain-english/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hardware & Manufacturing",
+        "item": "https://carloslucas.de/scrum-practice/hardware-manufacturing/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/?lang=en" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/hardware-industrie/" lang="de">DE</a>
+          <a href="/es/scrum-practica/hardware-industria/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/hardware-industria/" lang="pt-PT">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <a href="/scrum-plain-english/">Scrum in Plain English</a> / <span>Hardware &amp; Manufacturing</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum in Practice · Area 7 of 10</span>
+          <h1>Scrum in Hardware &amp; Manufacturing: Move Faster Despite Physical Lead Times</h1>
+          <p class="article-lead">Compact in 5 collapsible blocks: why Honda and Canon inspired Scrum in 1986, how knowledge increments bridge long lead times, and how physical Reviews catch costly errors before tooling.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">By Carlos Lucas · 30 November 2026 · 6 min read · Hardware &amp; Manufacturing</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Expand all 5 blocks</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animated Whiteboard Sketch · Physical Engineering Loop (Knowledge Increments)</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pause animation</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animated Whiteboard Sketch: Hardware and Manufacturing Sprint Board</title>
+            <desc id="svg-spoke-desc">Engineering board with 4 columns (CAD/Design, Prototype/Rig max 2, Long-Lead Parts, Verified) and dedicated track for early long-lead procurement.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. CAD / DESIGN</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. MOCK-UP / RIG (MAX 2)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. LONG-LEAD PARTS</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. VERIFIED</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">TRACK 1 (75%)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Design,</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Prototyping</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">&amp; Test Rig</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Housing Seal</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Check tolerances</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">3D Lid Mock-Up V2</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Shop fit test today</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">PCB Thermal Run</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Rig slot booked</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Tooling Quote</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">6-week lead time</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Sub-Assembly BOM</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">QA signed off</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">TRACK 2 (25%)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Long-Lead</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">Early Buying</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">EARLY ORDER: Sensor</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">8-wk lead locked in</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Hardware Rule: Every 2-week stretch tests the single biggest technical risk on a real model or test rig.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Sketch:</strong> Each 2-week Sprint delivers a testable knowledge increment (CAD check, 3D-printed mock-up, or rig test) while long-lead components are triggered two Sprints ahead.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. The Real Pain Point</span>
+              <span class="praxis-step-preview">Design, electronics, shop floor, and buying work in a slow relay race, uncovering costly fit errors only after tooling is ordered.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Details</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Nine months into a special-machinery build. Mechanical design signs off drawings and hands them to electronics and purchasing. Only now does the team discover an 18-week sensor lead time, a cable channel two millimetres too tight, and an assembly step impossible without custom jigs.</p>
+            <p>Now begins the costliest phase in industry: change orders, scrapped milled parts, delayed test rigs, and urgent air freight. Nobody worked carelessly, yet departments tested sequentially instead of together.</p>
+            <p>This is literally where Scrum began: in 1986, Takeuchi and Nonaka studied Honda, Canon, and Fuji-Xerox and showed how physical engineering teams slash lead times by overlapping design, shop floor, and sourcing on early mock-ups.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. A Concrete 2-Week Sprint Example</span>
+              <span class="praxis-step-preview">8-person engineering team: fit-test 3D-printed housing lid V2 on the real assembly, run thermal check, and lock long-lead BOM parts.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">View backlog</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Concrete Sprint Goal (Weeks 1 and 2)</div>
+              <p>By next Friday the 3D-printed V2 housing lid is fit-tested on the physical assembly, thermally verified under load, and all long-lead BOM components are locked with purchasing.</p>
+            </div>
+            <p>75 percent goes straight into physical prototyping and rig verification; 25 percent runs a dedicated <strong>long-lead buying track</strong> looking two Sprints ahead.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Backlog Work Package</th>
+                    <th>What Happens in Practice</th>
+                    <th>Verifiably &#x27;Done&#x27; End of Week 2</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. 3D-Printed Housing Lid V2</strong></td>
+                    <td>Finish CAD tweak, print overnight, run hands-on fit check with shop-floor technicians.</td>
+                    <td>Flush fit verified; assembly time under 4 minutes confirmed on bench.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. PCB Thermal Load Test</strong></td>
+                    <td>Run board inside printed housing for 4 hours under full load and log hot spots.</td>
+                    <td>Test sheet filed; peak temperature stays 12 degrees below limit.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Long-Lead BOM Audit</strong></td>
+                    <td>Flag all parts with &gt;4-week lead times and verify alternates with purchasing.</td>
+                    <td>Critical sensors reserved; 0 hidden lead-time shocks for pilot build.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. CE &amp; Compliance Spot-Check</strong></td>
+                    <td>Cross-check ingress rating and marking rules on updated geometry with QA.</td>
+                    <td>QA signs conformity check; zero rework left for final tooling.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Long-Lead Buying Track (25%)</strong></td>
+                    <td>Trigger quotes and sample tooling needed for Sprint +2.</td>
+                    <td>All test components for the next rig cycle formally ordered.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Verifiably done in the <a href="/scrum-plain-english/#sprint-review">Review</a>:</strong> The Review happens for 25 minutes on the workshop bench instead of a slide room: design, assembly, and purchasing handle the real part together and decide the next step on the spot.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. The 3 Biggest Hurdles on the Ground</span>
+              <span class="praxis-step-preview">Multi-week physical part lead times, irreversible tooling costs, and strict CE/regulatory sign-offs.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 hurdles</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>Hurdle 1: Physical parts take longer than two weeks.</strong> Milled aluminium or custom chips do not ship overnight. Reading Scrum blindly as &#x27;ship final product every 14 days&#x27; fails immediately.</li>
+              <li><strong>Hurdle 2: Brutal rework costs after tooling freeze.</strong> Once an injection mould is cut, late geometry fixes cost tens of thousands.</li>
+              <li><strong>Hurdle 3: Walls between design, buying, and assembly.</strong> Manufacturability and lead-time risks often surface only after drawings are stamped &#x27;complete&#x27;.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Three Pragmatic Rule Adaptations</span>
+              <span class="praxis-step-preview">Testable knowledge increments, look-ahead buying two Sprints early, and workshop-bench Reviews.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 rules</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>Adaptation 1: Testable Knowledge Increment Each Sprint</h3>
+              <p>In hardware, an <a href="/scrum-plain-english/#inkrement">Increment</a> is any verified risk-reducing step: simulation, 3D mock-up, bench fit test, or signed QA report.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 2: Two-Sprint Look-Ahead Refinement</h3>
+              <p>Purchasing joins <a href="/scrum-plain-english/#refinement">Refinement</a> to trigger long-lead parts two to three Sprints before the rig test needs them.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Adaptation 3: Bench Review Over Slide Review</h3>
+              <p>Every Sprint Review inspects a physical sample, rig trace, or mock-up with shop-floor staff weeks before cutting steel.</p>
+            </div>
+            <div class="note-box">
+              <strong>10-Minute Monday Test:</strong> Invite one assembly technician and one buyer to your next CAD review for 20 minutes around a real 3D print before releasing the drawing.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Related Terms &amp; Practical Tools</span>
+              <span class="praxis-step-preview">Direct jumps back to the Plain-English glossary, free local browser tools, and related field guides.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Links &amp; tools</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Related terms in the Scrum Plain-English Translator (open expanded):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/scrum-plain-english/#herkunft" class="hub-chip">1986 Roots (Honda &amp; Canon)</a>
+              <a href="/scrum-plain-english/#inkrement" class="hub-chip">Increment</a>
+              <a href="/scrum-plain-english/#sprint-review" class="hub-chip">Sprint Review</a>
+              <a href="/scrum-plain-english/#empirie" class="hub-chip">Empiricism</a>
+              <a href="/scrum-plain-english/#refinement" class="hub-chip">Backlog Refinement</a>
+            </div>
+            <p><strong>Matching free browser tools &amp; field guides:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=en">Process &amp; UML Flow Builder</a>: Map engineering change and rig sign-off flows with swimlanes and wait times.</li>
+              <li><a href="/scrum-tools/exam-traps/?lang=en">Scrum Exam Traps Quiz (50 Scenarios)</a>: Test how classic project reflexes clash with real Scrum outside software.</li>
+              <li><a href="/scrum-plain-english/#herkunft">Historical Fact Check: Why Scrum started at Honda &amp; Canon in 1986</a></li>
+              <li><a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/">Field Guide: Technical flowcharts without fighting PowerPoint arrows</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum Beyond IT as a Story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), an ordinary Hamburg spare-parts team discovers what changes when green status slides drop and the real number goes on the wall.</p>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Primary navigation">
+          <a href="/scrum-plain-english/">&larr; Scrum in Plain English</a>
+          <a href="/scrum-practice/finance-compliance/">Next area: 8. Finance &amp; Compliance &rarr;</a>
+          <a href="/scrum-news/">All News &amp; Field Guides &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/?lang=en">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-praxis/hardware-industrie/" lang="de">DE</a>
+          <a href="/es/scrum-practica/hardware-industria/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/hardware-industria/" lang="pt-PT">PT</a>
+        </div>
+        <span>English edition active. German, Spanish, and Portuguese editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Compact view" : "Expand all 5 blocks";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Play animation" : "Pause animation";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
