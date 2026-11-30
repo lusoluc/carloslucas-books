@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paslėpti laiko vagys susirinkimuose: prieš ir po Scrum ritmo | Carlos Lucas</title>
+  <meta name="description" content="Vėlavimas, perjunginėjamas dėmesys tarp smulkių skambučių ir perkeliami laikai tyliai suryja dienas. Apskaičiuok, kiek laiko sutaupo aiškus Scrum ritmas.">
+  <meta name="author" content="Carlos Lucas">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/">
+  <meta property="og:title" content="Paslėpti laiko vagys susirinkimuose: kodėl chaosas kainuoja brangiau nei Scrum">
+  <meta property="og:description" content="Interaktyvi skaičiuoklė: kiek valandų suryja vėlavimas, dėmesio perjunginėjimas ir perkeliami susirinkimai bei ką sugrąžina pastovus Scrum ritmas.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum už IT ribų, autorius Carlos Lucas">
+  <meta property="article:author" content="Carlos Lucas">
+  <meta property="article:published_time" content="2026-11-27">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paslėpti laiko vagys susirinkimuose: prieš ir po Scrum ritmo">
+  <meta name="twitter:description" content="Interaktyvi palyginimo skaičiuoklė, parodanti paslėptus susirinkimų nuostolius ir pastovaus Scrum ritmo naudą.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Paslėpti laiko vagys susirinkimuose: kodėl chaosas kainuoja brangiau nei Scrum",
+    "description": "Vėlavimas, perjunginėjamas dėmesys tarp smulkių skambučių ir perkeliami laikai tyliai suryja dienas. Apskaičiuok, kiek laiko sutaupo aiškus Scrum ritmas.",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "inLanguage": "lt",
+    "url": "https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/",
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  }
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum ne IT komandoms">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/hidden-meeting-time-drains/" lang="en">EN</a>
+          <a href="/de/scrum-news/verdeckte-zeitfresser-meetings/" lang="de">DE</a>
+          <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <span class="eyebrow">Praktinė esė &middot; Laikas ir susikaupimas</span>
+        <h1>Paslėpti laiko vagys susirinkimuose: kodėl chaosas kainuoja brangiau nei Scrum</h1>
+        <p class="article-meta">
+          Carlos Lucas &middot; 2026 m. lapkričio 27 d. &middot; Skaityti kitomis kalbomis:
+          <a href="/scrum-news/hidden-meeting-time-drains/">English</a>,
+          <a href="/de/scrum-news/verdeckte-zeitfresser-meetings/">Deutsch</a>,
+          <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/">Español</a>,
+          <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">Português</a>
+        </p>
+
+        <p class="doc-lead">
+          Kai tik ne IT skyrius pradeda svarstyti apie Scrum, pirmas prieštaravimas beveik visada skamba taip pat: „Neturime laiko dar keturiems papildomiems susirinkimams.“ Tačiau suskaičiavus, kas iš tiesų vyksta per chaotišką savaitę, kalendorius retai būna tikrasis kaltininkas. Tylusis laiko vagis yra viskas, kas vyksta aplink tuos susirinkimus.
+        </p>
+
+        <h2>Trys paslėpti laiko vagys, kurių nemato joks kalendorius</h2>
+        <p>
+          Pusvalandžio trukmės derinimo skambutis iš tikrųjų beveik niekada nekainuoja tik 30 minučių komandos laiko. Pirkimuose, klientų aptarnavime, finansuose ar personalo skyriuje savaitė iš savaitės valandas tyliai suryja trys veiksniai:
+        </p>
+        <ul>
+          <li><strong>Vėluojanti pradžia („Dar dvi minutes palaukime...“):</strong> penkios laukimo minutės dešimties susirinkimų pradžioje šešių žmonių komandai kainuoja penkias pilnas bendro darbo valandas.</li>
+          <li><strong>Dėmesio perjunginėjimo kaina:</strong> išskaidžius dešimt temų į dešimt trumpų atsitiktinių skambučių, kiekvienas dalyvis priverstas iš naujo peržiūrėti užrašus prieš skambutį ir po jo vėl grįžti į pradėtą darbą. Sujungus temas į vieną ramų Sprinto planavimą arba peržiūrą, šią įsivažiavimo kainą sumoki vieną kartą vietoj dešimties.</li>
+          <li><strong>Nuolatinis laikų stumdymas:</strong> du kartus per savaitę perkeltas susirinkimas sukelia kalendorių tikrinimo bangą, ilgas žinučių grandines ir suskaldo vientisus susikaupimo blokus visai komandai.</li>
+        </ul>
+
+        <h2>Pasitikrink savo savaitę: prieš ir po Scrum ritmo</h2>
+        <p>
+          Pritaikyk žemiau esančius skaičius savo komandai (įprasta darbo diena nustatyta kaip <strong>7,5 valandos</strong>). Perjunk tarp vaizdinės laiko juostos, palyginimo „prieš ir po“ bei tikslios išklotinės.
+        </p>
+
+        <section class="calc-card" id="time-drain-calc" aria-label="Interaktyvi paslėptų laiko nuostolių skaičiuoklė">
+          <div class="calc-head">
+            <span class="calc-label">Interaktyvus realybės patikrinimas</span>
+            <div class="view-tabs" role="group" aria-label="Rodymo būdas">
+              <button type="button" class="view-btn" data-view="bar" aria-pressed="true">Laiko juosta</button>
+              <button type="button" class="view-btn" data-view="compare" aria-pressed="false">Prieš ir po</button>
+              <button type="button" class="view-btn" data-view="table" aria-pressed="false">Išklotinė</button>
+            </div>
+          </div>
+
+          <div class="inputs-grid">
+            <div class="inp-group">
+              <label for="in-hours">Darbo valandos žmogui / dieną</label>
+              <input type="number" id="in-hours" value="7.5" min="4" max="10" step="0.5">
+            </div>
+            <div class="inp-group">
+              <label for="in-team">Komandos dydis (žmonių)</label>
+              <input type="number" id="in-team" value="6" min="2" max="15" step="1">
+            </div>
+            <div class="inp-group">
+              <label for="in-weeks">Ciklo trukmė</label>
+              <select id="in-weeks">
+                <option value="1">1 savaitės Sprintas</option>
+                <option value="2" selected>2 savaičių Sprintas</option>
+              </select>
+            </div>
+            <div class="inp-group">
+              <label for="in-late">Vidutinis vėlavimas (min. / susirinkimui)</label>
+              <input type="number" id="in-late" value="5" min="0" max="15" step="1">
+            </div>
+            <div class="inp-group">
+              <label for="in-mini">Išskaidyti teminiai skambučiai / savaitę</label>
+              <input type="number" id="in-mini" value="6" min="0" max="20" step="1">
+            </div>
+            <div class="inp-group">
+              <label for="in-resched">Susirinkimų perkėlimai / savaitę</label>
+              <input type="number" id="in-resched" value="3" min="0" max="15" step="1">
+            </div>
+          </div>
+
+          <div class="result-panel">
+            <div id="view-bar">
+              <p class="calc-headline" id="bar-headline"></p>
+              <div class="bar-track">
+                <div class="seg-focus" id="seg-focus"></div>
+                <div class="seg-meetings" id="seg-meetings"></div>
+                <div class="seg-drains" id="seg-drains"></div>
+              </div>
+              <div class="legend-row">
+                <span><span class="dot seg-focus"></span><span id="leg-focus"></span></span>
+                <span><span class="dot seg-meetings"></span><span id="leg-meetings"></span></span>
+                <span><span class="dot seg-drains"></span><span id="leg-drains"></span></span>
+              </div>
+            </div>
+
+            <div id="view-compare" class="hidden" hidden>
+              <div class="compare-grid">
+                <div class="cmp-box is-before">
+                  <div class="calc-label">Prieš &middot; Chaotiška savaitė</div>
+                  <div class="cmp-num" id="cmp-before-hrs"></div>
+                  <p class="cmp-note" id="cmp-before-note"></p>
+                </div>
+                <div class="cmp-box is-after">
+                  <div class="calc-label is-after-label">Po &middot; Pastovus Scrum ritmas</div>
+                  <div class="cmp-num" id="cmp-after-hrs"></div>
+                  <p class="cmp-note" id="cmp-after-note"></p>
+                </div>
+              </div>
+              <div class="net-gain" id="cmp-gain"></div>
+            </div>
+
+            <div id="view-table" class="hidden" hidden>
+              <div class="table-wrap">
+                <table class="breakdown-table editorial-table">
+                  <thead>
+                    <tr>
+                      <th>Paslėptas laiko vagis</th>
+                      <th>Prarastos komandos val.</th>
+                      <th>Kaip tai pakeičia pastovus ritmas</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <h2>Kaip paversti tai pirmadienio ryto įpročiu</h2>
+        <p>
+          Kad susigrąžintum šias valandas, nereikia įmonės pertvarkos. Pradėk nuo dviejų paprastų taisyklių: užfiksuok Daily susirinkimą vienu pastoviu metu pasitelkdamas mūsų <a href="/scrum-tools/daily-timer/?lang=lt">15 minučių Daily laikmatį „Prie lentos“</a>, kad niekas nelauktų ir nesiderėtų dėl kalendoriaus langų, o išskaidytus būsenos skambučius sujunk į vieną atvirą peržiūrą naudodamas <a href="/scrum-tools/retro-cards/?lang=lt">Retrospektyvos kortelių kaladę ne IT komandoms</a> (tema: <em>Mažiau susirinkimų</em>).
+        </p>
+
+        <aside class="index-card" aria-labelledby="card-note-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="card-note-title">Istorija, slypinti už šių skaičių</h3>
+          <p>
+            Verslo romane <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> Džordžas ir jo atsarginių dalių komanda atranda paprastą tiesą: tik atsisakę mandagių, bet išskaidytų skambučių, jie pagaliau randa erdvės išspręsti tikrąją kliūtį.
+          </p>
+          <p><a href="/lt/#scrum-cheatsheet">Gauk nemokamą 1 puslapio Scrum atmintinę</a> &middot; <a href="/lt/scrum-news/">Visos naujienos ir praktinės esė</a></p>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/hidden-meeting-time-drains/" lang="en">EN</a>
+          <a href="/de/scrum-news/verdeckte-zeitfresser-meetings/" lang="de">DE</a>
+          <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/" lang="pt-PT">PT</a>
+          <span class="edition-current lang-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      function num(id) { return Math.max(0, parseFloat(document.getElementById(id).value) || 0); }
+      function fmt(val) { return val.toFixed(1).replace('.', ','); }
+
+      function recalc() {
+        var hrsDay = Math.max(1, num('in-hours'));
+        var team = Math.max(1, num('in-team'));
+        var weeks = parseInt(document.getElementById('in-weeks').value, 10) || 2;
+        var lateMin = num('in-late');
+        var miniCalls = num('in-mini');
+        var resched = num('in-resched');
+
+        var gross = hrsDay * 5 * weeks * team;
+        var adhocCallsTotal = miniCalls * weeks;
+        var adhocMeetingHrs = adhocCallsTotal * 0.5 * team;
+        var lateHrs = ((adhocCallsTotal * lateMin) / 60) * team;
+        var switchHrs = ((adhocCallsTotal * 12) / 60) * team;
+        var reschedHrs = ((resched * weeks * 10) / 60) * team;
+        var hiddenDrains = lateHrs + switchHrs + reschedHrs;
+        var beforeTotal = adhocMeetingHrs + hiddenDrains;
+
+        var scrumDailyHrs = (0.25 * 5 * weeks) * team;
+        var scrumEventsHrs = (weeks === 1 ? 3.0 : 5.5) * team;
+        var afterTotal = scrumDailyHrs + scrumEventsHrs;
+
+        var netFocus = Math.max(0, gross - beforeTotal);
+        var pFocus = Math.round((netFocus / gross) * 100);
+        var pMeet = Math.round((adhocMeetingHrs / gross) * 100);
+        var pDrain = Math.max(0, 100 - pFocus - pMeet);
+
+        document.getElementById('bar-headline').textContent =
+          'Bendras komandos laikas: ' + fmt(gross) + ' val. (' + weeks + ' sav., ' + team + ' žm. × ' + fmt(hrsDay) + ' val./d.)';
+        document.getElementById('seg-focus').style.width = pFocus + '%';
+        document.getElementById('seg-meetings').style.width = pMeet + '%';
+        document.getElementById('seg-drains').style.width = pDrain + '%';
+
+        document.getElementById('leg-focus').textContent = 'Susikaupimo darbas: ' + fmt(netFocus) + ' val. (' + pFocus + ' %)';
+        document.getElementById('leg-meetings').textContent = 'Laikas kalendoriuje: ' + fmt(adhocMeetingHrs) + ' val.';
+        document.getElementById('leg-drains').textContent = 'Paslėpti nuostoliai: ' + fmt(hiddenDrains) + ' val.';
+
+        document.getElementById('cmp-before-hrs').textContent = fmt(beforeTotal) + ' val.';
+        document.getElementById('cmp-before-note').textContent =
+          fmt(adhocMeetingHrs) + ' val. suplanuotų skambučių + ' + fmt(hiddenDrains) + ' val. laukimo, dėmesio perjunginėjimo ir perkėlimų.';
+        document.getElementById('cmp-after-hrs').textContent = fmt(afterTotal) + ' val.';
+        document.getElementById('cmp-after-note').textContent =
+          'Pastovus 15 min. Daily + sujungtas planavimas, peržiūra ir Retrospektyva (' + Math.round((afterTotal / gross) * 100) + ' % bendro laiko).';
+
+        var diff = beforeTotal - afterTotal;
+        document.getElementById('cmp-gain').textContent = diff >= 0
+          ? 'Grynoji nauda įvedus pastovų Scrum ritmą: +' + fmt(diff) + ' val. ramaus susikaupimo kiekvieną ciklą.'
+          : 'Tavo dabartinė susirinkimų apkrova labai maža (' + fmt(Math.abs(diff)) + ' val. mažesnė už pilną Scrum ritmą); išlaikyk Daily trumpą ir konkretų.';
+
+        document.getElementById('tbl-body').innerHTML =
+          '<tr><td>Vėluojanti pradžia (' + lateMin + ' min. × ' + adhocCallsTotal + ' skamb.)</td><td>' + fmt(lateHrs) + ' val.</td><td>Pradėk tiksliai sutartu Daily laiku</td></tr>' +
+          '<tr><td>Dėmesio perjunginėjimas (12 min. įsivažiavimui)</td><td>' + fmt(switchHrs) + ' val.</td><td>Sujunk išskaidytas temas į planavimą ir peržiūrą</td></tr>' +
+          '<tr><td>Susirinkimų perkėlimai (' + (resched * weeks) + ' k.)</td><td>' + fmt(reschedHrs) + ' val.</td><td>Pastovūs pasikartojantys laikai panaikina kalendorių stumdymą</td></tr>';
+      }
+
+      document.querySelectorAll('.view-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var v = btn.getAttribute('data-view');
+          document.querySelectorAll('.view-btn').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          ['bar', 'compare', 'table'].forEach(function (k) {
+            var panel = document.getElementById('view-' + k);
+            var isHidden = k !== v;
+            panel.classList.toggle('hidden', isHidden);
+            panel.hidden = isHidden;
+          });
+        });
+      });
+
+      ['in-hours', 'in-team', 'in-weeks', 'in-late', 'in-mini', 'in-resched'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', recalc);
+        document.getElementById(id).addEventListener('change', recalc);
+      });
+
+      recalc();
+    })();
+  </script>
+</body>
+</html>

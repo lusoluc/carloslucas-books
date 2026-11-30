@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais | Carlos Lucas</title>
+  <meta name="description" content="Praktinis Scrum planas 30 žmonių mišriam verslo ir IT skyriui su 12 senų sistemų, kasdieniais gaisrais, laiko stoka ir atostogų pavadavimo spragomis.">
+  <meta name="author" content="Carlos Lucas">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/">
+  <meta property="og:title" content="Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais">
+  <meta property="og:description" content="Praktinis veiksmų planas, kaip įdiegti Scrum 30 žmonių mišriame padalinyje su 12 senų sistemų, skubiomis problemomis ir atostogų pavadavimu.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Number on the Wall: verslo romanas apie Scrum už IT ribų, autorius Carlos Lucas">
+  <meta property="article:author" content="Carlos Lucas">
+  <meta property="article:published_time" content="2026-11-26">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais">
+  <meta name="twitter:description" content="Praktinis planas 30 žmonių hibridiniam skyriui su 12 senų sistemų, kasdieniais gaisrais ir pavadavimo spragomis.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/#article",
+        "headline": "Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais",
+        "description": "Praktinis Scrum planas 30 žmonių mišriam verslo ir IT skyriui su 12 senų sistemų, kasdieniais gaisrais, laiko stoka ir atostogų pavadavimo spragomis.",
+        "inLanguage": "lt",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://carloslucas.de/#author",
+          "name": "Carlos Lucas",
+          "url": "https://carloslucas.de/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://carloslucas.de/#author",
+          "name": "Carlos Lucas",
+          "url": "https://carloslucas.de/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"
+        },
+        "about": [
+          {
+            "@type": "Book",
+            "@id": "https://carloslucas.de/#book",
+            "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+            "isbn": "9798146680767"
+          },
+          "Scrum",
+          "Scrumban",
+          "Operacijų valdymas",
+          "Senos sistemos",
+          "Žinių perdavimas"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ar galima taikyti Scrum su 30 žmonių vienoje komandoje?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Vieno 30 žmonių Daily susirinkimas virsta 45 minučių ataskaitų skaitymu, per kurį dauguma kolegų tiesiog atsijungia. Vietoj to suburk padalinį aplink vieną bendrą Product Owner, tris mišrias 8-9 žmonių sričių komandas (sujungiančias verslo ir techninius specialistus) ir nedidelę 3-5 retų senų sistemų ekspertų grupę."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kaip Scrum procese dirbti su vieninteliu senos sistemos ekspertu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Retus vieno žmogaus priklausomybės (Bus-Factor 1) ekspertus laikyk bendroje palaikymo grupėje, o ne uždaryk vienoje srities komandoje. Apsaugok jų susikaupimą rezervuotais pagalbos langais, užsakomais per kassavaitinį Refinement, įvesk privalomą darbą poroje sudėtingoms užduotims ir paskirk 80/20 patikimą pavaduotoją su vieno puslapio avarine atmintine."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kaip apsaugoti Sprintą nuo kasdienių neplanuotų skubių darbų?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taikyk dviejų juostų Scrumban. Visus naujus darbus nukreipk per kasdienę 10 minučių atranką su griežtu trijų klausimų Greitosios juostos filtru, palik sąžiningą pajėgumo rezervą (paprastai 30-40 %) skubiems srautams, kiekvienam Sprintui paskirk besikeičiantį Budintį specialistą ir ribok aktyvius darbus iki dviejų kortelių žmogui."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kaip išlaikyti Scrum ritmą, kai pagrindinis senos sistemos specialistas išeina atostogų arba suserga?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Planuok atostogas prieš du Sprintus, venk rizikingų tos sistemos pakeitimų prieš pat išvykimą ir suporuok specialistą su 80/20 patikimu pavaduotoju, turinčiu vieno puslapio avarinę atmintinę. Nebuvimo metu taikyk trijų lygių atranką: neskubius pakeitimus atidėk, įprastus sutrikimus patikėk pavaduotojui, o tikriems gedimams naudok iš anksto sutartą tiekėjo pagalbą arba rankinį atsarginį procesą."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum ne IT komandoms">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/scrum-30-people-legacy-systems/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrum-30-personen-legacy-systeme/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+
+        <header class="article-header">
+          <span class="eyebrow">Praktinis veiksmų planas &middot; Scrum už vadovėlių ribų</span>
+          <h1>Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais</h1>
+          <p class="article-lead">
+            Vadovėlinis Scrum daro prielaidą, kad viena nedidelė universali komanda be jokių trukdžių kuria vieną modernų produktą. Tikros operacijos retai taip atrodo. Štai praktinis planas, kaip įdiegti Scrum 30 žmonių mišriame padalinyje, kuriame verslo ir techniniai specialistai vienu metu derina ilgalaikius projektus, 12 sudėtingų senų sistemų, įtemptus grafikus, suplanuotas atostogas ir nenuspėjamus kasdienius gaisrus.
+          </p>
+          <p class="article-meta">Carlos Lucas &middot; Skaitymo trukmė: 12 min. &middot; 2026 m. lapkričio 26 d. &middot; Praktinis scenarijus</p>
+        </header>
+
+        <div class="article-prose">
+
+          <h2>1. Kodėl vadovėlinis Scrum lūžta jau pirmąją dieną</h2>
+          <p>
+            Įsivaizduok tikrovišką kasdienę situaciją, su kuria gyvena šimtai vidutinių ir didelių organizacijų.
+          </p>
+          <p>
+            Operacijų padalinyje dirba apie 30 žmonių, pasiskirsčiusių maždaug per pusę. Viena pusė yra verslo sritis: procesų specialistai, sričių koordinatoriai ir operacijų vadovai, puikiai išmanantys taisykles, klientus ir teisinius terminus. Kita pusė orientuota į techniką: taikomųjų programų administratoriai, sąsajų specialistai ir sistemų inžinieriai, palaikantys sudėtingą 12 senų (legacy) sistemų ūkį.
+          </p>
+          <p>Jų savaitę lemia trys realybės:</p>
+          <ol>
+            <li><strong>Didelė įvairovė:</strong> 30 žmonių įgūdžiai, patirtis ir kasdienės užduotys smarkiai skiriasi.</li>
+            <li><strong>Vieno žmogaus priklausomybė (Bus-Factor 1):</strong> kelioms kritinėms senoms sistemoms visoje įmonėje tėra vienas ar du žmonės, kurie iš tiesų supranta, kaip sistema elgiasi patirdama apkrovą. Kai tik vienas jų išeina dviejų savaičių atostogų arba suserga, darbai sustoja.</li>
+            <li><strong>Du konkuruojantys darbų pasauliai:</strong> ilgalaikiai strateginiai projektai gyvena greta skubių kasdienių incidentų, netikėtų verslo klausimų ir gaisrų gesinimo, nors visi jaučiasi neturintys nė minutės laisvo laiko.</li>
+          </ol>
+          <p>
+            Jei ateisi į tokią aplinką ir paskelbsi vadovėlinį Scrum, jis subyrės per tris savaites. 30 žmonių Daily susirinkimas taps kankinančia 45 minučių ataskaita, per kurią 27 žmonės atsijungs. Padalijimas į griežtas „visą gebančias“ komandas žlugs, nes negali klonuoti vienintelio specialisto, išmanančio Senąją sistemą C. O uždaras dviejų savaičių Sprinto įsipareigojimas subyrės antradienio rytą, kai tik užstrigs kritinis gamybinis procesas.
+          </p>
+          <p>
+            Ar tai reiškia, kad Scrum čia neveiks? Ne. Tai reiškia, kad reikia nustoti traktuoti Scrum kaip griežtą programuotojų scenarijų ir pradėti naudoti tikruosius jo principus: skaidrumą, realius duomenis, mažus darbų paketus ir aiškią atsakomybę.
+          </p>
+
+          <h2>2. Atskirk suplanuotus darbus nuo kasdienių gaisrų (dviejų juostų Scrumban)</h2>
+          <p>
+            Didžiausia priežastis, kodėl Agile diegimai žlunga mišriuose skyriuose, yra nematomi neplanuoti darbai. Kai skubi problema nutupia tiesiai ant specialisto stalo per el. laišką, pokalbių programėlę ar trumpą pašnekesį koridoriuje, ji tyliai suardo visą Sprintą.
+          </p>
+          <p>
+            Sprendimas yra <strong>dviejų greičių darbo modelis</strong> (dviejų juostų Scrumban). Kiekvienas darbas (tiek pusmečio reguliacinis pakeitimas, tiek staigus sistemos sutrikimas) patenka per vieną bendrą įėjimo piltuvą. Niekas neapeina lentos.
+          </p>
+          <p>
+            Kiekvieną rytą <strong>10 minučių atranka (Triage)</strong>, kurią veda Product Owner ir vienas techninis lyderis, paskirsto naujas užklausas į dvi aiškias juostas:
+          </p>
+          <ul>
+            <li><strong>A juosta (Planinė vertė / 2 savaičių Sprintas):</strong> kelių dienų patobulinimai, projektų etapai ir suplanuoti sistemų pokyčiai. Šiai juostai skiriama apsaugota komandos laiko dalis (pradžioje paprastai 60-70 %, įskaitant aiškią dalį darbui poroje ir žinių perdavimui) bei aiškus verslo Sprinto tikslas.</li>
+            <li><strong>B juosta (Greitoji juosta / Kanban srautas):</strong> skubūs veiklos sutrikimai, netikėtos verslo užklausos ir greiti pataisymai. Šiai juostai paliekamas atskiras rezervas (30-40 %), rikiuojamas griežtai pagal skubumą ir saugomas aiškiomis WIP (vienu metu vykdomų darbų) ribomis.</li>
+          </ul>
+
+          <figure class="diagram-figure" id="figure-dual-track">
+            <div class="diagram-toolbar">
+              <span class="diagram-label">1 pav. &middot; Dviejų juostų srautas ir rytinė atranka</span>
+              <div class="toggle-group" role="group" aria-label="Pajėgumo režimo pasirinkimas">
+                <button type="button" class="pill-btn" data-track-mode="normal" aria-pressed="true">Įprasta savaitė (70 % Sprintas / 30 % Greitoji)</button>
+                <button type="button" class="pill-btn pill-accent" data-track-mode="highfire" aria-pressed="false">Gaisrų savaitė (50 % Sprintas / 50 % Greitoji)</button>
+              </div>
+            </div>
+            <div class="diagram-stage">
+              <svg id="diagram-dual-track" class="diagram-svg" viewBox="0 0 800 420" role="img" aria-labelledby="svg1-title svg1-desc">
+                <title id="svg1-title">Dviejų juostų darbų srautas ir rytinė atranka</title>
+                <desc id="svg1-desc">Schema, rodanti, kaip visi nauji darbai patenka į kasdienę 10 minučių atranką, padalinami į A juostą (planinis 2 savaičių Sprintas) ir B juostą (Kanban Greitoji juosta) bei susitinka bendroje lentoje ir peržiūroje.</desc>
+                <defs>
+                  <marker id="arrow-navy-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"></path>
+                  </marker>
+                  <marker id="arrow-red-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9B1B20"></path>
+                  </marker>
+                </defs>
+
+                <rect x="175" y="12" width="450" height="54" rx="3" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.6"></rect>
+                <text x="400" y="34" text-anchor="middle" fill="#1B2A4A" font-size="14" font-weight="700">Atkeliaujantys darbai</text>
+                <text x="400" y="53" text-anchor="middle" fill="#5A5A5A" font-size="12">Projektai, incidentai, skubios užklausos (vienas piltuvas)</text>
+
+                <line x1="400" y1="66" x2="400" y2="96" stroke="#1B2A4A" stroke-width="1.8" class="flow-line" marker-end="url(#arrow-navy-1)"></line>
+
+                <g class="svg-node is-selected" data-track-node="triage" role="button" tabindex="0" aria-pressed="true" aria-label="Kasdienės 10 min. atrankos taisyklė">
+                  <rect class="node-frame" x="155" y="98" width="490" height="60" rx="3" fill="#FAF6F0" stroke="#9B1B20" stroke-width="2.2"></rect>
+                  <text x="400" y="122" text-anchor="middle" fill="#9B1B20" font-size="14" font-weight="700">Kasdienė 10 min. atranka (PO + Techninis lyderis)</text>
+                  <text x="400" y="143" text-anchor="middle" fill="#2B2B2B" font-size="12">Taikyk 3 klausimų filtrą · Niekas neapeina lentos</text>
+                </g>
+
+                <path d="M 310 158 L 310 176 L 205 176 L 205 204" fill="none" stroke="#1B2A4A" stroke-width="2" class="flow-line" marker-end="url(#arrow-navy-1)"></path>
+                <path d="M 490 158 L 490 176 L 595 176 L 595 204" fill="none" stroke="#9B1B20" stroke-width="2.2" class="flow-line-fast" marker-end="url(#arrow-red-1)"></path>
+
+                <g class="svg-node" data-track-node="sprint" role="button" tabindex="0" aria-pressed="false" aria-label="Apsaugoto 2 savaičių Sprinto taisyklė">
+                  <rect class="node-frame" x="30" y="206" width="350" height="132" rx="3" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.8"></rect>
+                  <rect x="30" y="206" width="350" height="28" rx="2" fill="#1B2A4A"></rect>
+                  <text x="46" y="224" fill="#FFFFFF" font-size="11.5" font-weight="700" letter-spacing="0.8">A JUOSTA · PLANINIS DARBAS</text>
+                  <text id="track-a-badge" x="364" y="224" text-anchor="end" fill="#FAF6F0" font-size="11.5" font-weight="700">70 % laiko</text>
+
+                  <text x="46" y="255" fill="#1B2A4A" font-size="13" font-weight="700">Prioritetizuotas Backlog -> 2 sav. Sprintas</text>
+                  <text x="46" y="276" fill="#2B2B2B" font-size="12">Aiškus Sprinto tikslas · Be atsitiktinių trukdžių</text>
+                  <text x="46" y="294" fill="#5A5A5A" font-size="11.5">Įtrauktas laikas darbui poroje ir perdavimui</text>
+
+                  <rect x="46" y="309" width="318" height="14" rx="2" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1"></rect>
+                  <rect id="track-a-bar" x="46" y="309" width="223" height="14" rx="2" fill="#1B2A4A"></rect>
+                </g>
+
+                <g class="svg-node" data-track-node="fastlane" role="button" tabindex="0" aria-pressed="false" aria-label="Kanban Greitosios juostos taisyklė">
+                  <rect class="node-frame" x="420" y="206" width="350" height="132" rx="3" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8"></rect>
+                  <rect x="420" y="206" width="350" height="28" rx="2" fill="#9B1B20"></rect>
+                  <text x="436" y="224" fill="#FFFFFF" font-size="11.5" font-weight="700" letter-spacing="0.8">B JUOSTA · KANBAN GREITOJI</text>
+                  <text id="track-b-badge" x="754" y="224" text-anchor="end" fill="#FAF6F0" font-size="11.5" font-weight="700">30 % laiko</text>
+
+                  <text x="436" y="255" fill="#9B1B20" font-size="13" font-weight="700">Skubių darbų eilė -> Nuolatinis srautas</text>
+                  <text x="436" y="276" fill="#2B2B2B" font-size="12">Griežta WIP riba: maks. 2 kortelės žmogui</text>
+                  <text x="436" y="294" fill="#5A5A5A" font-size="11.5">Komandą dengia besikeičiantis Budintis</text>
+
+                  <rect x="436" y="309" width="318" height="14" rx="2" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1"></rect>
+                  <rect id="track-b-bar" x="436" y="309" width="95" height="14" rx="2" fill="#9B1B20"></rect>
+                </g>
+
+                <line x1="205" y1="338" x2="205" y2="365" stroke="#1B2A4A" stroke-width="1.8" class="flow-line" marker-end="url(#arrow-navy-1)"></line>
+                <line x1="595" y1="338" x2="595" y2="365" stroke="#9B1B20" stroke-width="1.8" class="flow-line-fast" marker-end="url(#arrow-red-1)"></line>
+
+                <rect x="30" y="367" width="740" height="42" rx="3" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5"></rect>
+                <text x="400" y="393" text-anchor="middle" fill="#1B2A4A" font-size="12.8" font-weight="700">Bendra matoma lenta + Kas 2 sav. peržiūra ir Retro (proporcija tikslinama pagal faktą)</text>
+              </svg>
+            </div>
+            <figcaption class="diagram-caption">
+              <div id="dual-track-mode-note"><strong>Įprasta savaitė (70/30):</strong> A juosta palaiko tolygų projektų tempą (įskaitant dalį laiko darbui poroje), o B juosta sugeria kasdienes operacines užklausas nesugriaudama Sprinto tikslo.</div>
+              <div id="dual-track-node-note"><strong>Aktyvi taisyklė (Kasdienė 10 min. atranka):</strong> vesk ją stovint ir griežtai. Jei nauja užklausa nepraeina 3 klausimų filtro, jos vieta yra A juostos darbų sąraše, o ne šiandienos Greitojoje juostoje.</div>
+              <span class="diagram-hint">Patarimas: viršuje perjunk savaitės apkrovą arba schemoje spustelėk atranką, A juostą ar B juostą, kad pamatytum atitinkamą taisyklę.</span>
+            </figcaption>
+          </figure>
+
+          <div class="note-box">
+            <strong>Praktiko taisyklė: niekada neslėpk rezervo.</strong><br>
+            Jei 35 % tavo realios savaitės iškeliauja kasdienei sistemų priežiūrai, planuok Sprintą 65 % pajėgumu. Komandos praranda pasitikėjimą Scrum tada, kai vadovybė apsimeta, kad tų 35 % nėra, ir viršaus reikalauja 100 % projektinių rezultatų.
+          </div>
+
+          <div class="field-card-box">
+            <h3>3 klausimų Greitosios juostos filtras (kaip sustabdyti netikrą skubą)</h3>
+            <p>Be aiškių patekimo taisyklių kiekvienas užsakovas savo prašymą pavadins „skubiu“ ir užtvindys B juostą. Per 10 minučių atranką užduotis patenka į Greitąją juostą <strong>tik tuo atveju, jei bent vienas atsakymas yra „taip“</strong>:</p>
+            <ol>
+              <li><strong>Aktyvus poveikis šiandien:</strong> ar šiuo metu neveikia klientų aptarnavimas, gyva paslauga, atsiskaitymai ar svarbus veiklos procesas?</li>
+              <li><strong>Griežtas išorinis terminas:</strong> ar per artimiausias penkias darbo dienas sueina privalomas teisinis, reguliacinis arba sutartinis terminas?</li>
+              <li><strong>Komandos blokavimas:</strong> ar ši problema šiandien sustabdo dviejų ar daugiau kolegų darbą?</li>
+            </ol>
+            <p>Jei visi trys atsakymai yra „ne“, tai nėra avarija. Ramiai įdėk užklausą į A juostos prioritetizuotą darbų sąrašą kitam Sprintui.</p>
+          </div>
+
+          <h2>3. Kaip sustruktūruoti 30 žmonių nesulaužant svarbiausių ekspertų</h2>
+          <p>
+            Vienos 30 žmonių Scrum komandos suvaldyti neįmanoma. Tačiau negali ir apsimesti, kad kiekviena komanda turi savo ekspertą visoms 12 senų sistemų.
+          </p>
+          <p>
+            Užuot dalijęs žmones pagal senąją sieną („Verslo skyrius“ prieš „Techninį skyrių“), perdėliok darbą pagal <strong>vertės srautus arba veiklos sritis</strong>, o retus sistemų specialistus įtrauk sąžiningai:
+          </p>
+          <ol>
+            <li><strong>Vienas bendras Product Owner (PO):</strong> verslas ir technologijos turi vieną bendrą prioritetizuotą portfelio darbų sąrašą. Du atskiri sąrašai garantuoja konfliktuojančius prioritetus ir begalinius eskalavimo susirinkimus.</li>
+            <li><strong>Trys mišrios sričių komandos (po 8-9 žmones):</strong> kiekviena komanda apjungia verslo specialistus ir techninius generalistus vienai aiškiai veiklos sričiai (pavyzdžiui: Klientų operacijos, Pagrindinis apdorojimas, Ataskaitos ir atitiktis).</li>
+            <li><strong>Viena bendra senų sistemų specialistų grupė (3-5 žmonės):</strong> reti ekspertai, laikantys vieno žmogaus priklausomybės (Bus-Factor 1) sistemas, neuždaromi vienoje srities komandoje. Jie veikia kaip bendra įgalinanti grupė pagal dvi aiškias taisykles:
+              <ul>
+                <li>Jie turi <strong>rezervuotus pagalbos langus</strong>, kuriuos sričių komandos užsisako per kassavaitinį Refinement (o ne užklupusios ketvirtadienio popietę).</li>
+                <li>Kiekviena sudėtinga užduotis 1 eksperto sistemoje reiškia <strong>privalomą darbą poroje</strong> su kolega iš prašančios komandos. Taip pamažu išugdomas 80/20 patikimas pavaduotojas kiekvienai svarbiausiai sistemai. Žinių perdavimas tampa darbo dalimi, o ne gražiu noru.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <figure class="diagram-figure" id="figure-topology">
+            <div class="diagram-toolbar">
+              <span class="diagram-label">2 pav. &middot; 30 žmonių sandara ir bendra ekspertų grupė</span>
+              <div class="toggle-group" role="group" aria-label="Prieš ir po struktūros pasirinkimas">
+                <button type="button" class="pill-btn pill-accent" data-topo-mode="before" aria-pressed="false">Prieš: tiesioginiai trukdžiai (chaosas)</button>
+                <button type="button" class="pill-btn" data-topo-mode="after" aria-pressed="true">Po: rezervuoti langai ir darbas poroje</button>
+              </div>
+            </div>
+            <div class="diagram-stage">
+              <svg id="diagram-topology" class="diagram-svg" viewBox="0 0 800 450" role="img" aria-labelledby="svg2-title svg2-desc">
+                <title id="svg2-title">30 žmonių struktūra ir bendra senų sistemų specialistų grupė</title>
+                <desc id="svg2-desc">Interaktyvi schema „prieš ir po“, parodanti, kaip vienas bendras Product Owner, trys mišrios sričių komandos ir bendra ekspertų grupė su darbu poroje pakeičia chaotiškus tiesioginius trukdžius.</desc>
+                <defs>
+                  <marker id="arrow-navy-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"></path>
+                  </marker>
+                  <marker id="arrow-red-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9B1B20"></path>
+                  </marker>
+                </defs>
+
+                <rect x="40" y="16" width="720" height="54" rx="3" fill="#1B2A4A"></rect>
+                <text x="400" y="38" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1 bendras Product Owner</text>
+                <text x="400" y="57" text-anchor="middle" fill="#E5DDD0" font-size="12">Vienas prioritetizuotas portfelio darbų sąrašas (verslas ir IT kartu)</text>
+
+                <g>
+                  <rect x="40" y="122" width="224" height="92" rx="3" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.6"></rect>
+                  <text x="152" y="146" text-anchor="middle" fill="#1B2A4A" font-size="13.5" font-weight="700">1 srities komanda</text>
+                  <text x="152" y="167" text-anchor="middle" fill="#2B2B2B" font-size="12">8-9 žm. | Verslas + IT</text>
+                  <text x="152" y="187" text-anchor="middle" fill="#5A5A5A" font-size="11.5">pvz., Klientų operacijos</text>
+                  <text x="152" y="204" text-anchor="middle" fill="#9B1B20" font-size="11" font-weight="600">1 besikeičiantis Budintis</text>
+
+                  <rect x="288" y="122" width="224" height="92" rx="3" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.6"></rect>
+                  <text x="400" y="146" text-anchor="middle" fill="#1B2A4A" font-size="13.5" font-weight="700">2 srities komanda</text>
+                  <text x="400" y="167" text-anchor="middle" fill="#2B2B2B" font-size="12">8-9 žm. | Verslas + IT</text>
+                  <text x="400" y="187" text-anchor="middle" fill="#5A5A5A" font-size="11.5">pvz., Pagrindinis apdorojimas</text>
+                  <text x="400" y="204" text-anchor="middle" fill="#9B1B20" font-size="11" font-weight="600">1 besikeičiantis Budintis</text>
+
+                  <rect x="536" y="122" width="224" height="92" rx="3" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.6"></rect>
+                  <text x="648" y="146" text-anchor="middle" fill="#1B2A4A" font-size="13.5" font-weight="700">3 srities komanda</text>
+                  <text x="648" y="167" text-anchor="middle" fill="#2B2B2B" font-size="12">8-9 žm. | Verslas + IT</text>
+                  <text x="648" y="187" text-anchor="middle" fill="#5A5A5A" font-size="11.5">pvz., Ataskaitos ir atitiktis</text>
+                  <text x="648" y="204" text-anchor="middle" fill="#9B1B20" font-size="11" font-weight="600">1 besikeičiantis Budintis</text>
+                </g>
+
+                <g class="topology-layer topology-after-layer" id="topology-after-layer">
+                  <path d="M 400 70 L 400 94 L 152 94 L 152 119" fill="none" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></path>
+                  <line x1="400" y1="70" x2="400" y2="119" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></line>
+                  <path d="M 400 70 L 400 94 L 648 94 L 648 119" fill="none" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></path>
+
+                  <path d="M 152 214 L 152 268 L 235 268 L 235 315" fill="none" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></path>
+                  <line x1="400" y1="214" x2="400" y2="315" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></line>
+                  <path d="M 648 214 L 648 268 L 565 268 L 565 315" fill="none" stroke="#1B2A4A" stroke-width="1.8" marker-end="url(#arrow-navy-2)"></path>
+
+                  <rect x="260" y="246" width="280" height="24" rx="12" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1"></rect>
+                  <text x="400" y="262" text-anchor="middle" fill="#1B2A4A" font-size="11" font-weight="600">Užsakyti pagalbos langai (per Refinement)</text>
+
+                  <path d="M 195 318 C 125 296, 105 256, 124 217" fill="none" stroke="#9B1B20" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 605 318 C 675 296, 695 256, 676 217" fill="none" stroke="#9B1B20" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrow-red-2)"></path>
+
+                  <text x="34" y="274" fill="#9B1B20" font-size="11" font-weight="700">Žinių</text>
+                  <text x="34" y="288" fill="#9B1B20" font-size="11" font-weight="700">perdavimas</text>
+                  <text x="766" y="274" text-anchor="end" fill="#9B1B20" font-size="11" font-weight="700">Patikimas</text>
+                  <text x="766" y="288" text-anchor="end" fill="#9B1B20" font-size="11" font-weight="700">pavaduotojas</text>
+
+                  <rect x="95" y="318" width="610" height="110" rx="3" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="2"></rect>
+                  <text x="400" y="346" text-anchor="middle" fill="#1B2A4A" font-size="13.5" font-weight="700">Bendra senų sistemų ekspertų grupė (3-5 specialistai)</text>
+                  <text x="400" y="369" text-anchor="middle" fill="#2B2B2B" font-size="12.2">Rezervuoti pagalbos langai + Privalomas darbas poroje sudėtingoms užduotims</text>
+                  <line x1="150" y1="384" x2="650" y2="384" stroke="#E5DDD0" stroke-width="1"></line>
+                  <text x="400" y="407" text-anchor="middle" fill="#9B1B20" font-size="11.8" font-weight="600">Rezultatas: Bus-Factor 1 rizika nuosekliai mažėja · Atostogos nebestabdo Sprinto</text>
+                </g>
+
+                <g class="topology-layer topology-before-layer" id="topology-before-layer" display="none">
+                  <rect x="175" y="84" width="450" height="24" rx="12" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1"></rect>
+                  <text x="400" y="100" text-anchor="middle" fill="#9B1B20" font-size="11" font-weight="700">PO apeinamas tiesioginiais laiškais, žinutėmis ir „paslaugomis“ koridoriuje</text>
+
+                  <path d="M 110 214 L 185 262 L 160 278 L 325 322" fill="none" stroke="#9B1B20" stroke-width="2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 195 214 L 255 258 L 295 268 L 360 320" fill="none" stroke="#9B1B20" stroke-width="2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 380 214 L 350 264 L 415 278 L 395 318" fill="none" stroke="#9B1B20" stroke-width="2.2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 435 214 L 465 262 L 420 282 L 415 318" fill="none" stroke="#9B1B20" stroke-width="2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 610 214 L 545 256 L 560 276 L 445 320" fill="none" stroke="#9B1B20" stroke-width="2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+                  <path d="M 695 214 L 620 266 L 580 284 L 478 322" fill="none" stroke="#9B1B20" stroke-width="2" class="flow-line-fast" marker-end="url(#arrow-red-2)"></path>
+
+                  <rect class="bottleneck-pulse" x="190" y="314" width="420" height="116" rx="5" fill="#9B1B20" opacity="0.22"></rect>
+                  <rect x="200" y="322" width="400" height="100" rx="3" fill="#FFFFFF" stroke="#9B1B20" stroke-width="2.4"></rect>
+                  <text x="400" y="349" text-anchor="middle" fill="#9B1B20" font-size="13.5" font-weight="700">1 perkrautas senos sistemos ekspertas (Bus-Factor 1)</text>
+                  <text x="400" y="372" text-anchor="middle" fill="#2B2B2B" font-size="11.8">6 lygiagrečios „5 min. paslaugos“ · Dideli dėmesio nuostoliai</text>
+                  <text x="400" y="395" text-anchor="middle" fill="#5A5A5A" font-size="11.3">Šiam žmogui išėjus atostogų ar susirgus, sustoja visos 3 komandos</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption class="diagram-caption" id="topology-caption">
+              <strong>Po (Rezervuoti langai ir darbas poroje):</strong> visos trys sričių komandos užsisako retų specialistų laiką kassavaitinio Refinement metu, užuot užklupusios juos netikėtai. Užduotys poroje nuosekliai grąžina žinias į komandas ir vieno žmogaus priklausomybę paverčia bendru atsparumu.
+            </figcaption>
+          </figure>
+
+          <h2>4. Trys kasdienės taisyklės, palaikančios ramybę</h2>
+          <p>
+            Struktūra popieriuje nieko nereiškia, jei kasdieniai įpročiai lieka chaotiški. Trys paprastos taisyklės apsaugo susikaupimą nekurdamos biurokratijos:
+          </p>
+
+          <h3>1. Besikeičiantis „Budinčio specialisto“ (First Responder) vaidmuo</h3>
+          <p>
+            Kiekviename Sprinte kiekviena srities komanda (ir bendra ekspertų grupė) paskiria vieną besikeičiantį žmogų <strong>Budinčiu specialistu</strong> (komandos jį dažnai pramina „Gaisrininku“ arba „Betmenu“). Kiekviena neplanuota skubi užklausa pirmiausia keliauja pas jį. Likusi komanda lieka apsaugota ir ramiai dirba ties Sprinto tikslu. Jei savaitė rami, Budintis atlieka smulkius priežiūros ar dokumentavimo darbus. Jei kyla rimtas gaisras, sąmoningai prisijungia antras kolega, o ne puola panikuoti visas skyrius.
+          </p>
+
+          <h3>2. Griežtos WIP ribos (daugiausia 2 kortelės žmogui)</h3>
+          <p>
+            Kanban Greitojoje juostoje nė vienas žmogus negali vienu metu turėti daugiau nei <strong>dviejų aktyvių vykdomų kortelių</strong>. Kai senos sistemos ekspertas jau dirba prie dviejų kortelių, niekas neturi teisės jam numesti trečios skubios užduoties. Arba pirma užbaigiama viena aktyvi kortelė, arba užsakovas aiškiai pasako, kurį pradėtą darbą sustabdyti. Staiga prioritetų kaina tampa matoma visiems, o ne lieka tylia įtampa specialisto galvoje.
+          </p>
+
+          <h3>3. Lengvas savaitinis ritmas (pirma atsisakyk senų susirinkimų)</h3>
+          <p>
+            Mišrios komandos ir taip pavargusios nuo susirinkimų. Prieš įvesdamas Scrum įvykius, panaikink pasikartojančius savaitinius būsenos susirinkimus ir pakeisk juos trimis glaustais susitikimais:
+          </p>
+
+          <div class="table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Dažnumas</th>
+                  <th>Susitikimas</th>
+                  <th>Kas dalyvauja</th>
+                  <th>Konkretus tikslas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Kasdien (15 min.)</strong></td>
+                  <td><strong>Lentos aptarimas (Daily)</strong></td>
+                  <td>Kiekviena srities komanda atskirai</td>
+                  <td>Ne ataskaitų skaitymas. Tik trys klausimai: <em>kuri kortelė užstrigo? Ar šiandien reikės bendro eksperto? Ar koks gaisras kelia grėsmę Sprinto tikslui?</em></td>
+                </tr>
+                <tr>
+                  <td><strong>Kas savaitę (45 min.)</strong></td>
+                  <td><strong>Bendras Refinement</strong></td>
+                  <td>PO, verslo ir IT atstovai, bendri ekspertai</td>
+                  <td><strong>Svarbiausias susitikimas.</strong> Suskaidykite ilgus darbus į mažus žingsnius, pamatykite senų sistemų priklausomybes ir patikrinkite artėjančias atostogas dar <em>prieš</em> Sprinto pradžią.</td>
+                </tr>
+                <tr>
+                  <td><strong>Kas 2 savaites (60 min.)</strong></td>
+                  <td><strong>Peržiūra ir Retro</strong></td>
+                  <td>Visos komandos + pagrindiniai užsakovai</td>
+                  <td><strong>30 min. peržiūra:</strong> rodykite tik tai, kas realiai baigta (be skaidrių prezentacijų). <strong>30 min. Retro:</strong> suskaičiuokite, kiek laiko suvalgė gaisrai, ir patikslinkite proporciją (pvz., iš 70/30 į 60/40).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>5. Kaip išgyventi visišką laiko stoką, atostogas ir ligos dienas</h2>
+          <p>
+            Darbas poroje ir bendra ekspertų grupė puikiai suveikia per pusmetį ar metus. Tačiau pirmadienio rytą operacijų vadovai iškelia du daug aštresnius prieštaravimus: <em>„Šiuo metu neturime nė minutės dokumentuoti ar dirbti poroje“</em> ir <em>„Kas nutiks, kai mūsų pagrindinis Senosios sistemos C specialistas kitą mėnesį išeis dviejų savaičių atostogų arba antradienį susirgs?“</em>
+          </p>
+          <p>
+            Jei procesas griūva kaskart, kai vienas ekspertas trumpam pasitraukia, komandos greitai meta Scrum ir grįžta prie panikos bei didvyriškų viršvalandžių. Keturios praktiškos priemonės išlaiko padalinį judantį be perdegimo.
+          </p>
+
+          <h3>1. Aiškiai suplanuok atsparumą (60/30/10 ir 5 minučių dokumentavimo taisyklės)</h3>
+          <p>
+            Žinių perdavimas žlunga kaskart, kai vadovai tikisi, jog žmonės tai darys „tarp kitko“, šalia 100 % krūvio. Kai tik pradeda veikti dviejų juostų lenta, iš A juostos aiškiai atskirk <strong>10 % atsparumo ir darbo poroje dalį</strong>, kad realus pajėgumo planas atrodytų maždaug taip: <strong>60 % Planinis Sprintas / 10 % Darbas poroje ir perdavimas / 30 % Greitoji juosta</strong>. Perdavimo ir darbo poroje korteles dėk ant lentos kaip pilnavertes Sprinto užduotis.
+          </p>
+          <p>
+            Kad nešvaistytum brangių valandų ilgiems vadovams, kurių niekas neatnaujina, įvesk <strong>5 minučių dokumentavimo taisyklę</strong>: uždrausk 15 puslapių aprašus. Kai tik specialistas taiso pasikartojantį senos sistemos gedimą arba leidžia sudėtingą mėnesinį procesą, jis tiesiog įjungia 5 minučių ekrano įrašą darydamas gyvą darbą ir apačioje prirašo penkis punktus. Dokumentacija gimsta pačiame darbe beveik be papildomų laiko sąnaudų.
+          </p>
+
+          <h3>2. Ugdyk 80/20 „Patikimus pavaduotojus“, o ne bandyk klonuoti ekspertus</h3>
+          <p>
+            Tau nereikia po du 15 metų patirtį turinčius veteranus kiekvienai iš 12 senų sistemų. Tai užtruktų metus ir sudegintų biudžetą. Iš tiesų kiekvienai kritinei sistemai reikia vieno <strong>Pagrindinio savininko</strong> ir vieno <strong>Patikimo pavaduotojo</strong>. Pavaduotojas nemokės perkurti duomenų bazės schemos ir jam to nereikia. Pavaduotojui pakanka 20 % praktinių žinių, kurios padengia 80 % kasdienių incidentų: kaip peržiūrėti žurnalus (logs), paleisti iš naujo užstrigusius paketus, pritaikyti standartinius sprendimus ir nuspręsti, ar problema gali saugiai palaukti pirmadienio.
+          </p>
+          <p>
+            Šalia lentos prisegk paprastą <strong>Sistemų padengimo lentelę</strong> su visomis 12 sistemų ir trimis stulpeliais: <em>Pagrindinis savininkas</em>, <em>Patikimas pavaduotojas</em> ir <em>Raudona vėliava (Bus-Factor 1)</em>. Kiekvienas tuščias pavaduotojo langelis yra tikras „Skaičius ant sienos“, parodantis, kur toliau nukreipti savo 10 % darbo poroje laiką.
+          </p>
+
+          <h3>3. Turėk 1 puslapio senos sistemos avarinę atmintinę</h3>
+          <p>
+            Paruošk kiekvienam Patikimam pavaduotojui po vieną paprastą, vieno puslapio atmintinę kiekvienai senai sistemai (pirmam juodraščiui pakanka 30 minučių, o vėliau ji atnaujinama kaskart, kai sistema nustebina):
+          </p>
+
+          <div class="table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Avarinės atmintinės skiltis</th>
+                  <th>Kas rašoma lape (tik paprasta kalba)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Penki dažniausi sutrikimai</strong></td>
+                  <td>Penkios realiai kas ketvirtį pasikartojančios bėdos, kaip jas atpažinti ir tiksli saugi žingsnių ar paleidimo iš naujo seka.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Žurnalai, užduotys ir prieigos</strong></td>
+                  <td>Tikslūs serverių keliai, suplanuotų užduočių pavadinimai, stebėsenos nuorodos ir bendros teisių grupės, kurias pavaduotojas privalo patikrinti <em>prieš</em> atostogas.</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Rankinis verslo apeinamasis būdas</strong></td>
+                  <td>Jei sistema neveiktų 24 valandas, kaip operacijų komanda toliau aptarnautų klientus rankiniu būdu (laikina skaičiuoklė, atsarginė eilė, alternatyvus išsiuntimas)?</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Eskalavimas ir tiekėjo kontaktai</strong></td>
+                  <td>Išorinio tiekėjo pagalbos telefonas, sutarties ar SLA numeris ir vidinis vyresnysis kolega, galintis padėti tikros avarijos atveju.</td>
+                </tr>
+                <tr>
+                  <td><strong>5. Kas saugiai gali palaukti</strong></td>
+                  <td>Trumpas nekritinių prašymų sąrašas (smulkūs laukų pakeitimai, vienkartinės ataskaitos, kosmetiniai taisymai), kuriuos Product Owner iš anksto leido atidėti iki specialisto grįžimo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>4. Planuok Sprintus atsižvelgdamas į atostogas ir atlik 45 minučių perdavimą</h3>
+          <p>
+            Suplanuotas atostogas ant bendros lentos žymėk <strong>prieš keturias-šešias savaites</strong> (dviejų Sprintų žvilgsnis į priekį). Per kassavaitinį Refinement taikyk tiesmukišką <strong>priklausomybių patikrą</strong> dar prieš traukiant A juostos kortelę į Sprintą: <em>„Jei specialistas X rytoj susirgtų, ar ši kortelė sustabdytų likusią komandą?“</em> Jei taip, atskirk specialisto dalį ankstesniam Sprintui, suplanuok darbą poroje anksčiau arba rinkis darbus iš kitų 11 sistemų.
+          </p>
+
+          <div class="field-card-box">
+            <h3>4 žingsnių perdavimo prieš atostogas sąrašas (iš viso 45 min.)</h3>
+            <ol>
+              <li><strong>Likus dviem savaitėms iki atostogų:</strong> į persidengiantį Sprintą neįtraukite jokių rizikingų to specialisto sistemos pakeitimų ar didelių leidimų. Jokių stambių diegimų likus 48 val. iki išvykimo.</li>
+              <li><strong>Likus savaitei iki atostogų:</strong> specialistas ir Patikimas pavaduotojas kartu atlieka vieną gyvą kasdienę užduotį, patikrina, ar tikrai veikia prisijungimo teisės, ir atnaujina 1 puslapio avarinę atmintinę.</li>
+              <li><strong>Atostogų metu (3 lygių atranka):</strong> <em>1 lygis</em> (neskubūs patobulinimai ir prašymai) matomai atidedami ant lentos iki grįžimo; <em>2 lygis</em> (įprasti sutrikimai) sprendžiami pavaduotojo su avarine atmintine; <em>3 lygis</em> (tikra gamybinė avarija) paleidžia iš anksto sutartą tiekėjo pagalbą arba rankinį verslo planą, bet ne skambutį atostogaujančiam kolegai kaip planą A.</li>
+              <li><strong>Pirma Retro po grįžimo (5 minučių streso testas):</strong> skirkite penkias minutes vienam klausimui: <em>„Kas užstrigo arba vos nesugriuvo, kol X nebuvo?“</em> Kiekvieną spragą paverskite viena 30 minučių darbo poroje kortele kitam Sprintui.</li>
+            </ol>
+          </div>
+
+          <div class="note-box">
+            <strong>Praktiko taisyklė: žiūrėk į nebuvimą kaip į nemokamą streso testą.</strong><br>
+            Suplanuotos dviejų savaičių atostogos ar netikėta liga nėra Scrum nesėkmė. Tai pigiausias tikro gyvenimo auditas, kokį tik gaus tavo organizacija. Kaskart užtaisyk dvi išryškėjusias spragas, ir po trijų atostogų ciklų trapiausios vietos praras savo aštrumą.
+          </div>
+
+          <h2>6. 4 savaičių švelnus startas be didžiojo sprogimo</h2>
+          <p>
+            Niekada nepradėk nuo naujų pareigybių pavadinimų, Agile plakatų ir privalomo 30 žmonių įvadinio seminaro. Skeptiškose, mišriose komandose madingi žodžiai iš karto sukelia atmetimo reakciją. Pradėk nuo matomumo ir pasitikėjimą užsitarnauk žingsnis po žingsnio.
+          </p>
+
+          <figure class="diagram-figure" id="figure-roadmap">
+            <div class="diagram-toolbar">
+              <span class="diagram-label">3 pav. &middot; 4 savaičių švelnaus starto planas</span>
+              <span class="diagram-label is-accent">Spustelėk bet kurią savaitę</span>
+            </div>
+            <div class="diagram-stage">
+              <svg id="diagram-roadmap" class="diagram-svg" viewBox="0 0 800 220" role="img" aria-labelledby="svg3-title svg3-desc">
+                <title id="svg3-title">4 savaičių švelnaus starto planas</title>
+                <desc id="svg3-desc">Interaktyvi 4 savaičių laiko juosta: 1 savaitė Visi darbai ant vienos sienos, 2 savaitė Budintis specialistas ir WIP ribos, 3 savaitė Pirmasis 2 savaičių Sprintas, 4 savaitė Matavimas, darbas poroje ir pirmasis pavaduotojas.</desc>
+
+                <line x1="95" y1="88" x2="705" y2="88" stroke="#E5DDD0" stroke-width="4" stroke-linecap="round"></line>
+                <line class="roadmap-progress" x1="95" y1="88" x2="705" y2="88" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"></line>
+
+                <g class="week-node is-active" data-week="1" role="button" tabindex="0" aria-pressed="true" aria-label="1 savaitė: Visi darbai ant vienos sienos">
+                  <rect x="12" y="22" width="166" height="172" rx="4" fill="transparent"></rect>
+                  <circle class="week-ring" cx="95" cy="88" r="22" fill="none" stroke="#9B1B20" stroke-width="2.2" opacity="1"></circle>
+                  <circle cx="95" cy="88" r="15" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"></circle>
+                  <circle class="week-dot" cx="95" cy="88" r="6" fill="#9B1B20"></circle>
+                  <text x="95" y="45" text-anchor="middle" fill="#9B1B20" font-size="11.5" font-weight="700" letter-spacing="0.8">1 SAVAITĖ</text>
+                  <text x="95" y="136" text-anchor="middle" fill="#1B2A4A" font-size="13" font-weight="700">Visi darbai</text>
+                  <text x="95" y="154" text-anchor="middle" fill="#2B2B2B" font-size="12">ant vienos sienos</text>
+                  <text x="95" y="176" text-anchor="middle" fill="#5A5A5A" font-size="11">2 juostos + įėjimo taisyklė</text>
+                </g>
+
+                <g class="week-node" data-week="2" role="button" tabindex="0" aria-pressed="false" aria-label="2 savaitė: Budintis specialistas ir WIP ribos">
+                  <rect x="215" y="22" width="166" height="172" rx="4" fill="transparent"></rect>
+                  <circle class="week-ring" cx="298" cy="88" r="22" fill="none" stroke="#9B1B20" stroke-width="2.2" opacity="0"></circle>
+                  <circle cx="298" cy="88" r="15" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"></circle>
+                  <circle class="week-dot" cx="298" cy="88" r="6" fill="#1B2A4A"></circle>
+                  <text x="298" y="45" text-anchor="middle" fill="#9B1B20" font-size="11.5" font-weight="700" letter-spacing="0.8">2 SAVAITĖ</text>
+                  <text x="298" y="136" text-anchor="middle" fill="#1B2A4A" font-size="13" font-weight="700">Budintis</text>
+                  <text x="298" y="154" text-anchor="middle" fill="#2B2B2B" font-size="12">ir WIP ribos</text>
+                  <text x="298" y="176" text-anchor="middle" fill="#5A5A5A" font-size="11">Maks. 2 kortelės žmogui</text>
+                </g>
+
+                <g class="week-node" data-week="3" role="button" tabindex="0" aria-pressed="false" aria-label="3 savaitė: Pirmasis 2 savaičių Sprintas">
+                  <rect x="419" y="22" width="166" height="172" rx="4" fill="transparent"></rect>
+                  <circle class="week-ring" cx="502" cy="88" r="22" fill="none" stroke="#9B1B20" stroke-width="2.2" opacity="0"></circle>
+                  <circle cx="502" cy="88" r="15" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"></circle>
+                  <circle class="week-dot" cx="502" cy="88" r="6" fill="#1B2A4A"></circle>
+                  <text x="502" y="45" text-anchor="middle" fill="#9B1B20" font-size="11.5" font-weight="700" letter-spacing="0.8">3 SAVAITĖ</text>
+                  <text x="502" y="136" text-anchor="middle" fill="#1B2A4A" font-size="13" font-weight="700">Pirmasis 2 sav.</text>
+                  <text x="502" y="154" text-anchor="middle" fill="#2B2B2B" font-size="12">Sprintas</text>
+                  <text x="502" y="176" text-anchor="middle" fill="#5A5A5A" font-size="11">Sąžiningas rezervas + tikslas</text>
+                </g>
+
+                <g class="week-node" data-week="4" role="button" tabindex="0" aria-pressed="false" aria-label="4 savaitė: Matavimas, darbas poroje ir pavaduotojas">
+                  <rect x="622" y="22" width="166" height="172" rx="4" fill="transparent"></rect>
+                  <circle class="week-ring" cx="705" cy="88" r="22" fill="none" stroke="#9B1B20" stroke-width="2.2" opacity="0"></circle>
+                  <circle cx="705" cy="88" r="15" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"></circle>
+                  <circle class="week-dot" cx="705" cy="88" r="6" fill="#1B2A4A"></circle>
+                  <text x="705" y="45" text-anchor="middle" fill="#9B1B20" font-size="11.5" font-weight="700" letter-spacing="0.8">4 SAVAITĖ</text>
+                  <text x="705" y="136" text-anchor="middle" fill="#1B2A4A" font-size="13" font-weight="700">Matavimas, pora</text>
+                  <text x="705" y="154" text-anchor="middle" fill="#2B2B2B" font-size="12">ir pavaduotojas</text>
+                  <text x="705" y="176" text-anchor="middle" fill="#5A5A5A" font-size="11">Tikras santykis + 1 atmintinė</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="note-box roadmap-detail" id="roadmap-detail-panel" aria-live="polite">
+              <strong id="roadmap-detail-title">1 savaitė: Visi darbai ant vienos sienos</strong>
+              <div class="roadmap-detail-grid">
+                <div>
+                  <span class="roadmap-detail-label">Konkretus tikslas</span>
+                  <span id="roadmap-detail-goal">Sukurk vieną bendrą lentą su dviem juostomis (Skubūs gaisrai viršuje, Planiniai projektai apačioje) ir įvesk taisyklę: jei darbo nėra ant lentos, jo nėra visai.</span>
+                </div>
+                <div>
+                  <span class="roadmap-detail-label">Dažna klaida</span>
+                  <span id="roadmap-detail-trap">Dvi savaites konfigūruoti sudėtingus „Jira“ procesus arba kalbėti Scrum žargonu dar neparodžius tikrųjų darbų.</span>
+                </div>
+                <div>
+                  <span class="roadmap-detail-label">Matomas pažangos ženklas</span>
+                  <span id="roadmap-detail-signal">Vadovybė pirmą kartą pamato, kiek paslėptų trukdžių per vieną savaitę užgriūva specialistus.</span>
+                </div>
+              </div>
+            </div>
+          </figure>
+
+          <ul>
+            <li><strong>1 savaitė: Visi darbai ant vienos sienos.</strong> Paruošk vieną bendrą lentą (fizinę arba skaitmeninę) su dviem horizontaliomis juostomis: <em>Skubūs / kasdieniai darbai</em> viršuje, <em>Planiniai projektai</em> apačioje. Vienintelė taisyklė: jei darbo nėra ant lentos, jis neegzistuoja.</li>
+            <li><strong>2 savaitė: Įjunk Budintį specialistą ir WIP ribas.</strong> Paskirk pirmąjį besikeičiantį Budintį, taikyk 3 klausimų Greitosios juostos filtrą ir laikykis 2 kortelių WIP ribos. Leisk komandai pajusti, ką reiškia užbaigti pradėtą darbą vietoj dešimties nebaigtų vienu metu.</li>
+            <li><strong>3 savaitė: Paleisk pirmąjį 2 savaičių Sprintą.</strong> Į apatinę juostą trauk tik realistiškus planinius darbus, gerbdamas sąžiningą skubių darbų rezervą ir patikrinęs atostogas dviem Sprintais į priekį. Geriau patikimai įvykdyti 60 %, nei pažadėti 100 % ir nuvilti.</li>
+            <li><strong>4 savaitė: Pamatuok tikrus skaičius, pradėk darbą poroje ir paskirk pirmąjį pavaduotoją.</strong> Pirmojoje Retrospektyvoje peržiūrėk tikrąjį gaisrų ir projektų santykį. Raudonai pažymėk visas Bus-Factor 1 senąsias sistemas, suplanuok pirmąją užduotį poroje ir su Patikimu pavaduotoju paruošk pirmąją 1 puslapio avarinę atmintinę.</li>
+          </ul>
+
+          <h2>7. Praktinis gidas pasipriešinimui, nesėkmėms ir trinčiai įveikti</h2>
+          <p>
+            Kiekvienas tikras pokytis tarp 3 ir 8 savaitės susiduria su turbulencija. Patyrusį praktiką nuo vadovėlio teoretiko skiria tai, kaip jis reaguoja, kai žmonės pradeda priešintis.
+          </p>
+
+          <h3>1 pasipriešinimas: Nepakeičiamas specialistas</h3>
+          <p class="quote-line">„Neturiu laiko aiškinti kitam. Vienas padarau per 20 minučių, o dirbant poroje užtruksime dvi valandas.“</p>
+          <ul>
+            <li><strong>Kodėl taip nutinka:</strong> dažniausiai tai tikro darbo krūvio spaudimo ir tylaus pasididžiavimo, kad tik jis gali išgelbėti padėtį, derinys.</li>
+            <li><strong>Praktiko atsakas:</strong> nepamokslauk apie „komandinę dvasią“. Pripažink, kad <em>šiandien</em> dirbti poroje lėčiau. Tada kalbėk apie jo paties skausmą: <em>„Šiuo metu negali išeiti dviejų savaičių atostogų taip, kad neskambėtų telefonas. Darbas poroje nėra papildomas krūvis; taip mes išperkame tavo ramybę.“</em> Pradėk nuo penkių minučių ekrano įrašo arba vienos 30 minučių sesijos įprastai užduočiai iš rezervuotų 10 %, o ne nuo savaitės trukmės mokymų.</li>
+          </ul>
+
+          <h3>2 pasipriešinimas: Užsakovai, apeinantys lentą</h3>
+          <p class="quote-line">„Gal gali padaryti vieną 5 minučių paslaugėlę? Nereikia jokios kortelės sistemoje.“</p>
+          <ul>
+            <li><strong>Kodėl taip nutinka:</strong> asmeninės paslaugos veikė metus, o nauja lenta prašančiajam atrodo lėtesnė.</li>
+            <li><strong>Praktiko atsakas:</strong> išmokyk komandą vieno ramaus, mandagaus sakinio: <em>„Labai mielai padėsiu. Greitai uždėkime kortelę ant lentos ir su Product Owner pasižiūrėkime, kurį dabartinį darbą dėl to pristabdome.“</em> Niekada nesakyk „ne“ piktai; tiesiog padaryk pasirinkimo kainą matomą. Kai užsakovai pamato, kad jų prašymas pastumia kitą jiems patiems svarbų darbą, užklausų pro užpakalines duris staigiai sumažėja.</li>
+          </ul>
+
+          <h3>1 nesėkmė: Didelis gamybinis gedimas sužlugdo Sprintą</h3>
+          <p>
+            Antrą savaitę dviem dienoms sustoja viena pagrindinių senų sistemų. Pusė Sprinto tikslo lieka nepasiekta. Skeptikai tuoj pat pareiškia: <em>„Matai? Mūsų skyriuje Scrum neveikia.“</em>
+          </p>
+          <ul>
+            <li><strong>Praktiko atsakas:</strong> išlik visiškai ramus ir pasidžiauk skaidrumu. Parodyk į lentą ir pasakyk: <em>„Gedimą sukėlė ne Scrum. Pirmą kartą lenta vadovybei juodu ant balto parodo, kiek tiksliai mūsų projektų grafikui kainavo tos senos sistemos lūžis.“</em> Atvirai pakoreguok likusią Sprinto apimtį su PO, užregistruok priežastį darbų sąraše ir ramiai judėk toliau.</li>
+          </ul>
+
+          <h3>2 nesėkmė: Verslas ir IT nesusikalba Refinement metu</h3>
+          <p>
+            Verslo kolegos piešia miglotus norus, o techniniai specialistai užverčia kambarį duomenų bazių laukais ir sąsajų žurnalais. Abi pusės išeina suirzusios.
+          </p>
+          <ul>
+            <li><strong>Praktiko atsakas:</strong> pirmąsias 10 kiekvieno klausimo minučių uždrausk kalbėti apie techninius sprendimus. Užduok verslo pusei vieną aiškų klausimą: <em>„Kai tai baigsime kitą penktadienį, kokį konkretų dalyką klientas arba kolega galės padaryti, ko negali šiandien?“</em> Užrašyk tą vieną sakinį kortelės viršuje. Tik po to techniniai specialistai įvardija, kurios senos sistemos paliečiamos ir kur slepiasi rizikos.</li>
+          </ul>
+
+          <h3>3 nesėkmė: „Tai tik dar daugiau susirinkimų biurokratijos“</h3>
+          <p>
+            Patyrę operacijų darbuotojai nemėgsta sėdėti pasikartojančiuose susirinkimuose, kai jų pašto dėžutė lūžta nuo darbų.
+          </p>
+          <ul>
+            <li><strong>Praktiko atsakas:</strong> taikyk griežtą taisyklę <strong>vienas ateina, vienas išeina</strong>. Prieš pridėdamas 15 minučių kasdienį lentos aptarimą, panaikink senąjį 60 minučių pirmadienio būsenos susirinkimą. Negailestingai laikykis laiko ribų: 15 minučių Daily užbaik 14-ą minutę, net jei kas nors dar nebaigė pasakoti, o detales perkelk į neprivalomą dviejų žmonių pokalbį iškart po to. Kai žmonės pamato, kad gerbi jų laiką, skepticizmas greitai išgaruoja.</li>
+          </ul>
+
+          <h3>4 nesėkmė: Pagrindinis specialistas suserga Sprinto viduryje</h3>
+          <p>
+            Trečiadienio rytą vienintelis gilus Senosios sistemos F ekspertas suserga likusiai savaitės daliai. Nuo jo priklauso dvi Sprinto kortelės ir viena veikianti sąsaja.
+          </p>
+          <ul>
+            <li><strong>Praktiko atsakas:</strong> nestabdyk lentos ir neskambink sergančiam kolegai į namus. Iškart pritaikyk <strong>3 lygių atranką</strong>: neskubias Sprinto korteles perkelk į matomą juostą <em>Atidėta (laukiama Sistemos F)</em>, kad PO galėtų įtraukti švarų pakaitinį darbą iš darbų sąrašo; bet kokį gyvą sutrikimą perduok Patikimam pavaduotojui su 1 puslapio avarine atmintine; o likę 29 žmonės toliau siekia likusios Sprinto tikslo dalies. Kitoje Retro skirkite penkias minutes užtaisyti skaudžiausiai žinių spragai.</li>
+          </ul>
+
+          <div class="note-box">
+            <strong>Praktiko kompasas:</strong><br>
+            Nebandyk įtikinti visų 30 žmonių vienu metu. Susirask 4 ar 5 gerbiamus pragmatikus iš verslo ir IT, kurie pavargo nuo kasdienio chaoso. Išspręsk su jais vieną tikrą skausmą matomoje lentoje. Niekas neįtikina skeptikų greičiau nei vaizdas, kaip kaimyninė komanda penktadienį išeina namo laiku.
+          </div>
+
+          <section class="article-faq" aria-labelledby="article-faq-heading">
+            <h2 id="article-faq-heading">Trumpi praktiko atsakymai</h2>
+            <div class="faq-entries">
+              <article class="faq-entry">
+                <h3>Ar galima taikyti Scrum su 30 žmonių vienoje komandoje?</h3>
+                <p>Ne. Vieno 30 žmonių Daily susirinkimas virsta 45 minučių ataskaitų skaitymu, per kurį dauguma kolegų tiesiog atsijungia. Vietoj to suburk padalinį aplink vieną bendrą Product Owner, tris mišrias 8-9 žmonių sričių komandas (sujungiančias verslo ir techninius specialistus) ir nedidelę 3-5 retų senų sistemų ekspertų grupę.</p>
+              </article>
+              <article class="faq-entry">
+                <h3>Kaip Scrum procese dirbti su vieninteliu senos sistemos ekspertu?</h3>
+                <p>Retus vieno žmogaus priklausomybės (Bus-Factor 1) ekspertus laikyk bendroje palaikymo grupėje, o ne uždaryk vienoje srities komandoje. Apsaugok jų susikaupimą rezervuotais pagalbos langais, užsakomais per kassavaitinį Refinement, įvesk privalomą darbą poroje sudėtingoms užduotims ir paskirk 80/20 patikimą pavaduotoją su vieno puslapio avarine atmintine.</p>
+              </article>
+              <article class="faq-entry">
+                <h3>Kaip apsaugoti Sprintą nuo kasdienių neplanuotų skubių darbų?</h3>
+                <p>Taikyk dviejų juostų Scrumban. Visus naujus darbus nukreipk per kasdienę 10 minučių atranką su griežtu trijų klausimų Greitosios juostos filtru, palik sąžiningą pajėgumo rezervą (paprastai 30-40 %) skubiems srautams, kiekvienam Sprintui paskirk besikeičiantį Budintį specialistą ir ribok aktyvius darbus iki dviejų kortelių žmogui.</p>
+              </article>
+              <article class="faq-entry">
+                <h3>Kaip išlaikyti Scrum ritmą, kai pagrindinis senos sistemos specialistas išeina atostogų arba suserga?</h3>
+                <p>Planuok atostogas prieš du Sprintus, venk rizikingų tos sistemos pakeitimų prieš pat išvykimą ir suporuok specialistą su 80/20 patikimu pavaduotoju, turinčiu vieno puslapio avarinę atmintinę. Nebuvimo metu taikyk trijų lygių atranką: neskubius pakeitimus atidėk, įprastus sutrikimus patikėk pavaduotojui, o tikriems gedimams naudok iš anksto sutartą tiekėjo pagalbą arba rankinį atsarginį procesą.</p>
+              </article>
+            </div>
+          </section>
+
+        </div>
+
+        <section class="checklist-section" aria-labelledby="monday-checklist-heading">
+          <div class="index-card checklist-card">
+            <span class="index-card-pin" aria-hidden="true"></span>
+            <span class="eyebrow">Pirmadienio ryto kontrolinis sąrašas</span>
+            <h2 id="monday-checklist-heading">Septyni žingsniai išbandyti tai neprašant specialaus leidimo</h2>
+            <ol class="checklist-steps">
+              <li>Išsirink vieną skausmingą tarpskyrinį procesą, kuriame verslas ir IT susiduria kiekvieną savaitę.</li>
+              <li>Pirma atšauk vieną perteklinį savaitinį būsenos susirinkimą, kad žmonės pajustų į kalendorių sugrįžtantį laiką.</li>
+              <li>Sudėk ir suplanuotus darbus, ir kasdienius gaisrus ant vienos matomos lentos, saugomos 3 klausimų Greitosios juostos filtro.</li>
+              <li>Paskirk vieną besikeičiantį Budintį specialistą savaitei, kad likę kolegos pagaliau gautų netrukdomus susikaupimo blokus.</li>
+              <li>Apribok aktyvius Greitosios juostos darbus iki dviejų kortelių žmogui ir kiekvieną prioritetų mainą padaryk matomą užsakovams.</li>
+              <li>Raudonai pažymėk visas Bus-Factor 1 senąsias sistemas, paskirk po vieną Patikimą pavaduotoją ir dar prieš kitas atostogas paruošk 1 puslapio avarinę atmintinę.</li>
+              <li>Po dviejų savaičių suskaičiuok sąžiningą gaisrų, projektų ir darbo poroje santykį ir prisegk tą tikrą skaičių ant sienos.</li>
+            </ol>
+          </div>
+        </section>
+
+        <aside class="author-bridge" aria-label="Knyga ir papildoma medžiaga">
+          <p>
+            Šis praktinis veiksmų planas gimė iš to paties įsitikinimo kaip ir knyga <strong>The Number on the Wall: A Business Novel About Scrum Beyond IT</strong>. Kai komandos nustoja apsimetinėti, kad sugedęs planas veikia, ir užrašo tikrus skaičius ant sienos, pasiteisinimai baigiasi ir prasideda tikras darbas.
+          </p>
+          <div class="action-row">
+            <a href="/lt/" class="btn btn-primary">Apie knygą</a>
+            <a href="/lt/#scrum-cheatsheet" class="btn btn-outline">Gauk nemokamą 1 puslapio Scrum atmintinę</a>
+          </div>
+          <a href="/lt/scrum-news/" class="back-link">Grįžti į naujienas ir praktinius planus</a>
+        </aside>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/scrum-30-people-legacy-systems/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrum-30-personen-legacy-systeme/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/" lang="pt-PT">PT</a>
+          <span class="edition-current lang-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var dualSvg = document.getElementById('diagram-dual-track');
+      var trackModeButtons = document.querySelectorAll('[data-track-mode]');
+      var trackABadge = document.getElementById('track-a-badge');
+      var trackBBadge = document.getElementById('track-b-badge');
+      var trackABar = document.getElementById('track-a-bar');
+      var trackBBar = document.getElementById('track-b-bar');
+      var trackModeNote = document.getElementById('dual-track-mode-note');
+      var trackNodeNote = document.getElementById('dual-track-node-note');
+      var trackNodes = document.querySelectorAll('[data-track-node]');
+
+      var trackModeCopy = {
+        normal: {
+          aLabel: '70 % laiko',
+          bLabel: '30 % laiko',
+          aWidth: '223',
+          bWidth: '95',
+          note: '<strong>Įprasta savaitė (70/30):</strong> A juosta palaiko tolygų projektų tempą (įskaitant dalį laiko darbui poroje), o B juosta sugeria kasdienes operacines užklausas nesugriaudama Sprinto tikslo.'
+        },
+        highfire: {
+          aLabel: '50 % laiko',
+          bLabel: '50 % laiko',
+          aWidth: '159',
+          bWidth: '159',
+          note: '<strong>Gaisrų savaitė (50/50):</strong> užuot panikuodamas ir atšaukdamas Sprintą, PO matomai sumažina A juostos apimtį ir praplečia B juostą, kad mažesnis Sprinto tikslas išliktų pasiekiamas.'
+        }
+      };
+
+      var trackNodeCopy = {
+        triage: '<strong>Aktyvi taisyklė (Kasdienė 10 min. atranka):</strong> vesk ją stovint ir griežtai. Jei nauja užklausa nepraeina 3 klausimų filtro, jos vieta yra A juostos darbų sąraše, o ne šiandienos Greitojoje juostoje.',
+        sprint: '<strong>Aktyvi taisyklė (Apsaugotas 2 savaičių Sprintas):</strong> kai planiniai darbai patenka į A juostą, joks užsakovas negali įterpti neplanuoto darbo be aiškių PO mainų. 10 % šios juostos skirk darbui poroje ir perdavimams.',
+        fastlane: '<strong>Aktyvi taisyklė (Kanban Greitoji juosta):</strong> laikykis griežtos dviejų aktyvių kortelių ribos vienam žmogui. Atėjus trečiam skubiam darbui, pirma užbaik vieną kortelę arba paprašyk PO nurodyti, kurią pristabdyti.'
+      };
+
+      function setTrackMode(mode) {
+        var cfg = trackModeCopy[mode];
+        if (!cfg) return;
+        trackModeButtons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-track-mode') === mode ? 'true' : 'false');
+        });
+        trackABadge.textContent = cfg.aLabel;
+        trackBBadge.textContent = cfg.bLabel;
+        trackABar.setAttribute('width', cfg.aWidth);
+        trackBBar.setAttribute('width', cfg.bWidth);
+        trackModeNote.innerHTML = cfg.note;
+        dualSvg.classList.toggle('diagram-high-fire', mode === 'highfire');
+      }
+
+      function selectTrackNode(nodeKey) {
+        if (!trackNodeCopy[nodeKey]) return;
+        trackNodes.forEach(function (node) {
+          var active = node.getAttribute('data-track-node') === nodeKey;
+          node.classList.toggle('is-selected', active);
+          node.setAttribute('aria-pressed', active ? 'true' : 'false');
+          var frame = node.querySelector('.node-frame');
+          if (frame) {
+            var defaultStroke = node.getAttribute('data-track-node') === 'sprint' ? '#1B2A4A' : '#9B1B20';
+            frame.setAttribute('stroke', active ? '#9B1B20' : defaultStroke);
+            frame.setAttribute('stroke-width', active ? '2.5' : '1.8');
+          }
+        });
+        trackNodeNote.innerHTML = trackNodeCopy[nodeKey];
+      }
+
+      trackModeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setTrackMode(btn.getAttribute('data-track-mode'));
+        });
+      });
+
+      trackNodes.forEach(function (node) {
+        node.addEventListener('click', function () {
+          selectTrackNode(node.getAttribute('data-track-node'));
+        });
+        node.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectTrackNode(node.getAttribute('data-track-node'));
+          }
+        });
+      });
+
+      var topoSvg = document.getElementById('diagram-topology');
+      var topoAfter = document.getElementById('topology-after-layer');
+      var topoBefore = document.getElementById('topology-before-layer');
+      var topoButtons = document.querySelectorAll('[data-topo-mode]');
+      var topoCaption = document.getElementById('topology-caption');
+
+      var topoCopy = {
+        before: '<strong>Prieš (Tiesioginiai trukdžiai ir chaosas):</strong> kiekviena srities komanda tiesiogiai tampo tą patį Bus-Factor 1 specialistą žinutėmis ir prašymais koridoriuje. Dėmesio perjunginėjimas sužlugdo našumą, o vienos atostogos ar liga sustabdo visas tris komandas.',
+        after: '<strong>Po (Rezervuoti langai ir darbas poroje):</strong> visos trys sričių komandos užsisako retų specialistų laiką kassavaitinio Refinement metu, užuot užklupusios juos netikėtai. Užduotys poroje nuosekliai grąžina žinias į komandas ir vieno žmogaus priklausomybę paverčia bendru atsparumu.'
+      };
+
+      function setTopoMode(mode) {
+        if (!topoCopy[mode]) return;
+        var isBefore = mode === 'before';
+        topoButtons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-topo-mode') === mode ? 'true' : 'false');
+        });
+        topoSvg.classList.toggle('mode-before', isBefore);
+        if (topoAfter && topoBefore) {
+          topoAfter.setAttribute('display', isBefore ? 'none' : 'inline');
+          topoBefore.setAttribute('display', isBefore ? 'inline' : 'none');
+        }
+        topoCaption.innerHTML = topoCopy[mode];
+      }
+
+      topoButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setTopoMode(btn.getAttribute('data-topo-mode'));
+        });
+      });
+
+      var roadmapSvg = document.getElementById('diagram-roadmap');
+      var weekNodes = document.querySelectorAll('[data-week]');
+      var detailTitle = document.getElementById('roadmap-detail-title');
+      var detailGoal = document.getElementById('roadmap-detail-goal');
+      var detailTrap = document.getElementById('roadmap-detail-trap');
+      var detailSignal = document.getElementById('roadmap-detail-signal');
+
+      var weekData = {
+        '1': {
+          title: '1 savaitė: Visi darbai ant vienos sienos',
+          goal: 'Sukurk vieną bendrą lentą su dviem juostomis (Skubūs gaisrai viršuje, Planiniai projektai apačioje) ir įvesk taisyklę: jei darbo nėra ant lentos, jo nėra visai.',
+          trap: 'Dvi savaites konfigūruoti sudėtingus „Jira“ procesus arba kalbėti Scrum žargonu dar neparodžius tikrųjų darbų.',
+          signal: 'Vadovybė pirmą kartą pamato, kiek paslėptų trukdžių per vieną savaitę užgriūva specialistus.'
+        },
+        '2': {
+          title: '2 savaitė: Budintis specialistas ir WIP ribos',
+          goal: 'Paskirk po vieną besikeičiantį Budintį kiekvienoje komandoje, taikyk 3 klausimų Greitosios juostos filtrą ir apribok aktyvius darbus iki dviejų kortelių žmogui.',
+          trap: 'Leisti vyresniesiems specialistams toliau daryti „greitas 5 minučių paslaugas“ šone, apsimetant, kad WIP ribos galioja tik naujokams.',
+          signal: 'Kolegos patiria pirmuosius netrukdomus pusdienio blokus ir ima užbaigti atviras korteles vietoj žongliravimo šešiomis vienu metu.'
+        },
+        '3': {
+          title: '3 savaitė: Pirmasis 2 savaičių Sprintas',
+          goal: 'Į A juostą trauk realistišką darbų kiekį su sąžiningu skubių darbų rezervu, patikrink artėjančias atostogas dviem Sprintais į priekį ir susitark dėl vieno aiškaus Sprinto tikslo.',
+          trap: 'Iš įpročio pažadėti 100 % projektinio krūvio, o atėjus neišvengiamiems gaisrams paskelbti, kad Scrum neveikia.',
+          signal: 'Komanda patikimai įvykdo 60-70 % suplanuotų darbų ir nustoja stebinti užsakovus paskutinės minutės vėlavimais.'
+        },
+        '4': {
+          title: '4 savaitė: Matavimas, darbas poroje ir pavaduotojas',
+          goal: 'Pirmojoje Retro suskaičiuok realų gaisrų ir projektų santykį, raudonai pažymėk Bus-Factor 1 sistemas, suplanuok pirmąją darbo poroje kortelę ir su Patikimu pavaduotoju paruošk 1 puslapio avarinę atmintinę.',
+          trap: 'Reikalauti 20 puslapių sistemos vadovų vietoj penkių minučių ekrano įrašo ir vieno puslapio avarinės atmintinės.',
+          signal: 'Skyrius prisega tikrąjį gaisrų ir projektų santykį ant sienos ir pašalina pačią pirmą vieno žmogaus atostogų riziką.'
+        }
+      };
+
+      function selectWeek(weekKey) {
+        var data = weekData[weekKey];
+        if (!data) return;
+        weekNodes.forEach(function (node) {
+          var active = node.getAttribute('data-week') === weekKey;
+          node.classList.toggle('is-active', active);
+          node.setAttribute('aria-pressed', active ? 'true' : 'false');
+          var ring = node.querySelector('.week-ring');
+          var dot = node.querySelector('.week-dot');
+          if (ring) ring.setAttribute('opacity', active ? '1' : '0');
+          if (dot) dot.setAttribute('fill', active ? '#9B1B20' : '#1B2A4A');
+        });
+        detailTitle.textContent = data.title;
+        detailGoal.textContent = data.goal;
+        detailTrap.textContent = data.trap;
+        detailSignal.textContent = data.signal;
+      }
+
+      weekNodes.forEach(function (node) {
+        node.addEventListener('click', function () {
+          selectWeek(node.getAttribute('data-week'));
+        });
+        node.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectWeek(node.getAttribute('data-week'));
+          }
+        });
+      });
+
+      if ('IntersectionObserver' in window && roadmapSvg) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              roadmapSvg.classList.add('is-visible');
+              observer.unobserve(roadmapSvg);
+            }
+          });
+        }, { threshold: 0.25 });
+        observer.observe(roadmapSvg);
+      } else if (roadmapSvg) {
+        roadmapSvg.classList.add('is-visible');
+      }
+    })();
+  </script>
+</body>
+</html>

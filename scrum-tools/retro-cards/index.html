@@ -32,7 +32,8 @@
     "en-GB",
     "de",
     "es-ES",
-    "pt-PT"
+    "pt-PT",
+    "lt"
   ],
   "author": {
     "@type": "Person",
@@ -217,6 +218,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -313,8 +315,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -361,6 +364,15 @@
                 'Onde dissemos que estava tudo bem sabendo que estava preso?',
                 'Que pequena mudança de regra reduz essa espera para metade no próximo Sprint?'
               ]
+            },
+            lt: {
+              title: 'Raudonas 38 ant sienos',
+              intro: 'Iškelkite į dienos šviesą tą vieną laukimo eilę ar derinimo kliūtį, kurią visi tyliai apėjo šiame Sprinte.',
+              prompts: [
+                'Kuri viena užduotis gulėjo ilgiausiai nė nepajudėjusi?',
+                'Kur nuspalvinome būseną žaliai, nors visi žinojo, kad ji įstrigusi?',
+                'Koks vienas nedidelis taisyklės pokytis kitame Sprinte tą laukimą sumažintų perpus?'
+              ]
             }
           },
           {
@@ -398,6 +410,15 @@
                 'Quantos itens abertos na segunda continuavam por fechar na sexta?',
                 'O que nos levou a abrir novas frentes antes de fechar as antigas?',
                 'Que limite de WIP vamos testar nas próximas duas semanas?'
+              ]
+            },
+            lt: {
+              title: 'Srauto patikra iš dešinės į kairę',
+              intro: 'Pažiūrėkite, kodėl pradėti darbai susikaupė pakeliui ir nepasiekė Done.',
+              prompts: [
+                'Kiek pirmadienį pradėtų užduočių penktadienį vis dar liko nebaigtos?',
+                'Kas vertė mus imtis naujų darbų dar neužbaigus senų kortelių?',
+                'Kokią WIP ribą išbandysime artimiausias dvi savaites?'
               ]
             }
           }
@@ -439,6 +460,15 @@
                 'Que chamadas avulsas podem ser agrupadas no Planning ou na Review?',
                 'Começamos cada Daily a horas sem esperar por ninguém?'
               ]
+            },
+            lt: {
+              title: 'Kalendoriaus dieta (Atšaukti / Sutrumpinti / Sujungti)',
+              intro: 'Susigrąžinkite ramias darbo valandas atsisakydami išsibarsčiusių statuso skambučių.',
+              prompts: [
+                'Kuris pasikartojantis susitikimas šiame Sprinte nesuteikė jokio aiškumo ir gali būti atšauktas?',
+                'Kuriuos pavienius skambučius galima sujungti į Sprinto planavimą arba peržiūrą?',
+                'Ar kiekvieną Daily pradedame tiksliai laiku, nieko nelaukdami?'
+              ]
             }
           },
           {
@@ -476,6 +506,15 @@
                 'O Planning arrastou-se porque os pedidos ainda estavam vagos?',
                 'A Daily ficou nos 15 minutos ou duas pessoas entraram num debate longo?',
                 'Que preparação de 15 minutos torna o próximo Sprint mais leve?'
+              ]
+            },
+            lt: {
+              title: 'Laiko ribų tikrovės patikra',
+              intro: 'Pastebėkite, kur pasiruošimo spragos paverčia trumpus susitikimus ilgais maratonais.',
+              prompts: [
+                'Ar Sprinto planavimas užsitęsė dėl to, kad gaunamos užklausos dar buvo neaiškios?',
+                'Ar mūsų Daily tilpo į 15 minučių, ar virto dviejų žmonių diskusija?',
+                'Koks 15 minučių pasiruošimo įprotis padarytų kitą Sprintą sklandesnį?'
               ]
             }
           }
@@ -517,6 +556,15 @@
                 'Que informação faltava logo na nossa entrega inicial?',
                 'Quem dessa área convidamos por 15 minutos para a próxima Sprint Review?'
               ]
+            },
+            lt: {
+              title: 'Perdavimų teniso žemėlapis',
+              intro: 'Sutvarkykite darbų mėtymą tarp skyrių, kai kortelės tyliai įstringa kito žmogaus dėžutėje.',
+              prompts: [
+                'Kuri kita komanda ar tvirtintojas dažniausiai grąžindavo mums užduotis atgal?',
+                'Kokios informacijos trūko iš mūsų pusės jau perduodant darbą?',
+                'Ką iš tos komandos galime pakviesti 15 minučių į kitą Sprinto peržiūrą?'
+              ]
             }
           }
         ],
@@ -556,6 +604,15 @@
                 'O que nos deu verdadeiro entusiasmo e orgulho neste Sprint?',
                 'Que atrito repetido cansou toda a equipa já a meio da semana?',
                 'Que único travão podemos remover antes da próxima segunda-feira?'
+              ]
+            },
+            lt: {
+              title: 'Palankus vėjas ir priešpriešinis vėjas',
+              intro: 'Pažiūrėkite, kas komandai davė ramaus pagreičio, o kas be reikalo siurbė jėgas.',
+              prompts: [
+                'Kas šiame Sprinte davė tikro pagreičio ir pasididžiavimo jausmo?',
+                'Kokia pasikartojanti trintis iki trečiadienio išsekino visą komandą?',
+                'Kokį vieną stabdį galime pašalinti dar iki kito pirmadienio?'
               ]
             }
           }
@@ -634,6 +691,24 @@
           bridgeTitle: 'Hábitos Scrum práticos fora de TI',
           bridgeBody: 'Cada retrospetiva em <em>The Number on the Wall</em> termina com uma mudança pequena e honesta em vez de uma lista de 15 desejos.',
           bridgeLink: 'Obter folha resumo gratuita', backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt', eyebrow: '2 įrankis · Sprinto retrospektyvos vedlys',
+          title: 'Retrospektyvos kortelių kaladė ne IT komandoms',
+          lead: 'Išlaikyk retrospektyvas gyvas ir praktiškas be IT žargono. Pasirink, kam reikia dėmesio, ištrauk aiškią kortelę, paleisk etapų laikmatį ir išeik su 1 ar 2 konkrečiais veiksmais.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          focusLabels: { bottleneck: 'Rasti kliūtis', meetings: 'Mažinti susitikimus', handoffs: 'Tvarkyti perdavimus', energy: 'Energija ir dėmesys' },
+          tagPrefix: 'Kryptis · ', draw: 'Traukti kitą kortelę',
+          start: 'Pradėti 5:00', pause: 'Pauzė', resume: 'Tęsti', reset: 'Iš naujo',
+          actTitle: 'Sprinto patobulinimo užrašas (1 ar 2 tikri žingsniai)',
+          actSub: 'Niekas nesaugoma jokiame serveryje. Užsirašyk sprendimus čia, tada nukopijuok santrauką į komandos pokalbį arba atsispausdink ant sienos.',
+          lbl1: '1 veiksmas (kitam Sprintui)', ph1: 'pvz., Pradėti Daily lygiai 09:15, o ilgas temas perkelti į 09:30',
+          lbl2: '2 veiksmas (nebūtina) ir atsakingas žmogus', ph2: 'pvz., Kiekvieną antradienį peržiūrėti teisininkų eilę (Aistė)',
+          copyBtn: 'Kopijuoti santrauką į komandos pokalbį', printBtn: 'Spausdinti / Išsaugoti PDF', copied: 'Nukopijuota!',
+          bridgeTitle: 'Praktiški Scrum įpročiai ne IT komandoms',
+          bridgeBody: 'Kiekviena retrospektyva knygoje <em>The Number on the Wall</em> baigiasi vienu nedideliu, sąžiningu pokyčiu vietoj 15 punktų norų sąrašo.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę', backTools: 'Visi nemokami įrankiai'
         }
       };
 

@@ -29,7 +29,7 @@
     "applicationCategory": "MultimediaApplication",
     "operatingSystem": "All",
     "isAccessibleForFree": true,
-    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT"],
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT", "lt"],
     "author": {
       "@type": "Person",
       "@id": "https://carloslucas.de/#author",
@@ -270,6 +270,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -396,8 +397,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -523,6 +525,35 @@
           bridgeTitle: 'Ferramentas simples nascidas de problemas reais',
           bridgeBody: 'Esta ferramenta segue o mesmo espírito prático de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): cortar peso desnecessário e respeitar o tempo.',
           bridgeSample: 'Ler Capítulo 1 (EN)', bridgeSheet: 'Obter folha resumo gratuita', backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt', eyebrow: '5 įrankis · Privatus MP3 ir MP4 garso konverteris',
+          title: 'Sumažink MP3 arba konvertuok MP4 į MP3 vietoje',
+          lead: 'Sumažink per didelius MP3 įrašus arba ištrauk garso takelį iš MP4 vaizdo įrašų tiesiai savo naršyklėje. Jokių įkėlimų į serverius, jokių mokamų failo dydžio ribų ir jokių reklamų.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          dropTitle: 'Spustelėk ir pasirink MP3 arba MP4 failą (arba tempk čia)',
+          dropSub: 'Apdorojama 100 % tavo įrenginyje. Puikiai tinka tinklalaidėms, balso žinutėms ir mokomiesiems vaizdo įrašams iki ~200 MB.',
+          lblBitrate: 'Tikslinė kokybė (Bitrate)', lblChannels: 'Garso kanalai',
+          kb64: '64 kbps (Balsas)', kb96: '96 kbps (Subalansuota)', kb128: '128 kbps (Muzika)',
+          ch1: 'Mono (Mažesnis)', ch2: 'Stereo',
+          btnConvert: 'Konvertuoti / Glaudinti į MP3',
+          decoding: 'Skaitomas garso takelis naršyklėje...',
+          encoding: function (pct) { return 'Koduojamas MP3 vietoje: ' + pct + ' %'; },
+          doneStats: function (origMb, newMb, pct) { return 'Atlikta: ' + origMb + ' MB -> ' + newMb + ' MB (' + pct + ' mažesnis)'; },
+          btnDl: 'Atsisiųsti MP3',
+          errDecode: 'Nepavyko perskaityti šio failo. Pasirink įprastą MP3, MP4, M4A arba WAV failą.',
+          thanksTitle: 'Sutaupėte vietos neįkeldami failo į svetimus serverius?',
+          thanksText: 'Jei šis nemokamas vietinis įrankis pravertė, pasidalink juo arba įdėk nuorodą tinklaraštyje, kurso medžiagoje ar komandos žinyne, kad ir kiti išvengtų įkėlimo spąstų:',
+          blAnchor: 'Nemokamas vietinis MP3 ir MP4 konverteris', blBtn: 'Kopijuoti HTML nuorodą', blCopied: 'Nukopijuota!',
+          trustH: 'Kodėl garso konvertavimą verta laikyti 100 % vietoje?',
+          trustIntro: 'Dauguma nemokamų MP4 į MP3 svetainių prašo įkelti privačius susitikimų įrašus, interviu ar klientų vaizdo įrašus į nežinomus serverius, slepia atsisiuntimo mygtuką po reklamomis ir riboja dydį. Štai skaidri alternatyva:',
+          tc1H: 'Jokių įkėlimų į serverius', tc1P: 'Tavo MP3 arba MP4 failas niekada nepalieka kompiuterio ar telefono. Garso išskyrimas ir MP3 kodavimas vyksta tik tavo naršyklės atmintyje.',
+          tc2H: 'Perklausa prieš išsaugant', tc2P: 'Perklausyk suspaustą rezultatą tiesiai puslapyje prieš atsisiųsdamas, kad iškart įsitikintum, ar 64 kbps Mono balsui skamba pakankamai švariai.',
+          tc3H: 'Jokių slapukų ir reklamų', tc3P: 'Jokios registracijos, jokių iššokančių langų, jokio sekimo ir jokių paslėptų dienos limitų. Sukurta laikantis ramaus, švaraus mūsų svetainės standarto.',
+          bridgeTitle: 'Paprasti įrankiai, gimę iš realių komandos kliūčių',
+          bridgeBody: 'Šis įrankis sukurtas tuo pačiu praktišku požiūriu kaip ir knyga <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): atsisakyti pertekliaus, išlaikyti matomumą ir gerbti žmonių laiką.',
+          bridgeSample: 'Skaityti 1 skyriaus ištrauką (EN)', bridgeSheet: 'Gauti nemokamą Scrum atmintinę', backTools: 'Visi nemokami įrankiai'
         }
       };
 

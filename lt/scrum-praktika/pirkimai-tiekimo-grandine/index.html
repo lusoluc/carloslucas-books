@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum pirkimuose ir tiekimo grandinėje: mažiau vėlavimų ir aiškūs tiekėjų sprendimai | Carlos Lucas</title>
+  <meta name="description" content="Kaip taikyti Scrum pirkimuose ir tiekimo grandinėje: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 praktiškos taisyklės ir animuotas lentos eskizas.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/">
+  <meta property="og:title" content="Scrum pirkimuose ir tiekimo grandinėje: mažiau vėlavimų ir aiškūs tiekėjų sprendimai">
+  <meta property="og:description" content="Kaip taikyti Scrum pirkimuose ir tiekimo grandinėje: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 praktiškos taisyklės ir animuotas lentos eskizas.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum ne IT komandoms (Carlos Lucas)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum pirkimuose ir tiekimo grandinėje: mažiau vėlavimų ir aiškūs tiekėjų sprendimai">
+  <meta name="twitter:description" content="Kaip taikyti Scrum pirkimuose ir tiekimo grandinėje: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 praktiškos taisyklės ir animuotas lentos eskizas.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum pirkimuose ir tiekimo grandinėje: mažiau vėlavimų ir aiškūs tiekėjų sprendimai",
+    "description": "Kaip taikyti Scrum pirkimuose ir tiekimo grandinėje: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 praktiškos taisyklės ir animuotas lentos eskizas.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/lt/scrum-paprastai/#glossary",
+      "name": "Scrum paprastai"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum paprastai",
+        "item": "https://carloslucas.de/lt/scrum-paprastai/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pirkimai ir tiekimo grandinė",
+        "item": "https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami Scrum įrankiai ne IT komandoms">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Scrum naujienos ir praktiniai gidai">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-practice/procurement-supply-chain/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/einkauf-supply-chain/" lang="de">DE</a>
+          <a href="/es/scrum-practica/compras-cadena-suministro/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <a href="/lt/scrum-paprastai/">Scrum paprastai</a> / <span>Pirkimai ir tiekimo grandinė</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum praktikoje · 5 sritis iš 10</span>
+          <h1>Scrum pirkimuose ir tiekimo grandinėje: suvaldyk rizikas anksčiau nei sustoja gamyba</h1>
+          <p class="article-lead">Per 5 išskleidžiamus blokus: kodėl pirkimų komandos visada gesina trūkumus, kaip Sprintai padeda susitvarkyti atsarginius tiekėjus ir kaip nesustoti laukiant specifikacijų.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Autorius Carlos Lucas · 2026 m. lapkričio 30 d. · 6 min. skaitymo · Pirkimai ir tiekimo grandinė</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Išskleisti visus 5 blokus</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animuotas lentos eskizas · Pirkimų ir tiekimo grandinės lenta</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pristabdyti animaciją</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animuotas lentos eskizas: Pirkimų ir tiekimo grandinės lenta</title>
+            <desc id="svg-spoke-desc">4 stulpelių pirkimų lenta (Užklausos, Derybos maks. 3, Laukiama tiekėjo/teisės, Pasirašyta) ir atskira skubios logistikos juosta.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. UŽKLAUSOS</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. DERYBOS (MAKS. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. TIEKĖJAS / TEISĖ</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. PASIRAŠYTA</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">1 JUOSTA (70 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Konkursai</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">ir atsarginiai</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">tiekėjai</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Pakuotės 2027</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Specifikacija OK</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Atsarginis tiekėjas</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">3 kainos gautos</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Sutarties atnauj.</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Nuolaidų ribos</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Priedas #14</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Teisėje 3 d.</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Tiekėjas „Baltic“</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Pasirašyta</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">2 JUOSTA (30 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Siuntų</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">vėlavimai</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">SKUBU: Detalė A4</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Vėluoja 4 d. (laivas)</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Pradžios taisyklė: Be aiškios techninės specifikacijos užklausa lieka 1 stulpelyje ir nestabdo derybų.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Eskizas:</strong> 1 juosta nuosekliai uždaro tiekėjų rizikas ir sutartis, o 2 juosta saugo operatyvius siuntų vėlavimus.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Tikrasis skaudulys</span>
+              <span class="praxis-step-preview">Gamyba ar padalinys atneša neaiškią užklausą „reikėjo vakar“, tiekėjai vėluoja, o ilgalaikėms sutartims niekada nelieka laiko.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalės</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Antradienio rytas pirkimų skyriuje. Gamybos vadovas praneša, kad po penkių dienų baigsis svarbi detalė, kuriai vis dar turime tik vieną tiekėją. Tuo pačiu pašto dėžutėje guli dvylika neužbaigtų užklausų su prierašu „kiek kainuotų maždaug?“ be jokių tikslių kiekių ar techninių brėžinių.</p>
+            <p>Pirkėjai visą savaitę skambinėja vežėjams gesindami skubius vėlavimus, todėl naujiems atsarginiams tiekėjams rasti ir metinėms sutartims persiderėti vėl nelieka nė valandos.</p>
+            <p>Kol visos užklausos ir siuntų gaisrai plaukia vienu srautu, pirkimai reaguoja į vakarykštes problemas užuot užkirtę kelią rytojaus trūkumams.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Konkretus 2 savaičių Sprinto pavyzdys</span>
+              <span class="praxis-step-preview">5 žmonių pirkimų komanda: surasti atsarginius tiekėjus 3 rizikingiausioms pozicijoms ir sutrumpinti užklausų patikrą.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Žiūrėti planą</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretus Sprinto tikslas (1 ir 2 savaitės)</div>
+              <p>Iki kito penktadienio turime patikrintus atsarginius tiekėjus 3 kritinėms detalėms ir įdiegėme 1 puslapio užklausos šabloną vidiniams skyriams.</p>
+            </div>
+            <p>70 % komandos laiko skiriama strateginiams pirkimams ir tiekėjų rizikų mažinimui; 30 % aiškiai paliekama kasdieniams logistikos ir tiekimo sutrikimams.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Darbų paketas</th>
+                    <th>Ką darome konkrečiai</th>
+                    <th>Kas patikrinamai „baigta“ 2 savaitę</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. 3 kritinių detalių atsarginiai tiekėjai</strong></td>
+                    <td>Išsiųsti tikslias užklausas 6 kandidatams, palyginti kainas ir pristatymo terminus, užsakyti pavyzdžius.</td>
+                    <td>Kiekvienai iš 3 detalių patvirtintas bent vienas atsarginis tiekėjas.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. 1 puslapio vidinės užklausos forma</strong></td>
+                    <td>Sutarti 5 privalomus laukus (kiekis, terminas, specifikacija, biudžetas, atsakingas asmuo).</td>
+                    <td>Forma paleista; pirkėjai nebeskaičiuoja „aklai“.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. 2 metinių sutarčių atnaujinimas</strong></td>
+                    <td>Suderinti kainų indeksavimo lubas ir pristatymo baudas su teisės skyriumi.</td>
+                    <td>Abi sutartys pasirašytos ir įkeltos į sistemą.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Tiekėjų vėlavimų žemėlapis</strong></td>
+                    <td>Suskaičiuoti 5 dažniausiai vėluojančius tiekėjus per pastaruosius 3 mėnesius.</td>
+                    <td>Aiškus faktų sąrašas kitų derybų stalui.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Operatyvios logistikos juosta (30 %)</strong></td>
+                    <td>Muitinės dokumentai, vėluojančios siuntos ir skubūs papildomi užsakymai.</td>
+                    <td>Gamyba ir sandėlis nestoja dėl tiekimo spragų.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Patikrinamai užbaigta <a href="/lt/scrum-paprastai/#sprint-review">Peržiūroje</a>:</strong> Per 30 minučių peržiūrą su gamybos ir finansų vadovais matomas konkretus saugumas: trys vieno tiekėjo rizikos uždarytos, o naujas šablonas jau sutaupė po 4 dienas derinimo.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. 3 didžiausios kliūtys praktikoje</span>
+              <span class="praxis-step-preview">Ilgi tarptautinio pristatymo terminai, neišsamios vidinių skyrių užklausos ir priklausomybė nuo tiekėjų bei teisininkų.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 kliūtys</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>1 kliūtis: Ilgi pristatymo ciklai.</strong> Kai konteineris plaukia 6 savaites, žmonės mano, kad 2 savaičių Sprintas pirkimams netinka.</li>
+              <li><strong>2 kliūtis: Neišsamios vidinės užklausos.</strong> Skyriai atsiunčia vieno sakinio prašymą, ir pirkėjas tris dienas aiškinasi, ko iš tikrųjų reikia.</li>
+              <li><strong>3 kliūtis: Lėtas teisinis sutarčių derinimas.</strong> Derybos baigtos per savaitę, bet sutarties priedas tris savaites laukia teisės parašo.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Trys praktiški taisyklių pritaikymai</span>
+              <span class="praxis-step-preview">Sprintas matuoja sprendimus (ne konteinerio kelionę), aiškus 5 punktų įėjimo filtras ir išankstinė 15 min. teisės peržiūra.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 taisyklės</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>1 taisyklė: Planuok sprendimus, ne laivo kelionę</h3>
+              <p>2 savaičių Sprinte matuoji tai, ką kontroliuoji: užklausos išsiuntimą, kainų palyginimą, derybas ir užsakymo patvirtinimą.</p>
+            </div>
+            <div class="rule-card">
+              <h3>2 taisyklė: 5 punktų įėjimo filtras</h3>
+              <p>Be aiškios specifikacijos ir kiekio užklausa lieka <a href="/lt/scrum-paprastai/#product-backlog">darbų sąraše</a> ir neužima vietos aktyviose derybose.</p>
+            </div>
+            <div class="rule-card">
+              <h3>3 taisyklė: Teisininko žvilgsnis 1 savaitę</h3>
+              <p>Nestandartinius sutarties punktus teisininkui parodome per 15 min. dar derybų pradžioje, o ne po mėnesio.</p>
+            </div>
+            <div class="note-box">
+              <strong>10 minučių pirmadienio testas:</strong> Pirmadienį suskaičiuok, kiek aktyvių pirkimų šiuo metu stringa tik dėl to, kad vidinis skyrius neatsiuntė aiškios specifikacijos - ir pakabink tą skaičių prie lentos.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Susijusios sąvokos ir praktiniai įrankiai</span>
+              <span class="praxis-step-preview">Greitos nuorodos į Scrum paprastai žodynėlį, nemokamus naršyklės įrankius ir susijusius gidus.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Nuorodos ir gidai</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Svarbiausios sąvokos „Scrum paprastai“ žodynėlyje (atsidaro iškart išskleistos):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/lt/scrum-paprastai/#product-backlog" class="hub-chip">Darbų sąrašas</a>
+              <a href="/lt/scrum-paprastai/#wip-limit" class="hub-chip">WIP riba</a>
+              <a href="/lt/scrum-paprastai/#impediment" class="hub-chip">Kliūtis</a>
+              <a href="/lt/scrum-paprastai/#timeboxing" class="hub-chip">Laiko rėmas</a>
+              <a href="/lt/scrum-paprastai/#transparenz" class="hub-chip">Skaidrumas</a>
+            </div>
+            <p><strong>Tinkami nemokami įrankiai ir praktiniai gidai:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/flow-builder/?lang=lt">Procesų schemų kūrėjas (100 % lokaliai)</a>: Nubraižyk pirkimų ir tvirtinimo eigą be duomenų siuntimo į išorę.</li>
+              <li><a href="/scrum-tools/kanban-board/?lang=lt">Pirkimų Kanban lenta</a>: Stebėk derybas ir teisės skyriaus laukiantį sąrašą vienoje vietoje.</li>
+              <li><a href="/lt/scrum-news/plantuml-mermaid-procesu-diagramos/">Praktinis gidas: Kaip aiškiai nubraižyti perdavimo grandines</a></li>
+              <li><a href="/lt/scrum-news/scrum-metu-apzvalga-2026/">2026 m. apžvalga: Kodėl pirkimai ir tiekimo grandinės aktyviai diegia Scrum</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų kaip gyvą istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių detalių komanda pamato, kas pasikeičia, kai krenta žalios ataskaitos ir ant sienos atsiranda tikrasis skaičius.</p>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Susipažinti su The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/scrum-paprastai/">&larr; Scrum paprastai</a>
+          <a href="/lt/scrum-praktika/renginiu-organizavimas/">Kita sritis: 6. Renginių organizavimas &rarr;</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir praktiniai gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-practice/procurement-supply-chain/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/einkauf-supply-chain/" lang="de">DE</a>
+          <a href="/es/scrum-practica/compras-cadena-suministro/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" lang="pt-PT">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Kompaktiškas vaizdas" : "Išskleisti visus 5 blokus";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Paleisti animaciją" : "Pristabdyti animaciją";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

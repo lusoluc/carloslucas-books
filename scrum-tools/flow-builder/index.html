@@ -24,7 +24,7 @@
   "url": "https://carloslucas.de/scrum-tools/flow-builder/",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web Browser",
-  "inLanguage": ["en", "de", "es", "pt"],
+  "inLanguage": ["en", "de", "es", "pt", "lt"],
   "isAccessibleForFree": true,
   "description": "Free 100% local browser diagram and process flow builder supporting Activity (+ Swimlanes), Sequence, Use Case, Class, Object, Component, Deployment, State Machine, and Timing diagrams with PlantUML, Mermaid, and SVG/PNG export.",
   "author": {
@@ -462,6 +462,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -607,8 +608,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -817,6 +819,56 @@
             node: '+ Servidor / Nó', db: '+ Base de dados', cloud: '+ Nuvem',
             signal: '+ Sinal / Papel', tick: '+ Estado (@t)'
           }
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '7 įrankis · Procesų ir UML srautų kūrimas (PlantUML ir Mermaid)',
+          title: 'Procesų ir UML srautų kūrimo įrankis (Click-and-Drop)',
+          lead: 'Per kelias sekundes sukurk aiškius procesų srautus, atsakomybių juostas (swimlanes), laukimo žingsnius (pvz., 1 diena), pasikartojančias patikras (pvz., kas 5 min.) ir 9 UML diagramų tipus. Veikia 100 % vietoje naršyklėje su PlantUML ir Mermaid palaikymu be jokių įkėlimų į serverius.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          lblDiagram: 'Diagrama:', lblTpl: 'Šablonas:', lblSwim: 'Juostos (pagal rolę)',
+          diagrams: {
+            activity: 'Veiklos (Procesų srautas)',
+            sequence: 'Sekų diagrama (Sequence)',
+            state: 'Būsenų diagrama (State Machine)',
+            usecase: 'Panaudojimo atvejai (Use Case)',
+            class: 'Klasių diagrama',
+            object: 'Objektų diagrama',
+            component: 'Komponentų diagrama',
+            deployment: 'Diegimo diagrama (Deployment)',
+            timing: 'Laiko diagrama (Timing)'
+          },
+          tplService: 'Detalės ir skundas', tplMon: 'Periodinė patikra (kas 5 min.)', tplProc: 'Pirkimo tvirtinimas', tplHr: 'Naujoko įvedimas',
+          btnSvg: 'Atsisiųsti SVG', btnPng: 'Atsisiųsti PNG', btnShare: 'Kopijuoti srauto nuorodą', btnPrint: 'Spausdinti',
+          lblAdd: 'Spustelėk arba tempk:',
+          tabVisual: 'Vaizdiniai blokai', tabPuml: 'PlantUML (@startuml)', tabMmd: 'Mermaid',
+          btnApplyPuml: 'Pritaikyti PlantUML', btnCopyPuml: 'Kopijuoti PlantUML',
+          btnApplyMmd: 'Pritaikyti Mermaid', btnCopyMmd: 'Kopijuoti Mermaid',
+          lblPreview: 'Gyva diagrama (100 % vietinis SVG)',
+          yesLbl: 'Taip', noLbl: 'Ne',
+          waitPresets: ['Laukti 15 min.', 'Laukti 2 val.', 'Laukti 1 dieną', 'Laukti 3 dienas'],
+          repeatPresets: ['Tikrinti kas 5 min.', 'Tikrinti kas valandą', 'Tikrinti kasdien 08:00', 'Tikrinti kas savaitę'],
+          copiedLink: 'Dalijama diagramos nuoroda nukopijuota.', copiedCode: 'Kodas nukopijuotas.', applied: 'Diagrama atnaujinta pagal kodą.',
+          trustH: '9 diagramų tipai, pasirenkamos juostos, 100 % privatu',
+          tc1H: 'Jokių įkėlimų į serverius', tc1P: 'Tavo vidiniai procesai niekada nepalieka kompiuterio. Niekas nesiunčiama į plantuml.com ar kitus išorinius serverius, nenaudojami jokie slapukai ar sekikliai.',
+          tc2H: 'Juostos, laukimas ir periodiškumas', tc2P: 'Įjunk atsakomybių juostas (Swimlanes), kad sugrupuotum žingsnius pagal komandą ar rolę, ir vienu paspaudimu pridėk laukimą (1 dieną) arba kartojimą (kas 5 min.).',
+          tc3H: 'Paruošta PlantUML ir Mermaid', tc3P: 'Pradėk vizualiai dėliodamas blokus 9 UML ir procesų diagramų tipuose, tada nukopijuok švarų PlantUML ar Mermaid kodą arba eksportuok ryškų SVG/PNG.',
+          bridgeTitle: 'Knygos „Skaičius ant sienos“ (The Number on the Wall) palydovas',
+          bridgeBody: 'Vizualizavus perdavimus, atsakomybių juostas ir laukimo laiką, paslėptos kliūtys išryškėja per kelias minutes. Papildo <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę',
+          phLabel: 'Pavadinimas / Aprašymas', phOwner: 'Rolė / Komanda / Detalė', phFrom: 'Iš', phTo: 'Į', phNoBranch: 'Jei Ne (pvz., Eskaluoti)',
+          chips: {
+            start: '+ Pradžia', step: '+ Užduotis / Žingsnis', decision: '+ Sprendimas (Taip/Ne)', wait: '+ Laukimas (1 d.)', repeat: '+ Kartojimas (5 min.)', handoff: '+ Perdavimas', end: '+ Pabaiga',
+            msg: '+ Žinutė (->)', reply: '+ Atsakymas (-->)',
+            stateNode: '+ Būsena', trans: '+ Perėjimas (->)',
+            actor: '+ Dalyvis', ucase: '+ Atvejis', link: '+ Ryšys',
+            cls: '+ Klasė', rel: '+ Ryšys',
+            obj: '+ Objektas',
+            comp: '+ Komponentas',
+            node: '+ Serveris / Mazgas', db: '+ Duomenų bazė', cloud: '+ Debesis',
+            signal: '+ Signalas / Rolė', tick: '+ Laiko būsena (@t)'
+          }
         }
       };
 
@@ -853,6 +905,14 @@
             { type: 'wait', label: 'Esperar 1 dia pela recolha', owner: 'Logística' },
             { type: 'handoff', label: 'Passar ao técnico de campo', owner: 'Serviço' },
             { type: 'end', label: 'Caso fechado', owner: 'Apoio' }
+          ],
+          lt: [
+            { type: 'start', label: 'Gaunamas kliento skundas', owner: 'Aptarnavimas' },
+            { type: 'step', label: 'Patikrinti garantiją ir detalės kodą', owner: 'Aptarnavimas' },
+            { type: 'decision', label: 'Detalė yra sandėlyje?', owner: 'Sandėlis', noBranch: 'Užsakyti iš tiekėjo' },
+            { type: 'wait', label: 'Laukti 1 dieną kurjerio paėmimo', owner: 'Logistika' },
+            { type: 'handoff', label: 'Perduoti aptarnavimo technikui', owner: 'Technikai' },
+            { type: 'end', label: 'Atvejis uždarytas ir patvirtintas', owner: 'Aptarnavimas' }
           ]
         },
         monitoring: {
@@ -887,6 +947,14 @@
             { type: 'wait', label: 'Esperar 15 min pela triagem', owner: 'Líder' },
             { type: 'handoff', label: 'Passar à equipa Fast-Lane', owner: 'Especialistas' },
             { type: 'end', label: 'Fila resolvida', owner: 'Operações' }
+          ],
+          lt: [
+            { type: 'start', label: 'Kasdienė veikla aktyvi', owner: 'Operacijos' },
+            { type: 'repeat', label: 'Tikrinti eilę kas 5 min.', owner: 'Pamainos vadovas' },
+            { type: 'decision', label: 'Eilėje daugiau nei 10 užklausų?', owner: 'Pamainos vadovas', noBranch: 'Žymėti įprastą būseną' },
+            { type: 'wait', label: 'Laukti 15 min. atrankai', owner: 'Komandos vadovas' },
+            { type: 'handoff', label: 'Perduoti skubios pagalbos grupei', owner: 'Specialistai' },
+            { type: 'end', label: 'Eilė išvalyta', owner: 'Operacijos' }
           ]
         },
         procurement: {
@@ -921,6 +989,14 @@
             { type: 'wait', label: 'Esperar 2 dias por aprovação', owner: 'Direção' },
             { type: 'handoff', label: 'Enviar encomenda ao fornecedor', owner: 'Compras' },
             { type: 'end', label: 'Pedido confirmado', owner: 'Finanças' }
+          ],
+          lt: [
+            { type: 'start', label: 'Pateikta pirkimo paraiška', owner: 'Skyrius' },
+            { type: 'step', label: 'Palyginti 2 tiekėjų pasiūlymus', owner: 'Pirkimai' },
+            { type: 'decision', label: 'Suma viršija 5 000 EUR?', owner: 'Finansai', noBranch: 'Patvirtinti tiesiogiai' },
+            { type: 'wait', label: 'Laukti 2 dienas vadovybės parašo', owner: 'Vadovybė' },
+            { type: 'handoff', label: 'Išsiųsti užsakymą tiekėjui', owner: 'Pirkimai' },
+            { type: 'end', label: 'Užsakymas patvirtintas', owner: 'Finansai' }
           ]
         },
         hr: {
@@ -955,6 +1031,14 @@
             { type: 'handoff', label: 'Passar ao colega tutor', owner: 'Líder' },
             { type: 'repeat', label: 'Verificar semanalmente (4 sem.)', owner: 'RH' },
             { type: 'end', label: 'Integração concluída', owner: 'RH' }
+          ],
+          lt: [
+            { type: 'start', label: 'Darbo sutartis pasirašyta', owner: 'Personalas' },
+            { type: 'step', label: 'Paruošti kompiuterį ir kortelę', owner: 'Ūkio skyrius' },
+            { type: 'wait', label: 'Laukti 3 dienas iki pirmos dienos', owner: 'Personalas' },
+            { type: 'handoff', label: 'Perduoti komandos kuratoriui', owner: 'Komandos vadovas' },
+            { type: 'repeat', label: 'Trumpas pokalbis kas savaitę (4 sav.)', owner: 'Personalas' },
+            { type: 'end', label: 'Įvedimas baigtas', owner: 'Personalas' }
           ]
         }
       };

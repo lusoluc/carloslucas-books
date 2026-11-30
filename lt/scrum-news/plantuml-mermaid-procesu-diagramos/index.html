@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba | Carlos Lucas</title>
+  <meta name="description" content="Kodėl „Visio“ ir „PowerPoint“ schemos subyra po kiekvieno pataisymo, kaip „PlantUML“ ir „Mermaid“ padeda Scrum komandoms bei visų 9 diagramų pavyzdžiai.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-29">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/">
+  <meta property="og:title" content="PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba">
+  <meta property="og:description" content="Kodėl „Visio“ ir „PowerPoint“ schemos subyra po kiekvieno pataisymo, kaip „PlantUML“ ir „Mermaid“ padeda Scrum komandoms bei visų 9 diagramų pavyzdžiai.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum už IT ribų, autorius Carlos Lucas">
+  <meta property="article:author" content="Carlos Lucas">
+  <meta property="article:published_time" content="2026-11-29">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba">
+  <meta name="twitter:description" content="Kaip tekstinės diagramos išsprendžia „PowerPoint“ rodyklių chaosą: visi 9 diagramų tipai ir atsakomybių juostos su tikrais biuro pavyzdžiais.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba",
+    "description": "Kodėl „Visio“ ir „PowerPoint“ schemos subyra po kiekvieno pataisymo, kaip „PlantUML“ ir „Mermaid“ padeda Scrum komandoms bei visų 9 diagramų pavyzdžiai.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Pradžia",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba",
+        "item": "https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum ne IT komandoms">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <a href="/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/" lang="de">DE</a>
+          <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Praktinis gidas &middot; Procesų ir UML diagramos</span>
+          <h1>PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba</h1>
+          <p class="article-lead">Dvi valandas kruopščiai dėliojai langelius ir rodykles „PowerPoint“ skaidrėje. Tada kolega paklausia: „O galime viduryje pridėti dar vieną tvirtinimo žingsnį?“ Ir akimirksniu dvidešimt rodyklių išsibarsto į visas puses. Būtent dėl šio vargo ir atsirado „PlantUML“ bei „Mermaid“.</p>
+          <div class="article-meta">Carlos Lucas &middot; 2026 m. lapkričio 29 d. &middot; 7 min. skaitymo</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>Pirmadienio rytas „PowerPoint“ skaidrėse ar diagramos iš teksto?</h2>
+          <p>2009 m. prancūzų inžinierius Arnaud Roques pavargo ranka stumdyti stačiakampius ir sukūrė <strong>PlantUML</strong>. Jo principas labai paprastas: aprašai proceso žingsnius įprastu tekstu, o kur nubrėžti rodykles, pasirūpina pati programa. Po penkerių metų Knutas Sveidqvistas sukūrė <strong>Mermaid</strong>, kad lygiai tokias pat tekstines schemas būtų galima atvaizduoti tiesiai tinklalapiuose, „Markdown“ užrašuose ir vidiniuose žinynuose.</p>
+          <p>Ne IT komandoms nauda akivaizdi: nebereikia kovoti su pasislinkusiais langeliais, o pakeisti darbo eigą per 15 minučių susirinkimą užtrunka dešimt sekundžių vietoj visos popietės.</p>
+
+          <h2>Sąžiningas palyginimas: pliusai ir minusai</h2>
+          <ul>
+            <li><strong>Ką laimi:</strong> kiekvieną kartą tvarkingą išdėstymą, paprastą perkėlimą į „Confluence“ ar „Notion“ ir visišką nepriklausomybę nuo brangių privačių failų formatų.</li>
+            <li><strong>Kur žmonės užstringa:</strong> tuščias „PlantUML“ teksto langas gąsdina, jei nesi programuotojas. Be to, daugelis viešų „PlantUML“ svetainių išsiunčia tavo įmonės vidinius procesus į išorinius serverius. Dėl to sukūrėme vaizdinį įrankį su paspaudžiamais blokais, kuris veikia 100 % tavo naršyklėje.</li>
+          </ul>
+
+          <aside class="inline-try-note">
+            <p>Nori pamatyti, kaip tikras procesas pats nusibraižo tau paspaudžiant mygtukus? Pabandyk pridėti 1 dienos laukimo bloką arba atsakomybių juostas (Swimlanes) dabar pat: <a href="/scrum-tools/flow-builder/?lang=lt">Atidaryti procesų ir UML schemų kūrėją &rarr;</a></p>
+          </aside>
+
+          <h2>Visi 9 diagramų tipai ir atsakomybių juostos (paprasta kalba)</h2>
+          <div class="table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Diagramos tipas</th>
+                  <th>Į kokį klausimą atsako</th>
+                  <th>Kasdienis biuro pavyzdys</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Veiklos (Activity + Swimlanes)</strong></td>
+                  <td>Kas vyksta žingsnis po žingsnio ir kas atsakingas už kiekvieną juostą?</td>
+                  <td>Kliento skundas, keliaujantis per Aptarnavimo skyrių, Sandėlį ir Logistiką.</td>
+                </tr>
+                <tr>
+                  <td><strong>Sekos (Sequence)</strong></td>
+                  <td>Kas ko klausia ir kas laukia atsakymo?</td>
+                  <td>Klientas &rarr; Aptarnavimo skyrius &rarr; Sandėlis, tikrinantis detalę Nr. 412.</td>
+                </tr>
+                <tr>
+                  <td><strong>Būsenų (State Machine)</strong></td>
+                  <td>Kokias būsenas pereina vienas užsakymas ar užklausa?</td>
+                  <td>Naujas &rarr; Peržiūrimas &rarr; Laukia 1 d. &rarr; Išspręstas.</td>
+                </tr>
+                <tr>
+                  <td><strong>Naudojimo atvejų (Use Case)</strong></td>
+                  <td>Kas naudojasi mūsų sistema ir kokį darbą ten turi atlikti?</td>
+                  <td>Naujokas ir personalo vadovas įdarbinimo portale.</td>
+                </tr>
+                <tr>
+                  <td><strong>Klasių (Class)</strong></td>
+                  <td>Kokios verslo taisyklės sieja pagrindinius mūsų įrašus?</td>
+                  <td>Kiekvienas Užsakymas visada susietas su vienu Tiekėju ir viena Sąskaita.</td>
+                </tr>
+                <tr>
+                  <td><strong>Objektų (Object)</strong></td>
+                  <td>Kaip šiandien atrodo vienas konkretus realus įrašas?</td>
+                  <td>uzsakymas412 : Užsakymas, kurio būsena = Atviras, o dienos = 3.</td>
+                </tr>
+                <tr>
+                  <td><strong>Komponentų (Component)</strong></td>
+                  <td>Kurios komandos ar sistemos jungiasi viena su kita?</td>
+                  <td>Klientų portalas &rarr; Užsakymų tarnyba &rarr; ERP jungtis.</td>
+                </tr>
+                <tr>
+                  <td><strong>Išdėstymo (Deployment)</strong></td>
+                  <td>Kur visa tai iš tikrųjų veikia ir yra saugoma?</td>
+                  <td>Biuro naršyklė &rarr; Debesijos serveris &rarr; Archyvo duomenų bazė.</td>
+                </tr>
+                <tr>
+                  <td><strong>Laiko (Timing)</strong></td>
+                  <td>Kas pasikeičia 0 minutę, 5 minutę ir po 1 dienos?</td>
+                  <td>Pašto dėžutės tikrinimas kas 5 min. ir kurjerio paėmimas po 1 dienos.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Kuo tai susiję su Scrum ir romanu „The Number on the Wall“</h2>
+          <p>Romane <em>The Number on the Wall</em> Džordžas ir Džanetė supranta, kad jų komanda visai netingi. Darbai tiesiog dingsta nematomuose tarpuose tarp skyrių: paraiška dvi dienas guli ant kažkieno stalo tik todėl, kad niekas nemato perdavimo momento.</p>
+          <p>Kai įjungi <strong>atsakomybių juostas (Swimlanes)</strong> pagal skyrius ir sąžiningai įrašai <strong>laukimo blokus</strong> („Laukia 1 dieną kurjerio“), šios tylios eilės per Sprinto peržiūrą ar Retrospektyvą iš karto krenta į akis. Taisai perdavimo procesą, o ne kaltini žmones.</p>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Išbandyk per 60 sekundžių (100 % naršyklėje, be registracijos)</h3>
+          <p>Atidaryk mūsų blokų kūrėją, pažymėk „Swimlanes (pagal rolę)“ ir spustelėk „+ Laukti (1 d.)“ arba „+ Kartoti (5 min.)“. Stebėk, kaip diagrama ir „PlantUML“ kodas atsinaujina akimirksniu, neišsiunčiant nė vieno baito į išorinį serverį.</p>
+          <a href="/scrum-tools/flow-builder/?lang=lt" class="tool-cta-btn">Atidaryti procesų ir UML schemų kūrėją</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Knygos „The Number on the Wall“ palydovas</h3>
+          <p>Visi nemokami įrankiai ir praktiniai gidai tiesiogiai papildo verslo romaną <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/lt/#scrum-cheatsheet" class="tool-cta">Gauk nemokamą 1 puslapio Scrum atmintinę</a>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Susijusios nuorodos">
+          <a href="/lt/scrum-news/">&larr; Grįžti į visas naujienas ir gidus</a>
+          <a href="/scrum-tools/?lang=lt">Atidaryti visus 9 nemokamus įrankius &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" lang="en">EN</a>
+          <a href="/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/" lang="de">DE</a>
+          <a href="/es/scrum-news/plantuml-mermaid-diagramas-proceso/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" lang="pt-PT">PT</a>
+          <span class="edition-current lang-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

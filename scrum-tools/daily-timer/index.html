@@ -32,7 +32,8 @@
     "en-GB",
     "de",
     "es-ES",
-    "pt-PT"
+    "pt-PT",
+    "lt"
   ],
   "author": {
     "@type": "Person",
@@ -335,6 +336,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -447,8 +449,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -553,6 +556,30 @@
           bridgeTitle: 'Porque 15 minutos mudam toda a sala',
           bridgeBody: 'Em <em>The Number on the Wall</em> a reunião matinal deixa de ser teatro educado assim que o bloqueio real fica visível e o detalhe segue para o After-Daily.',
           bridgeLink: 'Obter folha resumo gratuita', backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt', eyebrow: '3 įrankis · Gyvas ir nuotolinis Daily',
+          title: '15 minučių Daily laikmatis „Prie sienos“',
+          lead: 'Išlaikyk Daily per 15 minučių prie lentos arba vaizdo skambutyje. Trumpi pranešimai atiduoda laiką tikriems trikdžiams, o žalias ir raudonas rezervas tai aiškiai parodo.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          modeWall: 'Lentos vaizdas', modeRemote: 'Nuotolinė juosta', fullscreen: 'Visas ekranas',
+          chimeOn: 'Garsas: įjungtas', chimeOff: 'Garsas: išjungtas',
+          shareLink: 'Kopijuoti šios dienos nuorodą', copied: 'Nuoroda nukopijuota!',
+          lblWall: 'Skaičius ant sienos (nebūtina)', phWall: '38 vėluojančios užduotys',
+          lblTeam: 'Komandos dydis:', nextSpeaker: 'Kitas žmogus',
+          turnOf: function (a, b) { return a + ' žmogus iš ' + b; },
+          allDone: 'Visi pasisakė',
+          greenText: function (s) { return 'Žalias rezervas: liko ~' + s + ' kiekvienam likusiam žmogui'; },
+          redText: function (s) { return 'Raudonas signalas (liko ' + s + '/žmogui): kalbėk trumpai, detales atidėk po Daily'; },
+          pillGreen: 'Geras tempas', pillRed: 'Trumpink / Atidėk',
+          start: 'Pradėti 15:00', pause: 'Pauzė', resume: 'Tęsti', reset: 'Iš naujo',
+          q1: 'Kuri kortelė įstrigo?', q2: 'Kam šiandien reikia pagalbos?', q3: 'Kas šiandien bus visiškai baigta?',
+          lblParking: 'Temos po Daily (aptarkite pasibaigus 15:00 tik su tais, kam aktualu)',
+          phParking: 'pvz., Tiekėjo sąskaitos neatitikimas (Mantas ir Aistė 09:15)',
+          bridgeTitle: 'Kodėl 15 minučių pakeičia visą susitikimą',
+          bridgeBody: 'Knygoje <em>The Number on the Wall</em> rytinis susitikimas nustoja būti mandagiu ataskaitų teatru tą akimirką, kai komanda pamato tikrąją kliūtį, o ilgas diskusijas perkelia po Daily.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę', backTools: 'Visi nemokami įrankiai'
         }
       };
 

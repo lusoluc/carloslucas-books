@@ -25,7 +25,7 @@
   "url": "https://carloslucas.de/scrum-tools/yaml-reader/",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web Browser",
-  "inLanguage": ["en", "de", "es", "pt"],
+  "inLanguage": ["en", "de", "es", "pt", "lt"],
   "isAccessibleForFree": true,
   "description": "Free 100% local browser YAML and OpenAPI/Swagger reader that translates raw YAML specs into clear business documentation, required-field tables, and searchable trees with strict JSON_SCHEMA parsing and zero server uploads.",
   "author": {
@@ -425,6 +425,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -535,8 +536,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -647,6 +649,31 @@
           bridgeTitle: 'Complemento de The Number on the Wall',
           bridgeBody: 'Quando negócio e TI falam a mesma linguagem sobre interfaces e campos obrigatórios, as passagens deixam de bloquear. Complementa <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
           bridgeLink: 'Obter a folha resumo gratuita de Scrum'
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '8 įrankis · Verslui suprantamas YAML ir OpenAPI skaitytuvas',
+          title: 'YAML ir Swagger/OpenAPI skaitytuvas verslo komandoms',
+          lead: 'Paversk sudėtingus YAML, Swagger ir OpenAPI failus aiškiomis lentelėmis ir sąsajų santraukomis per kelias sekundes. Veikia 100 % vietoje tavo naršyklėje su griežta JSON_SCHEMA analize, XSS apsauga ir be jokių įkėlimų į serverius.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          lblTpl: 'Pavyzdys:', tplSpare: 'Detalių API (OpenAPI 3.0)', tplHr: 'Personalo įvedimo API (OpenAPI 3.0)', tplCfg: 'Bendra projekto konfigūracija (YAML)',
+          btnOpen: 'Atidaryti .yaml / .json', btnJson: 'Konvertuoti į JSON', btnYaml: 'Formatuoti YAML', btnMd: 'Kopijuoti Markdown santrauką', btnPrint: 'Spausdinti / PDF',
+          lblEditor: 'Neapdorota YAML / OpenAPI įvestis (iki 2 MB)',
+          dropTxt: 'Tempk .yaml, .yml arba .json failą čia (lieka 100 % tavo įrenginyje)',
+          lblOutput: 'Verslui aiškus vaizdas (100 % vietoje, tik skaitymui)',
+          phSearch: 'Filtruoti sąsajas, laukus ar raktus...',
+          copiedMd: 'Markdown santrauka nukopijuota.', tooLarge: 'Failas viršija 2 MB saugumo ribą.',
+          endpointsLbl: 'Sąsajos (Endpoints)', readLbl: 'Skaitymas (GET)', writeLbl: 'Įrašymas (POST/PUT)', delLbl: 'Trynimas',
+          schemasTitle: 'Duomenų modeliai (Schemos)', paramsLbl: 'Parametrai', reqBodyLbl: 'Užklausos laukai (Request Body)', respLbl: 'Atsakymai',
+          colField: 'Laukas / Pavadinimas', colType: 'Tipas', colReq: 'Privalomas', colDesc: 'Aprašymas', reqYes: 'Privalomas', reqNo: 'Nebūtinas',
+          trustH: 'Apsaugotas nuo kenkėjiškų failų ir duomenų nutekėjimo',
+          tc1H: 'Griežta JSON_SCHEMA (be kodo vykdymo)', tc1P: 'Analizuojama tik su JSON_SCHEMA (be eval ir be vykdomų YAML žymų). Nežinomos žymos arba didesni nei 2 MB failai saugiai blokuojami.',
+          tc2H: 'Apsauga nuo XSS ir tik skaitymo režimas', tc2P: 'Kiekvienas YAML teksto laukas rodomas kaip saugus paprastas tekstas (be skriptų įterpimo), leidžiamos tik https/http nuorodos ir nevykdomos jokios gyvos užklausos.',
+          tc3H: 'Jokių įkėlimų į serverius', tc3P: 'Vidinės API specifikacijos ir įmonės konfigūracijos niekada nepalieka naršyklės. Jokių slapukų, jokio sekimo ir jokio konflikto su įmonės ugniasiene.',
+          bridgeTitle: 'Knygos „Skaičius ant sienos“ (The Number on the Wall) palydovas',
+          bridgeBody: 'Kai verslo komandos ir IT kalba ta pačia paprasta kalba apie sąsajas ir privalomus laukus, darbų perdavimai nebestringa. Papildo <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę'
         }
       };
 

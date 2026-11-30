@@ -29,7 +29,7 @@
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "All",
     "isAccessibleForFree": true,
-    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT"],
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT", "lt"],
     "author": {
       "@type": "Person",
       "@id": "https://carloslucas.de/#author",
@@ -337,6 +337,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -520,8 +521,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -703,6 +705,49 @@
           bridgeBody: 'O mesmo princípio orienta <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).',
           bridgeSample: 'Ler Capítulo 1 (EN)', bridgeSheet: 'Obter a folha resumo gratuita', backTools: 'Todas as ferramentas',
           bookHref: '/pt/', newsHref: '/pt/scrum-news/', sheetHref: '/pt/#scrum-cheatsheet'
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '4 įrankis · Skaidrus ir saugus QR kodų generatorius',
+          title: 'Nemokamas QR kodų generatorius be spąstų',
+          lead: 'Per kelias sekundes paversk bet kurią nuorodą ryškiu PNG, JPG arba vektoriniu SVG QR kodu su pasirenkamu logotipu ar fonu, apvalių ar taškų stilių moduliais, ECC H (30 %) apsauga ir tiesiogine nuskaitymo patikra. 100 % vietoje, be sekimo ir be galiojimo pabaigos.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          lblUrl: 'Svetainės adresas (https:// arba http://)',
+          lblCaption: 'Trumpas užrašas po QR kodu (nebūtina, pvz., „Nuskaityk atmintinę“)',
+          phCaption: 'Pasirenkamas užrašas (palik tuščią, jei nereikia)',
+          lblImg: 'Pasirenkamas logotipas arba fono paveikslėlis (lieka 100 % tavo įrenginyje)',
+          btnPickImg: 'Pridėti logotipą / vaizdą', btnClearImg: 'Pašalinti',
+          imLogo: 'Logotipas centre (Saugus)', imBg: 'Fono paveikslėlis', lblOpacity: 'Fono ryškumas:',
+          lblStyle: 'Modulių stilius', stClassic: 'Klasikinis', stRounded: 'Apvalintas', stDots: 'Taškai',
+          lblColor: 'Spalva ir klaidų korekcija', colBlack: 'Klasikinė juoda', colNavy: 'Leidybinė tamsiai mėlyna',
+          eccM: 'ECC M (15 %)', eccH: 'ECC H (30 % · Logotipui)',
+          lblFormat: 'Atsisiuntimo formatas ir raiška', fmtPng: 'PNG (Ryškus)', fmtJpg: 'JPG (Kompaktiškas)', fmtSvg: 'SVG (Vektorinis)',
+          btnDl: function (f) { return 'Atsisiųsti QR kodą (' + f.toUpperCase() + ')'; },
+          safety: '100 % vietoje tavo naršyklėje. Tavo nuoroda ir įkelti vaizdai niekada nepalieka įrenginio.',
+          scanVerified: 'Tiesioginė patikra: nuskaitymas patvirtintas',
+          scanHigh: 'Nuskaitymo patikra: didelis kontrastas (paruošta bandyti)',
+          scanWarn: 'Įspėjimas: sumažink fono ryškumą arba įjunk ECC H saugesniam nuskaitymui',
+          scanFail: 'Įspėjimas: naršyklės skaitytuvas negalėjo nuskaityti. Sumažink ryškumą arba rinkis klasikinį stilių.',
+          errEmpty: 'Įvesk galiojantį svetainės adresą, prasidedantį https:// arba http://.',
+          errProtocol: 'Užblokuota dėl saugumo: leidžiami tik https:// arba http:// adresai.',
+          errLong: 'Nuoroda per ilga patikimam nuskaitymui (iki ~280 simbolių).',
+          trustH: 'Kodėl čia svarbus skaidrumas (lygiai taip pat kaip Scrum)',
+          trustIntro: 'Daugelis „nemokamų“ QR generatorių slapta įvelka tavo nuorodą į savo nukreipimo serverį ir po 14 dienų išjungia atspausdintus kodus, kol nepradedi mokėti mėnesinio mokesčio. Tai skaitmeninis mandagios žalios skaidrės atitikmuo. Šis įrankis veikia kitaip:',
+          tc1H: 'Be galiojimo pabaigos ir nukreipimų', tc1P: 'Tikslus tavo adresas užkoduojamas tiesiai į QR matricą. Net jei ši svetainė kada nors dingtų, tavo atspausdintas QR kodas vis tiek veiks visam laikui.',
+          tc2H: 'Jokių serverių ir jokios kenkėjiško kodo rizikos', tc2P: 'Jokios duomenų bazės, jokių išorinių skriptų, jokio eval() ir jokių slapukų. Priimamos tik https:// arba http:// nuorodos, o javascript:, data: ar HTML įvestys blokuojamos iš karto.',
+          tc3H: 'Logotipui saugus ECC H ir vektorinis SVG', tc3P: 'Pridėjus logotipą centre automatiškai įjungiamas ECC H lygis (30 % klaidų atkūrimas) su apsauginiu baltu rėmeliu ir tiesiogine nuskaitymo patikra.',
+          blTitle: 'Pasidalink šiuo nemokamu įrankiu arba įdėk nuorodą:',
+          blText: 'Jei šis generatorius padėjo tavo komandai, dirbtuvėms ar tinklaraščiui, džiaugsimės nuoroda į <code>https://carloslucas.de/scrum-tools/qr-generator/</code>, kad ir kiti rastų saugią alternatyvą be spąstų.',
+          blCopy: 'Kopijuoti HTML nuorodą', blCopied: 'Nukopijuota!',
+          faqH: 'Praktiški klausimai prieš spausdinant',
+          fq1Q: 'Ar QR kodas kada nors nustos veikti?', fq1A: 'Ne. Nuoroda įrašyta tiesiai į QR raštą be jokių tarpinių serverių, todėl kodas veikia nuolat ir nieko neseka.',
+          fq2Q: 'Ar galiu pakeisti nuorodą jau atspausdinus kodą?', fq2A: 'Ne, ir tai yra sąžininga saugaus statinio QR kodo kaina. Kadangi viduryje nėra jokio trečiosios šalies serverio, prieš spausdindamas atidžiai patikrink adresą.',
+          fq3Q: 'Kaip žinoti, ar QR kodas su logotipu tikrai nusiskaitys?', fq3A: 'Generatorius įjungia ECC H (30 % klaidų korekciją) ir patikrina kontrastą arba nuskaito vaizdą naršyklės skaitytuvu. Prieš užsakydamas 500 lankstinukų, visada išbandyk bandomąjį spaudinį dviem skirtingais telefonais.',
+          fq4Q: 'Ar mano įkelti logotipai ar nuotraukos siunčiami į serverį?', fq4A: 'Niekada. Vaizdai skaitomi tik tavo naršyklės atmintyje ir išnyksta uždarius kortelę. Sukurtus QR kodus gali laisvai naudoti komerciškai (tik įsitikink, kad turi teises į savo logotipą).',
+          bridgeTitle: 'Skaidrumas prasideda nuo mažų įpročių',
+          bridgeBody: 'Tas pats principas veda knygą <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767). Kai atsarginių dalių komanda Hamburge nustoja slėptis už mandagių žalių ataskaitų, tikras darbas vėl pajuda.',
+          bridgeSample: 'Skaityti 1 skyriaus ištrauką (EN)', bridgeSheet: 'Gauti nemokamą Scrum atmintinę', backTools: 'Visi nemokami įrankiai',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet'
         }
       };
 

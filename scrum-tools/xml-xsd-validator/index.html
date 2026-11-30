@@ -24,7 +24,7 @@
   "url": "https://carloslucas.de/scrum-tools/xml-xsd-validator/",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web Browser",
-  "inLanguage": ["en", "de", "es", "pt"],
+  "inLanguage": ["en", "de", "es", "pt", "lt"],
   "isAccessibleForFree": true,
   "description": "Free 100% local browser XML against XSD schema validator for business and operations teams with plain-language error explanations, XXE/DOCTYPE protection, and zero server uploads.",
   "author": {
@@ -172,6 +172,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -292,8 +293,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -413,6 +415,33 @@
           bridgeTitle: 'Complemento de The Number on the Wall',
           bridgeBody: 'Detetar campos obrigatórios em falta antes de enviar uma encomenda evita atrasos com fornecedores. Complementa <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
           bridgeLink: 'Obter a folha resumo gratuita de Scrum'
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '9 įrankis · XML ir XSD schemos tikrintuvas',
+          title: 'XML ir XSD schemos tikrintuvas (100 % vietoje)',
+          lead: 'Tikrink verslo XML failus (užsakymus, sąskaitas, siuntų pranešimus) pagal XSD schemą tiesiai naršyklėje. Aiškia kalba praneša apie trūkstamus privalomus laukus, klaidingus duomenų tipus ir sintaksės klaidas be įkėlimo į serverį ir su griežta XXE apsauga.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          lblTpl: 'Pavyzdys:', tplOrder: 'Detalių užsakymas (Tinkamas)', tplInv: 'Sąskaitos įrašas (Tinkamas)', tplBrk: 'Sugadintas XML (Klaidų bandymas)',
+          btnOpenXml: 'Įkelti .xml', btnOpenXsd: 'Įkelti .xsd', btnVal: 'Tikrinti XML pagal XSD', btnFmt: 'Formatuoti XML', btnPrint: 'Spausdinti ataskaitą',
+          lblXml: 'XML dokumentas (iki 2 MB)', liveBadge: 'Tiesioginė patikra: aktyvi', lineLbl: 'Eilutė', lblXsd: 'XSD schema (iki 2 MB)',
+          lblSchemaSum: 'XSD taisyklės vienu žvilgsniu (Privalomi laukai ir tipai)',
+          validTitle: 'Tinkamas: XML atitinka XSD schemą',
+          validDesc: 'XML sintaksė tvarkinga, o visos patikrintos XSD taisyklės (privalomi elementai, atributai, tipai ir ribos) atitinka reikalavimus.',
+          invalidTitle: 'Patikra nepavyko',
+          invalidDesc: function (n) { return 'Rasta nesutapimų tarp XML ir XSD: ' + n + ':'; },
+          colPath: 'Elementas / Atributas', colType: 'Tipas', colOcc: 'Privalomas / Kiekis', colRules: 'Apribojimai',
+          reqYes: 'Privalomas', reqOpt: 'Nebūtinas',
+          errDoctype: 'Saugumo blokavimas: <!DOCTYPE ir <!ENTITY deklaracijos išjungtos siekiant apsaugoti nuo XXE atakų.',
+          errSize: 'Įvestis viršija 2 MB saugumo ribą.',
+          trustH: 'Saugus konfidencialiems užsakymams ir sąskaitoms',
+          tc1H: 'Jokių įkėlimų į serverius', tc1P: 'Tavo XML užsakymai, sąskaitos ir XSD schemos lieka 100 % tavo įrenginyje. Jokių slapukų, jokio sekimo ir jokio konflikto su ugniasiene.',
+          tc2H: 'XXE ir DOCTYPE blokuojami', tc2P: 'Išorinių esybių nuorodos (<!DOCTYPE / <!ENTITY) ir didesni nei 2 MB failai blokuojami dar prieš analizę, kad būtų užkirstas kelias XXE ar XML bombos atakoms.',
+          tc3H: 'Klaidos paprasta kalba', tc3P: 'Tikrina sintaksę, šakninį elementą, sequence/choice, minOccurs/maxOccurs, privalomus atributus, leistinų reikšmių sąrašus, šablonus ir XSD duomenų tipus.',
+          bridgeTitle: 'Knygos „Skaičius ant sienos“ (The Number on the Wall) palydovas',
+          bridgeBody: 'Pagavus trūkstamus privalomus laukus dar prieš išsiunčiant užsakymą ar sąskaitą, išvengiama kelias dienas trunkančio susirašinėjimo su tiekėjais. Papildo <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em>.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę'
         }
       };
 

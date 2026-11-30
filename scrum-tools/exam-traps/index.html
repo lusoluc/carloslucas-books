@@ -32,7 +32,8 @@
     "en-GB",
     "de",
     "es-ES",
-    "pt-PT"
+    "pt-PT",
+    "lt"
   ],
   "author": {
     "@type": "Person",
@@ -234,6 +235,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -324,8 +326,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -463,8 +466,649 @@
           bridgeBody: 'O verso da nossa folha resumo gratuita sintetiza estas armadilhas para segunda-feira de manhã sem jargão técnico.',
           bridgeLink: 'Obter folha resumo gratuita',
           backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '1 įrankis · 50 scenarijų klausimynas',
+          title: 'Scrum egzamino spąstų testas',
+          lead: '50 tikroviškų scenarijų pagal dažniausius PSM I ir CSPO egzamino spąstus. Kiekvienas bandymas išmaišo klausimus ir atsakymus bei paaiškina, kodėl ne IT komandos čia suklumpa.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          decks: {
+            mix: '10 atsitiktinių',
+            roles: 'Rolės ir galia',
+            events: 'Įvykiai ir laikas',
+            value: 'Done ir vertė',
+            daily: 'Daily ir srautas',
+            all: 'Visi 50 klausimų'
+          },
+          qOf: function (i, n) { return 'Klausimas ' + i + ' iš ' + n; },
+          scoreLive: function (s) { return 'Taškai: ' + s; },
+          correct: 'Taikliai',
+          wrong: 'Klasikiniai spąstai',
+          whyLabel: 'Kodėl ne IT komandos čia suklumpa:',
+          next: 'Kitas klausimas',
+          finish: 'Žiūrėti rezultatus',
+          retryWrong: function (n) { return 'Pakartoti suklystus klausimus (' + n + ')'; },
+          restart: 'Naujas išmaišytas bandymas',
+          summaryHigh: 'Puiki nuovoka. Matai kiaurai mandagius biuro įpročius ir saugai tikrą skaidrumą.',
+          summaryMid: 'Tvirtas pagrindas. Kartą pakartok suklystas korteles ir taisyklės įstrigs ilgam.',
+          summaryLow: 'Gerai, kad pasitikrinai dabar. Dauguma ne IT komandų pirmą savaitę įkliūva būtent į šiuos spąstus.',
+          bridgeTitle: 'Nori vieno puslapio atmintinės ant savo stalo?',
+          bridgeBody: 'Antroje mūsų nemokamos spausdinamos Scrum atmintinės pusėje apibendrinti būtent šie pirmadienio spąstai be jokio IT žargono.',
+          bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę',
+          backTools: 'Visi nemokami įrankiai'
         }
       };
+
+      var ltQuestions = {
+        1: {
+          q: 'Sprinto viduryje skyriaus vadovas reikalauja išmesti vieną suplanuotą užduotį ir įtraukti skubų kliento prašymą. Kas turi teisę nutraukti Sprintą arba iš naujo derėtis dėl apimties?',
+          opts: [
+            'Tik Product Owner gali nutraukti Sprintą, o apimties pokyčiai derinami su vykdytojais (Developers).',
+            'Skyriaus vadovas, nes jis valdo komandos biudžetą.',
+            'Scrum Master, jei komanda atrodo perkrauta.',
+            'Bet kuri suinteresuotoji šalis, jei atsiunčia oficialų laišką.'
+          ],
+          a: 0,
+          exp: 'Tik Product Owner turi teisę nutraukti Sprintą, jei Sprinto tikslas tapo nebeaktualus. Apimtis gali būti tikslinama ir derinama su vykdytojais, bet niekada nenuleidžiama vienašališkai.',
+          why: 'Už IT ribų vadovai dažnai elgiasi su Sprinto lenta kaip su asmenine pašto dėžute. Be aiškaus Product Owner filtro kiekvienas skubus prašymas sujaukia visą savaitę.'
+        },
+        2: {
+          q: 'Kam iš tikrųjų skirtas Daily Scrum ir ar jame gali dalyvauti vadovas?',
+          opts: [
+            'Jis skirtas vykdytojams (Developers) pasitikrinti pažangą Sprinto tikslo link. Kiti gali stebėti tyliai, bet neturi paversti jo ataskaitų susitikimu.',
+            'Tai 15 minučių statuso ataskaita skyriaus vadovui.',
+            'Jį veda Scrum Master, skirstydamas dienos užduotis.',
+            'Išorinės suinteresuotosios šalys turi patvirtinti kiekvieną dienos atnaujinimą.'
+          ],
+          a: 0,
+          exp: 'Daily Scrum yra vidinis planavimo įvykis tiems, kas atlieka darbą. Kai įsikiša vadovai, tonas iškart pasikeičia iš atviro problemų sprendimo į mandagų atsiskaitymą.',
+          why: 'Operacijų ar finansų komandose rytinis pasitarimas greitai virsta mažu valdymo komitetu, kuriame prie vadovo niekas nedrįsta pripažinti vėlavimo.'
+        },
+        3: {
+          q: 'Ar vienas žmogus toje pačioje komandoje gali būti ir Product Owner, ir Scrum Master?',
+          opts: [
+            'Scrum pataria šių rolių nejungti, nes jų atsakomybės kuria sveiką pusiausvyrą tarp vertės prioritetų ir proceso kokybės.',
+            'Taip, tai rekomenduojamas standartas mažoms komandoms.',
+            'Taip, jei tas žmogus turi projektų valdymo sertifikatą.',
+            'Ne, Scrum reikalauja bent penkių etatinių vadovų.'
+          ],
+          a: 0,
+          exp: 'Nors mažose komandose tai nėra griežtai uždrausta, sujungus Product Owner ir Scrum Master roles ištrinama riba tarp reikalavimo daugiau apimties ir tvaraus tempo saugojimo.',
+          why: 'Ne IT srityse komandos vadovas dažnai bando užsidėti visas kepures iš karto. Kai spaudžia terminai, proceso globėjo kepurė visada nukrinta pirmoji.'
+        },
+        4: {
+          q: 'Komanda parengė 90 % tiekėjo sutarties juodraščio, bet teisininkai dar nepasirašė. Ar galima tai laikyti „Done“ per Sprinto peržiūrą?',
+          opts: [
+            'Ne. Darbas, neatitinkantis Definition of Done, nėra užbaigtas inkrementas ir grįžta į Product Backlog.',
+            'Taip, 90 % yra pakankamai arti, kad įskaitytume į Sprinto rezultatą.',
+            'Taip, jei komanda pažada teisinę peržiūrą pabaigti kitą antradienį.',
+            'Tik tuo atveju, jei Scrum Master pasirašo išimtį.'
+          ],
+          a: 0,
+          exp: 'Scrum sistemoje nėra „beveik Done“. Viskas, kas nebaigta, negali būti pristatoma kaip tinkamas naudoti inkrementas ir grįžta į Product Backlog iš naujo įvertinti prioritetą.',
+          why: 'Ne IT komandos mėgsta „90 % baigta“ juosteles. Ta iliuzija savaitėmis slepia laukimo eiles pas teisininkus, atitikties specialistus ar pirkimuose.'
+        },
+        5: {
+          q: 'Kokia yra maksimali Sprinto planavimo (Sprint Planning) trukmė dviejų savaičių Sprintui?',
+          opts: [
+            '4 valandos (proporcingai mažinama nuo 8 valandų ribos vieno mėnesio Sprintui).',
+            'Visada 8 valandos, nepriklausomai nuo Sprinto trukmės.',
+            '30 minučių, nes planavimas yra laiko švaistymas.',
+            'Ribos nėra, kol neaiškios visos detalės.'
+          ],
+          a: 0,
+          exp: 'Scrum vadovas numato iki 8 valandų vieno mėnesio Sprintui. Trumpesniems Sprintams planavimas proporcingai trumpesnis: 4 valandos dviem savaitėms, 2 valandos vienai savaitei.',
+          why: 'Ne IT komandos dažnai arba visai praleidžia planavimą, arba ištęsia jį per dvi dienas. Aiški laiko riba priverčia susitarti dėl prioritetų vietoj begalinių debatų.'
+        },
+        6: {
+          q: 'Kodėl Scrum vadovas nebelaiko klasikinių trijų klausimų (ką dariau vakar, ką darysiu šiandien, kokios kliūtys) privalomais?',
+          opts: [
+            'Nes komanda pati gali pasirinkti struktūrą, kuri geriausiai padeda susidėlioti artimiausios dienos planą Sprinto tikslo link.',
+            'Nes Daily Scrum tapo neprivalomas.',
+            'Nes klausimus užduoti gali tik Scrum Master.',
+            'Nes apie kliūtis reikia kalbėti tik per retrospektyvą.'
+          ],
+          a: 0,
+          exp: 'Nuo 2020 m. Scrum vadovas palieka formatą laisvą. Peržvelgti lentą iš dešinės į kairę (pradedant nuo arčiausiai užbaigimo esančių kortelių) dažnai kur kas veiksmingiau nei mechaninis ratas.',
+          why: 'Mechaniniai „vakar / šiandien“ pranešimai ne IT komandoms pabosta per dvi savaites. Kalbėjimas apie įstrigusias korteles išlaiko dėmesį ties darbo srautu.'
+        },
+        7: {
+          q: 'Kas atsakingas už Product Backlog užduočių apimties (pastangų) įvertinimą?',
+          opts: [
+            'Vykdytojai (Developers), tai yra žmonės, kurie iš tikrųjų atliks darbą.',
+            'Product Owner prieš Sprinto planavimą.',
+            'Scrum Master, remdamasis vien istoriniais vidurkiais.',
+            'Finansų skyrius pagal valandinius įkainius.'
+          ],
+          a: 0,
+          exp: 'Tik patys darbą atliekantys žmonės gali realiai įvertinti pastangas ir rizikas. Product Owner atsako už vertę ir prioritetus, bet ne už darbo sąnaudų vertinimą.',
+          why: 'Už IT ribų vadovai dažnai nustato terminus net nepaklausę tų, kurie dirbs. Taip gimsta „žalios“ skaidrės, už kurių slepiasi vėlavimai.'
+        },
+        8: {
+          q: 'Komanda praleidžia Sprinto retrospektyvą, nes „viskas ėjosi sklandžiai ir labai daug darbų“. Koks teisingas verdiktas egzamine ir praktikoje?',
+          opts: [
+            'Niekada jos nepraleiskite. Retrospektyva yra oficialus Scrum įvykis kokybei ir veiksmingumui tikrinti bei gerinti.',
+            'Teisingas sprendimas, nes sutaupytas laikas didina greitį.',
+            'Leidžiama kartą per ketvirtį, jei sutinka Product Owner.',
+            'Privaloma tik tada, kai Sprintas nepavyksta.'
+          ],
+          a: 0,
+          exp: 'Sprinto retrospektyva būtina kiekviename Sprinte. Ją praleidus smulki trintis kaupiasi, kol virsta rimta krize.',
+          why: 'Užsiėmusios operacinės komandos pirmiausia nubraukia aptarimą. Ironiška, bet būtent todėl tos pačios kliūtys kartojasi kiekvieną mėnesį.'
+        },
+        9: {
+          q: 'Koks yra rekomenduojamas Scrum komandos dydis pagal 2020 m. Scrum vadovą?',
+          opts: [
+            'Paprastai 10 arba mažiau žmonių.',
+            'Nuo 12 iki 20 žmonių, kad užtektų pamainų.',
+            'Tiksliai 7 žmonės, plius arba minus 2.',
+            'Neribotas, jei tik yra pogrupių vadovai.'
+          ],
+          a: 0,
+          exp: '2020 m. Scrum vadovas rekomenduoja iki 10 žmonių iš viso (įskaitant Product Owner ir Scrum Master): pakankamai mažai, kad išliktų lankstūs, ir pakankamai, kad sukurtų apčiuopiamą vertę.',
+          why: 'Dideliuose skyriuose bandoma į vieną Daily sugrūsti 25 kolegas. Viršijus 10 žmonių, derinimo kaštai šauna į viršų ir niekas nebesijaučia atsakingas.'
+        },
+        10: {
+          q: 'Ar „Velocity“ (istorijų taškai per Sprintą) yra Scrum vadovo dalis ir ar vadovai turėtų pagal tai lyginti komandas?',
+          opts: [
+            'Nei viena, nei kita. Velocity nėra Scrum vadove, o komandų lyginimas pagal taškus skatina manipuliuoti skaičiais.',
+            'Taip, tai pagrindinis Scrum vadovo reikalaujamas rodiklis.',
+            'Tai privaloma vadovybės premijoms skaičiuoti.',
+            'Taip, kiekviena komanda turi pasiekti po 40 taškų per Sprintą.'
+          ],
+          a: 0,
+          exp: 'Velocity tėra pagalbinė prognozavimo priemonė vienai komandai, niekada ne Scrum taisyklė ir ne produktyvumo varžybos tarp komandų.',
+          why: 'Jei vadovybė skatina už didesnį taškų skaičių, komandos 2 dienų užduotį tiesiog įvertina 8 taškais vietoj 3. Skaičius ant sienos praranda prasmę.'
+        },
+        11: {
+          q: 'Ar Sprinto peržiūra (Sprint Review) turėtų būti vienpusis skaidrių pristatymas, kuriame komanda perskaito baigtų darbų sąrašą?',
+          opts: [
+            'Ne. Tai bendra darbo sesija su suinteresuotosiomis šalimis tikriems rezultatams peržiūrėti ir Product Backlog pakoreguoti.',
+            'Taip, išblizgintos skaidrės apsaugo komandą nuo nepatogių klausimų.',
+            'Taip, o pastabas suinteresuotosios šalys turėtų atsiųsti el. paštu vėliau.',
+            'Peržiūros metu kalbėti leidžiama tik Scrum Master.'
+          ],
+          a: 0,
+          exp: 'Sprinto peržiūra yra gyva grįžtamojo ryšio sesija apie tikrą rezultatą, o ne teatras. Komanda kartu su suinteresuotosiomis šalimis įvertina pokytį ir nusprendžia, ką daryti toliau.',
+          why: 'Ne IT komandos peržiūras dažnai paverčia mandagiu skaidrių rodymu. Parodžius tikrus dokumentus, klientų atsakymus ar skaičius, sprendimai tampa nuoširdūs.'
+        },
+        12: {
+          q: 'Jei Product Owner negali dirbti tris savaites, kas perima Product Backlog rikiavimą?',
+          opts: [
+            'Product Owner gali deleguoti konkrečias užduotis, bet atsakomybė lieka jam. Be aktyvaus sprendimų kelio komanda sustoja.',
+            'Scrum Master visam laikui perima produkto šeimininko vaidmenį.',
+            'Komanda dirba prie to, kas atrodo paprasčiausia.',
+            'Bet kas biure gali perstumdyti lentos prioritetus.'
+          ],
+          a: 0,
+          exp: 'Product Owner gali deleguoti darbus, tačiau galutinė atsakomybė lieka jo. Praktikoje prieš ilgesnę pertrauką būtina aiškiai susitarti dėl pavaduojančio žmogaus.',
+          why: 'Kai verslo Product Owner išeina atostogų be aiškaus pavaduotojo, per 48 valandas penki skirtingi vadovai pradeda siųsti prieštaringus prioritetus.'
+        },
+        13: {
+          q: 'Ką daryti, jei per Daily Scrum iškyla skubi problema, kuriai aptarti reikia 20 minučių?',
+          opts: [
+            'Trumpai pasižymėkite ją, užbaikite Daily per 15 minučių, o reikiami žmonės problemą išsprendžia iškart po Daily.',
+            'Pratęskite Daily iki 45 minučių, kol visi susitars.',
+            'Palaukite kito Sprinto planavimo, kad ją paminėtumėte.',
+            'Paprašykite Scrum Master išspręsti ją vienam tyliai.'
+          ],
+          a: 0,
+          exp: 'Daily Scrum griežtai apribotas iki 15 minučių. Detalus problemos sprendimas vyksta iškart po jo, dalyvaujant tik tiems, kurių tikrai reikia.',
+          why: 'Ne IT susitikimuose du žmonės dažnai 25 minutes aiškinasi smulkmeną, kol kiti šeši kolegos tikrina telefonus. Temos atidėjimas po Daily taupo visų laiką.'
+        },
+        14: {
+          q: 'Ar tarp Sprintų turėtų būti trumpa pertraukos savaitė, ar naujas Sprintas prasideda iškart pasibaigus ankstesniam?',
+          opts: [
+            'Naujas Sprintas prasideda iškart pasibaigus ankstesniam Sprintui.',
+            'Tarp Sprintų komanda turėtų pasiimti 3 dienų rezervą.',
+            'Tik tada, kai finansų skyrius patvirtina kito Sprinto biudžetą.',
+            'Kai tik Scrum Master baigia rašyti ataskaitą.'
+          ],
+          a: 0,
+          exp: 'Sprintai eina vienas po kito be tuščių tarpų. Šis pastovus ritmas kuria nuspėjamumą.',
+          why: 'Ne IT komandos dažnai nori „pasivijimo dienų“ tarp Sprintų. Tos dienos greitai tampa nematoma nebaigtų darbų saugykla.'
+        },
+        15: {
+          q: 'Koks yra svarbiausias įsipareigojimas, susietas su Product Backlog?',
+          opts: [
+            'Produkto tikslas (Product Goal).',
+            'Metinė biudžeto lentelė.',
+            'Individualus darbuotojo vertinimas.',
+            'Ganto diagramos planas.'
+          ],
+          a: 0,
+          exp: 'Kiekvienas Scrum artefaktas turi savo įsipareigojimą: Product Backlog turi Produkto tikslą, Sprint Backlog turi Sprinto tikslą, o Inkrementas turi Definition of Done.',
+          why: 'Be aiškaus Produkto tikslo užduočių sąrašas virsta begaliniu norų sąrašu, kuriame greta guli kiekvieno skyriaus užgaidos.'
+        },
+        16: {
+          q: 'Ar Scrum Master skirsto užduotis ir kontroliuoja komandos terminus?',
+          opts: [
+            'Ne. Scrum Master padeda komandai ir organizacijai ugdyti Scrum veiksmingumą ir šalinti kliūtis.',
+            'Taip, Scrum Master yra naujas projektų vadovo pavadinimas.',
+            'Taip, jis tvirtina atostogas ir viršvalandžius.',
+            'Tik per pirmus tris Sprintus.'
+          ],
+          a: 0,
+          exp: 'Scrum Master yra tarnaujantis lyderis, o ne viršininkas, dalijantis dienos nurodymus ar tikrinantis darbo laiko apskaitą.',
+          why: 'Pavadinti tradicinį projektų vadovą „Scrum Master“ nepakeitus sprendimų priėmimo tvarkos reiškia dvigubą biurokratiją vietoj savarankiškumo.'
+        },
+        17: {
+          q: 'Ką daryti, jei Sprinto viduryje komanda supranta nespėsianti užbaigti visų Sprint Backlog užduočių?',
+          opts: [
+            'Praneškite apie tai kuo anksčiau, saugokite Sprinto tikslą ir kartu su Product Owner pakoreguokite apimtį.',
+            'Slėpkite vėlavimą iki Sprinto peržiūros, kad niekas nepanikuotų.',
+            'Dirbkite savaitgaliais niekam nesakydami.',
+            'Tyliai ištrinkite sunkiausias korteles nuo lentos.'
+          ],
+          a: 0,
+          exp: 'Skaidrumas visada laimi prieš mandagią iliuziją. Anksti pamačius realią padėtį, komanda ir Product Owner gali prisitaikyti dar nepasibaigus Sprintui.',
+          why: 'Už IT ribų komandos dažnai laiko žalią statusą iki penktadienio popietės. Anksti įvardyta kliūtis padeda išvengti paskutinės minutės staigmenų.'
+        },
+        18: {
+          q: 'Ar Product Backlog tikslinimas (Refinement) yra oficialus laiku apribotas įvykis Scrum vadove?',
+          opts: [
+            'Ne. Tai nuolatinė veikla viso Sprinto metu, padedanti skaidyti ir aiškintis būsimas užduotis.',
+            'Taip, griežtai 4 valandos kiekvieną trečiadienį.',
+            'Tikslinti gali tik pats Product Owner vienas.',
+            'Tai vyksta kartą per metus planuojant biudžetą.'
+          ],
+          a: 0,
+          exp: 'Refinement yra nuolatinė bendra veikla, o ne atskiras griežtas Scrum įvykis. Trumpi aptarimai kas savaitę padaro Sprinto planavimą greitą ir aiškų.',
+          why: 'Jei ne IT komandos nepaaiškina gaunamų užklausų iš anksto, visą Sprinto planavimą sugaišta bandydamos iššifruoti neaiškius laiškus.'
+        },
+        19: {
+          q: 'Ar per vieną Sprintą komanda gali sukurti kelis inkrementus, ar viską būtina laikyti iki paskutinės dienos?',
+          opts: [
+            'Per vieną Sprintą galima sukurti kelis inkrementus; laukti paskutinės dienos nereikia.',
+            'Leidžiamas tik vienas inkrementas penktadienį 17:00.',
+            'Inkrementai kuriami tik ketvirčio pabaigoje.',
+            'Inkrementus kuria tik programavimo komandos.'
+          ],
+          a: 0,
+          exp: 'Inkrementas gimsta kiekvieną kartą, kai Product Backlog elementas atitinka Definition of Done. Mažesni ir ankstesni perdavimai mažina riziką ir greitina grįžtamąjį ryšį.',
+          why: 'Pirkimuose, personalo ar klientų aptarnavime laukimas iki dešimtos dienos, kad penktadienį atiduotum dešimt darbų iš karto, sukuria milžinišką spūstį.'
+        },
+        20: {
+          q: 'Kiek Product Owner turėtų turėti vienas produktas ar paslauga, net jei prie jo dirba trys Scrum komandos?',
+          opts: [
+            'Vieną Product Owner, vieną Product Backlog ir vieną Produkto tikslą.',
+            'Po vieną Product Owner kiekvienai komandai, kad visi turėtų vadovą.',
+            'Tris besikeičiančius Product Owner kas savaitę.',
+            'Nė vieno, jei yra valdymo komitetas.'
+          ],
+          a: 0,
+          exp: 'Kelios komandos, dirbančios su tuo pačiu produktu ar paslauga, dalijasi vienu Product Owner ir vienu surikiuotu Product Backlog, kad prioritetai nesikirstų.',
+          why: 'Trys atskiri Product Owner trims pogrupiams garantuoja, kad tą patį kliento procesą jie temps į tris skirtingas puses.'
+        },
+        21: {
+          q: 'Kodėl komandai verta riboti vienu metu vykdomų darbų kiekį (WIP), net jei ji dirba pagal Scrum?',
+          opts: [
+            'Pirmiausia užbaigiant pradėtus darbus mažėja laukimo eilės ir iškart išryškėja kliūtys.',
+            'Scrum sistemoje WIP ribos yra draudžiamos.',
+            'Pradėti viską pirmą dieną padeda komandai atrodyti užimtai.',
+            'Tik Scrum Master turi teisę perkelti korteles.'
+          ],
+          a: 0,
+          exp: 'Nors WIP ribos atėjo iš Kanban srauto praktikos, Scrum komandos jas mielai taiko Sprinto lentoje, kad nesikauptų pusiau pradėti darbai.',
+          why: 'Biuruose pradėti 18 užduočių pirmadienį atrodo produktyvu, bet penktadienį dažnai baigiasi nuliu užbaigtų darbų.'
+        },
+        22: {
+          q: 'Kokia yra maksimali Sprinto retrospektyvos trukmė dviejų savaičių Sprintui?',
+          opts: [
+            '1,5 valandos (proporcingai mažinama nuo 3 valandų ribos vieno mėnesio Sprintui).',
+            'Visada 3 valandos, net ir savaitės Sprintui.',
+            '15 minučių stovint.',
+            '6 valandos su išoriniais konsultantais.'
+          ],
+          a: 0,
+          exp: 'Scrum vadovas riboja retrospektyvą iki 3 valandų mėnesio Sprintui ir proporcingai trumpina trumpesniems Sprintams (dviem savaitėms įprastai 60 ar 90 min., t. y. iki 1,5 val.).',
+          why: 'Skiriant 60 ar 90 minučių pakanka gylio pasirinkti 1 arba 2 realius patobulinimus, bet susitikimas nevirsta skundų maratonu.'
+        },
+        23: {
+          q: 'Ką reiškia „tarpfunkcinė“ (cross-functional) komanda ne IT skyriuje?',
+          opts: [
+            'Komanda, kuri turi visus įgūdžius kliento ar vidinei užklausai atlikti nuo pradžios iki Done be nuolatinių perdavimų.',
+            'Komanda, kurioje visi turi lygiai tokias pačias pareigas.',
+            'Komanda, pavaldi trims skirtingiems direktoriams.',
+            'Komanda, kurioje visi privalo išmokti programuoti.'
+          ],
+          a: 0,
+          exp: 'Tarpfunkciškumas reiškia, kad komanda kartu turi reikiamus gebėjimus užbaigti rezultatą iki galo, o ne tai, kad kiekvienas žmogus pakeičia bet kurį kitą.',
+          why: 'Atskyrus pirkimus, teisę ir finansus į atskirus „silosus“, užduotys nuolat šokinėja pirmyn ir atgal. Sujungus pagrindinius įgūdžius į vieną mažą ratą, laukimas baigiasi.'
+        },
+        24: {
+          q: 'Kas gali keisti Definition of Done, jei organizacija jau turi oficialų kokybės standartą?',
+          opts: [
+            'Komanda privalo laikytis organizacijos standarto kaip minimumo, bet gali pridėti ir griežtesnių savo kriterijų.',
+            'Bet kuri komanda gali susilpninti įmonės standartą, kad dirbtų greičiau.',
+            'Sprendžia tik Scrum Master vienas.',
+            'Definition of Done niekada negali būti atnaujinamas.'
+          ],
+          a: 0,
+          exp: 'Organizacijos kokybės ir atitikties taisyklės nustato žemutinę kartelę. Scrum komanda gali ją kelti aukščiau, bet niekada nuleisti žemiau.',
+          why: 'Reguliuojamose srityse (sveikatos apsaugoje, bankuose, viešajame sektoriuje) Scrum niekada neatšaukia teisinių audito reikalavimų, o įtraukia juos tiesiai į Done.'
+        },
+        25: {
+          q: 'Kam reikalingas Sprinto tikslas (Sprint Goal)?',
+          opts: [
+            'Jis suteikia Sprintui vieną aiškų krypties tikslą, telkia komandą ir palieka lankstumo, kaip tą tikslą pasiekti.',
+            'Tai gražus šūkis savaitiniam naujienlaiškiui.',
+            'Jis visiškai pakeičia Product Backlog.',
+            'Jis garantuoja, kad rinkoje niekas nesikeis.'
+          ],
+          a: 0,
+          exp: 'Be Sprinto tikslo Sprintas tėra atsitiktinių darbų krepšys. Turint tikslą, komanda žino, ką verta derinti ar aukoti, kai iškyla netikėtumų.',
+          why: 'Kai trečiadienį atsarginių dalių skyrių užgriūva trys skubūs gaisrai, aiškus Sprinto tikslas parodo, kas vis tiek turi pavykti iki penktadienio.'
+        },
+        26: {
+          q: 'Ar suinteresuotosios šalys gali tiesiogiai paprašyti vykdytojų įterpti „mažą paslaugėlę“ į dabartinį Sprintą?',
+          opts: [
+            'Ne. Visi nauji prašymai keliauja per Product Owner į Product Backlog, kad prioritetai išliktų skaidrūs.',
+            'Taip, jei tai užtrunka mažiau nei dvi valandas.',
+            'Taip, jei atneša kavos prie stalo.',
+            'Taip, jei tik niekas to neužrašo ant lentos.'
+          ],
+          a: 0,
+          exp: 'Neregistruoti pašaliniai prašymai sugriauna Sprinto nuspėjamumą. Kiekvienas prašymas eina per Product Owner, kad mainai būtų matomi visiems.',
+          why: 'Aptarnavime, personalo ar pirkimų komandose „greitos paslaugėlės“ koridoriuje dažnai suvalgo 40 % savaitės, nors lenta atrodo tuščia.'
+        },
+        27: {
+          q: 'Kokia yra maksimali Sprinto trukmė pagal Scrum vadovą?',
+          opts: [
+            'Vienas kalendorinis mėnuo arba trumpiau.',
+            'Šešios savaitės sudėtingoms operacijoms.',
+            'Trys mėnesiai, kad sutaptų su ketvirčio ataskaitomis.',
+            'Dvi savaitės yra vienintelė leistina trukmė.'
+          ],
+          a: 0,
+          exp: 'Sprintai yra fiksuotos trukmės įvykiai iki vieno mėnesio, kad rizika būtų ribota, o grįžtamojo ryšio ciklai trumpi.',
+          why: 'Ne IT komandos dažnai prašo 90 dienų Sprintų pagal ketvirčio ritmą. Tačiau iki 45 dienos prioritetai jau būna spėję pasikeisti dukart.'
+        },
+        28: {
+          q: 'Ar Daily Scrum turėtų vykti tuo pačiu metu ir toje pačioje vietoje kiekvieną darbo dieną?',
+          opts: [
+            'Taip, tai mažina sudėtingumą ir panaikina kasdienį derinimosi triukšmą.',
+            'Ne, kasdien perkelkite jį pagal vadovų kalendorius.',
+            'Tik pirmadieniais ir penktadieniais.',
+            'Tik tada, kai Scrum Master yra biure.'
+          ],
+          a: 0,
+          exp: 'Fiksuotas laikas ir vieta pašalina kasdienes derybas dėl kalendoriaus ir paverčia derinimą paprastu įpročiu.',
+          why: 'Kilnojant Daily tarp 09:00, 11:30 ir 14:00, per mėnesį iššvaistomos valandos vien kalendoriaus susirašinėjimams.'
+        },
+        29: {
+          q: 'Kada Product Backlog yra pakankamai „paruoštas“ Sprinto planavimui?',
+          opts: [
+            'Kai viršutinės užduotys yra pakankamai mažos vienam Sprintui ir aiškios komandai suprasti.',
+            'Kai visos užduotys metams į priekį aprašytos 20 puslapių specifikacijose.',
+            'Kai finansų skyrius patvirtina kiekvieną smulkiausią punktą.',
+            'Kai visos užduotys yra identiško dydžio.'
+          ],
+          a: 0,
+          exp: 'Detalaus aiškumo reikia tik artimiausioms viršutinėms užduotims. Išsamiai aprašinėti darbus šešiems mėnesiams į priekį neverta, nes prioritetai keičiasi.',
+          why: 'Prieš kelis mėnesius parašytos 40 puslapių specifikacijos subliūkšta tą pačią dieną, kai tiekėjas pakeičia kainas ar pasikeičia reglamentas.'
+        },
+        30: {
+          q: 'Kam priklauso Sprint Backlog viso Sprinto metu?',
+          opts: [
+            'Vykdytojams (Developers), kurie jį nuolat atnaujina mokydamiesi, kaip geriausiai pasiekti Sprinto tikslą.',
+            'Product Owner.',
+            'Scrum Master.',
+            'Personalo skyriui.'
+          ],
+          a: 0,
+          exp: 'Sprint Backlog priklauso vykdytojams. Tai jų realaus laiko planas Sprinto tikslui pasiekti.',
+          why: 'Kai vadovai ima smulkmeniškai reguliuoti atskiras korteles Sprinto lentoje, komandos nariai nustoja galvoti patys ir ima laukti nurodymų.'
+        },
+        31: {
+          q: 'Kokia yra maksimali Sprinto peržiūros (Sprint Review) trukmė dviejų savaičių Sprintui?',
+          opts: [
+            '2 valandos (proporcingai mažinama nuo 4 valandų ribos vieno mėnesio Sprintui).',
+            'Visada 4 valandos, nepriklausomai nuo Sprinto ilgio.',
+            '10 minučių penktadienį.',
+            'Visa darbo diena.'
+          ],
+          a: 0,
+          exp: 'Scrum vadovas riboja Sprinto peržiūrą iki 4 valandų mėnesio Sprintui, o trumpesniems Sprintams ji trumpesnė (dviem savaitėms paprastai iki 2 valandų).',
+          why: 'Ilgose, išskydusiose peržiūrose suinteresuotosios šalys praranda dėmesį. Dvi glaustos valandos apie tikrus rezultatus išlaiko sprendimų priėmėjus įsitraukusius.'
+        },
+        32: {
+          q: 'Ar nebaigtos Sprinto užduotys turėtų automatiškai, nieko nesvarsčius, persikelti į kitą Sprintą?',
+          opts: [
+            'Ne. Jos grįžta į Product Backlog, kad Product Owner iš naujo įvertintų, ar jos vis dar svarbiausios.',
+            'Taip, visada aklai perkelkite viską.',
+            'Ištrinkite jas, kad rodikliai atrodytų gražesni.',
+            'Paslėpkite jas atskiroje „perkeltų darbų“ lentelėje.'
+          ],
+          a: 0,
+          exp: 'Automatinis perkėlimas slepia besikeičiančius prioritetus. Grąžinus nebaigtus darbus į Product Backlog, tenka priimti sąmoningą sprendimą.',
+          why: 'Dinamiškose operacijose praėjusios savaitės skubi užduotis pirmadienį jau gali būti nebeaktuali. Pakartotinis įvertinimas taupo jėgas.'
+        },
+        33: {
+          q: 'Kokie yra trys empirizmo ramsčiai, kuriais grindžiamas Scrum?',
+          opts: [
+            'Skaidrumas, tikrinimas ir prisitaikymas (Transparency, Inspection, Adaptation).',
+            'Biudžetas, grafikas ir apimtis.',
+            'Greitis, paklusnumas ir ataskaitos.',
+            'Planavimas, derinimas ir parašai.'
+          ],
+          a: 0,
+          exp: 'Scrum remiasi skaidrumu (matyti tikrovę), tikrinimu (sąžiningai vertinti pažangą) ir prisitaikymu (greitai koreguoti kryptį).',
+          why: 'Be skaidrumo tikrinimas tampa spėliojimu, o prisitaikymas virsta politika. Būtent todėl tikrasis skaičius ant sienos toks svarbus.'
+        },
+        34: {
+          q: 'Kas atsako už produkto ar paslaugos, kurią kuria Scrum komanda, vertės didinimą?',
+          opts: [
+            'Product Owner.',
+            'Scrum Master.',
+            'Vien tik vykdytojai.',
+            'Išorinis auditorius.'
+          ],
+          a: 0,
+          exp: 'Product Owner atsako už kuo didesnę kuriamą vertę, aiškiai rikiuodamas Product Backlog prioritetus.',
+          why: 'Kai už vertę „atsakingi visi“, niekas nepasako „ne“ mažos naudos prašymams.'
+        },
+        35: {
+          q: 'Kada Sprintas oficialiai baigiasi?',
+          opts: [
+            'Kai baigiasi jo fiksuotas laikas (arba jei Product Owner jį nutraukia).',
+            'Kai paskutinė užduotis tampa žalia, net jei liko trys dienos.',
+            'Kai skyriaus direktorius grįžta iš atostogų.',
+            'Tik tada, kai atliktos visos kada nors užrašytos backlog užduotys.'
+          ],
+          a: 0,
+          exp: 'Sprintas baigiasi fiksuotą dieną. Jei darbai baigiami anksčiau, komanda pasiima kitą svarbiausią užduotį iš Product Backlog.',
+          why: 'Pastovus ritmas padaro komandos pajėgumus nuspėjamus visai organizacijai be nuolatinių derybų.'
+        },
+        36: {
+          q: 'Kodėl komandai verta vengti vadinti Daily Scrum „statuso susitikimu“?',
+          opts: [
+            'Statuso susitikimai žiūri atgal dėl vadovo, o Daily Scrum žiūri 24 valandas į priekį, kad kolegos susiderintų darbus.',
+            'Nes „Daily Scrum“ skamba brangiau.',
+            'Nes jame draudžiama minėti atliktus darbus.',
+            'Nes vadovams draudžiama žinoti apie pažangą.'
+          ],
+          a: 0,
+          exp: 'Statuso susitikimas yra atsiskaitymas į viršų, o Daily Scrum yra horizontalus kolegų planavimas šios dienos kliūtims pašalinti.',
+          why: 'Vos tik žmonės per Daily pasijunta vertinami, jie pradeda slėpti blogas naujienas, kol padėti jau būna per vėlu.'
+        },
+        37: {
+          q: 'Kokios penkios Scrum vertybės padeda praktikoje išlaikyti pasitikėjimą ir skaidrumą?',
+          opts: [
+            'Įsipareigojimas, susitelkimas, atvirumas, pagarba ir drąsa.',
+            'Greitis, kaina, kokybė, apimtis ir rizika.',
+            'Procesas, hierarchija, atitiktis, ataskaitos ir kontrolė.',
+            'Planavimas, testavimas, diegimas, auditas ir plėtra.'
+          ],
+          a: 0,
+          exp: 'Įsipareigojimas, susitelkimas, atvirumas, pagarba ir drąsa yra penkios Scrum vertybės, dėl kurių tikrinimas išlieka sąžiningas, o ne politinis.',
+          why: 'Be drąsos ir atvirumo komanda niekada neužrašys tikro raudono skaičiaus ant sienos.'
+        },
+        38: {
+          q: 'Kas sprendžia, KAIP atlikti darbus, esančius Sprint Backlog?',
+          opts: [
+            'Vykdytojai (Developers), tai yra darbus atliekantys žmonės.',
+            'Product Owner.',
+            'Scrum Master.',
+            'Išorinis klientas.'
+          ],
+          a: 0,
+          exp: 'Product Owner išaiškina, KAS sukuria didžiausią vertę, o vykdytojai nusprendžia, KAIP tai paversti užbaigtu inkrementu.',
+          why: 'Atskyrus „ką“ nuo „kaip“, vyresnieji vadovai nustoja diktuoti patyrusiems specialistams kiekvieno žingsnio lentelėse.'
+        },
+        39: {
+          q: 'Ar komanda turėtų rengti Sprinto peržiūrą, net jei salėje nėra išorinių klientų?',
+          opts: [
+            'Taip. Pakvieskite vidines suinteresuotąsias šalis (operacijas, teisę, pardavimus ar finansus), kurioms svarbus rezultatas.',
+            'Ne, atšaukite peržiūrą, jei išoriniai pirkėjai negali prisijungti.',
+            'Pakeiskite ją PDF failu, išsiųstu sekmadienio vakarą.',
+            'Renkite peržiūrą tik du kartus per metus.'
+          ],
+          a: 0,
+          exp: 'Suinteresuotosios šalys apima ir vidinius skyrius bei kolegas, kurių darbas priklauso nuo komandos rezultatų, o ne vien išorinius pirkėjus.',
+          why: 'Personalo, finansų ar atsarginių dalių komandoms vidiniai kolegos ir YRA klientai. Jų pakvietimas panaikina nemalonias staigmenas tarp skyrių.'
+        },
+        40: {
+          q: 'Ar operacinė komanda, kasdien gaunanti skubių užklausų, turėtų 100 % Sprinto pajėgumų užpildyti planiniais projektais?',
+          opts: [
+            'Ne. Palikite sąžiningą pajėgumų rezervą (arba atskirą greitąją juostą) kasdieniams skubiems darbams, kad Sprinto tikslas išliktų realus.',
+            'Taip, visada planuokite 100 % ir tikėkitės, kad skubių užklausų nebus.',
+            'Uždrauskite visus klientų skambučius dviem savaitėms.',
+            'Liepkite komandai skubius darbus padengti viršvalandžiais.'
+          ],
+          a: 0,
+          exp: 'Empirizmas reiškia planavimą pagal tikrą istorinį krūvį, įskaitant pasikartojančius kasdienius trukdžius.',
+          why: 'Planuojant 100 % projektinio darbo, kai 35 % savaitės suvalgo kasdieniai gaisrai, pažadai lūžta kiekviename Sprinte.'
+        },
+        41: {
+          q: 'Ar galima atsisakyti Scrum Master rolės, kai komanda jau „moka dirbti pagal Scrum“?',
+          opts: [
+            'Tik savo rizika. Komandai augant ar spaudimui didėjant, seni skyrių įpročiai greitai sugrįžta, jei niekas nesaugo sistemos.',
+            'Taip, po antrojo Sprinto ši rolė nebereikalinga.',
+            'Taip, programinė įranga visiškai pakeičia Scrum Master.',
+            'Tik jei komanda išlaiko testą internete.'
+          ],
+          a: 0,
+          exp: 'Scrum Master toliau padeda šalinti organizacines kliūtis, derinti lūkesčius su suinteresuotosiomis šalimis ir palaikyti nuolatinį tobulėjimą.',
+          why: 'Panaikinus Scrum Master rolę ne IT transformacijose, per du mėnesius komandos beveik visada tyliai grįžta prie senų ataskaitų susitikimų.'
+        },
+        42: {
+          q: 'Kas dar, be problemų išvardijimo, turi įvykti Sprinto retrospektyvoje?',
+          opts: [
+            'Komanda pasirenka svarbiausius patobulinimus kitam Sprintui ir net gali vieną jų įtraukti į Sprint Backlog.',
+            'Parašomas 10 puslapių skundų raštas personalo skyriui.',
+            'Komandos nariai surikiuojami nuo geriausio iki blogiausio.',
+            'Niekas nedaroma iki metinės darbuotojų apklausos.'
+          ],
+          a: 0,
+          exp: 'Retrospektyva be konkrečių veiksmų gimdo cinizmą. Pasirinkus 1 arba 2 realius patobulinimus per Sprintą, pokyčiai greitai susideda į didelę naudą.',
+          why: 'Išvardijus 15 bėdų ir neišsprendus nė vienos, komandos ima nekęsti retrospektyvų. Kas dvi savaites pašalinus vieną tikrą kliūtį, auga pasitikėjimas.'
+        },
+        43: {
+          q: 'Ar tarp vykdytojų (Developers) Scrum numato pogrupius ar griežtą pareigybių hierarchiją?',
+          opts: [
+            'Ne. Scrum nepripažįsta pogrupių ar hierarchijų tarp vykdytojų; atsakomybė priklauso visai komandai.',
+            'Taip, vyresnieji specialistai privalo formaliai tikrinti jaunesniuosius.',
+            'Taip, kokybės tikrintojai ir analitikai sudaro atskiras Scrum komandas.',
+            'Tik tuo atveju, jei to reikalauja organizacijos schema.'
+          ],
+          a: 0,
+          exp: 'Scrum komandoje nėra pogrupių ar vidinės hierarchijos. Visi kartu atsako už tai, kad Sprint Backlog darbai taptų užbaigtu rezultatu.',
+          why: 'Pasakymas „savo dalį padariau, dabar guli pas finansus“ atkuria būtent tuos perdavimo vėlavimus, kuriuos Scrum siekia pašalinti.'
+        },
+        44: {
+          q: 'Kam leidžiama peržiūrėti Product Backlog ir matyti, kas planuojama toliau?',
+          opts: [
+            'Visiems: tai skaidrus, gyvas artefaktas, kuriuo dalijamasi su komanda ir suinteresuotosiomis šalimis.',
+            'Tik Product Owner ir įmonės vadovui.',
+            'Niekam iki metinio audito.',
+            'Tik turintiems administratoriaus teises Jira sistemoje.'
+          ],
+          a: 0,
+          exp: 'Skaidrumas reikalauja vieno matomo Product Backlog, kad komanda ir suinteresuotosios šalys matytų tą pačią realybę.',
+          why: 'Slėpdami prioritetus asmeninėse lentelėse, gaunate begalę laiškų su klausimu „kur mano užklausa?“.'
+        },
+        45: {
+          q: 'Ką daryti, jei du komandos nariai pasisakė per 45 sekundes, o vienam kolegai reikia 4 minučių tikrai kliūčiai aptarti?',
+          opts: [
+            'Sutaupytą laiką panaudokite kaip bendrą rezervą tikrai kliūčiai, o gilias detales perkelkite į pokalbį po Daily.',
+            'Priverskite greitai kalbančius vis tiek kalbėti po 3 minutes.',
+            'Nutraukite įstrigusį kolegą lygiai po 60 sekundžių.',
+            'Atšaukite Daily.'
+          ],
+          a: 0,
+          exp: '15 minučių laikas priklauso visai komandai, o ne kaip griežtas 90 sekundžių smėlio laikrodis kiekvienam žmogui.',
+          why: 'Kasdieniame darbe vienos užduotys juda sklandžiai, o vienam tiekėjo sutrikimui reikia bendro dėmesio. Bendras laiko rezervas išlaiko komandą gyvą ir lanksčią.'
+        },
+        46: {
+          q: 'Kokias tris temas Scrum komanda aptaria per Sprinto planavimą (Sprint Planning)?',
+          opts: [
+            'Kodėl šis Sprintas vertingas? Ką galime užbaigti šiame Sprinte? Kaip atliksime pasirinktą darbą?',
+            'Kas kaltas? Kas dirbs viršvalandžius? Kada metinis vakarėlis?',
+            'Biudžeto nuokrypius, personalo taisykles ir serverių veikimą.',
+            'Tik vakarykščių užduočių kopijavimą.'
+          ],
+          a: 0,
+          exp: 'Sprinto planavimas atsako į „Kodėl“ (Sprinto tikslas), „Ką“ (pasirinkti backlog darbai) ir „Kaip“ (pradinis planas iki Done).',
+          why: 'Pradėjus nuo „Kodėl“, ne IT komandos išvengia 25 tarpusavyje nesusijusių smulkmenų, kurios kuria užimtumo jausmą, bet nieko nepajudina į priekį.'
+        },
+        47: {
+          q: 'Ar Scrum komanda gali kartu naudoti Kanban lentas, WIP ribas ar Lean praktikas?',
+          opts: [
+            'Taip. Scrum yra lengvas karkasas, puikiai derantis su srauto rodikliais, WIP ribomis ir vaizdinėmis lentomis.',
+            'Ne, maišyti Scrum ir Kanban griežtai draudžiama.',
+            'Tik įsigijus specialią įmonės licenciją.',
+            'Tik programinės įrangos komandoms.'
+          ],
+          a: 0,
+          exp: 'Scrum sąmoningai nėra užbaigta visų taisyklių knyga; komandos dažnai derina jį su Kanban srautu, WIP ribomis ir Lean mąstymu.',
+          why: 'Ne IT komandos, derinančios projektus ir kasdienes užklausas, puikiai jaučiasi su Scrumban: Scrum ritmu ir aiškiomis Kanban darbo ribomis.'
+        },
+        48: {
+          q: 'Kodėl Scrum reikalauja trumpų grįžtamojo ryšio ciklų vietoj 6 mėnesių generalinių planų?',
+          opts: [
+            'Nes sudėtingame darbe nežinoma daugiau nei žinoma: ankstyvas tikrų rezultatų patikrinimas laimi prieš spėliojimą pusmečiui į priekį.',
+            'Nes Scrum komandos nemėgsta rašyti.',
+            'Nes biudžetai nesvarbūs.',
+            'Kad nereikėtų kalbėtis su klientais.'
+          ],
+          a: 0,
+          exp: 'Scrum taiko empirinę kontrolę: išbando mažus žingsnius tikrovėje, greitai pasimoko ir pakoreguoja kryptį, kol dar nesudegintas didelis biudžetas.',
+          why: 'Šešis mėnesius uždarai kurtas pirkimų ar personalo diegimas pirmąją dieną dažnai prasilenkia su tuo, ko žmonėms iš tiesų reikia.'
+        },
+        49: {
+          q: 'Koks yra didžiausias pavojaus signalas, kad komandos lenta jai meluoja?',
+          opts: [
+            'Visos kortelės atrodo žalios arba „vykdomos“, bet Sprinto pabaigoje beveik niekas nepasiekia Done.',
+            'Kortelės užrašytos ranka.',
+            'Lenta kabo ant tikros sienos.',
+            'Vienu metu aktyvios tik 5 užduotys.'
+          ],
+          a: 0,
+          exp: 'Kai viskas lieka „vykdoma“, o statusas šviečia žaliai iki pat pabaigos, po paviršiumi slepiamos tikrosios kliūtys.',
+          why: 'Tai pagrindinė knygos „The Number on the Wall“ pamoka: mandagi žalia spalva slepia raudoną 38, kol klientai tiesiog išeina.'
+        },
+        50: {
+          q: 'Jei komanda pirmadienį pirmą kartą bando Scrum, kas svarbiausia pirmajame Sprinte?',
+          opts: [
+            'Išlaikyti paprastą pagrindą: vienas aiškus Sprinto tikslas, matoma lenta, sąžiningas 15 min. Daily ir vienas realus patobulinimas per retrospektyvą.',
+            'Prieš pradedant įsidiegti 14 sudėtingų įrankių papildinių.',
+            'Pirmą dieną pervadinti visas pareigybes.',
+            'Parašyti 60 puslapių Agile transformacijos nuostatus.'
+          ],
+          a: 0,
+          exp: 'Paprasti įpročiai nugali sunkias ceremonijas. Matomumas, trumpas grįžtamojo ryšio ciklas ir vienas atviras pokalbis nuverčia kalnus.',
+          why: 'Ne IT komandos suklumpa tada, kai atsineša 50 madingų žodžių vietoj to, kad tiesiog užrašytų vieną sąžiningą skaičių ant sienos.'
+        }
+      };
+
+      if (window.EXAM_TRAPS_POOL) {
+        window.EXAM_TRAPS_POOL.forEach(function (item) {
+          if (ltQuestions[item.id]) item.lt = ltQuestions[item.id];
+        });
+      }
 
       var state = {
         lang: 'en',

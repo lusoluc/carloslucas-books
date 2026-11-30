@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum operacijose ir administravime: sutramdyk kasdienį gaisrų gesinimą | Carlos Lucas</title>
+  <meta name="description" content="Kaip taikyti Scrum operacijose, klientų aptarnavime ir administravime esant kasdieniams skubiems gedimams: 2 savaičių Sprintas, 3 kliūtys, 3 taisyklės ir eskizas.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/">
+  <meta property="og:title" content="Scrum operacijose ir administravime: sutramdyk kasdienį gaisrų gesinimą">
+  <meta property="og:description" content="Kaip taikyti Scrum operacijose, klientų aptarnavime ir administravime esant kasdieniams skubiems gedimams: 2 savaičių Sprintas, 3 kliūtys, 3 taisyklės ir eskizas.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum ne IT komandoms (Carlos Lucas)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum operacijose ir administravime: sutramdyk kasdienį gaisrų gesinimą">
+  <meta name="twitter:description" content="Kaip taikyti Scrum operacijose, klientų aptarnavime ir administravime esant kasdieniams skubiems gedimams: 2 savaičių Sprintas, 3 kliūtys, 3 taisyklės ir eskizas.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum operacijose ir administravime: sutramdyk kasdienį gaisrų gesinimą",
+    "description": "Kaip taikyti Scrum operacijose, klientų aptarnavime ir administravime esant kasdieniams skubiems gedimams: 2 savaičių Sprintas, 3 kliūtys, 3 taisyklės ir eskizas.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/lt/scrum-paprastai/#glossary",
+      "name": "Scrum paprastai"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum paprastai",
+        "item": "https://carloslucas.de/lt/scrum-paprastai/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Operacijos ir administravimas",
+        "item": "https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami Scrum įrankiai ne IT komandoms">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Scrum naujienos ir praktiniai gidai">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-practice/operations-admin/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/operations-verwaltung/" lang="de">DE</a>
+          <a href="/es/scrum-practica/operaciones-administracion/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/operacoes-administracao/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <a href="/lt/scrum-paprastai/">Scrum paprastai</a> / <span>Operacijos ir administravimas</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum praktikoje · 3 sritis iš 10</span>
+          <h1>Scrum operacijose ir administravime: dviejų juostų tvarka vietoje kasdienio chaoso</h1>
+          <p class="article-lead">Per 5 išskleidžiamus blokus: kodėl operacijų skyriai skęsta skubiuose skambučiuose, kaip veikia 65/35 dviejų juostų lenta ir kaip sustabdyti klaidų ratą per dvi savaites.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Autorius Carlos Lucas · 2026 m. lapkričio 30 d. · 6 min. skaitymo · Operacijos ir administravimas</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Išskleisti visus 5 blokus</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animuotas lentos eskizas · Dviejų juostų operacijų lenta (65/35)</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pristabdyti animaciją</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animuotas lentos eskizas: Operacijų ir administravimo lenta</title>
+            <desc id="svg-spoke-desc">4 stulpelių dviejų juostų lenta: 1 juosta (65 %) susikaupusiems darbams ir priežasčių šalinimui, 2 juosta (35 %) kasdieniams gedimams ir skubiai pagalbai.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. EILĖJE</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. VYKDOMA (MAKS. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. LAUKIA KITŲ</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. BAIGTA</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">1 JUOSTA (65 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Vėlavimų</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">valymas ir</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">priežastys</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Sąskaitų šablonas</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Paruošta</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">18 kreditinių</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">12 uždaryta, 6 liko</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Tiekėjo sąrašas</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Tikrinami kodai</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Sutartis #204</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Teisėje 4 dienas</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">48 val. taisyklė</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Veikia nuo prm.</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">2 JUOSTA (35 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Kasdieniai</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">skubūs gaisrai</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">GAISRAS: Siunta #89</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Sustabdyta muitinėje</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Apsaugos taisyklė: Kasdieniai skubūs darbai telpa 35 % juostoje. Jei jos nebeužtenka, tai atvirai mato visi.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Eskizas:</strong> Atvira skiriamoji linija parodo tikrą balansą: 2 juosta sugeria kasdienius gaisrus, o 1 juosta kas dvi savaites panaikina jų priežastis.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Tikrasis skaudulys</span>
+              <span class="praxis-step-preview">Kasdienis gaisrų gesinimas suvalgo 100 % laiko, todėl tos pačios klaidos sugrįžta kiekvieną savaitę.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalės</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Pirmadienis, 8:30 ryte operacijų ir klientų aptarnavimo skyriuje. Pašto dėžutėje jau laukia keturiasdešimt neperskaitytų laiškų, aštuoniolika nebaigtų kreditinių sąskaitų velkasi iš praėjusio mėnesio, o du dideli klientai skambina dėl vėluojančių dokumentų.</p>
+            <p>Visi bėgioja gesindami šiandienos gaisrus. Niekas neturi nė dviejų ramių valandų sutvarkyti vieną sugadintą kainų šabloną, dėl kurio kas savaitę gimsta dešimt naujų klaidų.</p>
+            <p>Taip operacijų skyriai įstringa užburtame rate: kuo daugiau gaisrų gesiname šiandien, tuo mažiau lieka laiko pašalinti jų priežastį, ir tuo daugiau gaisrų kyla rytoj.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Konkretus 2 savaičių Sprinto pavyzdys</span>
+              <span class="praxis-step-preview">8 žmonių operacijų komanda: sumažinti 18 vėluojančių kreditinių sąskaitų iki nulio ir sutrumpinti tvirtinimą iki 48 valandų.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Žiūrėti planą</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretus Sprinto tikslas (1 ir 2 savaitės)</div>
+              <p>Iki kito penktadienio visos 18 senų kreditinių sąskaitų uždarytos, o vidutinis naujų sąskaitų tvirtinimo laikas sutrumpintas nuo 9 dienų iki 48 valandų.</p>
+            </div>
+            <p>Komanda atvirai padalija pajėgumus: <strong>65 % laiko</strong> skiria vėlavimų valymui ir priežasčių šalinimui, o <strong>35 %</strong> palieka kasdieniams skubiems atvejams (kaip aprašyta ir knygoje <em>The Number on the Wall</em>).</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Darbų paketas</th>
+                    <th>Ką darome konkrečiai</th>
+                    <th>Kas patikrinamai „baigta“ 2 savaitę</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Uždaryti 18 senų kreditinių</strong></td>
+                    <td>Susiskirstyti po 3, sutikrinti trūkstamus priedus ir išsiųsti patvirtinimus klientams.</td>
+                    <td>Visos 18 sąskaitų apskaitytos; klientai gavo patvirtinimus.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Sutvarkyti kainų šabloną</strong></td>
+                    <td>Panaikinti 3 klaidingas formules, dėl kurių kas savaitę kildavo 8-10 taisymų.</td>
+                    <td>Naujas šablonas patikrintas su buhalterija ir įkeltas visiems.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. 48 val. parašo taisyklė</strong></td>
+                    <td>Susitarti su finansais dėl aiškios tvirtinimo ribos ir žymėti datą ant kortelių.</td>
+                    <td>Taisyklė aktyvi; užstrigusios sąskaitos matomos iš karto.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. 3 klausimų skubumo filtras</strong></td>
+                    <td>Atskirti tikrą kliento gaisrą nuo „noriu dabar“ prašymų 2 juostoje.</td>
+                    <td>Kabo prie lentos; sumažėjo dirbtinių pertraukimų.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Kasdienių gaisrų juosta (35 %)</strong></td>
+                    <td>Skubūs siuntų strigimai, muitinė, klientų skambučiai tą pačią dieną.</td>
+                    <td>Skubūs atvejai išspręsti nesustabdant 1 juostos tikslo.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Patikrinamai užbaigta <a href="/lt/scrum-paprastai/#sprint-review">Peržiūroje</a>:</strong> Per 30 minučių peržiūrą su padalinio vadovu niekas negali pasiginčyti su skaičiais ant lentos: iš 18 vėluojančių sąskaitų liko 0, o per antrą savaitę naujų klaidų atsirado dvigubai mažiau.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. 3 didžiausios kliūtys praktikoje</span>
+              <span class="praxis-step-preview">Neplanuoti kasdieniai skambučiai, priklausomybė nuo kitų skyrių parašų ir baimė, kad „Scrum per lėtas kasdienybei“.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 kliūtys</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>1 kliūtis: Kasdieniai neplanuoti darbai.</strong> Jei suplanuosi 100 % savaitės į priekį, pirmas rimtesnis kliento gedimas antradienį sugriaus visą planą.</li>
+              <li><strong>2 kliūtis: Kiti skyriai vilkina atsakymus.</strong> Tavo komanda padaro savo dalį per valandą, bet byla penkias dienas guli pas teisininkus ar finansus.</li>
+              <li><strong>3 kliūtis: Viskas atrodo vienodai skubu.</strong> Be aiškaus filtro kiekvienas garsesnis el. laiškas su šauktuku nutraukia pradėtą darbą.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Trys praktiški taisyklių pritaikymai</span>
+              <span class="praxis-step-preview">Dviejų juostų 65/35 padalinimas, 3 klausimų skubumo filtras ir matomas „Laukia kitų“ stulpelis.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 taisyklės</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>1 taisyklė: Atvira dviejų juostų lenta (65/35)</h3>
+              <p>1 juosta skirta susikaupusiems darbams ir klaidų priežastims šalinti, 2 juosta - kasdieniams gaisrams. Taip komanda nebemeluoja sau apie realų laiką.</p>
+            </div>
+            <div class="rule-card">
+              <h3>2 taisyklė: 3 klausimų filtras prieš skubumą</h3>
+              <p>Prieš patekdamas į 2 juostą, prašymas turi atsakyti: ar šiandien realiai kenčia klientas, ar dega teisinis terminas, ar stovi kitas skyrius? Jei ne, jis eina į 1 stulpelį.</p>
+            </div>
+            <div class="rule-card">
+              <h3>3 taisyklė: Stulpelis „Laukia kitų“ su datomis</h3>
+              <p>Kiekviena kortelė, perduota kitam skyriui, gauna datą. Per <a href="/lt/scrum-paprastai/#daily-scrum">Daily</a> iš karto matyti tikrieji stabdžiai.</p>
+            </div>
+            <div class="note-box">
+              <strong>10 minučių pirmadienio testas:</strong> Pirmadienio rytą ant vieno popieriaus lapo užrašyk vieną tikrą skaičių - kiek vėluojančių užsakymų ar sąskaitų turite šiandien - ir pakabink ten, kur mato visa komanda.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Susijusios sąvokos ir praktiniai įrankiai</span>
+              <span class="praxis-step-preview">Greitos nuorodos į Scrum paprastai žodynėlį, nemokamus naršyklės įrankius ir susijusius gidus.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Nuorodos ir gidai</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Svarbiausios sąvokos „Scrum paprastai“ žodynėlyje (atsidaro iškart išskleistos):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/lt/scrum-paprastai/#transparenz" class="hub-chip">Skaidrumas</a>
+              <a href="/lt/scrum-paprastai/#wip-limit" class="hub-chip">WIP riba</a>
+              <a href="/lt/scrum-paprastai/#daily-scrum" class="hub-chip">Rytinis Daily</a>
+              <a href="/lt/scrum-paprastai/#impediment" class="hub-chip">Kliūtis</a>
+              <a href="/lt/scrum-paprastai/#sprint-review" class="hub-chip">Sprinto peržiūra</a>
+            </div>
+            <p><strong>Tinkami nemokami įrankiai ir praktiniai gidai:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/kanban-board/?lang=lt">Pirmadienio Kanban lenta</a>: Išbandyk 4 stulpelių lentą su WIP ribomis iš karto naršyklėje.</li>
+              <li><a href="/scrum-tools/flow-builder/?lang=lt">Procesų schemų kūrėjas (100 % lokaliai)</a>: Nubraižyk tvirtinimo ir perdavimo grandines, kad visi matytų strigimo vietas.</li>
+              <li><a href="/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/">Išsamus planas: Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais</a></li>
+              <li><a href="/lt/scrum-news/pirmadienio-kanban-wip-ribos/">Praktinis gidas: Pirmadienio Kanban ir WIP ribos</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų kaip gyvą istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių detalių komanda pamato, kas pasikeičia, kai krenta žalios ataskaitos ir ant sienos atsiranda tikrasis skaičius.</p>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Susipažinti su The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/scrum-paprastai/">&larr; Scrum paprastai</a>
+          <a href="/lt/scrum-praktika/pardavimai/">Kita sritis: 4. Pardavimai ir verslo plėtra &rarr;</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir praktiniai gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-practice/operations-admin/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/operations-verwaltung/" lang="de">DE</a>
+          <a href="/es/scrum-practica/operaciones-administracion/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/operacoes-administracao/" lang="pt-PT">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Kompaktiškas vaizdas" : "Išskleisti visus 5 blokus";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Paleisti animaciją" : "Pristabdyti animaciją";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum renginių organizavime: ramus pasirengimas nepajudinamai renginio datai | Carlos Lucas</title>
+  <meta name="description" content="Kaip Scrum padeda renginių ir parodų komandoms esant nepajudinamai datai: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 taisyklės ir lentos eskizas.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-11-30">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/">
+  <meta property="og:title" content="Scrum renginių organizavime: ramus pasirengimas nepajudinamai renginio datai">
+  <meta property="og:description" content="Kaip Scrum padeda renginių ir parodų komandoms esant nepajudinamai datai: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 taisyklės ir lentos eskizas.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum ne IT komandoms (Carlos Lucas)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum renginių organizavime: ramus pasirengimas nepajudinamai renginio datai">
+  <meta name="twitter:description" content="Kaip Scrum padeda renginių ir parodų komandoms esant nepajudinamai datai: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 taisyklės ir lentos eskizas.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130">
+
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrum renginių organizavime: ramus pasirengimas nepajudinamai renginio datai",
+    "description": "Kaip Scrum padeda renginių ir parodų komandoms esant nepajudinamai datai: 2 savaičių Sprinto pavyzdys, 3 kliūtys, 3 taisyklės ir lentos eskizas.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "isPartOf": {
+      "@type": "DefinedTermSet",
+      "@id": "https://carloslucas.de/lt/scrum-paprastai/#glossary",
+      "name": "Scrum paprastai"
+    },
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scrum paprastai",
+        "item": "https://carloslucas.de/lt/scrum-paprastai/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Renginių organizavimas",
+        "item": "https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/?lang=lt" title="Nemokami Scrum įrankiai ne IT komandoms">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Scrum naujienos ir praktiniai gidai">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-practice/event-management/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/event-management/" lang="de">DE</a>
+          <a href="/es/scrum-practica/gestion-eventos/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/gestao-eventos/" lang="pt-PT">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <a href="/lt/scrum-paprastai/">Scrum paprastai</a> / <span>Renginių organizavimas</span>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Scrum praktikoje · 6 sritis iš 10</span>
+          <h1>Scrum renginių ir parodų organizavime: suvaldyk paskutinės savaitės chaosą</h1>
+          <p class="article-lead">Per 5 išskleidžiamus blokus: kodėl visi renginiai užbaigiami nemiegant paskutinę naktį, kaip Sprintai atgal nuo datos apsaugo spaudą ir kodėl 10 min. rytinis ratas išgelbėja partnerių derinimą.</p>
+          <div class="article-meta-bar">
+            <span class="article-meta">Autorius Carlos Lucas · 2026 m. lapkričio 30 d. · 6 min. skaitymo · Renginių organizavimas</span>
+            <button type="button" class="fold-all-btn" id="fold-all-btn" aria-expanded="false">Išskleisti visus 5 blokus</button>
+          </div>
+        </header>
+
+        <figure class="sketch-figure" id="spoke-sketch">
+          <div class="sketch-head">
+            <span class="sketch-label">Animuotas lentos eskizas · Renginio ir parodos lenta atgal nuo datos</span>
+            <button type="button" class="anim-toggle-btn" id="anim-toggle-btn" aria-pressed="false">Pristabdyti animaciją</button>
+          </div>
+          <svg viewBox="0 0 880 300" role="img" aria-labelledby="svg-spoke-title svg-spoke-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-spoke-title">Animuotas lentos eskizas: Renginių ir parodų organizavimo lenta</title>
+            <desc id="svg-spoke-desc">4 stulpelių renginių lenta (Planuojama, Vykdoma maks. 3, Partneriai/Tiekėjai, Patvirtinta) ir atskira juosta nepajudinamiems spaudos bei erdvės terminams.</desc>
+
+            <rect x="8" y="8" width="864" height="284" rx="4" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.5" />
+
+            <rect x="148" y="24" width="166" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="231" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">1. EILĖJE</text>
+
+            <rect x="322" y="24" width="174" height="30" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="409" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">2. VYKDOMA (MAKS. 3)</text>
+
+            <rect x="504" y="24" width="178" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="593" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">3. PARTNERIAI / SALĖ</text>
+
+            <rect x="690" y="24" width="164" height="30" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.6" />
+            <text x="772" y="43" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2A4A">4. PATVIRTINTA</text>
+
+            <rect x="24" y="62" width="116" height="106" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.8" />
+            <text x="34" y="86" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">1 JUOSTA (70 %)</text>
+            <text x="34" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Programa,</text>
+            <text x="34" y="119" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">stendas ir</text>
+            <text x="34" y="136" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">dalyviai</text>
+
+            <rect x="148" y="62" width="166" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="62" width="174" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="62" width="178" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="62" width="164" height="106" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <path d="M160 74 L300 73 L301 110 L159 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="169" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Dalyvių kortelės</text>
+            <text x="169" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Sąrašas 90 %</text>
+
+            <path d="M334 74 L484 73 L485 112 L333 113 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Scenos garsas</text>
+            <text x="343" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Planas tikrinamas</text>
+
+            <path d="M334 122 L484 121 L485 158 L333 159 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="343" y="138" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">QR programa</text>
+            <text x="343" y="151" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Testas telefone</text>
+
+            <g class="svg-wait-card">
+              <path d="M516 74 L670 73 L671 114 L515 115 Z" fill="#FAF6F0" stroke="#9B1B20" stroke-width="1.6" stroke-dasharray="4 2" />
+              <text x="525" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">Pranešėjas #4</text>
+              <text x="525" y="104" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Skaidrės 3 d. vėl.</text>
+            </g>
+
+            <path d="M702 74 L842 73 L843 110 L701 111 Z" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.5" />
+            <text x="711" y="90" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Maitinimo sutartis</text>
+            <text x="711" y="103" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5A5A5A">Pasirašyta</text>
+
+            <line class="svg-barrier-flow" x1="24" y1="178" x2="854" y2="178" stroke="#9B1B20" stroke-width="2.2" stroke-dasharray="10 6" />
+
+            <rect x="24" y="188" width="116" height="72" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+            <text x="34" y="210" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">2 JUOSTA (30 %)</text>
+            <text x="34" y="227" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#2B2B2B">Nepajudinami</text>
+            <text x="34" y="243" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A5A5A">terminai</text>
+
+            <rect x="148" y="188" width="166" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="322" y="188" width="174" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="504" y="188" width="178" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+            <rect x="690" y="188" width="164" height="72" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.4" />
+
+            <g class="svg-urgent-card">
+              <path d="M330 200 L476 199 L477 246 L329 247 Z" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.8" />
+              <text x="339" y="218" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9B1B20">FIKSUOTA: Spauda</text>
+              <text x="339" y="233" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="9.5" fill="#2B2B2B">Galutinis 16:00</text>
+            </g>
+
+            <text x="440" y="279" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B2A4A">Renginio taisyklė: Likus 10 dienų iki renginio įvedamas turinio užšaldymas; visi pakeitimai tik mainais į kitą darbą.</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>Eskizas:</strong> Fiksuoti terminai aiškiai matomi 2 juostoje, o 3 stulpelis neleidžia tiekėjams, pranešėjams ar spaudai tyliai vėluoti.</figcaption>
+        </figure>
+
+        <details class="praxis-fold" id="schmerzpunkt" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">1. Tikrasis skaudulys</span>
+              <span class="praxis-step-preview">Renginio data nepajudinama, pranešėjai siunčia skaidres paskutinę naktį, o rėmėjai nori dar vieno stendo likus dviem dienoms.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Detalės</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Likus septynioms dienoms iki 300 svečių konferencijos ar parodos. Du pranešėjai dar neatsiuntė pristatymų, spaudos failas laukia naujo rėmėjo logotipo, o maitinimo tiekėjas tik ką pakeitė kėdžių išdėstymo terminą. Komanda dirba po dvylika valandų ir meldžiasi, kad nieko nepamirštų.</p>
+            <p>Renginių srityje negali pasakyti „nukelkime konferenciją į kitą ketvirtadienį“. Data akmeninė, o kiekviena pavėluota smulkmena iš išorinio partnerio sukelia domino efektą.</p>
+            <p>Būtent todėl trumpas 2 savaičių Sprintų ritmas (o paskutinę savaitę - kasdienės 10 min. patikros) paverčia paskutinės nakties paniką ramia, kontroliuojama seka.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="sprint-beispiel">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">2. Konkretus 2 savaičių Sprinto pavyzdys</span>
+              <span class="praxis-step-preview">5 žmonių renginių komanda: uždaryti visus spaudos, garso ir registracijos darbus likus 14 dienų iki renginio.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Žiūrėti planą</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="sprint-goal-box">
+              <div class="sprint-goal-label">Konkretus Sprinto tikslas (1 ir 2 savaitės)</div>
+              <p>Iki kito penktadienio visi spaudos failai perduoti spaustuvei, techninis salės planas patvirtintas su garso komanda, o skaitmeninė QR programa išbandyta telefone.</p>
+            </div>
+            <p>70 % laiko skiriama renginio paketams užbaigti iki galo; 30 % aiškiai saugoma nepajudinamiems spaudos, salės ir saugos terminams.</p>
+            <div class="table-wrap">
+              <table class="editorial-table">
+                <thead>
+                  <tr>
+                    <th>Darbų paketas</th>
+                    <th>Ką darome konkrečiai</th>
+                    <th>Kas patikrinamai „baigta“ 2 savaitę</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Visi spaudos failai ir QR programa</strong></td>
+                    <td>Sujungti stendų maketus, uždėti nuolatinius SVG QR kodus programai ir perduoti spaustuvei.</td>
+                    <td>Spaustuvė patvirtino failus ir atvežimo laiką.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Techninis salės ir garso planas</strong></td>
+                    <td>Suderinti mikrofonus, ekranus, elektros taškus ir montavimo grafiką su salės techniku.</td>
+                    <td>Pasirašytas 1 puslapio techninis planas; generalinės repeticijos laikas fiksuotas.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Pranešėjų skaidrių surinkimas</strong></td>
+                    <td>Išsiųsti paprastą priminimą su griežtu terminu likus 5 dienoms ir patikrinti formatus.</td>
+                    <td>Visi pristatymai patikrinti pagrindiniame kompiuteryje; paruošta atsarginė USB kopija.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Dalyvių registracijos repeticija</strong></td>
+                    <td>Išbandyti kortelių spausdinimą ir skenavimą su 10 bandomųjų bilietų.</td>
+                    <td>1 dalyvio įregistravimas trunka mažiau nei 20 sekundžių.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Nepajudinamų terminų juosta (30 %)</strong></td>
+                    <td>Salės raktai, maitinimo galutinis svečių skaičius, apsaugos sąrašai.</td>
+                    <td>Visi išoriniai terminai įvykdyti be skubių priemokų.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Patikrinamai užbaigta <a href="/lt/scrum-paprastai/#sprint-review">Peržiūroje</a>:</strong> Likus savaitei iki renginio komanda per 30 minučių atlieka sausą repeticiją: patikrina QR kodą, atidaro kiekvieno pranešėjo failą ir įsitikina, kad jokių „staigmenų“ nebeliko.</p>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="huerde">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">3. 3 didžiausios kliūtys praktikoje</span>
+              <span class="praxis-step-preview">Nepajudinama renginio data, nepunktualūs išoriniai pranešėjai bei rėmėjai ir vėlyvi vadovybės norai.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 kliūtys</span>
+          </summary>
+          <div class="praxis-body">
+            <ul>
+              <li><strong>1 kliūtis: Nepajudinama data.</strong> Renginio nenukelsi, todėl klaidos ir vėlavimai kaupiasi link paskutinės nakties.</li>
+              <li><strong>2 kliūtis: Dešimtys išorinių partnerių.</strong> Pranešėjai, spaustuvės, garso technikai ir rėmėjai dirba savo tempu ir dažnai pamiršta atsakyti.</li>
+              <li><strong>3 kliūtis: Paskutinės minutės norai.</strong> „O gal dar pridėkime vieną stendą?“ likus 48 valandoms sugriauna visą logistiką.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="anpassung">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">4. Trys praktiški taisyklių pritaikymai</span>
+              <span class="praxis-step-preview">Planavimas atgal nuo datos, 10 dienų užšaldymo riba ir kasdienė 10 min. partnerių patikra paskutinę savaitę.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 taisyklės</span>
+          </summary>
+          <div class="praxis-body">
+            <div class="rule-card">
+              <h3>1 taisyklė: Sprintai skaičiuojami atgal nuo datos</h3>
+              <p>Paskutinis Sprintas prieš renginį skirtas tik patikrai ir repeticijai, o visi spaudos darbai privalo būti baigti likus bent 2 savaitėms.</p>
+            </div>
+            <div class="rule-card">
+              <h3>2 taisyklė: 10 dienų turinio užšaldymas</h3>
+              <p>Likus 10 dienų įvedama griežta <a href="/lt/scrum-paprastai/#timeboxing">laiko riba</a>: bet koks naujas prašymas priimamas tik tada, kai užsakovas aiškiai pasako, ko atsisakome.</p>
+            </div>
+            <div class="rule-card">
+              <h3>3 taisyklė: 10 min. partnerių patikra</h3>
+              <p>Paskutinę savaitę kiekvieną rytą per <a href="/lt/scrum-paprastai/#daily-scrum">Daily</a> patikriname tik 3 stulpelį: kas iš išorinių tiekėjų šiandien privalo atsakyti.</p>
+            </div>
+            <div class="note-box">
+              <strong>10 minučių pirmadienio testas:</strong> Surašyk visus artėjančio renginio išorinius tiekėjus ir pranešėjus į vieną 3 stulpelio sąrašą su tiksliomis datomis, nuo kada lauki atsakymo.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold" id="links">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">5. Susijusios sąvokos ir praktiniai įrankiai</span>
+              <span class="praxis-step-preview">Greitos nuorodos į Scrum paprastai žodynėlį, nemokamus naršyklės įrankius ir susijusius gidus.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Nuorodos ir gidai</span>
+          </summary>
+          <div class="praxis-body">
+            <p><strong>Svarbiausios sąvokos „Scrum paprastai“ žodynėlyje (atsidaro iškart išskleistos):</strong></p>
+            <div class="hub-chip-row">
+              <a href="/lt/scrum-paprastai/#sprint" class="hub-chip">Sprintas</a>
+              <a href="/lt/scrum-paprastai/#timeboxing" class="hub-chip">Laiko rėmas</a>
+              <a href="/lt/scrum-paprastai/#definition-of-done" class="hub-chip">Baigtumo kriterijai</a>
+              <a href="/lt/scrum-paprastai/#stakeholder" class="hub-chip">Užsakovai</a>
+              <a href="/lt/scrum-paprastai/#daily-scrum" class="hub-chip">Rytinis Daily</a>
+            </div>
+            <p><strong>Tinkami nemokami įrankiai ir praktiniai gidai:</strong></p>
+            <ul class="tool-bridge-list">
+              <li><a href="/scrum-tools/qr-generator/?lang=lt">Saugus QR kodų generatorius renginiams</a>: Sukurk nuolatinius QR kodus programai, žemėlapiui ar Wi-Fi be prenumeratos spąstų.</li>
+              <li><a href="/scrum-tools/daily-timer/?lang=lt">15 min. Daily laikmatis</a>: Pagreitink rytinę partnerių ir logistikos patikrą renginio savaitę.</li>
+              <li><a href="/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/">Praktinis gidas: Kaip išvengti neveikiančių QR kodų parodoje</a></li>
+              <li><a href="/scrum-tools/kanban-board/?lang=lt">Renginio Kanban lenta</a>: Valdyk visus stendo ir programos darbus viename ekrane.</li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų kaip gyvą istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių detalių komanda pamato, kas pasikeičia, kai krenta žalios ataskaitos ir ant sienos atsiranda tikrasis skaičius.</p>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Susipažinti su The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/scrum-paprastai/">&larr; Scrum paprastai</a>
+          <a href="/lt/scrum-praktika/gamyba-inzinerija/">Kita sritis: 7. Gamyba ir inžinerija &rarr;</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir praktiniai gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/?lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-practice/event-management/" lang="en">EN</a>
+          <a href="/de/scrum-praxis/event-management/" lang="de">DE</a>
+          <a href="/es/scrum-practica/gestion-eventos/" lang="es-ES">ES</a>
+          <a href="/pt/scrum-pratica/gestao-eventos/" lang="pt-PT">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var folds = Array.prototype.slice.call(document.querySelectorAll('.praxis-fold'));
+      var foldAllBtn = document.getElementById('fold-all-btn');
+      var animBtn = document.getElementById('anim-toggle-btn');
+      var sketch = document.getElementById('spoke-sketch');
+      var allOpen = false;
+
+      if (foldAllBtn) {
+        foldAllBtn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          folds.forEach(function (f, idx) {
+            if (allOpen) f.setAttribute('open', '');
+            else if (idx === 0) f.setAttribute('open', '');
+            else f.removeAttribute('open');
+          });
+          foldAllBtn.textContent = allOpen ? "Kompaktiškas vaizdas" : "Išskleisti visus 5 blokus";
+          foldAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        });
+      }
+
+      if (animBtn && sketch) {
+        animBtn.addEventListener('click', function () {
+          var paused = sketch.classList.toggle('is-paused');
+          animBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+          animBtn.textContent = paused ? "Paleisti animaciją" : "Pristabdyti animaciją";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

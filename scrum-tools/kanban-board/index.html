@@ -29,7 +29,7 @@
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "All",
     "isAccessibleForFree": true,
-    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT"],
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT", "lt"],
     "author": {
       "@type": "Person",
       "@id": "https://carloslucas.de/#author",
@@ -346,6 +346,7 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
       </div>
     </div>
@@ -485,8 +486,9 @@
           <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
           <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
           <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
         </div>
-        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT</span>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
       </div>
     </div>
   </footer>
@@ -527,6 +529,13 @@
             { col: 'waiting', title: 'Desalfandegamento fornecedor #412', owner: 'Logística', color: 'amber' },
             { col: 'todo', title: 'Atualizar lista de passagem de sexta-feira', owner: 'Amanda', color: 'navy' },
             { col: 'done', title: 'Assinalar paragem VIP no quadro', owner: 'Janet', color: 'slate' }
+          ],
+          lt: [
+            { col: 'doing', title: '38 vėluojančios kruizinių laivų detalių užklausos', owner: 'George', color: 'red' },
+            { col: 'doing', title: 'Patvirtinti kompresoriaus siuntą į Biskajos įlanką', owner: 'Claire', color: 'green' },
+            { col: 'waiting', title: 'Tiekėjo muitinės procedūra #412', owner: 'Logistika', color: 'amber' },
+            { col: 'todo', title: 'Atnaujinti penktadienio perdavimo sąrašą', owner: 'Amanda', color: 'navy' },
+            { col: 'done', title: 'Pažymėti VIP laivo prastovą pagrindinėje lentoje', owner: 'Janet', color: 'slate' }
           ]
         },
         procurement: {
@@ -553,6 +562,12 @@
             { col: 'waiting', title: 'Aprovação de cláusula contratual', owner: 'Jurídico', color: 'red' },
             { col: 'todo', title: 'Rever lista anual de segurança', owner: 'Rui', color: 'slate' },
             { col: 'done', title: 'Fechar concurso de transporte Q4', owner: 'Ana', color: 'green' }
+          ],
+          lt: [
+            { col: 'doing', title: 'Palyginti 3 pakuočių tiekėjų pasiūlymus', owner: 'Aistė', color: 'navy' },
+            { col: 'waiting', title: 'Sutarties punkto derinimas', owner: 'Teisė', color: 'red' },
+            { col: 'todo', title: 'Atnaujinti metinį saugos audito sąrašą', owner: 'Mantas', color: 'slate' },
+            { col: 'done', title: 'Užbaigti Q4 krovinių pervežimo konkursą', owner: 'Aistė', color: 'green' }
           ]
         },
         hr: {
@@ -579,9 +594,15 @@
             { col: 'waiting', title: 'Preparar posto de trabalho para segunda-feira', owner: 'Suporte', color: 'amber' },
             { col: 'todo', title: 'Simplificar plano de integração em 1 página', owner: 'Tomás', color: 'navy' },
             { col: 'done', title: 'Publicar anúncio sem jargão', owner: 'Sara', color: 'slate' }
+          ],
+          lt: [
+            { col: 'doing', title: 'Suderinti baigiamąjį pokalbį dėl aptarnavimo vadovo', owner: 'Ieva', color: 'green' },
+            { col: 'waiting', title: 'Darbo vietos paruošimas naujokui pirmadieniui', owner: 'IT pagalba', color: 'amber' },
+            { col: 'todo', title: 'Supaprastinti 1 puslapio įvedimo planą', owner: 'Tomas', color: 'navy' },
+            { col: 'done', title: 'Paskelbti darbo skelbimą paprasta kalba', owner: 'Ieva', color: 'slate' }
           ]
         },
-        empty: { en: [], de: [], es: [], pt: [] }
+        empty: { en: [], de: [], es: [], pt: [], lt: [] }
       };
 
       var uiDict = {
@@ -668,6 +689,27 @@
           bridgeTitle: 'Combina este quadro com uma Daily de 15 minutos',
           bridgeBody: 'Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), um quadro honesto na parede acaba com meses de relatórios pintados de verde.',
           bridgeTimer: 'Abrir temporizador Daily', bridgeSample: 'Ler Capítulo 1 (EN)', backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt', eyebrow: '6 įrankis · Daily ir dirbtuvių Kanban lenta',
+          title: 'Pirmadienio ryto Kanban lenta mažoms komandoms',
+          lead: 'Sukurta 15 minučių Daily per ekrano dalijimąsi, dirbtuvėms ir komandos sienai prieš perkant sudėtingas sistemas. Atvira pastaba: ši lenta neturi serverio ir gyvo kelių kompiuterių sinchronizavimo; atnaujinimais dalinkis vieno paspaudimo nuoroda, CSV (Excel) arba tekstu.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          lblTpl: 'Šablonas:', tplService: 'Detalės ir aptarnavimas', tplProc: 'Pirkimai ir tiekimas', tplHr: 'Personalas ir atranka', tplEmpty: 'Tuščia lenta',
+          lblWip: 'WIP riba:', btnShare: 'Kopijuoti lentos nuorodą', btnCsv: 'Eksportuoti CSV', btnImp: 'Įkelti tekstą / CSV', btnPrint: 'Spausdinti',
+          copied: 'Lentos nuoroda nukopijuota!',
+          lblImport: 'Įklijuok CSV eilutes (Stulpelis;Pavadinimas;Atsakingas;Spalva), kad atkurtum lentą be failų ribojimų:', btnRunImp: 'Įkelti į lentą',
+          phTitle: 'Nauja kortelė (pvz., Išspręsti 38 vėluojančias užklausas)', phOwner: 'Atsakingas / Komanda', btnAdd: 'Pridėti kortelę',
+          colTodo: 'Užduotys (Backlog)', colDoing: 'Vykdoma', colWait: 'Laukiama...', colDone: 'Atlikta (Done)',
+          wipWarn: 'Viršyta WIP riba: pirmiausia užbaik pradėtus darbus.',
+          trustH: 'Kodėl pradėti čia prieš perkant sudėtingą programinę įrangą?',
+          tc1H: 'Sąžininga paskirtis (ekrano dalijimasis ir siena)', tc1P: 'Jokios debesies duomenų bazės, jokio prisijungimo ir jokio sinchronizavimo tarp kelių kompiuterių. Sukurta 15 minučių Daily susitikimui ekrane ar projektoriuje.',
+          tc2H: 'Spalvos + WIP riba = aiškumas akimirksniu', tc2P: 'Tempk korteles tarp stulpelių, skubius trikdžius žymėk raudonai, o WIP riba iškart įspės, kai vienu metu pradedama per daug darbų.',
+          tc3H: 'Saugus dalijimasis už įmonės ugniasienės', tc3P: 'Jokių slapukų ir jokio sekimo. Dalinkis momentine nuoroda komandos pokalbyje, eksportuok standartinį Excel CSV arba įklijuok paprastą tekstą.',
+          bridgeTitle: 'Derink šią lentą su 15 minučių Daily',
+          bridgeBody: 'Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) viena sąžininga lenta ant sienos užbaigia mėnesius trukusias mandagias žalias ataskaitas.',
+          bridgeTimer: 'Atidaryti 15 min. Daily laikmatį', bridgeSample: 'Skaityti 1 skyriaus ištrauką (EN)', backTools: 'Visi nemokami įrankiai'
         }
       };
 
