@@ -36,113 +36,67 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=20261130">
 
-  <!-- Structured Data: Person, Book, FAQPage -->
+  <!-- Structured Data: Person, Book -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://carloslucas.de/#author",
-        "name": "Carlos Lucas",
-        "url": "https://carloslucas.de/",
-        "description": "Author of The Number on the Wall. Over three decades moving between business and technology, helping teams outside IT test practical ways of working.",
-        "homeLocation": {
-          "@type": "Place",
-          "name": "Hamburg, Germany"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/it-for-humans/",
-          "https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm"
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/",
+      "description": "Author of The Number on the Wall. Over three decades moving between business and technology, helping teams outside IT test practical ways of working.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Hamburg, Germany"
       },
-      {
-        "@type": "Book",
-        "@id": "https://carloslucas.de/#book",
-        "name": "The Number on the Wall",
-        "alternateName": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
-        "author": {
-          "@id": "https://carloslucas.de/#author"
-        },
-        "url": "https://carloslucas.de/",
-        "image": "https://carloslucas.de/assets/cover-the-number-on-the-wall.jpg",
-        "inLanguage": "en",
-        "bookEdition": "First Edition",
-        "genre": [
-          "Business Novel",
-          "Management",
-          "Agile and Scrum"
-        ],
-        "about": [
-          "Scrum beyond IT",
-          "Agile for non-IT teams",
-          "Operations management",
-          "Visual management"
-        ],
-        "description": "Set at a spare parts desk in Hamburg, The Number on the Wall pairs a business novel with a plain-English Field Guide showing teams outside IT how to put Scrum to work without software jargon.",
-        "workExample": [
-          {
-            "@type": "Book",
-            "bookFormat": "https://schema.org/Paperback",
-            "bookEdition": "First Edition",
-            "isbn": "9798146680767",
-            "name": "The Number on the Wall (Paperback)"
-          },
-          {
-            "@type": "Book",
-            "bookFormat": "https://schema.org/EBook",
-            "name": "The Number on the Wall (Kindle Edition)"
-          }
-        ]
+      "sameAs": [
+        "https://www.linkedin.com/in/it-for-humans/",
+        "https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall",
+      "alternateName": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "author": {
+        "@id": "https://carloslucas.de/#author"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://carloslucas.de/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can Scrum actually work outside IT?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Scrum has very little to do with writing code. At its core, it is a simple discipline for facing messy, changing work in short cycles: make the real backlog visible, focus on what matters most this week, review honest results, and adjust before months go by. Teams in operations, spare parts, customer service, finance, and administration use these habits every day."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is The Number on the Wall a novel or a textbook?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is both. The main part of the book is a story set at a spare parts desk in Hamburg, following George and his colleagues as they stop colouring status reports green and figure out a better way to work. At the back, a concise Field Guide turns the lessons from the story into plain, step-by-step notes you can try with your own team on Monday morning."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Who should read this book?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Team leads, department heads, operations managers, and anyone outside IT who is tired of polite meetings that hide real problems. Readers who enjoyed The Phoenix Project, The Goal, or The Five Dysfunctions of a Team will feel right at home. Scrum Masters and Agile Coaches also use it as a practical gift for sceptical business colleagues."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is \"the Number on the Wall\"?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is the one uncomfortable fact a team finally stops hiding behind green status slides, represented on the cover by a red 38 pinned to a plain index card. Putting that number in plain sight ends the polite fiction, lowers the tension in the room, and lets everyone focus on fixing the actual problem."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will there be translations or a sequel?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The English First Edition comes out first, with German, Spanish, and Portuguese editions planned after launch. A sequel, More Trouble Ahead, is also in the works and follows what happens when one team's new habits collide with the rest of the company. Readers on the list at carloslucas.de/newsletter hear about both first."
-            }
-          }
-        ]
-      }
-    ]
-  }
+      "url": "https://carloslucas.de/",
+      "image": "https://carloslucas.de/assets/cover-the-number-on-the-wall.jpg",
+      "inLanguage": "en",
+      "bookEdition": "First Edition",
+      "genre": [
+        "Business Novel",
+        "Management",
+        "Agile and Scrum"
+      ],
+      "about": [
+        "Scrum beyond IT",
+        "Agile for non-IT teams",
+        "Operations management",
+        "Visual management"
+      ],
+      "description": "Set at a spare parts desk in Hamburg, The Number on the Wall pairs a business novel with a plain-English Field Guide showing teams outside IT how to put Scrum to work without software jargon.",
+      "workExample": [
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/Paperback",
+          "bookEdition": "First Edition",
+          "isbn": "9798146680767",
+          "name": "The Number on the Wall (Paperback)"
+        },
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/EBook",
+          "name": "The Number on the Wall (Kindle Edition)"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -345,46 +299,6 @@
       </div>
     </section>
 
-    <!-- ==================================================================
-         PRACTICAL FAQ (Editorial Ledger for Readers, Google & LLMs)
-         ================================================================== -->
-    <section id="faq" class="faq-band" aria-labelledby="faq-heading">
-      <div class="container">
-        <div class="faq-grid">
-          <div class="faq-intro">
-            <h2 id="faq-heading">Scrum Beyond IT: Frequently Asked Questions</h2>
-            <p>Straight answers about the book, who it is written for, and how Scrum fits into everyday work outside software.</p>
-          </div>
-
-          <div class="faq-entries">
-            <article class="faq-entry">
-              <h3>Can Scrum actually work outside IT?</h3>
-              <p>Yes. Scrum has very little to do with writing code. At its core, it is a simple discipline for facing messy, changing work in short cycles: make the real backlog visible, focus on what matters most this week, review honest results, and adjust before months go by. Teams in operations, spare parts, customer service, finance, and administration use these habits every day.</p>
-            </article>
-
-            <article class="faq-entry">
-              <h3>Is <em>The Number on the Wall</em> a novel or a textbook?</h3>
-              <p>It is both. The main part of the book is a story set at a spare parts desk in Hamburg, following George and his colleagues as they stop colouring status reports green and figure out a better way to work. At the back, a concise Field Guide turns the lessons from the story into plain, step-by-step notes you can try with your own team on Monday morning.</p>
-            </article>
-
-            <article class="faq-entry">
-              <h3>Who should read this book?</h3>
-              <p>Team leads, department heads, operations managers, and anyone outside IT who is tired of polite meetings that hide real problems. Readers who enjoyed <em>The Phoenix Project</em>, <em>The Goal</em>, or <em>The Five Dysfunctions of a Team</em> will feel right at home. Scrum Masters and Agile Coaches also use it as a practical gift for sceptical business colleagues.</p>
-            </article>
-
-            <article class="faq-entry">
-              <h3>What is "the Number on the Wall"?</h3>
-              <p>It is the one uncomfortable fact a team finally stops hiding behind green status slides, represented on the cover by a red 38 pinned to a plain index card. Putting that number in plain sight ends the polite fiction, lowers the tension in the room, and lets everyone focus on fixing the actual problem.</p>
-            </article>
-
-            <article class="faq-entry">
-              <h3>Will there be translations or a sequel?</h3>
-              <p>Yes. The English First Edition comes out first, with German, Spanish, and Portuguese editions planned after launch. A sequel, <em>More Trouble Ahead</em>, is also in the works and follows what happens when one team's new habits collide with the rest of the company. Readers on the list at <a href="/newsletter">carloslucas.de/newsletter</a> hear about both first.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- ==================================================================
          BOOK 2 TEASER: MORE TROUBLE AHEAD

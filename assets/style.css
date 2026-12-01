@@ -849,6 +849,10 @@ li {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+.sequel-band + .sequel-band {
+  border-top: 0;
+}
+
 .sequel-grid {
   display: grid;
   grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
