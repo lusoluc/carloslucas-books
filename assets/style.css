@@ -42,11 +42,11 @@ html {
 }
 
 body {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   background-color: var(--bg-paper);
   color: var(--text-main);
-  font-size: 1.08rem;
-  line-height: 1.75;
+  font-size: 1.02rem;
+  line-height: 1.72;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -258,11 +258,17 @@ main {
   flex: 1;
 }
 
-/* Typography */
+/* Typography: Clear 2-role editorial pairing (Headings & book quotes Serif, all body & UI Sans-Serif) */
 h1, h2, h3 {
   font-family: var(--font-serif);
   color: var(--brand-navy);
   font-weight: 700;
+}
+
+blockquote,
+.book-quotes-item em,
+.quote-line {
+  font-family: var(--font-serif);
 }
 
 h1 {
