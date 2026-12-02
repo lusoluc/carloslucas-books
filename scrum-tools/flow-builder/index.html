@@ -405,6 +405,10 @@
       height: auto;
       display: inline-block;
     }
+    .fb-svg-wrap svg.is-wide {
+      max-width: none;
+      text-align: left;
+    }
     .trust-section {
       margin-top: 2.25rem;
       padding-top: 1.5rem;
@@ -1161,15 +1165,16 @@
         diagramType: 'activity',
         swimlanes: false,
         steps: [],
+        seqMeta: null,
         nextId: 1,
         dragIndex: null,
         dragPaletteType: null
       };
 
       function accentForType(type) {
-        if (type === 'decision' || type === 'wait' || type === 'trans' || type === 'link' || type === 'rel' || type === 'cloud') return 'amber';
+        if (type === 'decision' || type === 'wait' || type === 'note' || type === 'blockElse' || type === 'trans' || type === 'link' || type === 'rel' || type === 'cloud') return 'amber';
         if (type === 'repeat' || type === 'end' || type === 'reply' || type === 'ucase' || type === 'db' || type === 'tick') return 'green';
-        if (type === 'handoff') return 'red';
+        if (type === 'handoff' || type === 'blockStart') return 'red';
         return 'navy';
       }
 
@@ -1182,7 +1187,9 @@
             owner: s.owner || '',
             from: s.from || '',
             to: s.to || '',
-            noBranch: s.noBranch || ''
+            noBranch: s.noBranch || '',
+            blockKind: s.blockKind || '',
+            notePos: s.notePos || ''
           };
         });
       }
@@ -1248,13 +1255,59 @@
             }
           });
         } else if (dt === 'sequence') {
+          var sm = state.seqMeta;
+          if (sm && sm.autonumber) lines.push('autonumber');
+          if (sm && sm.participants && sm.participants.length) {
+            var curBox = -1;
+            sm.participants.forEach(function (p) {
+              var bIdx = typeof p.boxIndex === 'number' ? p.boxIndex : -1;
+              if (bIdx !== curBox) {
+                if (curBox !== -1) lines.push('end box');
+                if (bIdx !== -1 && sm.boxes && sm.boxes[bIdx]) {
+                  var bx = sm.boxes[bIdx];
+                  var col = bx.color ? (' ' + bx.color) : '';
+                  lines.push('box "' + (bx.label || 'Group').replace(/"/g, "'") + '"' + col);
+                }
+                curBox = bIdx;
+              }
+              var kw = p.kind === 'actor' ? 'actor' : 'participant';
+              var pref = curBox !== -1 ? '  ' : '';
+              if (p.label && p.label !== p.id) {
+                lines.push(pref + kw + ' "' + p.label.replace(/"/g, "'") + '" as ' + p.id);
+              } else {
+                lines.push(pref + kw + ' ' + p.id);
+              }
+            });
+            if (curBox !== -1) lines.push('end box');
+          }
+          var pIndent = 0;
           state.steps.forEach(function (s) {
+            if (s.type === 'blockElse' || s.type === 'blockEnd') pIndent = Math.max(0, pIndent - 1);
+            var pad = '';
+            for (var k = 0; k < pIndent; k++) pad += '  ';
             var a = cleanId(s.from, 'A');
             var b = cleanId(s.to, 'B');
-            if (s.type === 'wait') lines.push('... ' + s.label + ' ...');
-            else if (s.type === 'repeat') lines.push('loop ' + s.label + '\n  ' + a + ' -> ' + b + ' : check\nend');
-            else if (s.type === 'reply') lines.push(a + ' --> ' + b + ' : ' + s.label);
-            else lines.push(a + ' -> ' + b + ' : ' + s.label);
+            if (s.type === 'blockStart') {
+              lines.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              pIndent++;
+            } else if (s.type === 'blockElse') {
+              lines.push(pad + (s.blockKind || 'else') + (s.label ? ' ' + s.label : ''));
+              pIndent++;
+            } else if (s.type === 'blockEnd') {
+              lines.push(pad + 'end');
+            } else if (s.type === 'note') {
+              var nTarget = (s.from && s.to && s.from !== s.to) ? (a + ', ' + b) : a;
+              var nPos = s.notePos === 'left' ? 'note left of ' : (s.notePos === 'right' ? 'note right of ' : 'note over ');
+              lines.push(pad + nPos + nTarget + ' : ' + s.label);
+            } else if (s.type === 'wait') {
+              lines.push(pad + '... ' + s.label + ' ...');
+            } else if (s.type === 'repeat') {
+              lines.push(pad + 'loop ' + s.label + '\n' + pad + '  ' + a + ' -> ' + b + ' : check\n' + pad + 'end');
+            } else if (s.type === 'reply') {
+              lines.push(pad + a + ' --> ' + b + ' : ' + s.label);
+            } else {
+              lines.push(pad + a + ' -> ' + b + ' : ' + s.label);
+            }
           });
         } else if (dt === 'state') {
           state.steps.forEach(function (s) {
@@ -1316,13 +1369,58 @@
         var dt = state.diagramType;
         if (dt === 'sequence') {
           var sq = ['sequenceDiagram'];
+          var sm = state.seqMeta;
+          if (sm && sm.autonumber) sq.push('  autonumber');
+          if (sm && sm.participants && sm.participants.length) {
+            var curBox = -1;
+            sm.participants.forEach(function (p) {
+              var bIdx = typeof p.boxIndex === 'number' ? p.boxIndex : -1;
+              if (bIdx !== curBox) {
+                if (curBox !== -1) sq.push('  end');
+                if (bIdx !== -1 && sm.boxes && sm.boxes[bIdx]) {
+                  var bx = sm.boxes[bIdx];
+                  sq.push('  box ' + (bx.color ? bx.color + ' ' : '') + (bx.label || 'Group'));
+                }
+                curBox = bIdx;
+              }
+              var kw = p.kind === 'actor' ? 'actor' : 'participant';
+              var pref = curBox !== -1 ? '    ' : '  ';
+              if (p.label && p.label !== p.id) {
+                sq.push(pref + kw + ' ' + p.id + ' as ' + p.label);
+              } else {
+                sq.push(pref + kw + ' ' + p.id);
+              }
+            });
+            if (curBox !== -1) sq.push('  end');
+          }
+          var mIndent = 1;
           state.steps.forEach(function (s) {
+            if (s.type === 'blockElse' || s.type === 'blockEnd') mIndent = Math.max(1, mIndent - 1);
+            var pad = '';
+            for (var k = 0; k < mIndent; k++) pad += '  ';
             var a = cleanId(s.from, 'A');
             var b = cleanId(s.to, 'B');
-            if (s.type === 'wait') sq.push('  Note over ' + a + ': ' + s.label);
-            else if (s.type === 'repeat') sq.push('  loop ' + s.label + '\n    ' + a + '->>' + b + ': check\n  end');
-            else if (s.type === 'reply') sq.push('  ' + a + '-->>' + b + ': ' + s.label);
-            else sq.push('  ' + a + '->>' + b + ': ' + s.label);
+            if (s.type === 'blockStart') {
+              sq.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              mIndent++;
+            } else if (s.type === 'blockElse') {
+              sq.push(pad + (s.blockKind || 'else') + (s.label ? ' ' + s.label : ''));
+              mIndent++;
+            } else if (s.type === 'blockEnd') {
+              sq.push(pad + 'end');
+            } else if (s.type === 'note') {
+              var nTarget = (s.from && s.to && s.from !== s.to) ? (a + ',' + b) : a;
+              var nPos = s.notePos === 'left' ? 'Note left of ' : (s.notePos === 'right' ? 'Note right of ' : 'Note over ');
+              sq.push(pad + nPos + nTarget + ': ' + s.label);
+            } else if (s.type === 'wait') {
+              sq.push(pad + 'Note over ' + a + ': ' + s.label);
+            } else if (s.type === 'repeat') {
+              sq.push(pad + 'loop ' + s.label + '\n' + pad + '  ' + a + '->>' + b + ': check\n' + pad + 'end');
+            } else if (s.type === 'reply') {
+              sq.push(pad + a + '-->>' + b + ': ' + s.label);
+            } else {
+              sq.push(pad + a + '->>' + b + ': ' + s.label);
+            }
           });
           return sq.join('\n');
         }
@@ -1386,11 +1484,220 @@
         return '%% Native Mermaid syntax is limited for ' + dt + '.\n%% Use PlantUML (@startuml) tab or visual editor; local SVG renders all 9 types.\nflowchart LR\n  A["' + dt.toUpperCase() + '"] --> B["100% Local SVG"]';
       }
 
+      function stripCodeFences(src) {
+        return String(src || '')
+          .split(/\r?\n/)
+          .filter(function (ln) {
+            var tr = ln.trim();
+            return !/^```/.test(tr);
+          })
+          .join('\n');
+      }
+
+      function parseSequenceCode(src) {
+        var cleanSrc = stripCodeFences(src);
+        var rawLines = cleanSrc.split(/\r?\n/);
+        var meta = { autonumber: false, participants: [], boxes: [] };
+        var byId = {};
+        var parsed = [];
+        var activeBox = -1;
+        var blockDepth = 0;
+
+        function ensureParticipant(rawId, label, kind, boxIdx) {
+          var id = String(rawId || '').replace(/^["']|["']$/g, '').trim();
+          if (!id) return '';
+          if (!byId[id]) {
+            var p = {
+              id: id,
+              label: (label || id).trim(),
+              kind: kind || 'participant',
+              boxIndex: typeof boxIdx === 'number' ? boxIdx : -1
+            };
+            byId[id] = p;
+            meta.participants.push(p);
+          } else {
+            if (label && label.trim() && byId[id].label === byId[id].id) byId[id].label = label.trim();
+            if (kind && byId[id].kind === 'participant') byId[id].kind = kind;
+            if (typeof boxIdx === 'number' && boxIdx >= 0 && byId[id].boxIndex === -1) byId[id].boxIndex = boxIdx;
+          }
+          return id;
+        }
+
+        for (var i = 0; i < rawLines.length; i++) {
+          var line = rawLines[i].trim();
+          if (!line) continue;
+          if (line.indexOf('%%') === 0 || line.indexOf("'") === 0 || line.indexOf('//') === 0) continue;
+          if (/^(@startuml|@enduml|sequenceDiagram|hide\s+footbox|skinparam\b|title\b|activate\b|deactivate\b|destroy\b)/i.test(line)) continue;
+
+          if (/^autonumber\b/i.test(line)) {
+            meta.autonumber = true;
+            continue;
+          }
+
+          // box (Mermaid: "box rgb(235,243,255) Label" or "box #eef Label" or "box Label"; PlantUML: 'box "Label" #eef')
+          var mBox = line.match(/^box\s+(.+)$/i);
+          if (mBox) {
+            var rest = mBox[1].trim();
+            var bColor = '';
+            var bLabel = rest;
+            var mRgb = rest.match(/^(rgba?\([^)]+\)|#[0-9a-fA-F]{3,8}|transparent)\s*(.*)$/i);
+            if (mRgb) {
+              bColor = mRgb[1];
+              bLabel = mRgb[2].replace(/^["']|["']$/g, '').trim();
+            } else {
+              var mPumlBox = rest.match(/^"([^"]+)"\s*(.*)$/);
+              if (mPumlBox) {
+                bLabel = mPumlBox[1].trim();
+                bColor = mPumlBox[2].trim();
+              } else {
+                var mNamedCol = rest.match(/^(Aqua|Blue|Green|Grey|Gray|LightBlue|LightGreen|LightGrey|LightYellow|Purple|Pink|Red|White|Yellow)\s+(.+)$/i);
+                if (mNamedCol) {
+                  bColor = mNamedCol[1];
+                  bLabel = mNamedCol[2].trim();
+                }
+              }
+            }
+            meta.boxes.push({ color: bColor, label: bLabel || 'Group' });
+            activeBox = meta.boxes.length - 1;
+            continue;
+          }
+
+          if (/^end\s+box$/i.test(line)) {
+            activeBox = -1;
+            continue;
+          }
+
+          // participant / actor / database / boundary / control / entity / queue
+          var mPart = line.match(/^(?:create\s+)?(participant|actor|boundary|control|entity|database|collections|queue)\s+(.+)$/i);
+          if (mPart) {
+            var pKind = mPart[1].toLowerCase() === 'actor' ? 'actor' : 'participant';
+            var pRest = mPart[2].trim();
+            // PlantUML style: participant "Full Name" as ID
+            var mPumlAs = pRest.match(/^"([^"]+)"\s+as\s+([A-Za-z0-9_.\-]+)\s*$/i);
+            if (mPumlAs) {
+              ensureParticipant(mPumlAs[2], mPumlAs[1], pKind, activeBox);
+              continue;
+            }
+            // Mermaid style: participant ID as Full Name
+            var mMmdAs = pRest.match(/^([A-Za-z0-9_.\-]+)\s+as\s+(.+)$/i);
+            if (mMmdAs) {
+              ensureParticipant(mMmdAs[1], mMmdAs[2].replace(/^["']|["']$/g, '').replace(/<br\s*\/?>/gi, ' '), pKind, activeBox);
+              continue;
+            }
+            // Plain participant ID or "Name"
+            var cleanP = pRest.replace(/^["']|["']$/g, '').trim();
+            ensureParticipant(cleanP, cleanP, pKind, activeBox);
+            continue;
+          }
+
+          // Note over A,B: text  OR  Note left/right of A: text
+          var mNote = line.match(/^note\s+(over|left\s+of|right\s+of)\s+([^:]+)(?::\s*(.*))?$/i);
+          if (mNote) {
+            var posRaw = mNote[1].toLowerCase();
+            var notePos = posRaw.indexOf('left') !== -1 ? 'left' : (posRaw.indexOf('right') !== -1 ? 'right' : 'over');
+            var targets = mNote[2].split(',').map(function (t) { return t.replace(/^["']|["']$/g, '').trim(); }).filter(Boolean);
+            var nText = (mNote[3] || '').trim();
+            // Multi-line PlantUML note
+            if (!nText && i + 1 < rawLines.length) {
+              var nBuf = [];
+              while (i + 1 < rawLines.length && !/^end\s+note$/i.test(rawLines[i + 1].trim())) {
+                i++;
+                nBuf.push(rawLines[i].trim());
+              }
+              if (i + 1 < rawLines.length && /^end\s+note$/i.test(rawLines[i + 1].trim())) i++;
+              nText = nBuf.join(' ');
+            }
+            var nf = ensureParticipant(targets[0] || (meta.participants[0] ? meta.participants[0].id : 'A'));
+            var nt = targets.length > 1 ? ensureParticipant(targets[targets.length - 1]) : nf;
+            parsed.push({ type: 'note', from: nf, to: nt, label: nText || 'Note', notePos: notePos });
+            continue;
+          }
+
+          // PlantUML delay "... text ..."
+          var mDelay = line.match(/^\.\.\.\s*(.+?)\s*\.\.\.$/);
+          if (mDelay) {
+            parsed.push({ type: 'wait', from: meta.participants[0] ? meta.participants[0].id : 'A', to: meta.participants[0] ? meta.participants[0].id : 'A', label: mDelay[1] });
+            continue;
+          }
+
+          // Combined fragments: alt / opt / loop / par / critical / break / group
+          var mBlk = line.match(/^(alt|opt|loop|par|critical|break|group)\b\s*(.*)$/i);
+          if (mBlk) {
+            blockDepth++;
+            parsed.push({ type: 'blockStart', blockKind: mBlk[1].toLowerCase(), label: (mBlk[2] || '').trim() });
+            continue;
+          }
+          var mElse = line.match(/^(else|and)\b\s*(.*)$/i);
+          if (mElse) {
+            parsed.push({ type: 'blockElse', blockKind: mElse[1].toLowerCase(), label: (mElse[2] || '').trim() });
+            continue;
+          }
+          if (/^end$/i.test(line)) {
+            if (blockDepth > 0) {
+              blockDepth--;
+              parsed.push({ type: 'blockEnd', label: 'end' });
+            } else if (activeBox !== -1) {
+              activeBox = -1;
+            }
+            continue;
+          }
+
+          // Sequence arrows (Mermaid & PlantUML): A->>B: msg, A-->>B: reply, A->B: msg, A-->B: reply, A->>+B: msg, B-->>-A: reply
+          var mArr = line.match(/^("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*(-->>|->>|-->|->|--\)|-\)|--x|-x|<--|<-)\s*([+-]?)\s*("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*:\s*(.*)$/);
+          if (mArr) {
+            var fromRaw = mArr[1].replace(/^"|"$/g, '').trim();
+            var arrow = mArr[2];
+            var toRaw = mArr[4].replace(/^"|"$/g, '').trim();
+            var msgTxt = mArr[5].trim();
+            var isRev = arrow.charAt(0) === '<';
+            var srcId = ensureParticipant(isRev ? toRaw : fromRaw);
+            var dstId = ensureParticipant(isRev ? fromRaw : toRaw);
+            var isDashed = arrow.indexOf('--') === 0 || arrow === '<--';
+            parsed.push({
+              type: isDashed ? 'reply' : 'msg',
+              from: srcId,
+              to: dstId,
+              label: msgTxt
+            });
+            continue;
+          }
+        }
+
+        if (!parsed.length && !meta.participants.length) return null;
+        return { diagramType: 'sequence', steps: cloneSteps(parsed), seqMeta: meta };
+      }
+
+      function detectDiagramKind(src) {
+        var clean = stripCodeFences(src);
+        var lines = clean.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+        if (!lines.length) return null;
+        for (var i = 0; i < Math.min(lines.length, 25); i++) {
+          var l = lines[i];
+          if (/^sequenceDiagram\b/i.test(l)) return 'sequence';
+          if (/^(flowchart|graph)\b/i.test(l)) return 'activity';
+          if (/^stateDiagram/i.test(l)) return 'state';
+          if (/^classDiagram\b/i.test(l)) return 'class';
+        }
+        // Heuristic for PlantUML / unheaded snippets
+        var hasSeq = lines.some(function (l) {
+          return /^(participant|actor|autonumber|box\s+|note\s+(over|left|right))/i.test(l) ||
+                 /^("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*(-->>|->>|-->|->)\s*[+-]?("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*:/.test(l);
+        });
+        var hasAct = lines.some(function (l) { return /^:[^;]+;/.test(l) || l === 'start'; });
+        if (hasSeq && !hasAct) return 'sequence';
+        if (hasAct) return 'activity';
+        return null;
+      }
+
       function parsePlantUml(src) {
-        if (state.diagramType !== 'activity') return null;
+        var detected = detectDiagramKind(src);
+        if (detected === 'sequence' || (!detected && state.diagramType === 'sequence')) {
+          return parseSequenceCode(src);
+        }
+        var clean = stripCodeFences(src);
         var parsed = [];
         var curLane = '';
-        var rawLines = String(src || '').split(/\r?\n/);
+        var rawLines = clean.split(/\r?\n/);
         for (var i = 0; i < rawLines.length; i++) {
           var line = rawLines[i].trim();
           if (!line || line === '@startuml' || line === '@enduml' || line.indexOf('skinparam') === 0 || line === 'endif' || line.indexOf('else') === 0 || line.indexOf('repeat while') === 0) continue;
@@ -1424,15 +1731,33 @@
             } else parsed.push({ type: tp, label: txt, owner: owner });
           }
         }
-        return parsed.length ? cloneSteps(parsed) : null;
+        return parsed.length ? { diagramType: 'activity', steps: cloneSteps(parsed), seqMeta: null } : null;
       }
 
       function parseMermaid(src) {
-        if (state.diagramType !== 'activity') return null;
+        var detected = detectDiagramKind(src);
+        if (detected === 'sequence' || (!detected && state.diagramType === 'sequence')) {
+          return parseSequenceCode(src);
+        }
+        var clean = stripCodeFences(src);
+        if (detected === 'state') {
+          var stSteps = [];
+          clean.split(/\r?\n/).forEach(function (raw) {
+            var line = raw.trim();
+            if (!line || /^stateDiagram/i.test(line) || line.indexOf('%%') === 0) return;
+            var mTr = line.match(/^(\[\*\]|[A-Za-z0-9_]+)\s*-->\s*(\[\*\]|[A-Za-z0-9_]+)(?:\s*:\s*(.*))?$/);
+            if (mTr) {
+              if (mTr[1] === '[*]') stSteps.push({ type: 'start', label: mTr[2] });
+              else if (mTr[2] === '[*]') stSteps.push({ type: 'end', label: mTr[1] });
+              else stSteps.push({ type: 'trans', from: mTr[1], to: mTr[2], label: (mTr[3] || '').trim() });
+            }
+          });
+          return stSteps.length ? { diagramType: 'state', steps: cloneSteps(stSteps), seqMeta: null } : null;
+        }
         var parsed = [];
-        String(src || '').split(/\r?\n/).forEach(function (raw) {
+        clean.split(/\r?\n/).forEach(function (raw) {
           var line = raw.trim();
-          if (!line || line.indexOf('flowchart') === 0 || line.indexOf('graph') === 0 || line.indexOf('-->') !== -1 || line.indexOf('subgraph') === 0 || line === 'end') return;
+          if (!line || line.indexOf('%%') === 0 || line.indexOf('flowchart') === 0 || line.indexOf('graph') === 0 || line.indexOf('-->') !== -1 || line.indexOf('subgraph') === 0 || line === 'end') return;
           var m = line.match(/^[A-Za-z0-9_]+(.*)$/);
           if (!m) return;
           var body = m[1].trim();
@@ -1444,7 +1769,7 @@
           var txt = body.replace(/^[\(\[\{\/"]+/, '').replace(/[\)\]\}\/"]+$/, '').replace(/^WAIT:\s*/i, '').replace(/^REPEAT:\s*/i, '');
           if (txt) parsed.push({ type: type, label: txt, owner: '' });
         });
-        return parsed.length ? cloneSteps(parsed) : null;
+        return parsed.length ? { diagramType: 'activity', steps: cloneSteps(parsed), seqMeta: null } : null;
       }
 
       function svgHeader(w, h) {
@@ -1567,43 +1892,279 @@
       }
 
       function renderSequenceSvg() {
-        var actors = [];
+        var sm = state.seqMeta;
+        var participants = [];
+        var byId = {};
+
+        function addPart(id, label, kind, boxIdx) {
+          var key = String(id || '').trim();
+          if (!key) return;
+          if (!byId[key]) {
+            var p = { id: key, label: (label || key).trim(), kind: kind || 'participant', boxIndex: typeof boxIdx === 'number' ? boxIdx : -1 };
+            byId[key] = p;
+            participants.push(p);
+          }
+        }
+
+        if (sm && sm.participants && sm.participants.length) {
+          sm.participants.forEach(function (p) {
+            addPart(p.id, p.label, p.kind, p.boxIndex);
+          });
+        }
         state.steps.forEach(function (s) {
-          if (s.from && actors.indexOf(s.from) === -1) actors.push(s.from);
-          if (s.to && actors.indexOf(s.to) === -1) actors.push(s.to);
+          if (s.type === 'blockStart' || s.type === 'blockElse' || s.type === 'blockEnd') return;
+          if (s.from) addPart(s.from, s.from, 'participant', -1);
+          if (s.to) addPart(s.to, s.to, 'participant', -1);
         });
-        if (!actors.length) actors = ['Team A', 'Team B'];
-        var colW = 180;
-        var w = Math.max(460, actors.length * colW + 40);
-        var h = Math.max(240, 100 + state.steps.length * 52 + 30);
-        var parts = [svgHeader(w, h)];
+        if (!participants.length) {
+          addPart('Team A', 'Team A', 'participant', -1);
+          addPart('Team B', 'Team B', 'participant', -1);
+        }
 
-        actors.forEach(function (a, i) {
-          var cx = 20 + i * colW + colW / 2;
-          parts.push('<rect x="' + (cx - 65) + '" y="18" width="130" height="34" rx="5" fill="#1B2A4A"/>');
-          parts.push('<text x="' + cx + '" y="39" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">' + escXml(a) + '</text>');
-          parts.push('<line x1="' + cx + '" y1="52" x2="' + cx + '" y2="' + (h - 24) + '" stroke="#D4C9B8" stroke-width="2" stroke-dasharray="5,4"/>');
+        var idxOf = {};
+        participants.forEach(function (p, i) { idxOf[p.id] = i; });
+
+        var hasBoxes = !!(sm && sm.boxes && sm.boxes.length && participants.some(function (p) { return p.boxIndex >= 0; }));
+        var colW = participants.length >= 8 ? 172 : (participants.length >= 5 ? 182 : 196);
+        var boxW = colW - 18;
+        var padX = 28;
+        var w = Math.max(520, participants.length * colW + padX * 2);
+
+        function colX(id) {
+          var i = typeof idxOf[id] === 'number' ? idxOf[id] : 0;
+          return padX + i * colW + colW / 2;
+        }
+
+        var headerTop = hasBoxes ? 40 : 18;
+        var headerH = 44;
+        var curY = headerTop + headerH + 26;
+        var msgNum = 0;
+        var autonum = !!(sm && sm.autonumber);
+
+        var frameStack = [];
+        var frames = [];
+        var drawOps = [];
+
+        function wrapLong(text, maxChars, maxLines) {
+          var words = String(text || '').trim().split(/\s+/);
+          var out = [];
+          var cur = '';
+          words.forEach(function (word) {
+            if ((cur + ' ' + word).trim().length > maxChars && cur) {
+              out.push(cur);
+              cur = word;
+            } else {
+              cur = (cur + ' ' + word).trim();
+            }
+          });
+          if (cur) out.push(cur);
+          return out.slice(0, maxLines || 4);
+        }
+
+        state.steps.forEach(function (s) {
+          if (s.type === 'blockStart') {
+            var depth = frameStack.length;
+            frameStack.push({
+              kind: (s.blockKind || 'alt').toLowerCase(),
+              label: s.label || '',
+              startY: curY,
+              elses: [],
+              depth: depth,
+              minX: w,
+              maxX: 0
+            });
+            curY += 36;
+            return;
+          }
+          if (s.type === 'blockElse') {
+            if (frameStack.length) {
+              frameStack[frameStack.length - 1].elses.push({ y: curY, kind: s.blockKind || 'else', label: s.label || '' });
+            }
+            curY += 32;
+            return;
+          }
+          if (s.type === 'blockEnd') {
+            if (frameStack.length) {
+              var fr = frameStack.pop();
+              fr.endY = curY + 8;
+              frames.push(fr);
+            }
+            curY += 20;
+            return;
+          }
+
+          if (s.type === 'note' || s.type === 'wait') {
+            var xA = colX(s.from || participants[0].id);
+            var xB = colX(s.to || s.from || participants[0].id);
+            var leftX, rightX;
+            if (s.notePos === 'left') {
+              rightX = xA - 10;
+              leftX = Math.max(18, rightX - 210);
+            } else if (s.notePos === 'right') {
+              leftX = xA + 10;
+              rightX = Math.min(w - 18, leftX + 210);
+            } else {
+              leftX = Math.min(xA, xB) - boxW / 2 + 4;
+              rightX = Math.max(xA, xB) + boxW / 2 - 4;
+              if (rightX - leftX < 220) {
+                var mid = (leftX + rightX) / 2;
+                leftX = Math.max(18, mid - 125);
+                rightX = Math.min(w - 18, mid + 125);
+              }
+            }
+            var nw = Math.max(180, rightX - leftX);
+            var nLines = wrapLong(s.label, Math.max(24, Math.floor((nw - 22) / 6.6)), 4);
+            var nh = 16 + nLines.length * 15;
+            drawOps.push({ op: 'note', x: leftX, y: curY, w: nw, h: nh, lines: nLines, isWait: s.type === 'wait' });
+            frameStack.forEach(function (fr) {
+              fr.minX = Math.min(fr.minX, leftX - 10);
+              fr.maxX = Math.max(fr.maxX, leftX + nw + 10);
+            });
+            curY += nh + 16;
+            return;
+          }
+
+          if (s.type === 'repeat') {
+            drawOps.push({ op: 'repeat', y: curY, label: s.label });
+            curY += 48;
+            return;
+          }
+
+          // msg or reply
+          msgNum++;
+          var x1 = colX(s.from);
+          var x2 = colX(s.to);
+          var isSelf = Math.abs(x2 - x1) < 5;
+          var span = isSelf ? 160 : Math.abs(x2 - x1);
+          var prefix = autonum ? (msgNum + '. ') : '';
+          var mLines = wrapLong(prefix + (s.label || ''), Math.max(26, Math.floor((Math.max(span, 210) - 18) / 6.5)), 3);
+          var textH = mLines.length * 14;
+          var arrowY = curY + textH + 8;
+          drawOps.push({
+            op: 'arrow',
+            x1: x1,
+            x2: x2,
+            y: arrowY,
+            lines: mLines,
+            isReply: s.type === 'reply',
+            isSelf: isSelf,
+            num: autonum ? msgNum : 0
+          });
+          frameStack.forEach(function (fr) {
+            fr.minX = Math.min(fr.minX, Math.min(x1, x2) - 42);
+            fr.maxX = Math.max(fr.maxX, Math.max(x1, x2) + 42);
+          });
+          curY = arrowY + (isSelf ? 32 : 22);
         });
 
-        state.steps.forEach(function (s, idx) {
-          var y = 86 + idx * 52;
-          var x1 = 20 + Math.max(0, actors.indexOf(s.from)) * colW + colW / 2;
-          var x2 = 20 + Math.max(0, actors.indexOf(s.to)) * colW + colW / 2;
-          if (s.type === 'wait') {
-            parts.push('<rect x="' + (w / 2 - 120) + '" y="' + (y - 16) + '" width="240" height="28" rx="4" fill="#FEF7EC" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4,3"/>');
-            parts.push('<text x="' + (w / 2) + '" y="' + (y + 2) + '" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">' + escXml(s.label) + '</text>');
-          } else if (s.type === 'repeat') {
-            parts.push('<rect x="28" y="' + (y - 20) + '" width="' + (w - 56) + '" height="34" rx="4" fill="#F3FAF6" stroke="#1D6B44" stroke-width="1.5"/>');
-            parts.push('<text x="40" y="' + (y + 1) + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1D6B44">LOOP: ' + escXml(s.label) + '</text>');
+        while (frameStack.length) {
+          var openFr = frameStack.pop();
+          openFr.endY = curY + 6;
+          frames.push(openFr);
+        }
+
+        var showBottomHeaders = curY > 440;
+        var lifelineEnd = curY + 12;
+        var totalH = Math.max(260, lifelineEnd + (showBottomHeaders ? headerH + 28 : 26));
+        var parts = [svgHeader(w, totalH)];
+
+        // Layer 1: Group boxes behind lifelines
+        if (hasBoxes) {
+          sm.boxes.forEach(function (bx, bi) {
+            var members = [];
+            participants.forEach(function (p, pi) {
+              if (p.boxIndex === bi) members.push(pi);
+            });
+            if (!members.length) return;
+            var gx1 = padX + members[0] * colW + 4;
+            var gx2 = padX + (members[members.length - 1] + 1) * colW - 4;
+            var gw = gx2 - gx1;
+            var bg = bx.color || '#EDF4FC';
+            parts.push('<rect x="' + gx1 + '" y="10" width="' + gw + '" height="' + (totalH - 22) + '" rx="6" fill="' + escXml(bg) + '" stroke="#B9CCE2" stroke-width="1.4"/>');
+            parts.push('<text x="' + (gx1 + gw / 2) + '" y="28" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">' + escXml(bx.label || 'Group') + '</text>');
+          });
+        }
+
+        // Layer 2: Vertical lifelines
+        participants.forEach(function (p) {
+          var cx = colX(p.id);
+          parts.push('<line x1="' + cx + '" y1="' + (headerTop + headerH) + '" x2="' + cx + '" y2="' + lifelineEnd + '" stroke="#C7BCAE" stroke-width="1.8" stroke-dasharray="5,4"/>');
+        });
+
+        // Layer 3: Combined fragment frames (alt / else / opt / loop / par)
+        frames.forEach(function (fr) {
+          var fx1 = fr.minX < fr.maxX ? Math.max(16 + fr.depth * 10, fr.minX) : (20 + fr.depth * 10);
+          var fx2 = fr.minX < fr.maxX ? Math.min(w - 16 - fr.depth * 10, fr.maxX) : (w - 20 - fr.depth * 10);
+          if (fx2 - fx1 < 280) {
+            fx1 = Math.max(16, 22 + fr.depth * 10);
+            fx2 = w - 22 - fr.depth * 10;
+          }
+          var fw = fx2 - fx1;
+          var fh = Math.max(40, fr.endY - fr.startY);
+          var tagW = Math.max(46, fr.kind.length * 8 + 22);
+          parts.push('<rect x="' + fx1 + '" y="' + fr.startY + '" width="' + fw + '" height="' + fh + '" rx="3" fill="rgba(250,246,240,0.48)" stroke="#1B2A4A" stroke-width="1.5"/>');
+          parts.push('<polygon points="' + fx1 + ',' + fr.startY + ' ' + (fx1 + tagW) + ',' + fr.startY + ' ' + (fx1 + tagW) + ',' + (fr.startY + 15) + ' ' + (fx1 + tagW - 8) + ',' + (fr.startY + 22) + ' ' + fx1 + ',' + (fr.startY + 22) + '" fill="#1B2A4A"/>');
+          parts.push('<text x="' + (fx1 + (tagW - 4) / 2) + '" y="' + (fr.startY + 15) + '" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">' + escXml(fr.kind) + '</text>');
+          if (fr.label) {
+            parts.push('<text x="' + (fx1 + tagW + 10) + '" y="' + (fr.startY + 16) + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3px;">[' + escXml(fr.label) + ']</text>');
+          }
+          fr.elses.forEach(function (el) {
+            parts.push('<line x1="' + fx1 + '" y1="' + el.y + '" x2="' + fx2 + '" y2="' + el.y + '" stroke="#1B2A4A" stroke-width="1.3" stroke-dasharray="6,4"/>');
+            if (el.label) {
+              parts.push('<text x="' + (fx1 + 10) + '" y="' + (el.y + 16) + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3px;">[' + escXml(el.label) + ']</text>');
+            }
+          });
+        });
+
+        // Layer 4: Participant headers (top and optional bottom mirror)
+        function drawParticipantBox(p, topY) {
+          var cx = colX(p.id);
+          var pLines = wrapLong(p.label, 19, 2);
+          parts.push('<rect x="' + (cx - boxW / 2) + '" y="' + topY + '" width="' + boxW + '" height="' + headerH + '" rx="5" fill="#1B2A4A"/>');
+          if (pLines.length === 1) {
+            parts.push('<text x="' + cx + '" y="' + (topY + 26) + '" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">' + escXml(pLines[0]) + '</text>');
           } else {
-            var dash = s.type === 'reply' ? ' stroke-dasharray="5,4"' : '';
-            var dir = x2 >= x1 ? -4 : 4;
-            if (Math.abs(x2 - x1) < 5) x2 = x1 + 90;
-            parts.push('<line x1="' + x1 + '" y1="' + y + '" x2="' + (x2 + dir) + '" y2="' + y + '" stroke="#1B2A4A" stroke-width="2"' + dash + ' marker-end="url(#arr)"/>');
-            parts.push('<text x="' + ((x1 + x2) / 2) + '" y="' + (y - 7) + '" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#2B2B2B">' + escXml(s.label) + '</text>');
+            parts.push('<text x="' + cx + '" y="' + (topY + 19) + '" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">' + escXml(pLines[0]) + '</text>');
+            parts.push('<text x="' + cx + '" y="' + (topY + 34) + '" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">' + escXml(pLines[1]) + '</text>');
+          }
+        }
+        participants.forEach(function (p) {
+          drawParticipantBox(p, headerTop);
+          if (showBottomHeaders) drawParticipantBox(p, lifelineEnd);
+        });
+
+        // Layer 5: Notes & Messages
+        drawOps.forEach(function (op) {
+          if (op.op === 'note') {
+            var strokeC = op.isWait ? '#B45309' : '#C2932F';
+            var fillC = op.isWait ? '#FEF7EC' : '#FFFDF2';
+            var dashN = op.isWait ? ' stroke-dasharray="4,3"' : '';
+            parts.push('<rect x="' + op.x + '" y="' + op.y + '" width="' + op.w + '" height="' + op.h + '" rx="4" fill="' + fillC + '" stroke="' + strokeC + '" stroke-width="1.4"' + dashN + '/>');
+            op.lines.forEach(function (ln, li) {
+              parts.push('<text x="' + (op.x + op.w / 2) + '" y="' + (op.y + 19 + li * 15) + '" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#3B2E12">' + escXml(ln) + '</text>');
+            });
+          } else if (op.op === 'repeat') {
+            parts.push('<rect x="28" y="' + op.y + '" width="' + (w - 56) + '" height="34" rx="4" fill="#F3FAF6" stroke="#1D6B44" stroke-width="1.5"/>');
+            parts.push('<text x="40" y="' + (op.y + 21) + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1D6B44">LOOP: ' + escXml(op.label) + '</text>');
+          } else if (op.op === 'arrow') {
+            var dash = op.isReply ? ' stroke-dasharray="6,4"' : '';
+            var strokeA = op.isReply ? '#2B547E' : '#1B2A4A';
+            if (op.isSelf) {
+              parts.push('<path d="M' + op.x1 + ',' + op.y + ' L' + (op.x1 + 48) + ',' + op.y + ' L' + (op.x1 + 48) + ',' + (op.y + 18) + ' L' + (op.x1 + 5) + ',' + (op.y + 18) + '" fill="none" stroke="' + strokeA + '" stroke-width="1.9"' + dash + ' marker-end="url(#arr)"/>');
+            } else {
+              var dir = op.x2 >= op.x1 ? -5 : 5;
+              parts.push('<line x1="' + op.x1 + '" y1="' + op.y + '" x2="' + (op.x2 + dir) + '" y2="' + op.y + '" stroke="' + strokeA + '" stroke-width="1.9"' + dash + ' marker-end="url(#arr)"/>');
+            }
+            var tx = op.isSelf ? (op.x1 + 60) : ((op.x1 + op.x2) / 2);
+            var anchor = op.isSelf ? 'start' : 'middle';
+            var startTextY = op.y - 7 - (op.lines.length - 1) * 14;
+            op.lines.forEach(function (ln, li) {
+              parts.push('<text x="' + tx + '" y="' + (startTextY + li * 14) + '" text-anchor="' + anchor + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1E2530" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round;">' + escXml(ln) + '</text>');
+            });
           }
         });
-        parts.push('<text x="' + (w - 10) + '" y="' + (h - 5) + '" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8C8375">carloslucas.de</text></svg>');
+
+        parts.push('<text x="' + (w - 12) + '" y="' + (totalH - 6) + '" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8C8375">carloslucas.de · The Number on the Wall</text></svg>');
         return parts.join('');
       }
 
@@ -1718,6 +2279,11 @@
         if (state.diagramType === 'activity') wrap.innerHTML = renderActivitySvg();
         else if (state.diagramType === 'sequence') wrap.innerHTML = renderSequenceSvg();
         else wrap.innerHTML = renderGenericBoxesSvg();
+        var svgEl = wrap.querySelector('svg');
+        if (svgEl) {
+          var sw = parseInt(svgEl.getAttribute('width'), 10) || 0;
+          svgEl.classList.toggle('is-wide', sw > 780);
+        }
       }
 
       function renderPalette() {
@@ -1791,7 +2357,16 @@
           head.className = 'fb-step-head';
           var badge = document.createElement('span');
           badge.className = 'fb-step-badge';
-          badge.textContent = (idx + 1) + '. ' + (t.chips[s.type] ? t.chips[s.type].replace(/^\+\s*/, '') : s.type);
+          var niceType = t.chips[s.type] ? t.chips[s.type].replace(/^\+\s*/, '') : (
+            s.type === 'note' ? 'Note' : (
+              s.type === 'blockStart' ? (s.blockKind || 'alt').toUpperCase() : (
+                s.type === 'blockElse' ? (s.blockKind || 'else').toUpperCase() : (
+                  s.type === 'blockEnd' ? 'END' : s.type
+                )
+              )
+            )
+          );
+          badge.textContent = (idx + 1) + '. ' + niceType;
           head.appendChild(badge);
 
           var acts = document.createElement('div');
@@ -1819,7 +2394,13 @@
           head.appendChild(acts);
           card.appendChild(head);
 
-          var isEdge = (s.type === 'msg' || s.type === 'reply' || s.type === 'trans' || s.type === 'link' || s.type === 'rel' || s.type === 'tick' || (state.diagramType === 'sequence' && (s.type === 'wait' || s.type === 'repeat')));
+          if (s.type === 'blockEnd') {
+            list.appendChild(card);
+            return;
+          }
+
+          var isBlockCond = (s.type === 'blockStart' || s.type === 'blockElse');
+          var isEdge = (s.type === 'msg' || s.type === 'reply' || s.type === 'note' || s.type === 'trans' || s.type === 'link' || s.type === 'rel' || s.type === 'tick' || (state.diagramType === 'sequence' && (s.type === 'wait' || s.type === 'repeat')));
           var fields = document.createElement('div');
           fields.className = isEdge ? 'fb-step-fields is-3col' : 'fb-step-fields';
 
@@ -1839,7 +2420,7 @@
           inLbl.addEventListener('input', function () { s.label = this.value; renderSvg(); syncCodeBoxes(); });
           fields.appendChild(inLbl);
 
-          if (!isEdge) {
+          if (!isEdge && !isBlockCond) {
             var inOwn = document.createElement('input');
             inOwn.type = 'text'; inOwn.className = 'fb-input'; inOwn.placeholder = t.phOwner; inOwn.value = s.owner || '';
             inOwn.addEventListener('input', function () { s.owner = this.value; renderSvg(); syncCodeBoxes(); });
@@ -2018,8 +2599,9 @@
         var payload = JSON.stringify({
           d: state.diagramType,
           sw: state.swimlanes ? 1 : 0,
+          sm: state.seqMeta || null,
           s: state.steps.map(function (s) {
-            return { t: s.type, l: s.label, o: s.owner || '', f: s.from || '', to: s.to || '', n: s.noBranch || '' };
+            return { t: s.type, l: s.label, o: s.owner || '', f: s.from || '', to: s.to || '', n: s.noBranch || '', bk: s.blockKind || '', np: s.notePos || '' };
           })
         });
         return btoa(unescape(encodeURIComponent(payload)));
@@ -2029,17 +2611,36 @@
         try {
           var raw = JSON.parse(decodeURIComponent(escape(atob(b64))));
           if (Array.isArray(raw)) {
-            return { d: 'activity', sw: false, steps: cloneSteps(raw.map(function (x) { return { type: x.t, label: x.l, owner: x.o, noBranch: x.n }; })) };
+            return { d: 'activity', sw: false, sm: null, steps: cloneSteps(raw.map(function (x) { return { type: x.t, label: x.l, owner: x.o, noBranch: x.n }; })) };
           }
           if (raw && Array.isArray(raw.s)) {
             return {
               d: raw.d || 'activity',
               sw: !!raw.sw,
-              steps: cloneSteps(raw.s.map(function (x) { return { type: x.t, label: x.l, owner: x.o, from: x.f, to: x.to, noBranch: x.n }; }))
+              sm: raw.sm || null,
+              steps: cloneSteps(raw.s.map(function (x) { return { type: x.t, label: x.l, owner: x.o, from: x.f, to: x.to, noBranch: x.n, blockKind: x.bk || '', notePos: x.np || '' }; }))
             };
           }
         } catch (e) {}
         return null;
+      }
+
+      function applyParsedResult(res) {
+        if (!res || !res.steps) {
+          showStatus(state.lang === 'de' ? 'Code nicht erkannt (z. B. sequenceDiagram oder flowchart prüfen).' : 'Could not parse code (check syntax header).');
+          return;
+        }
+        state.diagramType = res.diagramType || state.diagramType;
+        state.seqMeta = res.seqMeta || null;
+        state.steps = res.steps;
+        document.getElementById('sel-diagram').value = state.diagramType;
+        updateDiagramControlsVisibility();
+        renderPalette();
+        syncAll();
+        var extra = (res.seqMeta && res.seqMeta.participants && res.seqMeta.participants.length)
+          ? (' (' + res.seqMeta.participants.length + ' Participants)')
+          : '';
+        showStatus(uiDict[state.lang].applied + extra);
       }
 
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
@@ -2056,6 +2657,7 @@
 
       document.getElementById('sel-diagram').addEventListener('change', function () {
         state.diagramType = this.value;
+        state.seqMeta = null;
         updateDiagramControlsVisibility();
         renderPalette();
         if (state.diagramType === 'activity') {
@@ -2069,6 +2671,7 @@
 
       document.getElementById('sel-template').addEventListener('change', function () {
         var key = this.value;
+        state.seqMeta = null;
         state.steps = cloneSteps(activityTemplates[key][state.lang] || activityTemplates[key].en);
         syncAll();
       });
@@ -2105,12 +2708,10 @@
       });
 
       document.getElementById('btn-apply-puml').addEventListener('click', function () {
-        var parsed = parsePlantUml(document.getElementById('txt-puml').value);
-        if (parsed) { state.steps = parsed; syncAll(); showStatus(uiDict[state.lang].applied); }
+        applyParsedResult(parsePlantUml(document.getElementById('txt-puml').value));
       });
       document.getElementById('btn-apply-mmd').addEventListener('click', function () {
-        var parsed = parseMermaid(document.getElementById('txt-mmd').value);
-        if (parsed) { state.steps = parsed; syncAll(); showStatus(uiDict[state.lang].applied); }
+        applyParsedResult(parseMermaid(document.getElementById('txt-mmd').value));
       });
       document.getElementById('btn-copy-puml').addEventListener('click', function () {
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(document.getElementById('txt-puml').value);
@@ -2172,6 +2773,7 @@
       if (restored) {
         state.diagramType = restored.d;
         state.swimlanes = restored.sw;
+        state.seqMeta = restored.sm || null;
         state.steps = restored.steps;
         document.getElementById('sel-diagram').value = state.diagramType;
         document.getElementById('cb-swimlanes').checked = state.swimlanes;
