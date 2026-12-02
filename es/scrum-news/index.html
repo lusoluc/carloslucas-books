@@ -499,14 +499,9 @@
           var meta = entry.querySelector(".news-entry-meta");
           var li = document.createElement("li");
           var a = document.createElement("a");
-          a.href = "#" + entry.id;
+          a.href = link ? link.getAttribute("href") : ("#" + entry.id);
           a.textContent = (mIdx + 1) + ". " + (link ? link.textContent.trim() : ("Artículo" + " " + (mIdx + 1)));
-          a.addEventListener("click", function (e) {
-            e.preventDefault();
-            var targetPage = Math.floor(mIdx / PER_PAGE) + 1;
-            render(targetPage, true);
-            entry.scrollIntoView({ behavior: "smooth", block: "start" });
-          });
+
           li.appendChild(a);
           if (meta) {
             var span = document.createElement("span");

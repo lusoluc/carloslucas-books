@@ -328,15 +328,15 @@
             <button type="button" class="hub-filter-pill" data-cat="files" aria-pressed="false" id="f-files">Files, QR &amp; API (4)</button>
           </div>
           <ol class="hub-index-grid">
-            <li><a href="#tool-1" id="idx-1">1. Scrum Exam Traps Quiz</a></li>
-            <li><a href="#tool-5" id="idx-5">5. MP3 Compressor &amp; MP4-to-MP3</a></li>
-            <li><a href="#tool-2" id="idx-2">2. Beyond-IT Retrospective Deck</a></li>
-            <li><a href="#tool-6" id="idx-6">6. Monday-Morning Kanban Board</a></li>
-            <li><a href="#tool-3" id="idx-3">3. 15-Minute Daily Timer</a></li>
-            <li><a href="#tool-7" id="idx-7">7. Process &amp; UML Flow Builder</a></li>
-            <li><a href="#tool-4" id="idx-4">4. Safe QR Code Generator</a></li>
-            <li><a href="#tool-8" id="idx-8">8. YAML &amp; OpenAPI Reader</a></li>
-            <li><a href="#tool-9" id="idx-9">9. XML vs. XSD Schema Validator</a></li>
+            <li><a href="/scrum-tools/exam-traps/" id="idx-1">1. Scrum Exam Traps Quiz</a></li>
+            <li><a href="/scrum-tools/audio-converter/" id="idx-5">5. MP3 Compressor &amp; MP4-to-MP3</a></li>
+            <li><a href="/scrum-tools/retro-cards/" id="idx-2">2. Beyond-IT Retrospective Deck</a></li>
+            <li><a href="/scrum-tools/kanban-board/" id="idx-6">6. Monday-Morning Kanban Board</a></li>
+            <li><a href="/scrum-tools/daily-timer/" id="idx-3">3. 15-Minute Daily Timer</a></li>
+            <li><a href="/scrum-tools/flow-builder/" id="idx-7">7. Process &amp; UML Flow Builder</a></li>
+            <li><a href="/scrum-tools/qr-generator/" id="idx-4">4. Safe QR Code Generator</a></li>
+            <li><a href="/scrum-tools/yaml-reader/" id="idx-8">8. YAML &amp; OpenAPI Reader</a></li>
+            <li><a href="/scrum-tools/xml-xsd-validator/" id="idx-9">9. XML vs. XSD Schema Validator</a></li>
           </ol>
         </nav>
 
@@ -1127,7 +1127,12 @@
         document.getElementById('f-flow').textContent = filterLabels[2];
         document.getElementById('f-files').textContent = filterLabels[3];
         for (var i = 1; i <= 9; i++) {
-          document.getElementById('idx-' + i).textContent = i + '. ' + c['t' + i + 'Title'];
+          var idxLink = document.getElementById('idx-' + i);
+          var btnLink = document.getElementById('t' + i + '-btn');
+          if (idxLink) {
+            idxLink.textContent = i + '. ' + c['t' + i + 'Title'];
+            if (btnLink) idxLink.setAttribute('href', btnLink.getAttribute('href'));
+          }
         }
 
         document.getElementById('book-bridge-title').textContent = c.bridgeTitle;
