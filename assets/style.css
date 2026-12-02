@@ -3765,3 +3765,12 @@ main.doc-band {
     grid-template-columns: 1fr;
   }
 }
+
+.sketch-media-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  background: var(--bg-paper);
+}
