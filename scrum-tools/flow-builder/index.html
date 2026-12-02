@@ -409,6 +409,59 @@
       max-width: none;
       text-align: left;
     }
+    .fb-diag-box {
+      display: none;
+      margin-top: 0.75rem;
+      padding: 0.85rem 1rem;
+      background: #FFF9F0;
+      border: 1px solid #E2C695;
+      border-left: 4px solid var(--accent-red);
+      border-radius: 4px;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--text-main);
+    }
+    .fb-diag-box.is-visible { display: block; }
+    .fb-diag-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+    .fb-diag-title {
+      font-weight: 700;
+      color: var(--accent-red);
+      font-size: 0.88rem;
+    }
+    .fb-diag-list {
+      margin: 0.25rem 0 0.65rem 1.15rem;
+      padding: 0;
+    }
+    .fb-diag-list li {
+      margin-bottom: 0.3rem;
+    }
+    .fb-diag-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.08rem 0.38rem;
+      border-radius: 3px;
+      margin-right: 0.35rem;
+      vertical-align: middle;
+    }
+    .fb-diag-tag.is-error { background: #FDEAEA; color: #9B1B20; border: 1px solid #E8B8B8; }
+    .fb-diag-tag.is-warn { background: #FEF3DC; color: #8A4B08; border: 1px solid #E7C88B; }
+    .fb-diag-tag.is-fix { background: #E9F6EE; color: #1D6B44; border: 1px solid #B5DFC5; }
+    .fb-diag-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
     .trust-section {
       margin-top: 2.25rem;
       padding-top: 1.5rem;
@@ -551,6 +604,8 @@
                 <button type="button" class="fb-btn" id="btn-copy-mmd">Copy Mermaid</button>
               </div>
             </div>
+
+            <div id="fb-diag-box" class="fb-diag-box" role="status" aria-live="polite"></div>
           </div>
 
           <div class="fb-panel">
@@ -1189,6 +1244,7 @@
             to: s.to || '',
             noBranch: s.noBranch || '',
             blockKind: s.blockKind || '',
+            blockColor: s.blockColor || '',
             notePos: s.notePos || ''
           };
         });
@@ -1288,7 +1344,11 @@
             var a = cleanId(s.from, 'A');
             var b = cleanId(s.to, 'B');
             if (s.type === 'blockStart') {
-              lines.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              if (s.blockKind === 'rect') {
+                lines.push(pad + 'group ' + (s.label || 'Highlight'));
+              } else {
+                lines.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              }
               pIndent++;
             } else if (s.type === 'blockElse') {
               lines.push(pad + (s.blockKind || 'else') + (s.label ? ' ' + s.label : ''));
@@ -1401,7 +1461,11 @@
             var a = cleanId(s.from, 'A');
             var b = cleanId(s.to, 'B');
             if (s.type === 'blockStart') {
-              sq.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              if (s.blockKind === 'rect') {
+                sq.push(pad + 'rect ' + (s.blockColor || 'rgb(232,240,254)') + (s.label ? ' ' + s.label : ''));
+              } else {
+                sq.push(pad + (s.blockKind || 'alt') + (s.label ? ' ' + s.label : ''));
+              }
               mIndent++;
             } else if (s.type === 'blockElse') {
               sq.push(pad + (s.blockKind || 'else') + (s.label ? ' ' + s.label : ''));
@@ -1494,14 +1558,22 @@
           .join('\n');
       }
 
-      function parseSequenceCode(src) {
-        var cleanSrc = stripCodeFences(src);
-        var rawLines = cleanSrc.split(/\r?\n/);
+      function parseSequenceCode(src, autoCleanInlineArrows) {
+        var rawLines = String(src || '').split(/\r?\n/);
         var meta = { autonumber: false, participants: [], boxes: [] };
         var byId = {};
         var parsed = [];
         var activeBox = -1;
-        var blockDepth = 0;
+        var activeBoxLine = -1;
+        var blockStack = [];
+        var closedBlocks = [];
+        var diagnostics = [];
+        var hasAutoFix = false;
+        var isDe = state.lang === 'de';
+
+        function diag(severity, lineNo, deMsg, enMsg) {
+          diagnostics.push({ severity: severity, line: lineNo, msg: isDe ? deMsg : enMsg });
+        }
 
         function ensureParticipant(rawId, label, kind, boxIdx) {
           var id = String(rawId || '').replace(/^["']|["']$/g, '').trim();
@@ -1524,8 +1596,10 @@
         }
 
         for (var i = 0; i < rawLines.length; i++) {
+          var lineNo = i + 1;
           var line = rawLines[i].trim();
           if (!line) continue;
+          if (/^```/.test(line)) continue;
           if (line.indexOf('%%') === 0 || line.indexOf("'") === 0 || line.indexOf('//') === 0) continue;
           if (/^(@startuml|@enduml|sequenceDiagram|hide\s+footbox|skinparam\b|title\b|activate\b|deactivate\b|destroy\b)/i.test(line)) continue;
 
@@ -1534,7 +1608,7 @@
             continue;
           }
 
-          // box (Mermaid: "box rgb(235,243,255) Label" or "box #eef Label" or "box Label"; PlantUML: 'box "Label" #eef')
+          // box (Mermaid: "box rgb(235,243,255) Label" or "box #eef Label"; PlantUML: 'box "Label" #eef')
           var mBox = line.match(/^box\s+(.+)$/i);
           if (mBox) {
             var rest = mBox[1].trim();
@@ -1559,11 +1633,19 @@
             }
             meta.boxes.push({ color: bColor, label: bLabel || 'Group' });
             activeBox = meta.boxes.length - 1;
+            activeBoxLine = lineNo;
             continue;
           }
 
           if (/^end\s+box$/i.test(line)) {
+            if (activeBox === -1) {
+              hasAutoFix = true;
+              diag('error', lineNo,
+                'Überflüssiges "end box" ohne offene box-Gruppe (automatisch ignoriert).',
+                'Extra "end box" with no open box group (auto-ignored).');
+            }
             activeBox = -1;
+            activeBoxLine = -1;
             continue;
           }
 
@@ -1572,19 +1654,16 @@
           if (mPart) {
             var pKind = mPart[1].toLowerCase() === 'actor' ? 'actor' : 'participant';
             var pRest = mPart[2].trim();
-            // PlantUML style: participant "Full Name" as ID
             var mPumlAs = pRest.match(/^"([^"]+)"\s+as\s+([A-Za-z0-9_.\-]+)\s*$/i);
             if (mPumlAs) {
               ensureParticipant(mPumlAs[2], mPumlAs[1], pKind, activeBox);
               continue;
             }
-            // Mermaid style: participant ID as Full Name
             var mMmdAs = pRest.match(/^([A-Za-z0-9_.\-]+)\s+as\s+(.+)$/i);
             if (mMmdAs) {
               ensureParticipant(mMmdAs[1], mMmdAs[2].replace(/^["']|["']$/g, '').replace(/<br\s*\/?>/gi, ' '), pKind, activeBox);
               continue;
             }
-            // Plain participant ID or "Name"
             var cleanP = pRest.replace(/^["']|["']$/g, '').trim();
             ensureParticipant(cleanP, cleanP, pKind, activeBox);
             continue;
@@ -1597,7 +1676,6 @@
             var notePos = posRaw.indexOf('left') !== -1 ? 'left' : (posRaw.indexOf('right') !== -1 ? 'right' : 'over');
             var targets = mNote[2].split(',').map(function (t) { return t.replace(/^["']|["']$/g, '').trim(); }).filter(Boolean);
             var nText = (mNote[3] || '').trim();
-            // Multi-line PlantUML note
             if (!nText && i + 1 < rawLines.length) {
               var nBuf = [];
               while (i + 1 < rawLines.length && !/^end\s+note$/i.test(rawLines[i + 1].trim())) {
@@ -1620,35 +1698,82 @@
             continue;
           }
 
+          // rect rgb(...) highlight block (Mermaid)
+          var mRect = line.match(/^rect\b\s*(.*)$/i);
+          if (mRect) {
+            var rRest = (mRect[1] || '').trim();
+            var rCol = 'rgb(232,240,254)';
+            var rLbl = '';
+            var mRCol = rRest.match(/^(rgba?\([^)]+\)|#[0-9a-fA-F]{3,8}|[A-Za-z]+)\s*(.*)$/i);
+            if (mRCol) {
+              rCol = mRCol[1];
+              rLbl = (mRCol[2] || '').trim();
+            }
+            blockStack.push({ kind: 'rect', label: rLbl || rCol, lineNo: lineNo });
+            parsed.push({ type: 'blockStart', blockKind: 'rect', blockColor: rCol, label: rLbl });
+            continue;
+          }
+
           // Combined fragments: alt / opt / loop / par / critical / break / group
           var mBlk = line.match(/^(alt|opt|loop|par|critical|break|group)\b\s*(.*)$/i);
           if (mBlk) {
-            blockDepth++;
-            parsed.push({ type: 'blockStart', blockKind: mBlk[1].toLowerCase(), label: (mBlk[2] || '').trim() });
+            var bk = mBlk[1].toLowerCase();
+            var bl = (mBlk[2] || '').trim();
+            blockStack.push({ kind: bk, label: bl, lineNo: lineNo });
+            parsed.push({ type: 'blockStart', blockKind: bk, label: bl });
             continue;
           }
           var mElse = line.match(/^(else|and)\b\s*(.*)$/i);
           if (mElse) {
+            if (!blockStack.length) {
+              hasAutoFix = true;
+              diag('error', lineNo,
+                '"' + mElse[1] + '" ohne offenen alt/par-Block davor (ignoriert).',
+                '"' + mElse[1] + '" found outside any open alt/par block (ignored).');
+              continue;
+            }
             parsed.push({ type: 'blockElse', blockKind: mElse[1].toLowerCase(), label: (mElse[2] || '').trim() });
             continue;
           }
           if (/^end$/i.test(line)) {
-            if (blockDepth > 0) {
-              blockDepth--;
+            if (blockStack.length > 0) {
+              var popped = blockStack.pop();
+              closedBlocks.push(popped.kind + ' (Z.' + popped.lineNo + ')');
               parsed.push({ type: 'blockEnd', label: 'end' });
             } else if (activeBox !== -1) {
               activeBox = -1;
+              activeBoxLine = -1;
+            } else {
+              hasAutoFix = true;
+              var closedHint = closedBlocks.length ? (' Alle Blöcke (' + closedBlocks.join(', ') + ') waren bereits geschlossen.') : '';
+              var closedHintEn = closedBlocks.length ? (' All blocks (' + closedBlocks.join(', ') + ') were already closed.') : '';
+              diag('error', lineNo,
+                'Überflüssiges "end" ohne passenden offenen Block (automatisch entfernt).' + closedHint,
+                'Extra "end" with no matching open block (auto-removed).' + closedHintEn);
             }
             continue;
           }
 
-          // Sequence arrows (Mermaid & PlantUML): A->>B: msg, A-->>B: reply, A->B: msg, A-->B: reply, A->>+B: msg, B-->>-A: reply
+          // Sequence arrows (Mermaid & PlantUML): A->>B: msg, A-->>B: reply, A->B: msg, A-->B: reply
           var mArr = line.match(/^("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*(-->>|->>|-->|->|--\)|-\)|--x|-x|<--|<-)\s*([+-]?)\s*("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*:\s*(.*)$/);
           if (mArr) {
             var fromRaw = mArr[1].replace(/^"|"$/g, '').trim();
             var arrow = mArr[2];
             var toRaw = mArr[4].replace(/^"|"$/g, '').trim();
             var msgTxt = mArr[5].trim();
+            if (/\s*--?>\s*/.test(msgTxt)) {
+              hasAutoFix = true;
+              if (autoCleanInlineArrows) {
+                msgTxt = msgTxt.replace(/\s*--?>\s*/g, ' \u2192 ');
+                diag('fix', lineNo,
+                  '"->" im Nachrichtentext automatisch durch "\u2192" ersetzt (Confluence/Mermaid-sicher).',
+                  'Replaced inline "->" in message text with "\u2192" (Confluence/Mermaid-safe).');
+              } else {
+                diag('warn', lineNo,
+                  'Nachrichtentext enthält "->" (kann strenge Mermaid-Parser z. B. in Confluence stören; Auto-Fix ersetzt es durch "\u2192").',
+                  'Message text contains "->" (can trip strict Mermaid parsers like Confluence; Auto-Fix replaces it with "\u2192").');
+              }
+            }
             var isRev = arrow.charAt(0) === '<';
             var srcId = ensureParticipant(isRev ? toRaw : fromRaw);
             var dstId = ensureParticipant(isRev ? fromRaw : toRaw);
@@ -1661,10 +1786,46 @@
             });
             continue;
           }
+
+          // Common typo: arrow without colon (e.g., "A->>B some message") -> auto-fix!
+          var mArrNoColon = line.match(/^("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*(-->>|->>|-->|->)\s*([+-]?)\s*("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s+(.+)$/);
+          if (mArrNoColon) {
+            hasAutoFix = true;
+            var f2 = ensureParticipant(mArrNoColon[1].replace(/^"|"$/g, '').trim());
+            var t2 = ensureParticipant(mArrNoColon[4].replace(/^"|"$/g, '').trim());
+            var isD2 = mArrNoColon[2].indexOf('--') === 0;
+            parsed.push({ type: isD2 ? 'reply' : 'msg', from: f2, to: t2, label: mArrNoColon[5].trim() });
+            diag('fix', lineNo,
+              'Fehlender Doppelpunkt ":" nach dem Ziel-Teilnehmer automatisch ergänzt.',
+              'Auto-inserted missing colon ":" after target participant.');
+            continue;
+          }
+
+          // Unrecognised line: never fail silently!
+          var snippet = line.length > 48 ? (line.slice(0, 48) + '...') : line;
+          diag('warn', lineNo,
+            'Zeile nicht erkannt ("' + snippet + '"): evtl. Tippfehler, fehlender Pfeil oder ungewollter Zeilenumbruch.',
+            'Unrecognised line ("' + snippet + '"): check for typo, missing arrow, or accidental line break.');
+        }
+
+        // Check for unclosed box or blocks at EOF -> auto-close cleanly!
+        if (activeBox !== -1) {
+          hasAutoFix = true;
+          diag('error', activeBoxLine,
+            'Offene "box"-Gruppe (Zeile ' + activeBoxLine + ') ohne schließendes "end" (automatisch geschlossen).',
+            'Unclosed "box" group (line ' + activeBoxLine + ') missing "end" (auto-closed).');
+        }
+        while (blockStack.length > 0) {
+          var unclosed = blockStack.pop();
+          hasAutoFix = true;
+          parsed.push({ type: 'blockEnd', label: 'end' });
+          diag('error', unclosed.lineNo,
+            'Fehlendes "end" für Block "' + unclosed.kind + (unclosed.label ? ' ' + unclosed.label : '') + '" aus Zeile ' + unclosed.lineNo + ' (automatisch ergänzt).',
+            'Missing "end" for block "' + unclosed.kind + (unclosed.label ? ' ' + unclosed.label : '') + '" opened on line ' + unclosed.lineNo + ' (auto-closed).');
         }
 
         if (!parsed.length && !meta.participants.length) return null;
-        return { diagramType: 'sequence', steps: cloneSteps(parsed), seqMeta: meta };
+        return { diagramType: 'sequence', steps: cloneSteps(parsed), seqMeta: meta, diagnostics: diagnostics, hasAutoFix: hasAutoFix };
       }
 
       function detectDiagramKind(src) {
@@ -1678,9 +1839,8 @@
           if (/^stateDiagram/i.test(l)) return 'state';
           if (/^classDiagram\b/i.test(l)) return 'class';
         }
-        // Heuristic for PlantUML / unheaded snippets
         var hasSeq = lines.some(function (l) {
-          return /^(participant|actor|autonumber|box\s+|note\s+(over|left|right))/i.test(l) ||
+          return /^(participant|actor|autonumber|box\s+|rect\s+|note\s+(over|left|right))/i.test(l) ||
                  /^("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*(-->>|->>|-->|->)\s*[+-]?("[^"]+"|[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*)\s*:/.test(l);
         });
         var hasAct = lines.some(function (l) { return /^:[^;]+;/.test(l) || l === 'start'; });
@@ -1689,10 +1849,10 @@
         return null;
       }
 
-      function parsePlantUml(src) {
+      function parsePlantUml(src, autoClean) {
         var detected = detectDiagramKind(src);
         if (detected === 'sequence' || (!detected && state.diagramType === 'sequence')) {
-          return parseSequenceCode(src);
+          return parseSequenceCode(src, autoClean);
         }
         var clean = stripCodeFences(src);
         var parsed = [];
@@ -1734,10 +1894,10 @@
         return parsed.length ? { diagramType: 'activity', steps: cloneSteps(parsed), seqMeta: null } : null;
       }
 
-      function parseMermaid(src) {
+      function parseMermaid(src, autoClean) {
         var detected = detectDiagramKind(src);
         if (detected === 'sequence' || (!detected && state.diagramType === 'sequence')) {
-          return parseSequenceCode(src);
+          return parseSequenceCode(src, autoClean);
         }
         var clean = stripCodeFences(src);
         if (detected === 'state') {
@@ -1964,8 +2124,10 @@
         state.steps.forEach(function (s) {
           if (s.type === 'blockStart') {
             var depth = frameStack.length;
+            var bKind = (s.blockKind || 'alt').toLowerCase();
             frameStack.push({
-              kind: (s.blockKind || 'alt').toLowerCase(),
+              kind: bKind,
+              color: s.blockColor || '',
               label: s.label || '',
               startY: curY,
               elses: [],
@@ -1973,7 +2135,7 @@
               minX: w,
               maxX: 0
             });
-            curY += 36;
+            curY += (bKind === 'rect' ? 14 : 36);
             return;
           }
           if (s.type === 'blockElse') {
@@ -2017,8 +2179,8 @@
             var nh = 16 + nLines.length * 15;
             drawOps.push({ op: 'note', x: leftX, y: curY, w: nw, h: nh, lines: nLines, isWait: s.type === 'wait' });
             frameStack.forEach(function (fr) {
-              fr.minX = Math.min(fr.minX, leftX - 10);
-              fr.maxX = Math.max(fr.maxX, leftX + nw + 10);
+              fr.minX = Math.min(fr.minX, leftX - 12);
+              fr.maxX = Math.max(fr.maxX, leftX + nw + 12);
             });
             curY += nh + 16;
             return;
@@ -2035,11 +2197,11 @@
           var x1 = colX(s.from);
           var x2 = colX(s.to);
           var isSelf = Math.abs(x2 - x1) < 5;
-          var span = isSelf ? 160 : Math.abs(x2 - x1);
+          var span = isSelf ? 320 : Math.abs(x2 - x1);
           var prefix = autonum ? (msgNum + '. ') : '';
           var mLines = wrapLong(prefix + (s.label || ''), Math.max(26, Math.floor((Math.max(span, 210) - 18) / 6.5)), 3);
           var textH = mLines.length * 14;
-          var arrowY = curY + textH + 8;
+          var arrowY = isSelf ? (curY + 8) : (curY + textH + 8);
           drawOps.push({
             op: 'arrow',
             x1: x1,
@@ -2050,11 +2212,12 @@
             isSelf: isSelf,
             num: autonum ? msgNum : 0
           });
+          var selfTextW = isSelf ? Math.min(340, Math.max.apply(null, mLines.map(function (ln) { return ln.length * 6.8; })) + 68) : 42;
           frameStack.forEach(function (fr) {
             fr.minX = Math.min(fr.minX, Math.min(x1, x2) - 42);
-            fr.maxX = Math.max(fr.maxX, Math.max(x1, x2) + 42);
+            fr.maxX = Math.max(fr.maxX, Math.max(x1, x2) + (isSelf ? selfTextW : 42));
           });
-          curY = arrowY + (isSelf ? 32 : 22);
+          curY = isSelf ? (arrowY + Math.max(26, textH + 14)) : (arrowY + 22);
         });
 
         while (frameStack.length) {
@@ -2062,6 +2225,9 @@
           openFr.endY = curY + 6;
           frames.push(openFr);
         }
+
+        // Render outer frames before inner frames (sort by depth ascending)
+        frames.sort(function (a, b) { return a.depth - b.depth; });
 
         var showBottomHeaders = curY > 440;
         var lifelineEnd = curY + 12;
@@ -2091,18 +2257,24 @@
           parts.push('<line x1="' + cx + '" y1="' + (headerTop + headerH) + '" x2="' + cx + '" y2="' + lifelineEnd + '" stroke="#C7BCAE" stroke-width="1.8" stroke-dasharray="5,4"/>');
         });
 
-        // Layer 3: Combined fragment frames (alt / else / opt / loop / par)
+        // Layer 3: Combined fragment frames (rect / alt / else / opt / loop / par)
         frames.forEach(function (fr) {
-          var fx1 = fr.minX < fr.maxX ? Math.max(16 + fr.depth * 10, fr.minX) : (20 + fr.depth * 10);
-          var fx2 = fr.minX < fr.maxX ? Math.min(w - 16 - fr.depth * 10, fr.maxX) : (w - 20 - fr.depth * 10);
+          var inset = fr.depth * 10;
+          var fx1 = fr.minX < fr.maxX ? Math.max(16 + inset, fr.minX - (fr.kind === 'rect' ? 14 : 6)) : (20 + inset);
+          var fx2 = fr.minX < fr.maxX ? Math.min(w - 16 - inset, fr.maxX + (fr.kind === 'rect' ? 14 : 6)) : (w - 20 - inset);
           if (fx2 - fx1 < 280) {
-            fx1 = Math.max(16, 22 + fr.depth * 10);
-            fx2 = w - 22 - fr.depth * 10;
+            fx1 = Math.max(16, 22 + inset);
+            fx2 = w - 22 - inset;
           }
           var fw = fx2 - fx1;
           var fh = Math.max(40, fr.endY - fr.startY);
+          if (fr.kind === 'rect') {
+            var rFill = fr.color || 'rgb(232,240,254)';
+            parts.push('<rect x="' + fx1 + '" y="' + fr.startY + '" width="' + fw + '" height="' + fh + '" rx="5" fill="' + escXml(rFill) + '" fill-opacity="0.52" stroke="#AFC4E0" stroke-width="1.2"/>');
+            return;
+          }
           var tagW = Math.max(46, fr.kind.length * 8 + 22);
-          parts.push('<rect x="' + fx1 + '" y="' + fr.startY + '" width="' + fw + '" height="' + fh + '" rx="3" fill="rgba(250,246,240,0.48)" stroke="#1B2A4A" stroke-width="1.5"/>');
+          parts.push('<rect x="' + fx1 + '" y="' + fr.startY + '" width="' + fw + '" height="' + fh + '" rx="3" fill="rgba(255,255,255,0.42)" stroke="#1B2A4A" stroke-width="1.5"/>');
           parts.push('<polygon points="' + fx1 + ',' + fr.startY + ' ' + (fx1 + tagW) + ',' + fr.startY + ' ' + (fx1 + tagW) + ',' + (fr.startY + 15) + ' ' + (fx1 + tagW - 8) + ',' + (fr.startY + 22) + ' ' + fx1 + ',' + (fr.startY + 22) + '" fill="#1B2A4A"/>');
           parts.push('<text x="' + (fx1 + (tagW - 4) / 2) + '" y="' + (fr.startY + 15) + '" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">' + escXml(fr.kind) + '</text>');
           if (fr.label) {
@@ -2150,17 +2322,19 @@
             var dash = op.isReply ? ' stroke-dasharray="6,4"' : '';
             var strokeA = op.isReply ? '#2B547E' : '#1B2A4A';
             if (op.isSelf) {
-              parts.push('<path d="M' + op.x1 + ',' + op.y + ' L' + (op.x1 + 48) + ',' + op.y + ' L' + (op.x1 + 48) + ',' + (op.y + 18) + ' L' + (op.x1 + 5) + ',' + (op.y + 18) + '" fill="none" stroke="' + strokeA + '" stroke-width="1.9"' + dash + ' marker-end="url(#arr)"/>');
+              parts.push('<path d="M' + op.x1 + ',' + op.y + ' L' + (op.x1 + 42) + ',' + op.y + ' L' + (op.x1 + 42) + ',' + (op.y + 16) + ' L' + (op.x1 + 5) + ',' + (op.y + 16) + '" fill="none" stroke="' + strokeA + '" stroke-width="1.9"' + dash + ' marker-end="url(#arr)"/>');
+              op.lines.forEach(function (ln, li) {
+                parts.push('<text x="' + (op.x1 + 52) + '" y="' + (op.y + 11 + li * 14) + '" text-anchor="start" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1E2530" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round;">' + escXml(ln) + '</text>');
+              });
             } else {
               var dir = op.x2 >= op.x1 ? -5 : 5;
               parts.push('<line x1="' + op.x1 + '" y1="' + op.y + '" x2="' + (op.x2 + dir) + '" y2="' + op.y + '" stroke="' + strokeA + '" stroke-width="1.9"' + dash + ' marker-end="url(#arr)"/>');
+              var tx = (op.x1 + op.x2) / 2;
+              var startTextY = op.y - 7 - (op.lines.length - 1) * 14;
+              op.lines.forEach(function (ln, li) {
+                parts.push('<text x="' + tx + '" y="' + (startTextY + li * 14) + '" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1E2530" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round;">' + escXml(ln) + '</text>');
+              });
             }
-            var tx = op.isSelf ? (op.x1 + 60) : ((op.x1 + op.x2) / 2);
-            var anchor = op.isSelf ? 'start' : 'middle';
-            var startTextY = op.y - 7 - (op.lines.length - 1) * 14;
-            op.lines.forEach(function (ln, li) {
-              parts.push('<text x="' + tx + '" y="' + (startTextY + li * 14) + '" text-anchor="' + anchor + '" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1E2530" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round;">' + escXml(ln) + '</text>');
-            });
           }
         });
 
@@ -2601,7 +2775,7 @@
           sw: state.swimlanes ? 1 : 0,
           sm: state.seqMeta || null,
           s: state.steps.map(function (s) {
-            return { t: s.type, l: s.label, o: s.owner || '', f: s.from || '', to: s.to || '', n: s.noBranch || '', bk: s.blockKind || '', np: s.notePos || '' };
+            return { t: s.type, l: s.label, o: s.owner || '', f: s.from || '', to: s.to || '', n: s.noBranch || '', bk: s.blockKind || '', bc: s.blockColor || '', np: s.notePos || '' };
           })
         });
         return btoa(unescape(encodeURIComponent(payload)));
@@ -2618,16 +2792,89 @@
               d: raw.d || 'activity',
               sw: !!raw.sw,
               sm: raw.sm || null,
-              steps: cloneSteps(raw.s.map(function (x) { return { type: x.t, label: x.l, owner: x.o, from: x.f, to: x.to, noBranch: x.n, blockKind: x.bk || '', notePos: x.np || '' }; }))
+              steps: cloneSteps(raw.s.map(function (x) { return { type: x.t, label: x.l, owner: x.o, from: x.f, to: x.to, noBranch: x.n, blockKind: x.bk || '', blockColor: x.bc || '', notePos: x.np || '' }; }))
             };
           }
         } catch (e) {}
         return null;
       }
 
-      function applyParsedResult(res) {
+      var lastImportSource = { kind: 'mermaid', raw: '' };
+
+      function clearDiagnostics() {
+        var box = document.getElementById('fb-diag-box');
+        if (box) { box.classList.remove('is-visible'); box.innerHTML = ''; }
+      }
+
+      function renderDiagnostics(diags, hasAutoFix) {
+        var box = document.getElementById('fb-diag-box');
+        if (!box) return;
+        if (!diags || !diags.length) {
+          clearDiagnostics();
+          return;
+        }
+        var isDe = state.lang === 'de';
+        var errCount = diags.filter(function (d) { return d.severity === 'error'; }).length;
+        var titleTxt = isDe
+          ? (errCount > 0
+            ? (errCount + ' Syntax-Fehler erkannt & sicher abgefangen (' + diags.length + (diags.length === 1 ? ' Meldung)' : ' Meldungen)'))
+            : (diags.length + (diags.length === 1 ? ' Kompatibilitäts-Hinweis gefunden' : ' Kompatibilitäts-Hinweise gefunden')))
+          : (errCount > 0
+            ? (errCount + ' syntax issue(s) detected & safely recovered (' + diags.length + ' total)')
+            : (diags.length + ' compatibility hint(s) found'));
+
+        var html = '<div class="fb-diag-head"><span class="fb-diag-title">' + escXml(titleTxt) + '</span></div>';
+        html += '<ul class="fb-diag-list">';
+        diags.forEach(function (d) {
+          var cls = d.severity === 'error' ? 'is-error' : (d.severity === 'fix' ? 'is-fix' : 'is-warn');
+          var lbl = d.severity === 'error' ? (isDe ? 'Fehler' : 'Error') : (d.severity === 'fix' ? 'Auto-Fix' : (isDe ? 'Hinweis' : 'Hint'));
+          var linePrefix = d.line ? ('<strong>' + (isDe ? 'Zeile ' : 'Line ') + d.line + ':</strong> ') : '';
+          html += '<li><span class="fb-diag-tag ' + cls + '">' + lbl + '</span>' + linePrefix + escXml(d.msg) + '</li>';
+        });
+        html += '</ul>';
+        if (hasAutoFix) {
+          html += '<div class="fb-diag-actions">';
+          html += '<button type="button" class="fb-btn is-navy" id="btn-diag-autofix">' + (isDe ? 'Auto-Fix anwenden &amp; bereinigten Code kopieren' : 'Apply Auto-Fix &amp; copy clean code') + '</button>';
+          html += '</div>';
+        }
+        box.innerHTML = html;
+        box.classList.add('is-visible');
+
+        var fixBtn = document.getElementById('btn-diag-autofix');
+        if (fixBtn) {
+          fixBtn.addEventListener('click', function () {
+            var fixed = lastImportSource.kind === 'plantuml'
+              ? parsePlantUml(lastImportSource.raw, true)
+              : parseMermaid(lastImportSource.raw, true);
+            if (fixed) {
+              state.diagramType = fixed.diagramType || state.diagramType;
+              state.seqMeta = fixed.seqMeta || null;
+              state.steps = fixed.steps;
+              syncAll();
+              var cleanCode = lastImportSource.kind === 'plantuml'
+                ? document.getElementById('txt-puml').value
+                : document.getElementById('txt-mmd').value;
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(cleanCode);
+              }
+              clearDiagnostics();
+              showStatus(isDe ? 'Code automatisch bereinigt & in die Zwischenablage kopiert!' : 'Code auto-fixed & copied to clipboard!');
+            }
+          });
+        }
+      }
+
+      function applyParsedResult(res, srcKind, rawSrc) {
+        lastImportSource = { kind: srcKind || 'mermaid', raw: rawSrc || '' };
         if (!res || !res.steps) {
-          showStatus(state.lang === 'de' ? 'Code nicht erkannt (z. B. sequenceDiagram oder flowchart prüfen).' : 'Could not parse code (check syntax header).');
+          renderDiagnostics([{
+            severity: 'error',
+            line: 1,
+            msg: state.lang === 'de'
+              ? 'Code konnte keinem Diagrammtyp zugeordnet werden. Prüfe den Kopf (z. B. "sequenceDiagram", "flowchart TD" oder "@startuml").'
+              : 'Could not recognise diagram syntax. Check the header (e.g. "sequenceDiagram", "flowchart TD", or "@startuml").'
+          }], false);
+          showStatus(state.lang === 'de' ? 'Code nicht erkannt.' : 'Could not parse code.');
           return;
         }
         state.diagramType = res.diagramType || state.diagramType;
@@ -2636,7 +2883,20 @@
         document.getElementById('sel-diagram').value = state.diagramType;
         updateDiagramControlsVisibility();
         renderPalette();
-        syncAll();
+        renderSteps();
+        renderSvg();
+        // Keep user's raw text intact in the active box when diagnostics exist so line numbers stay 1:1!
+        if (res.diagnostics && res.diagnostics.length) {
+          if (srcKind === 'mermaid') {
+            document.getElementById('txt-puml').value = toPlantUml();
+          } else {
+            document.getElementById('txt-mmd').value = toMermaid();
+          }
+          updateFbGutters();
+        } else {
+          syncCodeBoxes();
+        }
+        renderDiagnostics(res.diagnostics || [], !!res.hasAutoFix);
         var extra = (res.seqMeta && res.seqMeta.participants && res.seqMeta.participants.length)
           ? (' (' + res.seqMeta.participants.length + ' Participants)')
           : '';
@@ -2658,6 +2918,7 @@
       document.getElementById('sel-diagram').addEventListener('change', function () {
         state.diagramType = this.value;
         state.seqMeta = null;
+        clearDiagnostics();
         updateDiagramControlsVisibility();
         renderPalette();
         if (state.diagramType === 'activity') {
@@ -2672,6 +2933,7 @@
       document.getElementById('sel-template').addEventListener('change', function () {
         var key = this.value;
         state.seqMeta = null;
+        clearDiagnostics();
         state.steps = cloneSteps(activityTemplates[key][state.lang] || activityTemplates[key].en);
         syncAll();
       });
@@ -2708,10 +2970,12 @@
       });
 
       document.getElementById('btn-apply-puml').addEventListener('click', function () {
-        applyParsedResult(parsePlantUml(document.getElementById('txt-puml').value));
+        var raw = document.getElementById('txt-puml').value;
+        applyParsedResult(parsePlantUml(raw, false), 'plantuml', raw);
       });
       document.getElementById('btn-apply-mmd').addEventListener('click', function () {
-        applyParsedResult(parseMermaid(document.getElementById('txt-mmd').value));
+        var raw = document.getElementById('txt-mmd').value;
+        applyParsedResult(parseMermaid(raw, false), 'mermaid', raw);
       });
       document.getElementById('btn-copy-puml').addEventListener('click', function () {
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(document.getElementById('txt-puml').value);
