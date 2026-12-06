@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Local PNG &amp; JPG to SVG Vectorizer (Zero Uploads) | Carlos Lucas</title>
+  <meta name="description" content="Convert PNG, JPG, and WebP logos, icons, and whiteboard sketches into clean, editable SVG vectors 100% locally in your browser via WebAssembly. Zero uploads, zero watermarks, zero cookies.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-06">
+  <link rel="canonical" href="https://carloslucas.de/scrum-tools/svg-vectorizer/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:url" content="https://carloslucas.de/scrum-tools/svg-vectorizer/">
+  <meta property="og:title" content="Free Local PNG &amp; JPG to SVG Vectorizer (Zero Uploads) | Carlos Lucas">
+  <meta property="og:description" content="Turn raster logos, icons, and photographed whiteboard sketches into crisp, editable SVG vectors locally in your browser. Powered by VTracer WebAssembly with zero uploads.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261201d">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Local Image-to-SVG Vectorizer (PNG, JPG & WebP to SVG)",
+    "url": "https://carloslucas.de/scrum-tools/svg-vectorizer/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "All",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en-GB", "de", "es-ES", "pt-PT", "lt"],
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  }
+  </script>
+
+  <style>
+    .tool-lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .lang-pill, .sv-pill, .sv-btn {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.42rem 0.82rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-paper);
+      color: var(--text-main);
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-pill:hover, .sv-pill:hover, .sv-btn:hover { border-color: var(--brand-navy); }
+    .lang-pill[aria-pressed="true"], .sv-pill[aria-pressed="true"] {
+      background: var(--brand-navy);
+      color: var(--bg-card);
+      border-color: var(--brand-navy);
+    }
+    .sv-btn.is-primary {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: var(--bg-card);
+      font-size: 0.9rem;
+      padding: 0.62rem 1.2rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .sv-btn.is-primary:hover {
+      background: var(--accent-red-hover);
+      border-color: var(--accent-red-hover);
+      color: var(--bg-card);
+    }
+    .sv-btn:disabled { opacity: 0.5; cursor: default; }
+
+    .sv-workspace {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--brand-navy);
+      padding: 1.4rem;
+      margin: 1.5rem 0 2.2rem;
+    }
+
+    .drop-zone {
+      background: var(--bg-card);
+      border: 2px dashed var(--border-subtle);
+      padding: 1.35rem 1.15rem;
+      text-align: center;
+      margin-bottom: 0.85rem;
+      cursor: pointer;
+      border-radius: 3px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .drop-zone.is-drag, .drop-zone:hover {
+      border-color: var(--brand-navy);
+      background: var(--bg-ivory);
+    }
+    .drop-zone.is-drag { border-color: var(--accent-red); }
+    .drop-title {
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      margin-bottom: 0.25rem;
+    }
+    .drop-sub {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .file-input-hidden { display: none; }
+
+    .sv-samples {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 1.25rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .sv-sample-btn {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--brand-navy);
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    .sv-sample-btn:hover {
+      border-color: var(--brand-navy);
+      background: var(--bg-ivory);
+    }
+
+    .sv-section-label {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 0.45rem;
+    }
+    .sv-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .sv-controls-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 1rem 1.1rem;
+      border-radius: 3px;
+      margin-bottom: 0.95rem;
+    }
+    .sv-field { display: flex; flex-direction: column; gap: 0.32rem; }
+    .sv-field-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .sv-field-val {
+      font-family: monospace;
+      font-size: 0.8rem;
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+    .sv-range {
+      width: 100%;
+      accent-color: var(--brand-navy);
+      cursor: pointer;
+    }
+    .sv-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .sv-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--font-sans);
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      user-select: none;
+    }
+    .sv-check input { accent-color: var(--brand-navy); width: 15px; height: 15px; cursor: pointer; }
+    .sv-select {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      padding: 0.36rem 0.55rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: var(--bg-paper);
+      color: var(--text-main);
+    }
+    .sv-field.is-hidden { display: none; }
+
+    .sv-advanced {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      margin-bottom: 1.15rem;
+    }
+    .sv-advanced summary {
+      font-family: var(--font-sans);
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      padding: 0.65rem 1rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .sv-advanced summary::-webkit-details-marker { display: none; }
+    .sv-advanced summary::after { content: '+'; font-size: 1rem; color: var(--text-muted); }
+    .sv-advanced[open] summary::after { content: '\2212'; }
+    .sv-advanced-body {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem 1.25rem;
+      padding: 0.25rem 1rem 1rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .sv-status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      min-height: 1.8rem;
+      margin-bottom: 0.75rem;
+      font-family: var(--font-sans);
+      font-size: 0.83rem;
+    }
+    .sv-status-msg { font-weight: 600; color: var(--brand-navy); }
+    .sv-status-msg.is-err { color: var(--accent-red); }
+    .sv-spinner {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 2px solid var(--border-subtle);
+      border-top-color: var(--accent-red);
+      border-radius: 50%;
+      animation: svspin 0.7s linear infinite;
+      vertical-align: -2px;
+      margin-right: 0.4rem;
+    }
+    @keyframes svspin { to { transform: rotate(360deg); } }
+
+    .sv-stage-wrap {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-red);
+      padding: 1rem;
+      margin-top: 0.5rem;
+    }
+    .sv-stage-wrap.is-visible { display: block; }
+
+    .sv-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-bottom: 0.8rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .sv-toolbar-group { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+
+    .sv-viewport {
+      position: relative;
+      width: 100%;
+      min-height: 300px;
+      max-height: 540px;
+      overflow: auto;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .sv-viewport.bg-checker {
+      background-color: #f4f4f2;
+      background-image:
+        linear-gradient(45deg, #e2e2de 25%, transparent 25%),
+        linear-gradient(-45deg, #e2e2de 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e2e2de 75%),
+        linear-gradient(-45deg, transparent 75%, #e2e2de 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+    .sv-viewport.bg-light { background: #ffffff; }
+    .sv-viewport.bg-dark { background: #18202c; }
+
+    .sv-compare-box {
+      position: relative;
+      display: inline-block;
+      line-height: 0;
+      user-select: none;
+      max-width: 100%;
+    }
+    .sv-compare-box img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+    .sv-compare-box.is-zoomed { max-width: none; }
+    .sv-compare-box.is-zoomed img { max-width: none; }
+
+    .sv-layer-orig {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      clip-path: inset(0 50% 0 0);
+    }
+    .sv-layer-orig img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      image-rendering: pixelated;
+    }
+    .sv-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: var(--accent-red);
+      cursor: ew-resize;
+      z-index: 5;
+      touch-action: none;
+    }
+    .sv-divider-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+      border: 2px solid #fff;
+    }
+    .sv-badge-corner {
+      position: absolute;
+      top: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.5rem;
+      border-radius: 2px;
+      background: rgba(26, 43, 72, 0.82);
+      color: #fff;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .sv-badge-left { left: 8px; }
+    .sv-badge-right { right: 8px; background: rgba(169, 43, 35, 0.86); }
+
+    .sv-side-grid {
+      display: none;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      width: 100%;
+      align-items: start;
+    }
+    .sv-side-grid.is-visible { display: grid; }
+    .sv-side-pane {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .sv-side-pane img {
+      max-width: 100%;
+      max-height: 420px;
+      height: auto;
+      display: block;
+    }
+    .sv-side-cap {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.18rem 0.5rem;
+      border-radius: 2px;
+      background: rgba(26, 43, 72, 0.82);
+      color: #fff;
+    }
+    .sv-side-cap.is-svg { background: rgba(169, 43, 35, 0.86); }
+
+    .sv-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.25rem;
+      align-items: center;
+      margin: 0.9rem 0 0.75rem;
+      padding: 0.65rem 0.85rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      font-family: var(--font-sans);
+      font-size: 0.83rem;
+      color: var(--brand-navy);
+    }
+    .sv-metrics strong { font-weight: 700; }
+    .sv-palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      align-items: center;
+      margin-bottom: 0.95rem;
+    }
+    .sv-swatch {
+      width: 22px;
+      height: 22px;
+      border-radius: 3px;
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      cursor: pointer;
+      padding: 0;
+    }
+    .sv-swatch-note {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-left: 0.35rem;
+    }
+
+    .sv-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      align-items: center;
+      margin-bottom: 0.85rem;
+    }
+    .sv-copy-status {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    .sv-code-details {
+      margin-top: 0.65rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 3px;
+      background: var(--bg-paper);
+    }
+    .sv-code-details summary {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      padding: 0.5rem 0.8rem;
+      cursor: pointer;
+    }
+    .sv-code-pre {
+      margin: 0;
+      padding: 0.75rem 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+      max-height: 220px;
+      overflow: auto;
+      font-family: monospace;
+      font-size: 0.75rem;
+      line-height: 1.45;
+      color: var(--text-main);
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    .sv-thanks {
+      margin-top: 1rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border-subtle);
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--text-main);
+    }
+    .bl-snippet-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      margin-top: 0.6rem;
+    }
+    .bl-code {
+      font-family: monospace;
+      font-size: 0.78rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      padding: 0.3rem 0.55rem;
+      border-radius: 3px;
+      color: var(--text-main);
+      word-break: break-all;
+    }
+    .bl-status {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    .sv-license-note {
+      margin-top: 0.9rem;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .trust-section { margin: 2rem 0; }
+    .trust-section h2 { font-size: 1.5rem; color: var(--brand-navy); margin-bottom: 0.85rem; }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1.1rem 0 1.6rem;
+    }
+    .trust-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--accent-red);
+      padding: 1.1rem 1.15rem;
+    }
+    .trust-card h3 { font-size: 1.02rem; color: var(--brand-navy); margin-bottom: 0.4rem; }
+    .trust-card p { font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.55; color: var(--text-main); margin: 0; }
+
+    .sv-guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      margin: 1rem 0 1.8rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+    }
+    .sv-guide-table th, .sv-guide-table td {
+      text-align: left;
+      padding: 0.65rem 0.85rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .sv-guide-table th {
+      background: var(--bg-paper);
+      color: var(--brand-navy);
+      font-weight: 700;
+    }
+
+    @media (max-width: 760px) {
+      .sv-controls-grid, .sv-advanced-body, .trust-grid, .sv-side-grid { grid-template-columns: 1fr; }
+      .sv-workspace { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <div class="tool-lang-bar">
+          <span class="eyebrow" id="ui-eyebrow">Tool 10 · Private Image-to-SVG Vectorizer</span>
+        </div>
+
+        <h1 id="ui-title">Convert PNG, JPG &amp; WebP to Clean SVG Locally</h1>
+        <p class="doc-lead" id="ui-lead">
+          Turn blurry logos, presentation icons, and photographed whiteboard sketches into razor-sharp, editable SVG vector graphics directly in your browser. Zero server uploads, zero watermarks, and zero cookies.
+        </p>
+
+        <section class="sv-workspace" aria-label="Image to SVG vectorizer workspace">
+          <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-labelledby="drop-title">
+            <input type="file" id="file-input" class="file-input-hidden" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,.png,.jpg,.jpeg,.webp,.gif,.bmp">
+            <div class="drop-title" id="drop-title">Click to choose an image, drag &amp; drop, or paste (Ctrl+V)</div>
+            <div class="drop-sub" id="drop-sub">Supports PNG, JPG, WebP, GIF, and BMP. Runs 100% locally in WebAssembly on your device.</div>
+          </div>
+
+          <div class="sv-samples">
+            <span id="lbl-samples">Try an instant sample:</span>
+            <button type="button" class="sv-sample-btn" data-sample="logo" id="smp-logo">Brand Logo</button>
+            <button type="button" class="sv-sample-btn" data-sample="whiteboard" id="smp-board">Whiteboard Sketch</button>
+            <button type="button" class="sv-sample-btn" data-sample="icon" id="smp-icon">Minimal Icon</button>
+          </div>
+
+          <span class="sv-section-label" id="lbl-preset">Quick Preset</span>
+          <div class="sv-presets" role="group" aria-label="Vectorization presets">
+            <button type="button" class="sv-pill" data-preset="logo" aria-pressed="true" id="pr-logo">Logo &amp; Graphic</button>
+            <button type="button" class="sv-pill" data-preset="whiteboard" aria-pressed="false" id="pr-board">Whiteboard / Sketch</button>
+            <button type="button" class="sv-pill" data-preset="icon" aria-pressed="false" id="pr-icon">Sharp Geometric Icon</button>
+            <button type="button" class="sv-pill" data-preset="photo" aria-pressed="false" id="pr-photo">Detailed / Photo</button>
+          </div>
+
+          <div class="sv-controls-grid">
+            <div class="sv-field">
+              <span class="sv-field-head"><span id="lbl-colormode">Colour Mode</span></span>
+              <div class="sv-row" role="group" aria-label="Colour mode">
+                <button type="button" class="sv-pill" data-cm="color" aria-pressed="true" id="cm-color">Colour</button>
+                <button type="button" class="sv-pill" data-cm="bw" aria-pressed="false" id="cm-bw">B&amp;W</button>
+                <button type="button" class="sv-pill" data-cm="adaptive" aria-pressed="false" id="cm-adaptive">Adaptive Sketch</button>
+              </div>
+            </div>
+
+            <div class="sv-field" id="field-bg">
+              <span class="sv-field-head"><span id="lbl-bgopts">Transparency &amp; Output</span></span>
+              <div class="sv-row">
+                <label class="sv-check" id="wrap-removebg">
+                  <input type="checkbox" id="opt-removebg" checked>
+                  <span id="lbl-removebg">Remove outer background</span>
+                </label>
+                <label class="sv-check" id="wrap-currentcolor" style="display:none;">
+                  <input type="checkbox" id="opt-currentcolor">
+                  <span id="lbl-currentcolor">Use <code>currentColor</code></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="sv-field" id="field-maxcolors">
+              <label class="sv-field-head" for="opt-maxcolors">
+                <span id="lbl-maxcolors">Max Colours</span>
+                <span class="sv-field-val" id="val-maxcolors">12</span>
+              </label>
+              <input type="range" class="sv-range" id="opt-maxcolors" min="0" max="32" step="1" value="12">
+            </div>
+
+            <div class="sv-field" id="field-bwthresh" style="display:none;">
+              <label class="sv-field-head" for="opt-bwthresh">
+                <span id="lbl-bwthresh">Threshold</span>
+                <span class="sv-field-val" id="val-bwthresh">128</span>
+              </label>
+              <input type="range" class="sv-range" id="opt-bwthresh" min="20" max="235" step="1" value="128">
+            </div>
+
+            <div class="sv-field" id="field-adaptivet" style="display:none;">
+              <label class="sv-field-head" for="opt-adaptivet">
+                <span id="lbl-adaptivet">Sketch Sensitivity</span>
+                <span class="sv-field-val" id="val-adaptivet">15%</span>
+              </label>
+              <input type="range" class="sv-range" id="opt-adaptivet" min="4" max="35" step="1" value="15">
+            </div>
+
+            <div class="sv-field">
+              <label class="sv-field-head" for="opt-simplify">
+                <span id="lbl-simplify">Curve Simplification</span>
+                <span class="sv-field-val" id="val-simplify">1.2 px</span>
+              </label>
+              <input type="range" class="sv-range" id="opt-simplify" min="0" max="4" step="0.2" value="1.2">
+            </div>
+
+            <div class="sv-field">
+              <label class="sv-field-head" for="opt-speckle">
+                <span id="lbl-speckle">Despeckle (Noise Filter)</span>
+                <span class="sv-field-val" id="val-speckle">4 px</span>
+              </label>
+              <input type="range" class="sv-range" id="opt-speckle" min="0" max="24" step="1" value="4">
+            </div>
+
+            <div class="sv-field">
+              <label class="sv-field-head" for="opt-maxsize">
+                <span id="lbl-maxsize">Max Processing Size</span>
+              </label>
+              <select class="sv-select" id="opt-maxsize">
+                <option value="800">800 px (Fastest)</option>
+                <option value="1400" selected>1400 px (Recommended)</option>
+                <option value="2000">2000 px (High Detail)</option>
+                <option value="0">Original (Full Resolution)</option>
+              </select>
+            </div>
+          </div>
+
+          <details class="sv-advanced">
+            <summary id="lbl-advanced">Advanced Tuning (Curves, Layers, Precision)</summary>
+            <div class="sv-advanced-body">
+              <div class="sv-field">
+                <span class="sv-field-head"><span id="lbl-fitmode">Curve Style</span></span>
+                <div class="sv-row" role="group" aria-label="Curve fitting mode">
+                  <button type="button" class="sv-pill" data-mode="spline" aria-pressed="true" id="fm-spline">Spline</button>
+                  <button type="button" class="sv-pill" data-mode="polygon" aria-pressed="false" id="fm-polygon">Polygon</button>
+                  <button type="button" class="sv-pill" data-mode="none" aria-pressed="false" id="fm-pixel">Pixel</button>
+                </div>
+              </div>
+
+              <div class="sv-field">
+                <span class="sv-field-head"><span id="lbl-hier">Layer Stacking</span></span>
+                <div class="sv-row" role="group" aria-label="Layer mode">
+                  <button type="button" class="sv-pill" data-hier="cutout" aria-pressed="true" id="hm-cutout">Cutout (Seam-free)</button>
+                  <button type="button" class="sv-pill" data-hier="stacked" aria-pressed="false" id="hm-stacked">Stacked</button>
+                </div>
+              </div>
+
+              <div class="sv-field">
+                <label class="sv-field-head" for="opt-corner">
+                  <span id="lbl-corner">Corner Threshold</span>
+                  <span class="sv-field-val" id="val-corner">60°</span>
+                </label>
+                <input type="range" class="sv-range" id="opt-corner" min="20" max="140" step="5" value="60">
+              </div>
+
+              <div class="sv-field">
+                <label class="sv-field-head" for="opt-bgtol">
+                  <span id="lbl-bgtol">Background Tolerance</span>
+                  <span class="sv-field-val" id="val-bgtol">28</span>
+                </label>
+                <input type="range" class="sv-range" id="opt-bgtol" min="5" max="65" step="1" value="28">
+              </div>
+
+              <div class="sv-field">
+                <label class="sv-field-head" for="opt-precision">
+                  <span id="lbl-precision">SVG Decimal Precision</span>
+                  <span class="sv-field-val" id="val-precision">2</span>
+                </label>
+                <input type="range" class="sv-range" id="opt-precision" min="0" max="3" step="1" value="2">
+              </div>
+
+              <div class="sv-field">
+                <label class="sv-field-head" for="opt-layerdiff">
+                  <span id="lbl-layerdiff">Gradient Step</span>
+                  <span class="sv-field-val" id="val-layerdiff">16</span>
+                </label>
+                <input type="range" class="sv-range" id="opt-layerdiff" min="4" max="64" step="4" value="16">
+              </div>
+            </div>
+          </details>
+
+          <div class="sv-status-bar">
+            <div class="sv-status-msg" id="sv-status" role="status" aria-live="polite"></div>
+            <button type="button" class="sv-btn" id="btn-retrace" style="display:none;">Re-Trace Now</button>
+          </div>
+
+          <div class="sv-stage-wrap" id="sv-stage">
+            <div class="sv-toolbar">
+              <div class="sv-toolbar-group" role="group" aria-label="Preview mode">
+                <button type="button" class="sv-pill" data-view="split" aria-pressed="true" id="vw-split">Split Compare</button>
+                <button type="button" class="sv-pill" data-view="svg" aria-pressed="false" id="vw-svg">SVG Only</button>
+                <button type="button" class="sv-pill" data-view="orig" aria-pressed="false" id="vw-orig">Original</button>
+                <button type="button" class="sv-pill" data-view="side" aria-pressed="false" id="vw-side">Side by Side</button>
+              </div>
+              <div class="sv-toolbar-group" role="group" aria-label="Backdrop and zoom">
+                <button type="button" class="sv-pill" data-bg="checker" aria-pressed="true" id="bg-checker">Grid</button>
+                <button type="button" class="sv-pill" data-bg="light" aria-pressed="false" id="bg-light">Light</button>
+                <button type="button" class="sv-pill" data-bg="dark" aria-pressed="false" id="bg-dark">Dark</button>
+                <select class="sv-select" id="opt-zoom" aria-label="Zoom level">
+                  <option value="fit" selected>Zoom: Fit</option>
+                  <option value="1">100%</option>
+                  <option value="2">200%</option>
+                  <option value="4">400%</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sv-viewport bg-checker" id="sv-viewport">
+              <div class="sv-compare-box" id="sv-compare-box">
+                <img id="img-svg" alt="Vectorized SVG preview">
+                <div class="sv-layer-orig" id="sv-layer-orig">
+                  <img id="img-orig" alt="Original raster image preview">
+                </div>
+                <span class="sv-badge-corner sv-badge-left" id="badge-orig">Original</span>
+                <span class="sv-badge-corner sv-badge-right" id="badge-svg">SVG Vector</span>
+                <div class="sv-divider" id="sv-divider" role="slider" tabindex="0" aria-label="Before and after split slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                  <div class="sv-divider-knob" aria-hidden="true">&#8596;</div>
+                </div>
+              </div>
+
+              <div class="sv-side-grid" id="sv-side-grid">
+                <div class="sv-side-pane">
+                  <span class="sv-side-cap" id="cap-orig">Original</span>
+                  <img id="img-side-orig" alt="Original image">
+                </div>
+                <div class="sv-side-pane">
+                  <span class="sv-side-cap is-svg" id="cap-svg">SVG Vector</span>
+                  <img id="img-side-svg" alt="Vectorized SVG">
+                </div>
+              </div>
+            </div>
+
+            <div class="sv-metrics" id="sv-metrics"></div>
+            <div class="sv-palette" id="sv-palette"></div>
+
+            <div class="sv-actions">
+              <a href="#" class="sv-btn is-primary" id="btn-dl-svg" download="vectorized.svg">Download SVG</a>
+              <button type="button" class="sv-btn" id="btn-copy-svg">Copy SVG Code</button>
+              <button type="button" class="sv-btn" id="btn-dl-png">Download Crisp PNG (2&times;)</button>
+              <span class="sv-copy-status" id="sv-copy-status" role="status" aria-live="polite"></span>
+            </div>
+
+            <details class="sv-code-details">
+              <summary id="lbl-inspect">Inspect SVG Markup</summary>
+              <pre class="sv-code-pre" id="sv-code-pre"></pre>
+            </details>
+
+            <div class="sv-thanks">
+              <strong id="thanks-title">Clean SVG without uploading your logo?</strong>
+              <span id="thanks-text">If this free local tool helped you, feel free to share or link it in your blog, design guide, or team wiki so others avoid watermark traps too:</span>
+              <div class="bl-snippet-row">
+                <code class="bl-code" id="bl-code">&lt;a href="https://carloslucas.de/scrum-tools/svg-vectorizer/"&gt;Free Local PNG &amp; JPG to SVG Vectorizer&lt;/a&gt;</code>
+                <button type="button" class="sv-pill" id="btn-copy-bl">Copy HTML Link</button>
+                <span class="bl-status" id="bl-status"></span>
+              </div>
+            </div>
+          </div>
+
+          <p class="sv-license-note" id="sv-license-note">
+            Engine: <a href="https://github.com/visioncortex/vtracer" target="_blank" rel="noopener noreferrer">visioncortex VTracer 1.0.0</a> (MIT / Apache-2.0 Licence, compiled locally to WebAssembly). <a href="/imprint#licenses">Open-source notices</a>.
+          </p>
+        </section>
+
+        <section class="trust-section" aria-labelledby="trust-heading">
+          <h2 id="trust-heading">Why Vectorize Logos &amp; Sketches 100% Locally?</h2>
+          <p id="trust-intro">
+            Many online image-to-SVG converters upload confidential company logos or internal whiteboard photos to third-party servers, lock downloads behind paywalls, or bloat output files with hundreds of jagged paths. Here is the clean local alternative:
+          </p>
+
+          <div class="trust-grid">
+            <div class="trust-card">
+              <h3 id="tc1-h">Zero Server Uploads</h3>
+              <p id="tc1-p">Your PNG, JPG, or whiteboard photo never leaves your browser memory. The Rust-based VTracer WebAssembly engine runs strictly on your own device.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc2-h">Editable Bézier Paths &amp; Seam-Free Layers</h3>
+              <p id="tc2-p">Curve simplification trims redundant nodes so the exported SVG stays lightweight and opens cleanly in Figma, Illustrator, Inkscape, and slide decks.</p>
+            </div>
+            <div class="trust-card">
+              <h3 id="tc3-h">Built for Logos &amp; Whiteboard Photos</h3>
+              <p id="tc3-p">Auto-remove solid backgrounds for transparent logos, or switch to Adaptive Sketch mode (Bradley–Roth thresholding) to turn unevenly lit whiteboard photos into crisp vectors.</p>
+            </div>
+          </div>
+
+          <h2 id="guide-heading">Which Preset Should You Pick?</h2>
+          <table class="sv-guide-table">
+            <thead>
+              <tr>
+                <th id="gh-1">Preset</th>
+                <th id="gh-2">Best For</th>
+                <th id="gh-3">Tip</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong id="gr1-c1">Logo &amp; Graphic</strong></td>
+                <td id="gr1-c2">Company logos, badges, diagrams, and slide graphics with flat colours.</td>
+                <td id="gr1-c3">Lower Max Colours (4–8) for ultra-clean, compact SVGs with transparent background.</td>
+              </tr>
+              <tr>
+                <td><strong id="gr2-c1">Whiteboard / Sketch</strong></td>
+                <td id="gr2-c2">Smartphone photos of flipcharts, whiteboards, hand-drawn process flows, and signatures.</td>
+                <td id="gr2-c3">Adaptive mode compensates for shadows and uneven room lighting automatically.</td>
+              </tr>
+              <tr>
+                <td><strong id="gr3-c1">Sharp Geometric Icon</strong></td>
+                <td id="gr3-c2">UI icons, badges, QR/geometric shapes, and crisp straight-edge marks.</td>
+                <td id="gr3-c3">Switch to B&amp;W and tick <code>currentColor</code> to embed icons directly in web components.</td>
+              </tr>
+              <tr>
+                <td><strong id="gr4-c1">Detailed / Photo</strong></td>
+                <td id="gr4-c2">Multi-tone illustrations, posters, and stylised photos.</td>
+                <td id="gr4-c3">Increase Curve Simplification to keep file size small while preserving smooth shapes.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <aside class="index-card" aria-labelledby="bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="bridge-title">Simple Tools Born From Real Team Friction</h3>
+          <p id="bridge-body">
+            This utility comes from the same practical mindset behind <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): keep visuals clear, cut bloated tooling, and respect people's time.
+          </p>
+          <p>
+            <a href="/sample/" id="bridge-sample">Read Chapter 1 Sample</a> &middot;
+            <a href="/#scrum-cheatsheet" id="bridge-sheet">Get the Free Scrum Cheat Sheet</a> &middot;
+            <a href="/scrum-tools/" id="back-tools">All Free Tools</a>
+          </p>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span id="footer-copy">&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/" id="footer-book-link">The Book</a>
+          <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="group" aria-label="Language switcher">
+          <span>Language:</span>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
+        </div>
+        <span>100% local in your browser &middot; Zero cookies &middot; EN / DE / ES-ES / PT-PT / LT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var uiDict = {
+        en: {
+          htmlLang: 'en',
+          eyebrow: 'Tool 10 · Private Image-to-SVG Vectorizer',
+          title: 'Convert PNG, JPG & WebP to Clean SVG Locally',
+          lead: 'Turn blurry logos, presentation icons, and photographed whiteboard sketches into razor-sharp, editable SVG vector graphics directly in your browser. Zero server uploads, zero watermarks, and zero cookies.',
+          navBook: 'The Book', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/', newsHref: '/scrum-news/', sheetHref: '/#scrum-cheatsheet',
+          dropTitle: 'Click to choose an image, drag & drop, or paste (Ctrl+V)',
+          dropSub: 'Supports PNG, JPG, WebP, GIF, and BMP. Runs 100% locally in WebAssembly on your device.',
+          lblSamples: 'Try an instant sample:', smpLogo: 'Brand Logo', smpBoard: 'Whiteboard Sketch', smpIcon: 'Minimal Icon',
+          lblPreset: 'Quick Preset',
+          prLogo: 'Logo & Graphic', prBoard: 'Whiteboard / Sketch', prIcon: 'Sharp Geometric Icon', prPhoto: 'Detailed / Photo',
+          lblColorMode: 'Colour Mode', cmColor: 'Colour', cmBw: 'B&W', cmAdaptive: 'Adaptive Sketch',
+          lblBgOpts: 'Transparency & Output', lblRemoveBg: 'Remove outer background', lblCurrentColor: 'Use currentColor',
+          lblMaxColors: 'Max Colours', valAuto: 'Auto',
+          lblBwThresh: 'Threshold', lblAdaptiveT: 'Sketch Sensitivity',
+          lblSimplify: 'Curve Simplification', lblSpeckle: 'Despeckle (Noise Filter)',
+          lblMaxSize: 'Max Processing Size',
+          sizeOpts: ['800 px (Fastest)', '1400 px (Recommended)', '2000 px (High Detail)', 'Original (Full Resolution)'],
+          lblAdvanced: 'Advanced Tuning (Curves, Layers, Precision)',
+          lblFitMode: 'Curve Style', fmSpline: 'Spline', fmPolygon: 'Polygon', fmPixel: 'Pixel',
+          lblHier: 'Layer Stacking', hmCutout: 'Cutout (Seam-free)', hmStacked: 'Stacked',
+          lblCorner: 'Corner Threshold', lblBgTol: 'Background Tolerance', lblPrecision: 'SVG Decimal Precision', lblLayerDiff: 'Gradient Step',
+          btnRetrace: 'Re-Trace Now',
+          vwSplit: 'Split Compare', vwSvg: 'SVG Only', vwOrig: 'Original', vwSide: 'Side by Side',
+          bgChecker: 'Grid', bgLight: 'Light', bgDark: 'Dark',
+          zoomFit: 'Zoom: Fit',
+          badgeOrig: 'Original', badgeSvg: 'SVG Vector',
+          btnDlSvg: 'Download SVG', btnCopySvg: 'Copy SVG Code', btnDlPng: 'Download Crisp PNG (2×)',
+          copiedSvg: 'SVG copied to clipboard!',
+          copiedHex: function (hex) { return 'Copied ' + hex; },
+          swatchHint: 'Click a swatch to copy hex',
+          lblInspect: 'Inspect SVG Markup',
+          stReady: 'Choose an image or try a sample above to start vectorizing.',
+          stTracing: 'Tracing vector paths locally in WebAssembly...',
+          stDone: function (w, h, ms, bgNote) { return 'Done: ' + w + ' × ' + h + ' px traced locally in ' + ms + ' ms' + bgNote; },
+          bgRemovedNote: ' (outer background removed)',
+          errLoad: 'Could not decode this image. Please choose a valid PNG, JPG, WebP, GIF, or BMP file.',
+          metricsHtml: function (origKb, svgKb, paths, colorsCount, ms) {
+            return '<span><strong>Size:</strong> ' + origKb + ' &rarr; ' + svgKb + '</span>' +
+              '<span><strong>Paths:</strong> ' + paths + '</span>' +
+              '<span><strong>Colours:</strong> ' + colorsCount + '</span>' +
+              '<span><strong>Time:</strong> ' + ms + ' ms</span>';
+          },
+          thanksTitle: 'Clean SVG without uploading your logo?',
+          thanksText: 'If this free local tool helped you, feel free to share or link it in your blog, design guide, or team wiki so others avoid watermark traps too:',
+          blLabel: 'Free Local PNG & JPG to SVG Vectorizer',
+          btnCopyBl: 'Copy HTML Link', blCopied: 'Copied!',
+          trustHeading: 'Why Vectorize Logos & Sketches 100% Locally?',
+          trustIntro: 'Many online image-to-SVG converters upload confidential company logos or internal whiteboard photos to third-party servers, lock downloads behind paywalls, or bloat output files with hundreds of jagged paths. Here is the clean local alternative:',
+          tc1h: 'Zero Server Uploads', tc1p: 'Your PNG, JPG, or whiteboard photo never leaves your browser memory. The Rust-based VTracer WebAssembly engine runs strictly on your own device.',
+          tc2h: 'Editable Bézier Paths & Seam-Free Layers', tc2p: 'Curve simplification trims redundant nodes so the exported SVG stays lightweight and opens cleanly in Figma, Illustrator, Inkscape, and slide decks.',
+          tc3h: 'Built for Logos & Whiteboard Photos', tc3p: 'Auto-remove solid backgrounds for transparent logos, or switch to Adaptive Sketch mode (Bradley–Roth thresholding) to turn unevenly lit whiteboard photos into crisp vectors.',
+          guideHeading: 'Which Preset Should You Pick?',
+          gh1: 'Preset', gh2: 'Best For', gh3: 'Tip',
+          gr1c1: 'Logo & Graphic', gr1c2: 'Company logos, badges, diagrams, and slide graphics with flat colours.', gr1c3: 'Lower Max Colours (4–8) for ultra-clean, compact SVGs with transparent background.',
+          gr2c1: 'Whiteboard / Sketch', gr2c2: 'Smartphone photos of flipcharts, whiteboards, hand-drawn process flows, and signatures.', gr2c3: 'Adaptive mode compensates for shadows and uneven room lighting automatically.',
+          gr3c1: 'Sharp Geometric Icon', gr3c2: 'UI icons, badges, QR/geometric shapes, and crisp straight-edge marks.', gr3c3: 'Switch to B&W and tick currentColor to embed icons directly in web components.',
+          gr4c1: 'Detailed / Photo', gr4c2: 'Multi-tone illustrations, posters, and stylised photos.', gr4c3: 'Increase Curve Simplification to keep file size small while preserving smooth shapes.',
+          bridgeTitle: 'Simple Tools Born From Real Team Friction',
+          bridgeBody: 'This utility comes from the same practical mindset behind <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): keep visuals clear, cut bloated tooling, and respect people\'s time.',
+          bridgeSample: 'Read Chapter 1 Sample', bridgeSheet: 'Get the Free Scrum Cheat Sheet', backTools: 'All Free Tools'
+        },
+        de: {
+          htmlLang: 'de',
+          eyebrow: 'Tool 10 · Privater Bild-zu-SVG-Vektorisierer',
+          title: 'PNG, JPG & WebP lokal in sauberes SVG umwandeln',
+          lead: 'Verwandle unscharfe Logos, Präsentations-Icons und abfotografierte Whiteboard-Skizzen direkt im Browser in gestochen scharfe, editierbare SVG-Vektorgrafiken. Ohne Upload, ohne Wasserzeichen und ohne Cookies.',
+          navBook: 'Das Buch', navNews: 'News', navTools: 'Tools', navSheet: 'Cheat Sheet',
+          bookHref: '/de/', newsHref: '/de/scrum-news/', sheetHref: '/de/#scrum-cheatsheet',
+          dropTitle: 'Bild auswählen, hierher ziehen oder aus der Zwischenablage einfügen (Strg+V)',
+          dropSub: 'Unterstützt PNG, JPG, WebP, GIF und BMP. Läuft 100 % lokal per WebAssembly auf deinem Gerät.',
+          lblSamples: 'Sofort mit Beispiel testen:', smpLogo: 'Firmenlogo', smpBoard: 'Whiteboard-Skizze', smpIcon: 'Minimal-Icon',
+          lblPreset: 'Schnell-Vorlage',
+          prLogo: 'Logo & Grafik', prBoard: 'Whiteboard / Skizze', prIcon: 'Scharfes Icon', prPhoto: 'Detail / Foto',
+          lblColorMode: 'Farbmodus', cmColor: 'Farbe', cmBw: 'Schwarz-Weiß', cmAdaptive: 'Adaptiv (Skizze)',
+          lblBgOpts: 'Transparenz & Ausgabe', lblRemoveBg: 'Außenhintergrund entfernen', lblCurrentColor: 'currentColor nutzen',
+          lblMaxColors: 'Max. Farben', valAuto: 'Auto',
+          lblBwThresh: 'Schwellenwert', lblAdaptiveT: 'Skizzen-Empfindlichkeit',
+          lblSimplify: 'Kurven-Vereinfachung', lblSpeckle: 'Rauschfilter (Flecken)',
+          lblMaxSize: 'Max. Rechengröße',
+          sizeOpts: ['800 px (Am schnellsten)', '1400 px (Empfohlen)', '2000 px (Hohe Details)', 'Original (Volle Auflösung)'],
+          lblAdvanced: 'Feintuning (Kurven, Ebenen, Präzision)',
+          lblFitMode: 'Kurvenstil', fmSpline: 'Weich (Spline)', fmPolygon: 'Kantig (Polygon)', fmPixel: 'Pixel',
+          lblHier: 'Ebenen-Modus', hmCutout: 'Nahtlos (Cutout)', hmStacked: 'Gestapelt (Stacked)',
+          lblCorner: 'Ecken-Schwelle', lblBgTol: 'Hintergrund-Toleranz', lblPrecision: 'SVG-Nachkommastellen', lblLayerDiff: 'Farbstufe (Gradient)',
+          btnRetrace: 'Neu vektorisieren',
+          vwSplit: 'Vorher / Nachher', vwSvg: 'Nur SVG', vwOrig: 'Original', vwSide: 'Nebeneinander',
+          bgChecker: 'Raster', bgLight: 'Hell', bgDark: 'Dunkel',
+          zoomFit: 'Zoom: Einpassen',
+          badgeOrig: 'Original', badgeSvg: 'SVG-Vektor',
+          btnDlSvg: 'SVG herunterladen', btnCopySvg: 'SVG-Code kopieren', btnDlPng: 'Scharfes PNG (2×)',
+          copiedSvg: 'SVG-Code kopiert!',
+          copiedHex: function (hex) { return hex + ' kopiert'; },
+          swatchHint: 'Farbe anklicken zum Kopieren',
+          lblInspect: 'SVG-Quellcode ansehen',
+          stReady: 'Wähle ein Bild oder klicke oben auf ein Beispiel, um direkt zu starten.',
+          stTracing: 'Vektorpfade werden lokal per WebAssembly berechnet...',
+          stDone: function (w, h, ms, bgNote) { return 'Fertig: ' + w + ' × ' + h + ' px lokal in ' + ms + ' ms vektorisiert' + bgNote; },
+          bgRemovedNote: ' (Außenhintergrund entfernt)',
+          errLoad: 'Bild konnte nicht gelesen werden. Bitte wähle eine gültige PNG-, JPG-, WebP-, GIF- oder BMP-Datei.',
+          metricsHtml: function (origKb, svgKb, paths, colorsCount, ms) {
+            return '<span><strong>Größe:</strong> ' + origKb + ' &rarr; ' + svgKb + '</span>' +
+              '<span><strong>Pfade:</strong> ' + paths + '</span>' +
+              '<span><strong>Farben:</strong> ' + colorsCount + '</span>' +
+              '<span><strong>Zeit:</strong> ' + ms + ' ms</span>';
+          },
+          thanksTitle: 'Sauberes SVG ohne Logo-Upload erhalten?',
+          thanksText: 'Wenn dir dieses kostenlose lokale Tool geholfen hat, teile oder verlinke es gern in deinem Blog, Leitfaden oder Team-Wiki:',
+          blLabel: 'Kostenloser lokaler PNG- & JPG-zu-SVG-Vektorisierer',
+          btnCopyBl: 'HTML-Link kopieren', blCopied: 'Kopiert!',
+          trustHeading: 'Warum Logos & Skizzen 100 % lokal vektorisieren?',
+          trustIntro: 'Viele Online-Konverter laden vertrauliche Firmenlogos oder interne Whiteboard-Fotos auf fremde Server hoch, verstecken Downloads hinter Bezahlschranken oder erzeugen aufgeblähte Dateien mit hunderten Zacken. Hier ist die saubere Alternative:',
+          tc1h: 'Kein Server-Upload', tc1p: 'Dein PNG, JPG oder Whiteboard-Foto verlässt deinen Browser-Speicher nie. Die Rust-Engine (VTracer WebAssembly) rechnet direkt auf deinem Gerät.',
+          tc2h: 'Saubere Bézier-Pfade & nahtlose Ebenen', tc2p: 'Die Kurven-Vereinfachung entfernt unnötige Ankerpunkte – das fertige SVG bleibt schlank und lässt sich direkt in Figma, Illustrator, Inkscape oder PowerPoint bearbeiten.',
+          tc3h: 'Ideal für Logos & Whiteboard-Fotos', tc3p: 'Entferne einfarbige Hintergründe automatisch für transparente Logos oder nutze den adaptiven Skizzen-Modus (Bradley–Roth), um schattige Whiteboard-Fotos sauber zu vektorisieren.',
+          guideHeading: 'Welche Vorlage passt zu deinem Bild?',
+          gh1: 'Vorlage', gh2: 'Ideal für', gh3: 'Praxis-Tipp',
+          gr1c1: 'Logo & Grafik', gr1c2: 'Firmenlogos, Wappen, Diagramme und flache Präsentationsgrafiken.', gr1c3: 'Max. Farben auf 4–8 senken für ultrakompakte SVGs mit transparentem Hintergrund.',
+          gr2c1: 'Whiteboard / Skizze', gr2c2: 'Handyfotos von Flipcharts, Whiteboards, Prozessskizzen und Unterschriften.', gr2c3: 'Der adaptive Modus gleicht Schatten und ungleichmäßiges Raumlicht automatisch aus.',
+          gr3c1: 'Scharfes Icon', gr3c2: 'UI-Icons, Piktogramme, Stempel und geometrische Symbole mit geraden Kanten.', gr3c3: 'Auf Schwarz-Weiß stellen und currentColor aktivieren für direkte Web-Einbindung.',
+          gr4c1: 'Detail / Foto', gr4c2: 'Mehrfarbige Illustrationen, Poster und stilisierte Fotos.', gr4c3: 'Kurven-Vereinfachung etwas erhöhen, damit die Dateigröße kompakt bleibt.',
+          bridgeTitle: 'Einfache Werkzeuge aus dem echten Team-Alltag',
+          bridgeBody: 'Dieses Tool folgt derselben praktischen Haltung wie <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): Visualisierungen klar halten, unnötigen Ballast streichen und Zeit respektieren.',
+          bridgeSample: 'Kapitel-1-Leseprobe lesen', bridgeSheet: 'Kostenloses Scrum Cheat Sheet', backTools: 'Alle kostenlosen Tools'
+        },
+        es: {
+          htmlLang: 'es',
+          eyebrow: 'Herramienta 10 · Vectorizador Privado de Imagen a SVG',
+          title: 'Convierte PNG, JPG y WebP a SVG limpio en local',
+          lead: 'Transforma logotipos borrosos, iconos de presentación y fotos de pizarras en vectores SVG nítidos y editables directamente en tu navegador. Sin subidas a servidores, sin marcas de agua y sin cookies.',
+          navBook: 'El libro', navNews: 'Noticias', navTools: 'Herramientas', navSheet: 'Hoja resumen',
+          bookHref: '/es/', newsHref: '/es/scrum-news/', sheetHref: '/es/#scrum-cheatsheet',
+          dropTitle: 'Haz clic para elegir una imagen, arrastra aquí o pega (Ctrl+V)',
+          dropSub: 'Compatible con PNG, JPG, WebP, GIF y BMP. Se ejecuta 100 % en local con WebAssembly en tu equipo.',
+          lblSamples: 'Prueba un ejemplo al instante:', smpLogo: 'Logotipo', smpBoard: 'Boceto de pizarra', smpIcon: 'Icono minimalista',
+          lblPreset: 'Ajuste rápido',
+          prLogo: 'Logo y gráfico', prBoard: 'Pizarra / Boceto', prIcon: 'Icono geométrico', prPhoto: 'Detalle / Foto',
+          lblColorMode: 'Modo de color', cmColor: 'Color', cmBw: 'Blanco y negro', cmAdaptive: 'Boceto adaptativo',
+          lblBgOpts: 'Transparencia y salida', lblRemoveBg: 'Quitar fondo exterior', lblCurrentColor: 'Usar currentColor',
+          lblMaxColors: 'Colores máx.', valAuto: 'Auto',
+          lblBwThresh: 'Umbral', lblAdaptiveT: 'Sensibilidad del trazo',
+          lblSimplify: 'Simplificación de curvas', lblSpeckle: 'Filtro de ruido',
+          lblMaxSize: 'Tamaño máx. de proceso',
+          sizeOpts: ['800 px (Más rápido)', '1400 px (Recomendado)', '2000 px (Alto detalle)', 'Original (Resolución completa)'],
+          lblAdvanced: 'Ajuste avanzado (Curvas, Capas, Precisión)',
+          lblFitMode: 'Estilo de curva', fmSpline: 'Suave (Spline)', fmPolygon: 'Polígono', fmPixel: 'Píxel',
+          lblHier: 'Capas', hmCutout: 'Sin huecos (Cutout)', hmStacked: 'Apilado',
+          lblCorner: 'Umbral de esquinas', lblBgTol: 'Tolerancia de fondo', lblPrecision: 'Decimales SVG', lblLayerDiff: 'Paso de gradiente',
+          btnRetrace: 'Revectorizar',
+          vwSplit: 'Comparar', vwSvg: 'Solo SVG', vwOrig: 'Original', vwSide: 'Lado a lado',
+          bgChecker: 'Rejilla', bgLight: 'Claro', bgDark: 'Oscuro',
+          zoomFit: 'Zoom: Ajustar',
+          badgeOrig: 'Original', badgeSvg: 'Vector SVG',
+          btnDlSvg: 'Descargar SVG', btnCopySvg: 'Copiar código SVG', btnDlPng: 'Descargar PNG nítido (2×)',
+          copiedSvg: '¡Código SVG copiado!',
+          copiedHex: function (hex) { return 'Copiado ' + hex; },
+          swatchHint: 'Haz clic en un color para copiar su hex',
+          lblInspect: 'Ver código SVG',
+          stReady: 'Elige una imagen o prueba un ejemplo arriba para comenzar.',
+          stTracing: 'Trazando rutas vectoriales en local con WebAssembly...',
+          stDone: function (w, h, ms, bgNote) { return 'Listo: ' + w + ' × ' + h + ' px vectorizado en ' + ms + ' ms' + bgNote; },
+          bgRemovedNote: ' (fondo exterior eliminado)',
+          errLoad: 'No se pudo leer la imagen. Elige un archivo PNG, JPG, WebP, GIF o BMP válido.',
+          metricsHtml: function (origKb, svgKb, paths, colorsCount, ms) {
+            return '<span><strong>Tamaño:</strong> ' + origKb + ' &rarr; ' + svgKb + '</span>' +
+              '<span><strong>Rutas:</strong> ' + paths + '</span>' +
+              '<span><strong>Colores:</strong> ' + colorsCount + '</span>' +
+              '<span><strong>Tiempo:</strong> ' + ms + ' ms</span>';
+          },
+          thanksTitle: '¿SVG limpio sin subir tu logotipo?',
+          thanksText: 'Si esta herramienta local gratuita te ayudó, compártela o enlázala en tu blog, guía o wiki de equipo:',
+          blLabel: 'Vectorizador local gratuito de PNG y JPG a SVG',
+          btnCopyBl: 'Copiar enlace HTML', blCopied: '¡Copiado!',
+          trustHeading: '¿Por qué vectorizar logotipos y bocetos 100 % en local?',
+          trustIntro: 'Muchos conversores online suben logotipos confidenciales o fotos internas de pizarra a servidores ajenos, bloquean la descarga con suscripciones o generan archivos llenos de nodos sobrantes. Esta es la alternativa transparente:',
+          tc1h: 'Cero subidas a servidores', tc1p: 'Tu PNG, JPG o foto de pizarra nunca sale de la memoria de tu navegador. El motor VTracer WebAssembly corre íntegramente en tu dispositivo.',
+          tc2h: 'Curvas Bézier editables y sin fisuras', tc2p: 'La simplificación de curvas reduce nodos innecesarios para que el SVG sea ligero y se abra limpio en Figma, Illustrator, Inkscape y presentaciones.',
+          tc3h: 'Pensado para logos y pizarras', tc3p: 'Elimina fondos sólidos para obtener logos transparentes, o activa el modo Boceto adaptativo (Bradley–Roth) para limpiar fotos de pizarra con sombras.',
+          guideHeading: '¿Qué ajuste elegir?',
+          gh1: 'Ajuste', gh2: 'Ideal para', gh3: 'Consejo',
+          gr1c1: 'Logo y gráfico', gr1c2: 'Logotipos, insignias, diagramas y gráficos planos para diapositivas.', gr1c3: 'Reduce Colores máx. (4–8) para SVG muy ligeros y fondo transparente.',
+          gr2c1: 'Pizarra / Boceto', gr2c2: 'Fotos de móvil de pizarras, rotafolios, flujos a mano y firmas.', gr2c3: 'El modo adaptativo compensa sombras e iluminación irregular automáticamente.',
+          gr3c1: 'Icono geométrico', gr3c2: 'Iconos de interfaz, pictogramas y formas con bordes rectos.', gr3c3: 'Cambia a Blanco y negro y marca currentColor para usarlo en componentes web.',
+          gr4c1: 'Detalle / Foto', gr4c2: 'Ilustraciones con muchos tonos, carteles y fotos estilizadas.', gr4c3: 'Aumenta la simplificación de curvas para controlar el peso del archivo.',
+          bridgeTitle: 'Herramientas simples nacidas de fricciones reales',
+          bridgeBody: 'Esta utilidad comparte la filosofía práctica de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): mantener lo visual claro, quitar peso sobrante y respetar el tiempo del equipo.',
+          bridgeSample: 'Leer muestra del capítulo 1', bridgeSheet: 'Descargar hoja resumen Scrum', backTools: 'Todas las herramientas'
+        },
+        pt: {
+          htmlLang: 'pt',
+          eyebrow: 'Ferramenta 10 · Vetorizador Privado de Imagem para SVG',
+          title: 'Converte PNG, JPG e WebP em SVG limpo localmente',
+          lead: 'Transforma logótipos desfocados, ícones de apresentação e fotos de quadros brancos em vetores SVG nítidos e editáveis diretamente no teu navegador. Sem envios para servidores, sem marcas de água e sem cookies.',
+          navBook: 'O livro', navNews: 'Notícias', navTools: 'Ferramentas', navSheet: 'Folha resumo',
+          bookHref: '/pt/', newsHref: '/pt/scrum-news/', sheetHref: '/pt/#scrum-cheatsheet',
+          dropTitle: 'Clica para escolher uma imagem, arrasta para aqui ou cola (Ctrl+V)',
+          dropSub: 'Suporta PNG, JPG, WebP, GIF e BMP. Corre 100 % localmente via WebAssembly no teu dispositivo.',
+          lblSamples: 'Testa um exemplo imediato:', smpLogo: 'Logótipo', smpBoard: 'Esboço de quadro', smpIcon: 'Ícone minimalista',
+          lblPreset: 'Predefinição rápida',
+          prLogo: 'Logo e gráfico', prBoard: 'Quadro / Esboço', prIcon: 'Ícone geométrico', prPhoto: 'Detalhe / Foto',
+          lblColorMode: 'Modo de cor', cmColor: 'Cor', cmBw: 'Preto e branco', cmAdaptive: 'Esboço adaptativo',
+          lblBgOpts: 'Transparência e saída', lblRemoveBg: 'Remover fundo exterior', lblCurrentColor: 'Usar currentColor',
+          lblMaxColors: 'Cores máx.', valAuto: 'Auto',
+          lblBwThresh: 'Limiar', lblAdaptiveT: 'Sensibilidade do traço',
+          lblSimplify: 'Simplificação de curvas', lblSpeckle: 'Filtro de ruído',
+          lblMaxSize: 'Tamanho máx. de cálculo',
+          sizeOpts: ['800 px (Mais rápido)', '1400 px (Recomendado)', '2000 px (Alto detalhe)', 'Original (Resolução total)'],
+          lblAdvanced: 'Afinação avançada (Curvas, Camadas, Precisão)',
+          lblFitMode: 'Estilo de curva', fmSpline: 'Suave (Spline)', fmPolygon: 'Polígono', fmPixel: 'Píxel',
+          lblHier: 'Camadas', hmCutout: 'Sem frestas (Cutout)', hmStacked: 'Empilhado',
+          lblCorner: 'Limiar de cantos', lblBgTol: 'Tolerância de fundo', lblPrecision: 'Casas decimais SVG', lblLayerDiff: 'Passo de gradiente',
+          btnRetrace: 'Revetorizar',
+          vwSplit: 'Comparar', vwSvg: 'Só SVG', vwOrig: 'Original', vwSide: 'Lado a lado',
+          bgChecker: 'Grelha', bgLight: 'Claro', bgDark: 'Escuro',
+          zoomFit: 'Zoom: Ajustar',
+          badgeOrig: 'Original', badgeSvg: 'Vetor SVG',
+          btnDlSvg: 'Descarregar SVG', btnCopySvg: 'Copiar código SVG', btnDlPng: 'Descarregar PNG nítido (2×)',
+          copiedSvg: 'Código SVG copiado!',
+          copiedHex: function (hex) { return 'Copiado ' + hex; },
+          swatchHint: 'Clica numa cor para copiar o hex',
+          lblInspect: 'Inspecionar código SVG',
+          stReady: 'Escolhe uma imagem ou testa um exemplo acima para começar.',
+          stTracing: 'A vetorizar localmente em WebAssembly...',
+          stDone: function (w, h, ms, bgNote) { return 'Concluído: ' + w + ' × ' + h + ' px vetorizado em ' + ms + ' ms' + bgNote; },
+          bgRemovedNote: ' (fundo exterior removido)',
+          errLoad: 'Não foi possível ler esta imagem. Escolhe um ficheiro PNG, JPG, WebP, GIF ou BMP válido.',
+          metricsHtml: function (origKb, svgKb, paths, colorsCount, ms) {
+            return '<span><strong>Tamanho:</strong> ' + origKb + ' &rarr; ' + svgKb + '</span>' +
+              '<span><strong>Caminhos:</strong> ' + paths + '</span>' +
+              '<span><strong>Cores:</strong> ' + colorsCount + '</span>' +
+              '<span><strong>Tempo:</strong> ' + ms + ' ms</span>';
+          },
+          thanksTitle: 'SVG limpo sem enviar o teu logótipo?',
+          thanksText: 'Se esta ferramenta local gratuita te ajudou, partilha ou coloca a ligação no teu blog, guia ou wiki da equipa:',
+          blLabel: 'Vetorizador local gratuito de PNG e JPG para SVG',
+          btnCopyBl: 'Copiar ligação HTML', blCopied: 'Copiado!',
+          trustHeading: 'Porquê vetorizar logótipos e esboços 100 % localmente?',
+          trustIntro: 'Muitos conversores online enviam logótipos confidenciais ou fotos internas de quadro branco para servidores externos, bloqueiam o download ou produzem ficheiros pesados cheios de nós. Eis a alternativa limpa:',
+          tc1h: 'Zero envios para servidores', tc1p: 'O teu PNG, JPG ou foto de quadro nunca sai da memória do navegador. O motor VTracer WebAssembly corre exclusivamente no teu dispositivo.',
+          tc2h: 'Curvas Bézier editáveis e camadas sem frestas', tc2p: 'A simplificação de curvas remove pontos redundantes para um SVG leve, pronto para Figma, Illustrator, Inkscape e apresentações.',
+          tc3h: 'Feito para logos e fotos de quadro branco', tc3p: 'Remove fundos sólidos automaticamente para logos transparentes ou usa o modo Esboço adaptativo (Bradley–Roth) em fotos com sombras.',
+          guideHeading: 'Que predefinição escolher?',
+          gh1: 'Predefinição', gh2: 'Ideal para', gh3: 'Dica',
+          gr1c1: 'Logo e gráfico', gr1c2: 'Logótipos, emblemas, diagramas e gráficos planos para diapositivos.', gr1c3: 'Reduz Cores máx. (4–8) para SVGs muito leves com fundo transparente.',
+          gr2c1: 'Quadro / Esboço', gr2c2: 'Fotos de telemóvel de quadros brancos, flipcharts, fluxos à mão e assinaturas.', gr2c3: 'O modo adaptativo compensa sombras e iluminação irregular automaticamente.',
+          gr3c1: 'Ícone geométrico', gr3c2: 'Ícones de interface, pictogramas e marcas de arestas retas.', gr3c3: 'Muda para Preto e branco e ativa currentColor para integração web direta.',
+          gr4c1: 'Detalhe / Foto', gr4c2: 'Ilustrações com vários tons, cartazes e fotos estilizadas.', gr4c3: 'Aumenta a simplificação de curvas para manter o ficheiro compacto.',
+          bridgeTitle: 'Ferramentas simples nascidas do dia a dia real',
+          bridgeBody: 'Esta utilidade segue o mesmo espírito prático de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): manter o visual claro, cortar excessos e respeitar o tempo das pessoas.',
+          bridgeSample: 'Ler amostra do capítulo 1', bridgeSheet: 'Obter folha resumo gratuita', backTools: 'Todas as ferramentas'
+        },
+        lt: {
+          htmlLang: 'lt',
+          eyebrow: '10 įrankis · Privatus vaizdų konverteris į SVG',
+          title: 'Konvertuok PNG, JPG ir WebP į švarų SVG vietoje',
+          lead: 'Paversk neryškius logotipus, skaidrių piktogramas ir nufotografuotus lentos eskizus ryškiais, redaguojamais SVG vektoriais tiesiai naršyklėje. Jokių įkėlimų į serverius, jokių vandens ženklų ir jokių slapukų.',
+          navBook: 'Knyga', navNews: 'Naujienos', navTools: 'Įrankiai', navSheet: 'Atmintinė',
+          bookHref: '/lt/', newsHref: '/lt/scrum-news/', sheetHref: '/lt/#scrum-cheatsheet',
+          dropTitle: 'Spustelėk ir pasirink vaizdą, tempk čia arba įklijuok (Ctrl+V)',
+          dropSub: 'Palaiko PNG, JPG, WebP, GIF ir BMP. Veikia 100 % vietoje tavo įrenginyje per WebAssembly.',
+          lblSamples: 'Išbandyk pavyzdį iškart:', smpLogo: 'Logotipas', smpBoard: 'Lentos eskizas', smpIcon: 'Minimali piktograma',
+          lblPreset: 'Greitas šablonas',
+          prLogo: 'Logotipas ir grafika', prBoard: 'Lenta / Eskizas', prIcon: 'Geometrinė piktograma', prPhoto: 'Detalus / Nuotrauka',
+          lblColorMode: 'Spalvų režimas', cmColor: 'Spalvotas', cmBw: 'Juodai baltas', cmAdaptive: 'Adaptyvus eskizas',
+          lblBgOpts: 'Skaidrumas ir išvestis', lblRemoveBg: 'Pašalinti išorinį foną', lblCurrentColor: 'Naudoti currentColor',
+          lblMaxColors: 'Maks. spalvų', valAuto: 'Auto',
+          lblBwThresh: 'Slenkstis', lblAdaptiveT: 'Eskizo jautrumas',
+          lblSimplify: 'Kreivių supaprastinimas', lblSpeckle: 'Triukšmo filtras',
+          lblMaxSize: 'Maks. apdorojimo dydis',
+          sizeOpts: ['800 px (Greičiausias)', '1400 px (Rekomenduojama)', '2000 px (Daug detalių)', 'Originalas (Pilna raiška)'],
+          lblAdvanced: 'Išplėstiniai nustatymai (Kreivės, Sluoksniai, Tikslumas)',
+          lblFitMode: 'Kreivių stilius', fmSpline: 'Lygios (Spline)', fmPolygon: 'Daugiakampis', fmPixel: 'Pikseliai',
+          lblHier: 'Sluoksniavimas', hmCutout: 'Be tarpų (Cutout)', hmStacked: 'Sluoksniuotas',
+          lblCorner: 'Kampų slenkstis', lblBgTol: 'Fono tolerancija', lblPrecision: 'SVG tikslumas (skaitm.)', lblLayerDiff: 'Spalvų žingsnis',
+          btnRetrace: 'Perkurti SVG',
+          vwSplit: 'Palyginti', vwSvg: 'Tik SVG', vwOrig: 'Originalas', vwSide: 'Greta',
+          bgChecker: 'Tinklelis', bgLight: 'Šviesus', bgDark: 'Tamsus',
+          zoomFit: 'Mastelis: Talpinti',
+          badgeOrig: 'Originalas', badgeSvg: 'SVG vektorius',
+          btnDlSvg: 'Atsisiųsti SVG', btnCopySvg: 'Kopijuoti SVG kodą', btnDlPng: 'Atsisiųsti ryškų PNG (2×)',
+          copiedSvg: 'SVG kodas nukopijuotas!',
+          copiedHex: function (hex) { return 'Nukopijuota ' + hex; },
+          swatchHint: 'Spustelėk spalvą, kad nukopijuotum kodą',
+          lblInspect: 'Peržiūrėti SVG kodą',
+          stReady: 'Pasirink vaizdą arba spustelėk pavyzdį viršuje.',
+          stTracing: 'Vektoriai skaičiuojami vietoje per WebAssembly...',
+          stDone: function (w, h, ms, bgNote) { return 'Paruošta: ' + w + ' × ' + h + ' px konvertuota per ' + ms + ' ms' + bgNote; },
+          bgRemovedNote: ' (išorinis fonas pašalintas)',
+          errLoad: 'Nepavyko nuskaityti vaizdo. Pasirink galiojantį PNG, JPG, WebP, GIF arba BMP failą.',
+          metricsHtml: function (origKb, svgKb, paths, colorsCount, ms) {
+            return '<span><strong>Dydis:</strong> ' + origKb + ' &rarr; ' + svgKb + '</span>' +
+              '<span><strong>Keliai:</strong> ' + paths + '</span>' +
+              '<span><strong>Spalvos:</strong> ' + colorsCount + '</span>' +
+              '<span><strong>Laikas:</strong> ' + ms + ' ms</span>';
+          },
+          thanksTitle: 'Gavai švarų SVG neįkėlęs logotipo į serverį?',
+          thanksText: 'Jei šis nemokamas vietinis įrankis padėjo, pasidalink juo tinklaraštyje, giduose ar komandos wiki:',
+          blLabel: 'Nemokamas vietinis PNG ir JPG konverteris į SVG',
+          btnCopyBl: 'Kopijuoti HTML nuorodą', blCopied: 'Nukopijuota!',
+          trustHeading: 'Kodėl logotipus ir eskizus verta vektorizuoti 100 % vietoje?',
+          trustIntro: 'Daugelis internetinių konverterių įkelia konfidencialius įmonės logotipus ar vidinių lentų nuotraukas į svetimus serverius, riboja atsisiuntimus arba prikuria šimtus perteklinių taškų. Štai švari alternatyva:',
+          tc1h: 'Jokių įkėlimų į serverius', tc1p: 'Tavo PNG, JPG ar lentos nuotrauka niekada nepalieka naršyklės atminties. Rust pagrindu veikiantis VTracer WebAssembly variklis dirba tik tavo įrenginyje.',
+          tc2h: 'Redaguojamos Bézier kreivės', tc2p: 'Kreivių supaprastinimas pašalina nereikalingus mazgus, todėl SVG failas išlieka lengvas ir švariai atsidaro Figma, Illustrator, Inkscape bei skaidrėse.',
+          tc3h: 'Sukurta logotipams ir lentos nuotraukoms', tc3p: 'Automatiškai pašalink vienspalvį foną skaidriems logotipams arba įjunk Adaptyvaus eskizo režimą (Bradley–Roth) šešėliuotoms lentos nuotraukoms.',
+          guideHeading: 'Kurį šabloną pasirinkti?',
+          gh1: 'Šablonas', gh2: 'Geriausiai tinka', gh3: 'Patarimas',
+          gr1c1: 'Logotipas ir grafika', gr1c2: 'Įmonių logotipams, ženklams, diagramoms ir skaidrių grafikai.', gr1c3: 'Sumažink Maks. spalvų iki 4–8, kad gautum ypač lengvą SVG su skaidriu fonu.',
+          gr2c1: 'Lenta / Eskizas', gr2c2: 'Telefono nuotraukoms iš lentų, popieriaus lapų, ranka pieštų schemų ir parašų.', gr2c3: 'Adaptyvus režimas automatiškai išlygina šešėlius ir netolygų apšvietimą.',
+          gr3c1: 'Geometrinė piktograma', gr3c2: 'Sąsajos piktogramoms, ženkleliams ir tiesių kraštinių simboliams.', gr3c3: 'Perjunk į Juodai baltą ir pažymėk currentColor tiesioginiam naudojimui svetainėse.',
+          gr4c1: 'Detalus / Nuotrauka', gr4c2: 'Daugiaspalvėms iliustracijoms, plakatams ir stilizuotoms nuotraukoms.', gr4c3: 'Padidink kreivių supaprastinimą, kad failo dydis išliktų kompaktiškas.',
+          bridgeTitle: 'Paprasti įrankiai iš realios komandų kasdienybės',
+          bridgeBody: 'Šis įrankis sukurtas vadovaujantis tuo pačiu praktiniu požiūriu kaip knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767): aiškus vaizdas, mažiau balasto ir pagarba žmonių laikui.',
+          bridgeSample: 'Skaityti 1 skyriaus ištrauką', bridgeSheet: 'Gauti nemokamą Scrum atmintinę', backTools: 'Visi nemokami įrankiai'
+        }
+      };
+
+      var PRESETS = {
+        logo: {
+          preset: 'poster', cm: 'color', removeBg: true, currentColor: false,
+          maxColors: 12, simplify: 1.2, speckle: 4, fitMode: 'spline', hier: 'cutout',
+          corner: 60, bgTol: 28, precision: 2, layerDiff: 16, bwThresh: 128, adaptiveT: 15
+        },
+        whiteboard: {
+          preset: 'bw', cm: 'adaptive', removeBg: false, currentColor: false,
+          maxColors: 0, simplify: 1.0, speckle: 6, fitMode: 'spline', hier: 'stacked',
+          corner: 60, bgTol: 28, precision: 2, layerDiff: 16, bwThresh: 128, adaptiveT: 15
+        },
+        icon: {
+          preset: 'poster', cm: 'color', removeBg: true, currentColor: false,
+          maxColors: 6, simplify: 0.8, speckle: 4, fitMode: 'polygon', hier: 'cutout',
+          corner: 50, bgTol: 30, precision: 2, layerDiff: 16, bwThresh: 128, adaptiveT: 15
+        },
+        photo: {
+          preset: 'photo', cm: 'color', removeBg: false, currentColor: false,
+          maxColors: 24, simplify: 1.6, speckle: 10, fitMode: 'spline', hier: 'stacked',
+          corner: 120, bgTol: 25, precision: 1, layerDiff: 32, bwThresh: 128, adaptiveT: 15
+        }
+      };
+
+      var state = {
+        lang: 'en',
+        preset: 'logo',
+        cm: 'color',
+        fitMode: 'spline',
+        hier: 'cutout',
+        view: 'split',
+        bg: 'checker',
+        zoom: 'fit',
+        splitPct: 50,
+        sourceCanvas: null,
+        sourceName: 'graphic',
+        sourceBytes: 0,
+        origBlobUrl: null,
+        svgBlobUrl: null,
+        lastSvg: '',
+        lastWidth: 0,
+        lastHeight: 0,
+        reqId: 0,
+        debounceTimer: null
+      };
+
+      var worker = new Worker('/scrum-tools/svg-vectorizer/worker.js');
+      worker.postMessage({ id: 0, type: 'warmup' });
+
+      function $(id) { return document.getElementById(id); }
+      function fmtSize(bytes) {
+        if (bytes < 1024) return bytes + ' B';
+        if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+        return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+      }
+
+      function getInitialLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q && uiDict[q]) return q;
+        return 'en';
+      }
+
+      function applyLang(lang) {
+        state.lang = uiDict[lang] ? lang : 'en';
+        var c = uiDict[state.lang];
+        document.documentElement.lang = c.htmlLang;
+
+        document.querySelectorAll('.lang-pill').forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === state.lang ? 'true' : 'false');
+        });
+
+        $('ui-eyebrow').textContent = c.eyebrow;
+        $('ui-title').textContent = c.title;
+        $('ui-lead').textContent = c.lead;
+        $('nav-book').textContent = c.navBook; $('nav-book').setAttribute('href', c.bookHref);
+        $('nav-news').textContent = c.navNews; $('nav-news').setAttribute('href', c.newsHref);
+        $('nav-tools').textContent = c.navTools; $('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        $('nav-sheet').textContent = c.navSheet; $('nav-sheet').setAttribute('href', c.sheetHref);
+        $('footer-book-link').textContent = c.navBook; $('footer-book-link').setAttribute('href', c.bookHref);
+        $('footer-tools-link').textContent = c.navTools; $('footer-tools-link').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+
+        $('drop-title').textContent = c.dropTitle;
+        $('drop-sub').textContent = c.dropSub;
+        $('lbl-samples').textContent = c.lblSamples;
+        $('smp-logo').textContent = c.smpLogo;
+        $('smp-board').textContent = c.smpBoard;
+        $('smp-icon').textContent = c.smpIcon;
+
+        $('lbl-preset').textContent = c.lblPreset;
+        $('pr-logo').textContent = c.prLogo;
+        $('pr-board').textContent = c.prBoard;
+        $('pr-icon').textContent = c.prIcon;
+        $('pr-photo').textContent = c.prPhoto;
+
+        $('lbl-colormode').textContent = c.lblColorMode;
+        $('cm-color').textContent = c.cmColor;
+        $('cm-bw').textContent = c.cmBw;
+        $('cm-adaptive').textContent = c.cmAdaptive;
+
+        $('lbl-bgopts').textContent = c.lblBgOpts;
+        $('lbl-removebg').textContent = c.lblRemoveBg;
+        $('lbl-currentcolor').innerHTML = c.lblCurrentColor.replace('currentColor', '<code>currentColor</code>');
+        $('lbl-maxcolors').textContent = c.lblMaxColors;
+        $('lbl-bwthresh').textContent = c.lblBwThresh;
+        $('lbl-adaptivet').textContent = c.lblAdaptiveT;
+        $('lbl-simplify').textContent = c.lblSimplify;
+        $('lbl-speckle').textContent = c.lblSpeckle;
+        $('lbl-maxsize').textContent = c.lblMaxSize;
+        var sOpts = $('opt-maxsize').options;
+        for (var i = 0; i < c.sizeOpts.length && i < sOpts.length; i++) {
+          sOpts[i].textContent = c.sizeOpts[i];
+        }
+
+        $('lbl-advanced').textContent = c.lblAdvanced;
+        $('lbl-fitmode').textContent = c.lblFitMode;
+        $('fm-spline').textContent = c.fmSpline;
+        $('fm-polygon').textContent = c.fmPolygon;
+        $('fm-pixel').textContent = c.fmPixel;
+        $('lbl-hier').textContent = c.lblHier;
+        $('hm-cutout').textContent = c.hmCutout;
+        $('hm-stacked').textContent = c.hmStacked;
+        $('lbl-corner').textContent = c.lblCorner;
+        $('lbl-bgtol').textContent = c.lblBgTol;
+        $('lbl-precision').textContent = c.lblPrecision;
+        $('lbl-layerdiff').textContent = c.lblLayerDiff;
+        $('btn-retrace').textContent = c.btnRetrace;
+
+        $('vw-split').textContent = c.vwSplit;
+        $('vw-svg').textContent = c.vwSvg;
+        $('vw-orig').textContent = c.vwOrig;
+        $('vw-side').textContent = c.vwSide;
+        $('bg-checker').textContent = c.bgChecker;
+        $('bg-light').textContent = c.bgLight;
+        $('bg-dark').textContent = c.bgDark;
+        $('opt-zoom').options[0].textContent = c.zoomFit;
+        $('badge-orig').textContent = c.badgeOrig;
+        $('badge-svg').textContent = c.badgeSvg;
+        $('cap-orig').textContent = c.badgeOrig;
+        $('cap-svg').textContent = c.badgeSvg;
+
+        $('btn-dl-svg').textContent = c.btnDlSvg;
+        $('btn-copy-svg').textContent = c.btnCopySvg;
+        $('btn-dl-png').textContent = c.btnDlPng;
+        $('lbl-inspect').textContent = c.lblInspect;
+
+        $('thanks-title').textContent = c.thanksTitle;
+        $('thanks-text').textContent = c.thanksText;
+        $('bl-code').textContent = '<a href="https://carloslucas.de/scrum-tools/svg-vectorizer/">' + c.blLabel + '</a>';
+        $('btn-copy-bl').textContent = c.btnCopyBl;
+
+        $('trust-heading').textContent = c.trustHeading;
+        $('trust-intro').textContent = c.trustIntro;
+        $('tc1-h').textContent = c.tc1h; $('tc1-p').textContent = c.tc1p;
+        $('tc2-h').textContent = c.tc2h; $('tc2-p').textContent = c.tc2p;
+        $('tc3-h').textContent = c.tc3h; $('tc3-p').textContent = c.tc3p;
+
+        $('guide-heading').textContent = c.guideHeading;
+        $('gh-1').textContent = c.gh1; $('gh-2').textContent = c.gh2; $('gh-3').textContent = c.gh3;
+        $('gr1-c1').textContent = c.gr1c1; $('gr1-c2').textContent = c.gr1c2; $('gr1-c3').textContent = c.gr1c3;
+        $('gr2-c1').textContent = c.gr2c1; $('gr2-c2').textContent = c.gr2c2; $('gr2-c3').textContent = c.gr2c3;
+        $('gr3-c1').textContent = c.gr3c1; $('gr3-c2').textContent = c.gr3c2; $('gr3-c3').innerHTML = c.gr3c3.replace('currentColor', '<code>currentColor</code>');
+        $('gr4-c1').textContent = c.gr4c1; $('gr4-c2').textContent = c.gr4c2; $('gr4-c3').textContent = c.gr4c3;
+
+        $('bridge-title').textContent = c.bridgeTitle;
+        $('bridge-body').innerHTML = c.bridgeBody;
+        $('bridge-sample').textContent = c.bridgeSample;
+        $('bridge-sheet').textContent = c.bridgeSheet;
+        $('bridge-sheet').setAttribute('href', c.sheetHref);
+        $('back-tools').textContent = c.backTools;
+        $('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+
+        updateControlReadouts();
+        if (!state.sourceCanvas) {
+          setStatus(c.stReady, false, false);
+        }
+      }
+
+      function setStatus(text, isBusy, isErr) {
+        var el = $('sv-status');
+        el.className = 'sv-status-msg' + (isErr ? ' is-err' : '');
+        if (isBusy) {
+          el.innerHTML = '<span class="sv-spinner" aria-hidden="true"></span>' + text;
+        } else {
+          el.textContent = text;
+        }
+      }
+
+      function syncColorModeVisibility() {
+        var isColor = state.cm === 'color';
+        var isBw = state.cm === 'bw';
+        var isAdaptive = state.cm === 'adaptive';
+
+        $('field-maxcolors').style.display = isColor ? '' : 'none';
+        $('field-bwthresh').style.display = isBw ? '' : 'none';
+        $('field-adaptivet').style.display = isAdaptive ? '' : 'none';
+        $('wrap-removebg').style.display = isColor ? 'inline-flex' : 'none';
+        $('wrap-currentcolor').style.display = isColor ? 'none' : 'inline-flex';
+      }
+
+      function updateControlReadouts() {
+        var c = uiDict[state.lang];
+        var mc = Number($('opt-maxcolors').value);
+        $('val-maxcolors').textContent = mc === 0 ? c.valAuto : String(mc);
+        $('val-bwthresh').textContent = $('opt-bwthresh').value;
+        $('val-adaptivet').textContent = $('opt-adaptivet').value + '%';
+        var simp = Number($('opt-simplify').value);
+        $('val-simplify').textContent = simp === 0 ? 'Off' : simp.toFixed(1) + ' px';
+        $('val-speckle').textContent = $('opt-speckle').value + ' px';
+        $('val-corner').textContent = $('opt-corner').value + '°';
+        $('val-bgtol').textContent = $('opt-bgtol').value;
+        $('val-precision').textContent = $('opt-precision').value;
+        $('val-layerdiff').textContent = $('opt-layerdiff').value;
+      }
+
+      function applyPreset(name) {
+        var p = PRESETS[name];
+        if (!p) return;
+        state.preset = name;
+        state.cm = p.cm;
+        state.fitMode = p.fitMode;
+        state.hier = p.hier;
+
+        document.querySelectorAll('[data-preset]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-preset') === name ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-cm]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-cm') === state.cm ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-mode]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-mode') === state.fitMode ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-hier]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-hier') === state.hier ? 'true' : 'false');
+        });
+
+        $('opt-removebg').checked = p.removeBg;
+        $('opt-currentcolor').checked = p.currentColor;
+        $('opt-maxcolors').value = String(p.maxColors);
+        $('opt-simplify').value = String(p.simplify);
+        $('opt-speckle').value = String(p.speckle);
+        $('opt-corner').value = String(p.corner);
+        $('opt-bgtol').value = String(p.bgTol);
+        $('opt-precision').value = String(p.precision);
+        $('opt-layerdiff').value = String(p.layerDiff);
+        $('opt-bwthresh').value = String(p.bwThresh);
+        $('opt-adaptivet').value = String(p.adaptiveT);
+
+        syncColorModeVisibility();
+        updateControlReadouts();
+        scheduleTrace(60);
+      }
+
+      function collectOptions() {
+        var isColor = state.cm === 'color';
+        return {
+          preset: isColor ? (state.preset === 'photo' ? 'photo' : 'poster') : 'bw',
+          clustering: isColor ? 'color-cluster' : 'bw',
+          hierarchical: state.hier,
+          mode: state.fitMode,
+          filterSpeckle: Number($('opt-speckle').value),
+          colorPrecision: 8,
+          layerDifference: Number($('opt-layerdiff').value),
+          cornerThreshold: Number($('opt-corner').value),
+          lengthThreshold: 4.0,
+          spliceThreshold: 45,
+          simplify: Number($('opt-simplify').value),
+          pathPrecision: Number($('opt-precision').value),
+          maxColors: isColor ? Number($('opt-maxcolors').value) : 0,
+          optimize: 2,
+          binaryThreshold: Number($('opt-bwthresh').value),
+          binaryAdaptive: state.cm === 'adaptive',
+          binaryAdaptiveT: Number($('opt-adaptivet').value),
+          removeBg: isColor && $('opt-removebg').checked,
+          bgTolerance: Number($('opt-bgtol').value),
+          currentColor: !isColor && $('opt-currentcolor').checked
+        };
+      }
+
+      function scheduleTrace(delay) {
+        if (!state.sourceCanvas) return;
+        clearTimeout(state.debounceTimer);
+        state.debounceTimer = setTimeout(runTrace, delay || 140);
+      }
+
+      function getScaledCanvas() {
+        var src = state.sourceCanvas;
+        var maxDim = Number($('opt-maxsize').value) || 0;
+        var w = src.width;
+        var h = src.height;
+        if (maxDim > 0 && (w > maxDim || h > maxDim)) {
+          var scale = maxDim / Math.max(w, h);
+          w = Math.max(1, Math.round(w * scale));
+          h = Math.max(1, Math.round(h * scale));
+        }
+        var c = document.createElement('canvas');
+        c.width = w;
+        c.height = h;
+        var ctx = c.getContext('2d', { willReadFrequently: true });
+        ctx.drawImage(src, 0, 0, w, h);
+        return { canvas: c, ctx: ctx, width: w, height: h };
+      }
+
+      function runTrace() {
+        if (!state.sourceCanvas) return;
+        var c = uiDict[state.lang];
+        var scaled = getScaledCanvas();
+        var imgData = scaled.ctx.getImageData(0, 0, scaled.width, scaled.height);
+
+        // Refresh original preview blob at matching aspect ratio
+        scaled.canvas.toBlob(function (blob) {
+          if (!blob) return;
+          if (state.origBlobUrl) URL.revokeObjectURL(state.origBlobUrl);
+          state.origBlobUrl = URL.createObjectURL(blob);
+          $('img-orig').src = state.origBlobUrl;
+          $('img-side-orig').src = state.origBlobUrl;
+        }, 'image/png');
+
+        var myId = ++state.reqId;
+        setStatus(c.stTracing, true, false);
+        $('btn-retrace').style.display = 'inline-block';
+
+        var buf = imgData.data.buffer;
+        worker.postMessage({
+          id: myId,
+          type: 'trace',
+          pixels: buf,
+          width: scaled.width,
+          height: scaled.height,
+          options: collectOptions()
+        }, [buf]);
+      }
+
+      worker.onmessage = function (ev) {
+        var msg = ev.data || {};
+        if (msg.type !== 'result') return;
+        if (msg.id !== state.reqId) return; // stale result
+
+        var c = uiDict[state.lang];
+        if (!msg.ok) {
+          setStatus(msg.error || 'Vectorization error.', false, true);
+          return;
+        }
+
+        state.lastSvg = msg.svg;
+        state.lastWidth = msg.width;
+        state.lastHeight = msg.height;
+
+        if (state.svgBlobUrl) URL.revokeObjectURL(state.svgBlobUrl);
+        var blob = new Blob([msg.svg], { type: 'image/svg+xml;charset=utf-8' });
+        state.svgBlobUrl = URL.createObjectURL(blob);
+
+        $('img-svg').src = state.svgBlobUrl;
+        $('img-side-svg').src = state.svgBlobUrl;
+        $('btn-dl-svg').href = state.svgBlobUrl;
+        $('btn-dl-svg').download = state.sourceName + '.svg';
+        $('sv-code-pre').textContent = msg.svg;
+
+        $('sv-stage').classList.add('is-visible');
+        applyZoom();
+        applyViewMode();
+
+        var bgNote = msg.bgRemoved ? c.bgRemovedNote : '';
+        setStatus(c.stDone(msg.width, msg.height, msg.ms, bgNote), false, false);
+
+        $('sv-metrics').innerHTML = c.metricsHtml(
+          state.sourceBytes > 0 ? fmtSize(state.sourceBytes) : (msg.width + '×' + msg.height),
+          fmtSize(msg.svgBytes),
+          msg.pathCount,
+          msg.colors.length,
+          msg.ms
+        );
+
+        renderPalette(msg.colors);
+      };
+
+      function renderPalette(colors) {
+        var wrap = $('sv-palette');
+        wrap.innerHTML = '';
+        if (!colors || !colors.length) return;
+        var c = uiDict[state.lang];
+        colors.forEach(function (hex) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sv-swatch';
+          btn.title = hex;
+          btn.setAttribute('aria-label', hex);
+          btn.style.background = hex === 'currentColor' ? '#1A2B48' : hex;
+          btn.addEventListener('click', function () {
+            if (navigator.clipboard) {
+              navigator.clipboard.writeText(hex).catch(function () {});
+            }
+            note.textContent = c.copiedHex(hex);
+          });
+          wrap.appendChild(btn);
+        });
+        var note = document.createElement('span');
+        note.className = 'sv-swatch-note';
+        note.textContent = c.swatchHint;
+        wrap.appendChild(note);
+      }
+
+      function applyViewMode() {
+        var isSide = state.view === 'side';
+        $('sv-compare-box').style.display = isSide ? 'none' : 'inline-block';
+        $('sv-side-grid').classList.toggle('is-visible', isSide);
+        if (isSide) return;
+
+        var origLayer = $('sv-layer-orig');
+        var divider = $('sv-divider');
+        var bOrig = $('badge-orig');
+        var bSvg = $('badge-svg');
+
+        if (state.view === 'split') {
+          origLayer.style.display = 'block';
+          divider.style.display = 'block';
+          bOrig.style.display = 'block';
+          bSvg.style.display = 'block';
+          setSplit(state.splitPct);
+        } else if (state.view === 'svg') {
+          origLayer.style.display = 'none';
+          divider.style.display = 'none';
+          bOrig.style.display = 'none';
+          bSvg.style.display = 'block';
+        } else if (state.view === 'orig') {
+          origLayer.style.display = 'block';
+          origLayer.style.clipPath = 'inset(0 0 0 0)';
+          divider.style.display = 'none';
+          bOrig.style.display = 'block';
+          bSvg.style.display = 'none';
+        }
+      }
+
+      function setSplit(pct) {
+        state.splitPct = Math.max(0, Math.min(100, pct));
+        $('sv-layer-orig').style.clipPath = 'inset(0 ' + (100 - state.splitPct) + '% 0 0)';
+        $('sv-divider').style.left = state.splitPct + '%';
+        $('sv-divider').setAttribute('aria-valuenow', String(Math.round(state.splitPct)));
+      }
+
+      function applyZoom() {
+        var box = $('sv-compare-box');
+        var svgImg = $('img-svg');
+        if (state.zoom === 'fit' || !state.lastWidth) {
+          box.classList.remove('is-zoomed');
+          svgImg.style.width = '';
+          svgImg.style.height = '';
+        } else {
+          var factor = Number(state.zoom) || 1;
+          box.classList.add('is-zoomed');
+          svgImg.style.width = Math.round(state.lastWidth * factor) + 'px';
+          svgImg.style.height = Math.round(state.lastHeight * factor) + 'px';
+        }
+      }
+
+      function loadImageFromFile(file) {
+        if (!file) return;
+        var c = uiDict[state.lang];
+        var base = (file.name || 'image').replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9_-]+/g, '-') || 'vectorized';
+        state.sourceName = base;
+        state.sourceBytes = file.size || 0;
+
+        var url = URL.createObjectURL(file);
+        var img = new Image();
+        img.onload = function () {
+          URL.revokeObjectURL(url);
+          var canvas = document.createElement('canvas');
+          canvas.width = img.naturalWidth;
+          canvas.height = img.naturalHeight;
+          canvas.getContext('2d').drawImage(img, 0, 0);
+          state.sourceCanvas = canvas;
+          runTrace();
+        };
+        img.onerror = function () {
+          URL.revokeObjectURL(url);
+          setStatus(c.errLoad, false, true);
+        };
+        img.src = url;
+      }
+
+      function buildSampleCanvas(kind) {
+        var c = document.createElement('canvas');
+        var ctx;
+        if (kind === 'logo') {
+          c.width = 640; c.height = 420;
+          ctx = c.getContext('2d');
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, 640, 420);
+
+          // Rounded editorial badge
+          ctx.fillStyle = '#1A2B48';
+          ctx.beginPath();
+          ctx.roundRect(70, 60, 500, 300, 28);
+          ctx.fill();
+
+          // Red circle with "38" inspired emblem
+          ctx.fillStyle = '#B22E24';
+          ctx.beginPath();
+          ctx.arc(195, 210, 82, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#F7F4EC';
+          ctx.font = 'bold 82px Georgia, serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('38', 195, 216);
+
+          // Right side geometric bars + warm gold accent
+          ctx.fillStyle = '#F7F4EC';
+          ctx.fillRect(310, 145, 200, 26);
+          ctx.fillRect(310, 195, 155, 26);
+          ctx.fillStyle = '#D6A14A';
+          ctx.fillRect(310, 245, 115, 26);
+
+          state.sourceName = 'sample-brand-logo';
+          state.sourceBytes = 0;
+          state.sourceCanvas = c;
+          applyPreset('logo');
+        } else if (kind === 'whiteboard') {
+          c.width = 720; c.height = 440;
+          ctx = c.getContext('2d');
+          // Unevenly lit whiteboard background gradient (to showcase Bradley-Roth adaptive thresholding!)
+          var grad = ctx.createLinearGradient(0, 0, 720, 440);
+          grad.addColorStop(0, '#EEF0EA');
+          grad.addColorStop(0.55, '#D8DDD7');
+          grad.addColorStop(1, '#B8C0BA');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 720, 440);
+
+          ctx.strokeStyle = '#1F252B';
+          ctx.fillStyle = '#1F252B';
+          ctx.lineWidth = 6;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+
+          // Hand-drawn Kanban columns
+          ctx.strokeRect(48, 56, 624, 330);
+          ctx.beginPath();
+          ctx.moveTo(48, 120); ctx.lineTo(672, 120);
+          ctx.moveTo(256, 56); ctx.lineTo(256, 386);
+          ctx.moveTo(464, 56); ctx.lineTo(464, 386);
+          ctx.stroke();
+
+          ctx.font = 'bold 28px sans-serif';
+          ctx.fillText('TO DO', 105, 98);
+          ctx.fillText('DOING (2)', 290, 98);
+          ctx.fillText('DONE', 530, 98);
+
+          // Sticky notes & flow arrow
+          ctx.lineWidth = 5;
+          ctx.strokeRect(82, 152, 138, 72);
+          ctx.strokeRect(82, 250, 138, 72);
+          ctx.strokeRect(290, 178, 140, 82);
+          ctx.strokeRect(498, 152, 140, 72);
+
+          ctx.beginPath();
+          ctx.moveTo(224, 194); ctx.lineTo(282, 214);
+          ctx.moveTo(268, 200); ctx.lineTo(282, 214); ctx.lineTo(264, 222);
+          ctx.moveTo(434, 212); ctx.lineTo(492, 190);
+          ctx.moveTo(476, 184); ctx.lineTo(492, 190); ctx.lineTo(482, 204);
+          ctx.stroke();
+
+          state.sourceName = 'sample-whiteboard-sketch';
+          state.sourceBytes = 0;
+          state.sourceCanvas = c;
+          applyPreset('whiteboard');
+        } else {
+          c.width = 400; c.height = 400;
+          ctx = c.getContext('2d');
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, 400, 400);
+
+          // Crisp geometric compass / target icon
+          ctx.strokeStyle = '#1A2B48';
+          ctx.lineWidth = 24;
+          ctx.beginPath();
+          ctx.arc(200, 200, 135, 0, Math.PI * 2);
+          ctx.stroke();
+
+          ctx.fillStyle = '#1A2B48';
+          ctx.beginPath();
+          ctx.moveTo(200, 92);
+          ctx.lineTo(246, 200);
+          ctx.lineTo(200, 308);
+          ctx.lineTo(154, 200);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = '#FFFFFF';
+          ctx.beginPath();
+          ctx.arc(200, 200, 28, 0, Math.PI * 2);
+          ctx.fill();
+
+          state.sourceName = 'sample-minimal-icon';
+          state.sourceBytes = 0;
+          state.sourceCanvas = c;
+          applyPreset('icon');
+        }
+      }
+
+      // Wire events
+      var dropZone = $('drop-zone');
+      var fileInput = $('file-input');
+
+      dropZone.addEventListener('click', function () { fileInput.click(); });
+      dropZone.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileInput.click(); }
+      });
+      fileInput.addEventListener('change', function () {
+        if (fileInput.files && fileInput.files[0]) loadImageFromFile(fileInput.files[0]);
+      });
+
+      ['dragenter', 'dragover'].forEach(function (evName) {
+        dropZone.addEventListener(evName, function (e) {
+          e.preventDefault();
+          dropZone.classList.add('is-drag');
+        });
+      });
+      ['dragleave', 'drop'].forEach(function (evName) {
+        dropZone.addEventListener(evName, function (e) {
+          e.preventDefault();
+          dropZone.classList.remove('is-drag');
+        });
+      });
+      dropZone.addEventListener('drop', function (e) {
+        if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+          loadImageFromFile(e.dataTransfer.files[0]);
+        }
+      });
+
+      window.addEventListener('paste', function (e) {
+        var items = e.clipboardData && e.clipboardData.items;
+        if (!items) return;
+        for (var i = 0; i < items.length; i++) {
+          if (items[i].type && items[i].type.indexOf('image/') === 0) {
+            var file = items[i].getAsFile();
+            if (file) {
+              loadImageFromFile(file);
+              break;
+            }
+          }
+        }
+      });
+
+      document.querySelectorAll('[data-sample]').forEach(function (btn) {
+        btn.addEventListener('click', function () { buildSampleCanvas(btn.getAttribute('data-sample')); });
+      });
+
+      document.querySelectorAll('[data-preset]').forEach(function (btn) {
+        btn.addEventListener('click', function () { applyPreset(btn.getAttribute('data-preset')); });
+      });
+
+      document.querySelectorAll('[data-cm]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.cm = btn.getAttribute('data-cm');
+          document.querySelectorAll('[data-cm]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          syncColorModeVisibility();
+          scheduleTrace(80);
+        });
+      });
+
+      document.querySelectorAll('[data-mode]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.fitMode = btn.getAttribute('data-mode');
+          document.querySelectorAll('[data-mode]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          scheduleTrace(80);
+        });
+      });
+
+      document.querySelectorAll('[data-hier]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.hier = btn.getAttribute('data-hier');
+          document.querySelectorAll('[data-hier]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          scheduleTrace(80);
+        });
+      });
+
+      [
+        'opt-maxcolors', 'opt-bwthresh', 'opt-adaptivet', 'opt-simplify',
+        'opt-speckle', 'opt-corner', 'opt-bgtol', 'opt-precision', 'opt-layerdiff'
+      ].forEach(function (id) {
+        $(id).addEventListener('input', function () {
+          updateControlReadouts();
+          scheduleTrace(160);
+        });
+      });
+
+      ['opt-removebg', 'opt-currentcolor', 'opt-maxsize'].forEach(function (id) {
+        $(id).addEventListener('change', function () { scheduleTrace(60); });
+      });
+
+      $('btn-retrace').addEventListener('click', function () { runTrace(); });
+
+      document.querySelectorAll('[data-view]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.view = btn.getAttribute('data-view');
+          document.querySelectorAll('[data-view]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          applyViewMode();
+        });
+      });
+
+      document.querySelectorAll('[data-bg]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.bg = btn.getAttribute('data-bg');
+          document.querySelectorAll('[data-bg]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          var vp = $('sv-viewport');
+          vp.classList.remove('bg-checker', 'bg-light', 'bg-dark');
+          vp.classList.add('bg-' + state.bg);
+        });
+      });
+
+      $('opt-zoom').addEventListener('change', function () {
+        state.zoom = $('opt-zoom').value;
+        applyZoom();
+      });
+
+      // Split slider drag (pointer + keyboard)
+      var dragging = false;
+      function updateSplitFromClientX(clientX) {
+        var rect = $('sv-compare-box').getBoundingClientRect();
+        if (!rect.width) return;
+        setSplit(((clientX - rect.left) / rect.width) * 100);
+      }
+      $('sv-divider').addEventListener('pointerdown', function (e) {
+        dragging = true;
+        $('sv-divider').setPointerCapture(e.pointerId);
+        updateSplitFromClientX(e.clientX);
+      });
+      $('sv-divider').addEventListener('pointermove', function (e) {
+        if (!dragging) return;
+        updateSplitFromClientX(e.clientX);
+      });
+      $('sv-divider').addEventListener('pointerup', function () { dragging = false; });
+      $('sv-divider').addEventListener('pointercancel', function () { dragging = false; });
+      $('sv-divider').addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); setSplit(state.splitPct - 5); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); setSplit(state.splitPct + 5); }
+      });
+
+      // Copy SVG code
+      $('btn-copy-svg').addEventListener('click', function () {
+        if (!state.lastSvg) return;
+        var c = uiDict[state.lang];
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(state.lastSvg).then(function () {
+            $('sv-copy-status').textContent = c.copiedSvg;
+            setTimeout(function () { $('sv-copy-status').textContent = ''; }, 2400);
+          }).catch(function () {});
+        }
+      });
+
+      // Download high-res 2x PNG rendered from clean SVG
+      $('btn-dl-png').addEventListener('click', function () {
+        if (!state.svgBlobUrl || !state.lastWidth) return;
+        var img = new Image();
+        img.onload = function () {
+          var scale = 2;
+          var canvas = document.createElement('canvas');
+          canvas.width = state.lastWidth * scale;
+          canvas.height = state.lastHeight * scale;
+          var ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          canvas.toBlob(function (blob) {
+            if (!blob) return;
+            var a = document.createElement('a');
+            var url = URL.createObjectURL(blob);
+            a.href = url;
+            a.download = state.sourceName + '-2x.png';
+            a.click();
+            setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+          }, 'image/png');
+        };
+        img.src = state.svgBlobUrl;
+      });
+
+      // Copy backlink snippet
+      $('btn-copy-bl').addEventListener('click', function () {
+        var c = uiDict[state.lang];
+        var txt = $('bl-code').textContent;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(txt).then(function () {
+            $('bl-status').textContent = c.blCopied;
+            setTimeout(function () { $('bl-status').textContent = ''; }, 2200);
+          }).catch(function () {});
+        }
+      });
+
+      // Language switcher
+      document.querySelectorAll('.lang-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang');
+          var url = new URL(window.location.href);
+          url.searchParams.set('lang', lang);
+          window.history.replaceState({}, '', url.toString());
+          applyLang(lang);
+        });
+      });
+
+      applyLang(getInitialLang());
+      syncColorModeVisibility();
+      updateControlReadouts();
+    })();
+  </script>
+</body>
+</html>
