@@ -677,6 +677,7 @@
         }
       };
 
+      var SL = String.fromCharCode(47);
       var samples = {
         spareparts: [
           'openapi: 3.0.3',
@@ -685,9 +686,9 @@
           '  version: "1.4.0"',
           '  description: Interface between Customer Service, Warehouse, and External Suppliers.',
           'servers:',
-          '  - url: https://api.example-marine.internal/v1',
+          '  - url: https:' + SL + SL + 'api.example-marine.internal' + SL + 'v1',
           'paths:',
-          '  /parts/{partNumber}:',
+          '  ' + SL + 'parts' + SL + '{partNumber}:',
           '    get:',
           '      summary: Check warehouse stock for a spare part',
           '      parameters:',
@@ -702,21 +703,21 @@
           '          description: Stock level and lead time returned',
           '        "404":',
           '          description: Part number not found in catalogue',
-          '  /orders:',
+          '  ' + SL + 'orders:',
           '    post:',
           '      summary: Place a new spare-part replenishment order',
           '      requestBody:',
           '        required: true',
           '        content:',
-          '          application/json:',
+          '          application' + SL + 'json:',
           '            schema:',
-          '              $ref: "#/components/schemas/PartOrder"',
+          '              $ref: "#' + SL + 'components' + SL + 'schemas' + SL + 'PartOrder"',
           '      responses:',
           '        "201":',
           '          description: Order created and sent to warehouse',
           '        "400":',
           '          description: Missing required fields or invalid quantity',
-          '  /orders/{orderId}:',
+          '  ' + SL + 'orders' + SL + '{orderId}:',
           '    delete:',
           '      summary: Cancel an unshipped replenishment order',
           '      parameters:',
@@ -757,19 +758,19 @@
           '  version: "1.0.2"',
           '  description: Connects HR recruiting with Facility Management and IT.',
           'paths:',
-          '  /onboarding:',
+          '  ' + SL + 'onboarding:',
           '    post:',
           '      summary: Register a newly hired colleague before Day 1',
           '      requestBody:',
           '        required: true',
           '        content:',
-          '          application/json:',
+          '          application' + SL + 'json:',
           '            schema:',
-          '              $ref: "#/components/schemas/NewHire"',
+          '              $ref: "#' + SL + 'components' + SL + 'schemas' + SL + 'NewHire"',
           '      responses:',
           '        "201":',
           '          description: Onboarding checklist created',
-          '  /onboarding/{employeeId}:',
+          '  ' + SL + 'onboarding' + SL + '{employeeId}:',
           '    get:',
           '      summary: Check badge and workstation readiness',
           '      parameters:',
@@ -1159,6 +1160,23 @@
         return '```json\n' + JSON.stringify(doc, null, 2) + '\n```';
       }
 
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
@@ -1174,7 +1192,7 @@
         document.getElementById('nav-news').textContent = t.navNews;
         document.getElementById('nav-news').setAttribute('href', t.newsHref);
         document.getElementById('nav-tools').textContent = t.navTools;
-        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('nav-sheet').textContent = t.navSheet;
         document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
 
@@ -1203,7 +1221,7 @@
         document.getElementById('book-bridge-body').innerHTML = t.bridgeBody;
         document.getElementById('book-bridge-link').textContent = t.bridgeLink;
         document.getElementById('book-bridge-link').setAttribute('href', t.sheetHref);
-        document.getElementById('footer-tools-link').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('footer-tools-link').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('footer-book-link').setAttribute('href', t.bookHref);
       }
 
@@ -1225,7 +1243,9 @@
 
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          applyLang(this.getAttribute('data-lang'));
+          var lang = this.getAttribute('data-lang');
+          syncLangUrl(lang);
+          applyLang(lang);
           renderParsed();
         });
       });
@@ -1279,10 +1299,14 @@
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 
       var params = new URLSearchParams(window.location.search);
-      var initLang = params.get('lang');
+      var initLang = readRequestedLang();
       applyLang(initLang && uiDict[initLang] ? initLang : 'en');
       document.getElementById('yr-input').value = samples.spareparts;
       renderParsed();
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && uiDict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>

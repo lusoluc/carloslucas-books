@@ -1089,9 +1089,25 @@
         }
       };
 
-      function getInitialLang() {
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
         var params = new URLSearchParams(window.location.search);
         var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
+      function getInitialLang() {
+        var q = readRequestedLang();
         if (q && dict[q]) return q;
         return 'en';
       }
@@ -1125,70 +1141,70 @@
         document.getElementById('t1-desc').textContent = c.t1Desc;
         document.getElementById('t1-list').innerHTML = c.t1List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t1-btn').textContent = c.t1Btn;
-        document.getElementById('t1-btn').setAttribute('href', '/scrum-tools/exam-traps/?lang=' + lang);
+        document.getElementById('t1-btn').setAttribute('href', toolHref('/scrum-tools/exam-traps/', lang));
 
         document.getElementById('t2-meta').textContent = c.t2Meta;
         document.getElementById('t2-title').textContent = c.t2Title;
         document.getElementById('t2-desc').textContent = c.t2Desc;
         document.getElementById('t2-list').innerHTML = c.t2List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t2-btn').textContent = c.t2Btn;
-        document.getElementById('t2-btn').setAttribute('href', '/scrum-tools/retro-cards/?lang=' + lang);
+        document.getElementById('t2-btn').setAttribute('href', toolHref('/scrum-tools/retro-cards/', lang));
 
         document.getElementById('t3-meta').textContent = c.t3Meta;
         document.getElementById('t3-title').textContent = c.t3Title;
         document.getElementById('t3-desc').textContent = c.t3Desc;
         document.getElementById('t3-list').innerHTML = c.t3List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t3-btn').textContent = c.t3Btn;
-        document.getElementById('t3-btn').setAttribute('href', '/scrum-tools/daily-timer/?lang=' + lang);
+        document.getElementById('t3-btn').setAttribute('href', toolHref('/scrum-tools/daily-timer/', lang));
 
         document.getElementById('t4-meta').textContent = c.t4Meta;
         document.getElementById('t4-title').textContent = c.t4Title;
         document.getElementById('t4-desc').textContent = c.t4Desc;
         document.getElementById('t4-list').innerHTML = c.t4List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t4-btn').textContent = c.t4Btn;
-        document.getElementById('t4-btn').setAttribute('href', '/scrum-tools/qr-generator/?lang=' + lang);
+        document.getElementById('t4-btn').setAttribute('href', toolHref('/scrum-tools/qr-generator/', lang));
 
         document.getElementById('t5-meta').textContent = c.t5Meta;
         document.getElementById('t5-title').textContent = c.t5Title;
         document.getElementById('t5-desc').textContent = c.t5Desc;
         document.getElementById('t5-list').innerHTML = c.t5List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t5-btn').textContent = c.t5Btn;
-        document.getElementById('t5-btn').setAttribute('href', '/scrum-tools/audio-converter/?lang=' + lang);
+        document.getElementById('t5-btn').setAttribute('href', toolHref('/scrum-tools/audio-converter/', lang));
 
         document.getElementById('t6-meta').textContent = c.t6Meta;
         document.getElementById('t6-title').textContent = c.t6Title;
         document.getElementById('t6-desc').textContent = c.t6Desc;
         document.getElementById('t6-list').innerHTML = c.t6List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t6-btn').textContent = c.t6Btn;
-        document.getElementById('t6-btn').setAttribute('href', '/scrum-tools/kanban-board/?lang=' + lang);
+        document.getElementById('t6-btn').setAttribute('href', toolHref('/scrum-tools/kanban-board/', lang));
 
         document.getElementById('t7-meta').textContent = c.t7Meta;
         document.getElementById('t7-title').textContent = c.t7Title;
         document.getElementById('t7-desc').textContent = c.t7Desc;
         document.getElementById('t7-list').innerHTML = c.t7List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t7-btn').textContent = c.t7Btn;
-        document.getElementById('t7-btn').setAttribute('href', '/scrum-tools/flow-builder/?lang=' + lang);
+        document.getElementById('t7-btn').setAttribute('href', toolHref('/scrum-tools/flow-builder/', lang));
 
         document.getElementById('t8-meta').textContent = c.t8Meta;
         document.getElementById('t8-title').textContent = c.t8Title;
         document.getElementById('t8-desc').textContent = c.t8Desc;
         document.getElementById('t8-list').innerHTML = c.t8List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t8-btn').textContent = c.t8Btn;
-        document.getElementById('t8-btn').setAttribute('href', '/scrum-tools/yaml-reader/?lang=' + lang);
+        document.getElementById('t8-btn').setAttribute('href', toolHref('/scrum-tools/yaml-reader/', lang));
 
         document.getElementById('t9-meta').textContent = c.t9Meta;
         document.getElementById('t9-title').textContent = c.t9Title;
         document.getElementById('t9-desc').textContent = c.t9Desc;
         document.getElementById('t9-list').innerHTML = c.t9List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t9-btn').textContent = c.t9Btn;
-        document.getElementById('t9-btn').setAttribute('href', '/scrum-tools/xml-xsd-validator/?lang=' + lang);
+        document.getElementById('t9-btn').setAttribute('href', toolHref('/scrum-tools/xml-xsd-validator/', lang));
 
         document.getElementById('t10-meta').textContent = c.t10Meta;
         document.getElementById('t10-title').textContent = c.t10Title;
         document.getElementById('t10-desc').textContent = c.t10Desc;
         document.getElementById('t10-list').innerHTML = c.t10List.map(function (li) { return '<li>' + li + '</li>'; }).join('');
         document.getElementById('t10-btn').textContent = c.t10Btn;
-        document.getElementById('t10-btn').setAttribute('href', '/scrum-tools/svg-vectorizer/?lang=' + lang);
+        document.getElementById('t10-btn').setAttribute('href', toolHref('/scrum-tools/svg-vectorizer/', lang));
 
         var filterLabels = {
           en: ['All (10)', 'Scrum & Meetings (3)', 'Planning & Flows (2)', 'Files, QR & API (5)'],
@@ -1219,9 +1235,7 @@
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var lang = btn.getAttribute('data-lang');
-          var url = new URL(window.location.href);
-          url.searchParams.set('lang', lang);
-          window.history.replaceState({}, '', url.toString());
+          syncLangUrl(lang);
           applyLang(lang);
         });
       });
@@ -1240,6 +1254,10 @@
       });
 
       applyLang(getInitialLang());
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && dict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>

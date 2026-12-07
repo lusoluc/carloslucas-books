@@ -1350,9 +1350,25 @@
         return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
       }
 
-      function getInitialLang() {
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
         var params = new URLSearchParams(window.location.search);
         var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
+      function getInitialLang() {
+        var q = readRequestedLang();
         if (q && uiDict[q]) return q;
         return 'en';
       }
@@ -1371,10 +1387,10 @@
         $('ui-lead').textContent = c.lead;
         $('nav-book').textContent = c.navBook; $('nav-book').setAttribute('href', c.bookHref);
         $('nav-news').textContent = c.navNews; $('nav-news').setAttribute('href', c.newsHref);
-        $('nav-tools').textContent = c.navTools; $('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        $('nav-tools').textContent = c.navTools; $('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         $('nav-sheet').textContent = c.navSheet; $('nav-sheet').setAttribute('href', c.sheetHref);
         $('footer-book-link').textContent = c.navBook; $('footer-book-link').setAttribute('href', c.bookHref);
-        $('footer-tools-link').textContent = c.navTools; $('footer-tools-link').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        $('footer-tools-link').textContent = c.navTools; $('footer-tools-link').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
         $('drop-title').textContent = c.dropTitle;
         $('drop-sub').textContent = c.dropSub;
@@ -1464,7 +1480,7 @@
         $('bridge-sheet').textContent = c.bridgeSheet;
         $('bridge-sheet').setAttribute('href', c.sheetHref);
         $('back-tools').textContent = c.backTools;
-        $('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        $('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
         updateControlReadouts();
         if (!state.sourceCanvas) {
@@ -2095,9 +2111,7 @@
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var lang = btn.getAttribute('data-lang');
-          var url = new URL(window.location.href);
-          url.searchParams.set('lang', lang);
-          window.history.replaceState({}, '', url.toString());
+          syncLangUrl(lang);
           applyLang(lang);
         });
       });
@@ -2105,6 +2119,10 @@
       applyLang(getInitialLang());
       syncColorModeVisibility();
       updateControlReadouts();
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && uiDict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>

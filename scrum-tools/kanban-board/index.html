@@ -872,6 +872,23 @@
         });
       });
 
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
@@ -888,7 +905,7 @@
         document.getElementById('nav-news').textContent = t.navNews;
         document.getElementById('nav-news').setAttribute('href', t.newsHref);
         document.getElementById('nav-tools').textContent = t.navTools;
-        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('nav-sheet').textContent = t.navSheet;
         document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
 
@@ -926,10 +943,10 @@
         document.getElementById('bridge-title').textContent = t.bridgeTitle;
         document.getElementById('bridge-body').innerHTML = t.bridgeBody;
         document.getElementById('bridge-timer').textContent = t.bridgeTimer;
-        document.getElementById('bridge-timer').setAttribute('href', '/scrum-tools/daily-timer/?lang=' + state.lang);
+        document.getElementById('bridge-timer').setAttribute('href', toolHref('/scrum-tools/daily-timer/', state.lang));
         document.getElementById('bridge-sample').textContent = t.bridgeSample;
         document.getElementById('back-tools').textContent = t.backTools;
-        document.getElementById('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
       }
 
       document.querySelectorAll('[data-pick]').forEach(function (btn) {
@@ -965,7 +982,8 @@
 
       document.getElementById('btn-share').addEventListener('click', function () {
         var url = new URL(window.location.href);
-        url.searchParams.set('lang', state.lang);
+        url.searchParams.delete('lang');
+        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
         url.searchParams.set('b', encodeBoardToUrl());
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url.toString());
@@ -1016,15 +1034,13 @@
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var lang = btn.getAttribute('data-lang');
-          var url = new URL(window.location.href);
-          url.searchParams.set('lang', lang);
-          window.history.replaceState({}, '', url.toString());
+          syncLangUrl(lang);
           applyLang(lang);
         });
       });
 
       var params = new URLSearchParams(window.location.search);
-      var initLang = params.get('lang');
+      var initLang = readRequestedLang();
       applyLang(uiDict[initLang] ? initLang : 'en');
 
       var bParam = params.get('b');
@@ -1032,6 +1048,10 @@
         state.cards = cloneCards(templates.service[state.lang]);
       }
       renderBoard();
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && uiDict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>

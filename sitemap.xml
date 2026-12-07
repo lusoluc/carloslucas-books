@@ -1,823 +1,1724 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://carloslucas.de/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/de/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-klartext/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-paprastai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/es/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/sample/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/exam-traps/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/retro-cards/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/daily-timer/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/qr-generator/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/audio-converter/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/kanban-board/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/flow-builder/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/yaml-reader/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/svg-vectorizer/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/hidden-meeting-time-drains/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/scrum-year-in-review-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/imprint</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/privacy</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-tools/xml-xsd-validator/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-klartext/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/operations-verwaltung/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/marketing/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/hr-recruiting/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/vertrieb/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/event-management/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/hardware-industrie/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/finanzen-compliance/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-praxis/bildung-beratung/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-plain-english/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/es/scrum-claro/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-paprastai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-claro/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/marketing/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/marketing/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/marketing/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/hr-recruiting/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/rrhh-seleccion/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/operations-admin/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/operaciones-administracion/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/sales/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/ventas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/vendas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/procurement-supply-chain/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/event-management/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/gestion-eventos/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/gestao-eventos/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/hardware-manufacturing/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/hardware-industria/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/hardware-industria/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/finance-compliance/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/financas-conformidade/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/public-sector/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/sector-publico/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/setor-publico/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-practice/education-research/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-practica/educacion-investigacion/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/lt/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/lt/scrum-news/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/lt/scrum-paprastai/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-paprastai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/"/>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/rinkodara/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
+    <loc>https://carloslucas.de/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/personalas-atranka/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
+    <loc>https://carloslucas.de/pt/scrum-claro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-paprastai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
+    <loc>https://carloslucas.de/sample/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/pardavimai/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
+    <loc>https://carloslucas.de/scrum-plain-english/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-plain-english/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-klartext/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-claro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-paprastai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-plain-english/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/</loc>
+    <loc>https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/bildung-beratung/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/event-management/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/finanzen-compliance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/financas-conformidade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/hardware-industrie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/hr-recruiting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/rrhh-seleccion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/personalas-atranka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/rinkodara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/operations-verwaltung/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-praxis/vertrieb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/vertrieb/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/ventas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/vendas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pardavimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/</loc>
+    <loc>https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/educacion-investigacion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/financas-conformidade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/gestion-eventos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/hardware-industria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/rinkodara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/operaciones-administracion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/rrhh-seleccion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/rrhh-seleccion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/personalas-atranka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/sector-publico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-practica/ventas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/vertrieb/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/ventas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/vendas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pardavimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/financas-conformidade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/pardavimai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/vertrieb/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/ventas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/vendas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pardavimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/personalas-atranka/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/rrhh-seleccion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/personalas-atranka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/rinkodara/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/rinkodara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/financas-conformidade/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/financas-conformidade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/gestao-eventos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/hardware-industria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/rinkodara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/rrhh-seleccion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/personalas-atranka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/setor-publico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-pratica/vendas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/vertrieb/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/ventas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/vendas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pardavimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/daily-15-minutos-sin-informe-estado/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-roles-agiles-como-encajan-sin-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-agile-roles-working-together-without-hype/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-product-owner-de-tomador-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-product-owner-from-order-taker-to-filter/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-scrum-master-calma-en-la-tormenta/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-master-calm-in-the-storm/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ia-y-equipo-scrum-del-trabajo-mecanico-al-criterio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/ai-and-scrum-team-from-busywork-to-craft/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/comprimir-mp3-convertir-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/hidden-meeting-time-drains/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/ladrones-ocultos-tiempo-reuniones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/ladroes-ocultos-tempo-reunioes/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/hidden-meeting-time-drains/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/kanban-lunes-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/kanban-segunda-feira-limites-wip/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/plantuml-mermaid-diagramas-proceso/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/plantuml-mermaid-diagramas-processo/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/retrospectivas-mas-alla-que-salio-bien/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/codigos-qr-seguros-png-jpg-svg-sin-trampas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/trampas-examen-scrum-equipos-no-ti/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/scrum-year-in-review-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/scrum-resumen-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/scrum-balanco-anual-2026/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-year-in-review-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/validacion-xml-xsd-para-equipos-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/yaml-openapi-swagger-para-negocio/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/yaml-openapi-swagger-para-equipas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/education-research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/bildung-beratung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/educacion-investigacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/educacao-investigacao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/svietimas-tyrimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/education-research/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/event-management/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/event-management/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/gestion-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/gestao-eventos/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/renginiu-organizavimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/event-management/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/finance-compliance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/finanzen-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/finanzas-cumplimiento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/financas-conformidade/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/finansai-atitiktis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/finance-compliance/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/hardware-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hardware-industrie/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/hardware-industria/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/gamyba-inzinerija/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hardware-manufacturing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/hr-recruiting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/hr-recruiting/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/rrhh-seleccion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/rh-recrutamento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/personalas-atranka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/hr-recruiting/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/marketing/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/rinkodara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/marketing/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/operations-admin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/operations-verwaltung/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/operaciones-administracion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/operacoes-administracao/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/operacijos-administravimas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/operations-admin/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/procurement-supply-chain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/einkauf-supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/compras-cadena-suministro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/compras-cadeia-abastecimento/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pirkimai-tiekimo-grandine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/procurement-supply-chain/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/public-sector/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/oeffentlicher-dienst/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/sector-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/setor-publico/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/viesasis-sektorius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/public-sector/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-practice/sales/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-praxis/vertrieb/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-practica/ventas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-pratica/vendas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-praktika/pardavimai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-practice/sales/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/audio-converter/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/daily-timer/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/exam-traps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/flow-builder/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/kanban-board/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/qr-generator/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/retro-cards/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/svg-vectorizer/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/xml-xsd-validator/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-tools/yaml-reader/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/imprint</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/privacy</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>

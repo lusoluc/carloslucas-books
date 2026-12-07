@@ -809,6 +809,23 @@
         return formatted.trim();
       }
 
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
@@ -824,7 +841,7 @@
         document.getElementById('nav-news').textContent = t.navNews;
         document.getElementById('nav-news').setAttribute('href', t.newsHref);
         document.getElementById('nav-tools').textContent = t.navTools;
-        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('nav-sheet').textContent = t.navSheet;
         document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
 
@@ -853,13 +870,15 @@
         document.getElementById('book-bridge-body').innerHTML = t.bridgeBody;
         document.getElementById('book-bridge-link').textContent = t.bridgeLink;
         document.getElementById('book-bridge-link').setAttribute('href', t.sheetHref);
-        document.getElementById('footer-tools-link').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('footer-tools-link').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('footer-book-link').setAttribute('href', t.bookHref);
       }
 
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          applyLang(this.getAttribute('data-lang'));
+          var lang = this.getAttribute('data-lang');
+          syncLangUrl(lang);
+          applyLang(lang);
           runValidation();
         });
       });
@@ -908,11 +927,15 @@
       });
 
       var params = new URLSearchParams(window.location.search);
-      var initLang = params.get('lang');
+      var initLang = readRequestedLang();
       applyLang(initLang && uiDict[initLang] ? initLang : 'en');
       document.getElementById('in-xml').value = samples.order.xml;
       document.getElementById('in-xsd').value = samples.order.xsd;
       runValidation();
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && uiDict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>

@@ -669,6 +669,23 @@
         }
       }
 
+      function toolHref(path, lang) {
+        return (lang && lang !== 'en') ? (path + '#lang=' + lang) : path;
+      }
+      function readRequestedLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q) return q.toLowerCase();
+        var m = window.location.hash.match(/(?:^#|&)lang=([a-z]{2})(?:&|$)/i);
+        return m ? m[1].toLowerCase() : null;
+      }
+      function syncLangUrl(lang) {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (lang && lang !== 'en') ? ('lang=' + lang) : '';
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
@@ -684,7 +701,7 @@
         document.getElementById('nav-news').textContent = t.navNews;
         document.getElementById('nav-news').setAttribute('href', t.newsHref);
         document.getElementById('nav-tools').textContent = t.navTools;
-        document.getElementById('nav-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('nav-sheet').textContent = t.navSheet;
         document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
 
@@ -709,7 +726,7 @@
         document.getElementById('bridge-link').textContent = t.bridgeLink;
         document.getElementById('bridge-link').setAttribute('href', t.sheetHref);
         document.getElementById('back-tools').textContent = t.backTools;
-        document.getElementById('back-tools').setAttribute('href', '/scrum-tools/?lang=' + state.lang);
+        document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
         updateBufferUI();
       }
@@ -788,7 +805,8 @@
 
       document.getElementById('btn-share-link').addEventListener('click', function () {
         var url = new URL(window.location.href);
-        url.searchParams.set('lang', state.lang);
+        url.searchParams.delete('lang');
+        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
         var w = document.getElementById('wall-input').value.trim();
         if (w) url.searchParams.set('wall', w);
         else url.searchParams.delete('wall');
@@ -803,18 +821,20 @@
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var lang = btn.getAttribute('data-lang');
-          var url = new URL(window.location.href);
-          url.searchParams.set('lang', lang);
-          window.history.replaceState({}, '', url.toString());
+          syncLangUrl(lang);
           applyLang(lang);
         });
       });
 
       var params = new URLSearchParams(window.location.search);
-      var initLang = params.get('lang');
+      var initLang = readRequestedLang();
       var initWall = params.get('wall');
       if (initWall) document.getElementById('wall-input').value = initWall;
       applyLang(uiDict[initLang] ? initLang : 'en');
+      window.addEventListener('hashchange', function () {
+        var hl = readRequestedLang();
+        if (hl && uiDict[hl]) applyLang(hl);
+      });
     })();
   </script>
 </body>
