@@ -3780,3 +3780,159 @@ main.doc-band {
   border-radius: 3px;
   background: var(--bg-paper);
 }
+
+/* ==========================================================================
+   Satirical Editorial SVG Animation (Agentic AI vs. Scrum Essay)
+   Centralised in style.css per Section 8B.15 (zero inline <style> blocks)
+   ========================================================================== */
+.satire-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  background: var(--bg-paper);
+}
+
+@keyframes satireRoadScroll {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 76; }
+}
+
+@keyframes satireCarRumble {
+  0%, 100% { transform: translate(555px, 515px) rotate(1.6deg); }
+  25% { transform: translate(557px, 512px) rotate(2.3deg); }
+  50% { transform: translate(554px, 516px) rotate(1.3deg); }
+  75% { transform: translate(558px, 513px) rotate(2.1deg); }
+}
+
+@keyframes satireWheelSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes satireFlameFlicker {
+  0%, 100% { transform: scaleX(1) scaleY(1); opacity: 0.9; }
+  50% { transform: scaleX(1.22) scaleY(0.88); opacity: 1; }
+}
+
+@keyframes satirePuffDrift {
+  0% { transform: translate(0, 0) scale(0.85); opacity: 0.9; }
+  100% { transform: translate(-42px, -18px) scale(1.25); opacity: 0; }
+}
+
+@keyframes satireSpeedDash {
+  0% { transform: translateX(18px); opacity: 0.15; }
+  50% { opacity: 0.7; }
+  100% { transform: translateX(-28px); opacity: 0.1; }
+}
+
+@keyframes satireArmWaveL {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes satireArmWaveR {
+  0%, 100% { transform: rotate(6deg); }
+  50% { transform: rotate(-10deg); }
+}
+
+@keyframes satireStatusBlink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.28); }
+}
+
+@keyframes satireSignWobble {
+  0%, 100% { transform: translate(62px, 24px) rotate(2.5deg); }
+  50% { transform: translate(62px, 24px) rotate(5.0deg); }
+}
+
+@keyframes satirePebbleDrop1 {
+  0% { transform: translate(0, 0); opacity: 1; }
+  100% { transform: translate(12px, 78px); opacity: 0; }
+}
+
+@keyframes satirePebbleDrop2 {
+  0% { transform: translate(0, 0); opacity: 1; }
+  100% { transform: translate(16px, 64px); opacity: 0; }
+}
+
+@keyframes satireWheelRock {
+  0%, 100% { transform: translate(230px, 542px) rotate(12deg); }
+  50% { transform: translate(230px, 540px) rotate(24deg); }
+}
+
+@keyframes satireBrakeRock {
+  0%, 100% { transform: translate(122px, 548px) rotate(-26deg); }
+  50% { transform: translate(122px, 546px) rotate(-17deg); }
+}
+
+@keyframes satireSparkPop {
+  0%, 100% { opacity: 0.35; transform: translateY(2px) scale(0.92); }
+  50% { opacity: 1; transform: translateY(-5px) scale(1.08); }
+}
+
+@keyframes satireCloudDrift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-18px); }
+}
+
+.satire-road { animation: satireRoadScroll 0.45s linear infinite; }
+.satire-car { animation: satireCarRumble 0.45s ease-in-out infinite; }
+.satire-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: satireWheelSpin 0.45s linear infinite;
+}
+.satire-flame {
+  transform-box: fill-box;
+  transform-origin: right center;
+  animation: satireFlameFlicker 0.225s ease-in-out infinite;
+}
+.satire-puff-1 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: satirePuffDrift 0.9s ease-out infinite;
+}
+.satire-puff-2 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: satirePuffDrift 0.9s ease-out infinite 0.45s;
+}
+.satire-speed { animation: satireSpeedDash 0.45s linear infinite; }
+.satire-arm-l {
+  transform-box: fill-box;
+  transform-origin: bottom right;
+  animation: satireArmWaveL 0.45s ease-in-out infinite;
+}
+.satire-arm-r {
+  transform-box: fill-box;
+  transform-origin: bottom left;
+  animation: satireArmWaveR 0.45s ease-in-out infinite;
+}
+.satire-status-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: satireStatusBlink 1.35s ease-in-out infinite;
+}
+.satire-sign { animation: satireSignWobble 0.9s ease-in-out infinite; }
+.satire-pebble-1 { animation: satirePebbleDrop1 1.35s ease-in infinite; }
+.satire-pebble-2 { animation: satirePebbleDrop2 1.35s ease-in infinite 0.55s; }
+.satire-wheel-discard { animation: satireWheelRock 1.35s ease-in-out infinite; }
+.satire-brake-discard { animation: satireBrakeRock 1.35s ease-in-out infinite 0.3s; }
+.satire-spark {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: satireSparkPop 0.45s ease-in-out infinite;
+}
+.satire-cloud { animation: satireCloudDrift 2.7s ease-in-out infinite; }
+
+.sketch-figure.is-paused .satire-svg * {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .satire-svg * {
+    animation: none !important;
+  }
+}
