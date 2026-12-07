@@ -3,6 +3,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /.github/
 
 # AI Search & Citation Crawlers
 User-agent: OAI-SearchBot
