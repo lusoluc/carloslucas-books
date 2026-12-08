@@ -9,8 +9,8 @@
 - **Author:** Carlos Lucas
 - **Format:** Business Novel and Practical Field Guide (Paperback, Kindle eBook, and Kindle Unlimited)
 - **Publication Date (EN First Edition):** 7 December 2026 (Live on Amazon)
-- **Paperback (EN):** ISBN 9798146680767 · ASIN `B0HV5WLMLL` · USD 12.99 · 6 x 9 in (15.24 x 22.86 cm), matte cover, cream paper · https://www.amazon.com/dp/B0HV5WLMLL (DE: https://www.amazon.de/dp/B0HV5WLMLL · ES: https://www.amazon.es/dp/B0HV5WLMLL)
-- **Kindle eBook & Kindle Unlimited (EN):** ASIN `B0HTVJ825M` · USD 8.99 (included in Kindle Unlimited via KDP Select) · https://www.amazon.com/dp/B0HTVJ825M (DE: https://www.amazon.de/dp/B0HTVJ825M · ES: https://www.amazon.es/dp/B0HTVJ825M)
+- **Paperback (EN):** ISBN 9798146680767 · ASIN `B0HV5WLMLL` · USD 12.99 · 6 x 9 in (15.24 x 22.86 cm), matte cover, cream paper · https://www.amazon.com/dp/B0HV5WLMLL (DE: https://www.amazon.de/dp/B0HV5WLMLL · ES: https://www.amazon.es/dp/B0HV5WLMLL · BR: https://www.amazon.com.br/dp/B0HV5WLMLL)
+- **Kindle eBook & Kindle Unlimited (EN):** ASIN `B0HTVJ825M` · USD 8.99 (included in Kindle Unlimited via KDP Select) · https://www.amazon.com/dp/B0HTVJ825M (DE: https://www.amazon.de/dp/B0HTVJ825M · ES: https://www.amazon.es/dp/B0HTVJ825M · BR: https://www.amazon.com.br/dp/B0HTVJ825M)
 - **Language:** English (First Edition, now live). German, Spanish, Portuguese, and Lithuanian editions planned.
 - **Setting:** A spare parts desk at Ashby & Co. in Hamburg, Germany (fictionalised companies: Ashby & Co., Corvane Cruise Group, Varnholt Process Services).
 - **Premise:** Every status report is green, while customers grow angry and backlogs pile up. When George and his colleagues stop pretending a broken plan works and pin the real, uncomfortable number ("38") on the wall, blame gives way to shared visibility and practical Scrum habits outside software development.
