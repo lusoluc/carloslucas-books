@@ -7,9 +7,11 @@
 - **Title:** The Number on the Wall
 - **Subtitle:** A Business Novel About Scrum Beyond IT
 - **Author:** Carlos Lucas
-- **Format:** Business Novel and Practical Field Guide (Paperback and Kindle Edition)
-- **Paperback ISBN (EN):** 9798146680767 (6 x 9 in / 15.24 x 22.86 cm, matte cover, cream paper)
-- **Language:** English (First Edition). German, Spanish, Portuguese, and Lithuanian editions planned.
+- **Format:** Business Novel and Practical Field Guide (Paperback, Kindle eBook, and Kindle Unlimited)
+- **Publication Date (EN First Edition):** 7 December 2026 (Live on Amazon)
+- **Paperback (EN):** ISBN 9798146680767 · ASIN `B0HV5WLMLL` · USD 12.99 · 6 x 9 in (15.24 x 22.86 cm), matte cover, cream paper · https://www.amazon.com/dp/B0HV5WLMLL (DE: https://www.amazon.de/dp/B0HV5WLMLL · ES: https://www.amazon.es/dp/B0HV5WLMLL)
+- **Kindle eBook & Kindle Unlimited (EN):** ASIN `B0HTVJ825M` · USD 8.99 (included in Kindle Unlimited via KDP Select) · https://www.amazon.com/dp/B0HTVJ825M (DE: https://www.amazon.de/dp/B0HTVJ825M · ES: https://www.amazon.es/dp/B0HTVJ825M)
+- **Language:** English (First Edition, now live). German, Spanish, Portuguese, and Lithuanian editions planned.
 - **Setting:** A spare parts desk at Ashby & Co. in Hamburg, Germany (fictionalised companies: Ashby & Co., Corvane Cruise Group, Varnholt Process Services).
 - **Premise:** Every status report is green, while customers grow angry and backlogs pile up. When George and his colleagues stop pretending a broken plan works and pin the real, uncomfortable number ("38") on the wall, blame gives way to shared visibility and practical Scrum habits outside software development.
 
@@ -35,9 +37,9 @@ Carlos Lucas has spent more than three decades moving between business and techn
 
 ## Key URLs on carloslucas.de
 
-- [Homepage and Book Overview (EN)](https://carloslucas.de/): Cover, story overview, Author's Note, Cheat Sheet, and About the Author.
-- [Chapter 1 Sample & Key Quotes](https://carloslucas.de/sample/): Full opening chapter ("Chapter 1: Thirty-Eight") and quotable passages from *The Number on the Wall* (Paperback ISBN 9798146680767).
-- [Multilingual Book Overviews](https://carloslucas.de/de/): Full localized book overviews in German (`/de/`), European Spanish (`/es/`), European Portuguese (`/pt/`), and Lithuanian (`/lt/`), noting that the English First Edition launches first with translations planned.
+- [Homepage and Book Overview (EN)](https://carloslucas.de/): Cover, live Amazon Paperback & Kindle/Kindle Unlimited links, story overview, Author's Note, Cheat Sheet, and About the Author.
+- [Chapter 1 Sample & Key Quotes](https://carloslucas.de/sample/): Full opening chapter ("Chapter 1: Thirty-Eight") and quotable passages from *The Number on the Wall* (Paperback ISBN 9798146680767, ASIN `B0HV5WLMLL`; Kindle ASIN `B0HTVJ825M`).
+- [Multilingual Book Overviews](https://carloslucas.de/de/): Full localized book overviews in German (`/de/`), European Spanish (`/es/`), European Portuguese (`/pt/`), and Lithuanian (`/lt/`), with direct regional Amazon links for the live English First Edition and waitlists for upcoming translations.
 - [News and Field Blueprints](https://carloslucas.de/scrum-news/): Practical field blueprints and monthly briefings on applying Scrum outside software development, available in EN (`/scrum-news/`), DE (`/de/scrum-news/`), ES-ES (`/es/scrum-news/`), PT-PT (`/pt/scrum-news/`), and LT (`/lt/scrum-news/`).
 - [Free Practical Scrum Tools](https://carloslucas.de/scrum-tools/): Multilingual (`EN`, `DE`, `ES-ES`, `PT-PT`, `LT`), zero-cookie browser tools: [Scrum Exam Traps Quiz (50 Scenarios)](https://carloslucas.de/scrum-tools/exam-traps/), [Beyond-IT Retrospective Card Deck](https://carloslucas.de/scrum-tools/retro-cards/), [15-Minute Daily Timer "At the Wall"](https://carloslucas.de/scrum-tools/daily-timer/), [Safe QR Code Generator (PNG, JPG & SVG)](https://carloslucas.de/scrum-tools/qr-generator/), [Local MP3 Compressor & MP4-to-MP3 Converter](https://carloslucas.de/scrum-tools/audio-converter/), [Daily & Workshop Kanban Board](https://carloslucas.de/scrum-tools/kanban-board/), [Click-and-Drop Process Flow Builder (PlantUML & Mermaid)](https://carloslucas.de/scrum-tools/flow-builder/), [Business-Friendly YAML & OpenAPI Reader](https://carloslucas.de/scrum-tools/yaml-reader/), [XML vs. XSD Schema Validator](https://carloslucas.de/scrum-tools/xml-xsd-validator/), and [Local Image-to-SVG Vectorizer (PNG, JPG & WebP to SVG)](https://carloslucas.de/scrum-tools/svg-vectorizer/).
 - [Essay & Animated Editorial Satire: Is Agentic AI Killing Scrum? Only the Busywork (5 Languages: EN-GB, DE, ES-ES, PT-PT, LT)](https://carloslucas.de/scrum-news/agentic-ai-scrum-not-dead/): Opinion essay and animated editorial illustration explaining why Agentic AI removes ritual busywork and status theatre rather than Scrum, across both software and non-IT departments (marketing, procurement, operations, service), linked directly into the 4-part AI & Agile Roles series. Also available in [German](https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/), [European Spanish](https://carloslucas.de/es/scrum-news/ia-agentica-scrum-no-esta-muerto/), [European Portuguese](https://carloslucas.de/pt/scrum-news/ia-agentica-scrum-nao-morreu/), and [Lithuanian](https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/).
