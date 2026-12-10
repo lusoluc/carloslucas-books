@@ -7,9 +7,10 @@
 - **Title:** The Number on the Wall
 - **Subtitle:** A Business Novel About Scrum Beyond IT
 - **Author:** Carlos Lucas
-- **Format:** Business Novel and Practical Field Guide (Paperback, Kindle eBook, and Kindle Unlimited)
+- **Format:** Business Novel and Practical Field Guide (Paperback, Hardcover, Kindle eBook, and Kindle Unlimited)
 - **Publication Date (EN First Edition):** 7 December 2026 (Live on Amazon)
 - **Paperback (EN):** ISBN 9798146680767 · ASIN `B0HV5WLMLL` · USD 12.99 · 6 x 9 in (15.24 x 22.86 cm), matte cover, cream paper · https://www.amazon.com/dp/B0HV5WLMLL (DE: https://www.amazon.de/dp/B0HV5WLMLL · ES: https://www.amazon.es/dp/B0HV5WLMLL · BR: https://www.amazon.com.br/dp/B0HV5WLMLL)
+- **Hardcover (EN):** ASIN `B0HVFS7JDH` · USD 49.00 · Published 9 December 2026 · https://www.amazon.com/dp/B0HVFS7JDH (DE: https://www.amazon.de/dp/B0HVFS7JDH · ES: https://www.amazon.es/dp/B0HVFS7JDH · BR: https://www.amazon.com.br/dp/B0HVFS7JDH)
 - **Kindle eBook & Kindle Unlimited (EN):** ASIN `B0HTVJ825M` · USD 8.99 (included in Kindle Unlimited via KDP Select) · https://www.amazon.com/dp/B0HTVJ825M (DE: https://www.amazon.de/dp/B0HTVJ825M · ES: https://www.amazon.es/dp/B0HTVJ825M · BR: https://www.amazon.com.br/dp/B0HTVJ825M)
 - **Language:** English (First Edition, now live). German, Spanish, Portuguese, and Lithuanian editions planned.
 - **Setting:** A spare parts desk at Ashby & Co. in Hamburg, Germany (fictionalised companies: Ashby & Co., Corvane Cruise Group, Varnholt Process Services).
@@ -37,8 +38,8 @@ Carlos Lucas has spent more than three decades moving between business and techn
 
 ## Key URLs on carloslucas.de
 
-- [Homepage and Book Overview (EN)](https://carloslucas.de/): Cover, live Amazon Paperback & Kindle/Kindle Unlimited links, story overview, Author's Note, Cheat Sheet, and About the Author.
-- [Chapter 1 Sample & Key Quotes](https://carloslucas.de/sample/): Full opening chapter ("Chapter 1: Thirty-Eight") and quotable passages from *The Number on the Wall* (Paperback ISBN 9798146680767, ASIN `B0HV5WLMLL`; Kindle ASIN `B0HTVJ825M`).
+- [Homepage and Book Overview (EN)](https://carloslucas.de/): Cover, live Amazon Paperback, Hardcover & Kindle/Kindle Unlimited links, story overview, Author's Note, Cheat Sheet, and About the Author.
+- [Chapter 1 Sample & Key Quotes](https://carloslucas.de/sample/): Full opening chapter ("Chapter 1: Thirty-Eight") and quotable passages from *The Number on the Wall* (Paperback ISBN 9798146680767, ASIN `B0HV5WLMLL`; Hardcover ASIN `B0HVFS7JDH`; Kindle ASIN `B0HTVJ825M`).
 - [Multilingual Book Overviews](https://carloslucas.de/de/): Full localized book overviews in German (`/de/`), European Spanish (`/es/`), European Portuguese (`/pt/`), and Lithuanian (`/lt/`), with direct regional Amazon links for the live English First Edition and waitlists for upcoming translations.
 - [News and Field Blueprints](https://carloslucas.de/scrum-news/): Practical field blueprints and monthly briefings on applying Scrum outside software development, available in EN (`/scrum-news/`), DE (`/de/scrum-news/`), ES-ES (`/es/scrum-news/`), PT-PT (`/pt/scrum-news/`), and LT (`/lt/scrum-news/`).
 - [Free Practical Scrum Tools](https://carloslucas.de/scrum-tools/): Multilingual (`EN`, `DE`, `ES-ES`, `PT-PT`, `LT`), zero-cookie browser tools: [Scrum Exam Traps Quiz (50 Scenarios)](https://carloslucas.de/scrum-tools/exam-traps/), [Beyond-IT Retrospective Card Deck](https://carloslucas.de/scrum-tools/retro-cards/), [15-Minute Daily Timer "At the Wall"](https://carloslucas.de/scrum-tools/daily-timer/), [Safe QR Code Generator (PNG, JPG & SVG)](https://carloslucas.de/scrum-tools/qr-generator/), [Local MP3 Compressor & MP4-to-MP3 Converter](https://carloslucas.de/scrum-tools/audio-converter/), [Daily & Workshop Kanban Board](https://carloslucas.de/scrum-tools/kanban-board/), [Click-and-Drop Process Flow Builder (PlantUML & Mermaid)](https://carloslucas.de/scrum-tools/flow-builder/), [Business-Friendly YAML & OpenAPI Reader](https://carloslucas.de/scrum-tools/yaml-reader/), [XML vs. XSD Schema Validator](https://carloslucas.de/scrum-tools/xml-xsd-validator/), and [Local Image-to-SVG Vectorizer (PNG, JPG & WebP to SVG)](https://carloslucas.de/scrum-tools/svg-vectorizer/).
