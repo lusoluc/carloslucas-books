@@ -105,6 +105,63 @@ STATUS_LABELS = {
     "lt": {"sold-out": "Išpirkta", "waitlist": "Laukiančiųjų sąrašas", "past": "Įvyko", "cancelled": "Atšaukta"},
 }
 
+EVENT_DATES = {
+    "rsg-tokyo-2027": ("2027-01-06", "2027-01-08"),
+    "aonw-2027": ("2027-02-19", "2027-02-20"),
+    "scanagile-2027": ("2027-03-10", "2027-03-11"),
+    "aic-miami-2027": ("2027-03-13", "2027-03-13"),
+    "agile-france-2027": ("2027-03-18", "2027-03-19"),
+    "agile-austria-2027": ("2027-04-29", "2027-04-30"),
+    "trends-sp-2027": ("2027-05-04", "2027-05-07"),
+    "rsg-singapore-2027": ("2027-05-06", "2027-05-06"),
+    "agile-manchester-2027": ("2027-05-12", "2027-05-13"),
+    "rsg-lisbon-2027": ("2027-05-20", "2027-05-20"),
+    "xp-2027": ("2027-05-31", "2027-06-03"),
+    "trends-nordeste-2027": ("2027-06-01", "2027-06-30"),
+    "scrum-day-de-2027": ("2027-06-17", "2027-06-17"),
+    "aotb-2027": ("2027-07-01", "2027-07-02"),
+    "rsg-bengaluru-2027": ("2027-07-09", "2027-07-10"),
+    "agile2027-sandiego": ("2027-08-09", "2027-08-11"),
+    "rsg-taipei-2027": ("2027-08-14", "2027-08-14"),
+    "rsg-cape-town-2027": ("2027-08-26", "2027-08-27"),
+    "trends-gov-2027": ("2027-08-30", "2027-09-02"),
+    "rsg-shanghai-2027": ("2027-09-11", "2027-09-12"),
+    "scrum-day-madison-2027": ("2027-09-16", "2027-09-16"),
+    "agile-prague-2027": ("2027-09-20", "2027-09-21"),
+    "rsg-dubai-2027": ("2027-10-14", "2027-10-15"),
+    "rsg-central-america-2027": ("2027-11-05", "2027-11-06"),
+    "scrum-day-europe-2027": ("2027-12-09", "2027-12-09"),
+    "scrum-day-brazil-2027": ("", ""),
+}
+
+PREVIEW_UI = {
+    "en": {
+        "preview_count_tpl": "Next <strong>{n}</strong> upcoming events (out of {total} verified 2027 conferences)",
+        "show_all": "Show all {total}",
+        "show_next3": "Show next 3 upcoming",
+    },
+    "de": {
+        "preview_count_tpl": "Die <strong>{n}</strong> nächsten kommenden Events (von {total} geprüften Konferenzen 2027)",
+        "show_all": "Alle {total} anzeigen",
+        "show_next3": "Nur die 3 nächsten anzeigen",
+    },
+    "es": {
+        "preview_count_tpl": "Los <strong>{n}</strong> próximos eventos más cercanos (de {total} conferencias verificadas de 2027)",
+        "show_all": "Mostrar las {total}",
+        "show_next3": "Mostrar solo las 3 próximas",
+    },
+    "pt": {
+        "preview_count_tpl": "Os <strong>{n}</strong> próximos eventos mais próximos (de {total} conferências verificadas de 2027)",
+        "show_all": "Mostrar todas ({total})",
+        "show_next3": "Mostrar apenas as 3 próximas",
+    },
+    "lt": {
+        "preview_count_tpl": "Artimiausi <strong>{n}</strong> būsimi renginiai (iš {total} patikrintų 2027 m. konferencijų)",
+        "show_all": "Rodyti visas ({total})",
+        "show_next3": "Rodyti tik 3 artimiausias",
+    },
+}
+
 UI = {
     "en": {
         "html_lang": "en-GB",
@@ -1961,9 +2018,17 @@ def build_lang_page(lang: str) -> str:
         for c in continent_order
     }
 
+    sorted_events = sorted(
+        EVENTS,
+        key=lambda e: (
+            (e.get("start") or EVENT_DATES.get(e["id"], ("", ""))[0]) or "9999-99-99",
+            e["name"],
+        ),
+    )
+
     # Build JSON-LD ItemList
     item_list = []
-    for idx, ev in enumerate(EVENTS, 1):
+    for idx, ev in enumerate(sorted_events, 1):
         ev_url = get_url(ev, lang)
         item_list.append({
             "@type": "ListItem",
@@ -2078,7 +2143,9 @@ def build_lang_page(lang: str) -> str:
 
     # Event cards
     cards_parts = []
-    for ev in EVENTS:
+    for ev_idx, ev in enumerate(sorted_events):
+        ev_start = ev.get("start") or EVENT_DATES.get(ev["id"], ("", ""))[0]
+        ev_end = ev.get("end") or EVENT_DATES.get(ev["id"], ("", ""))[1]
         ev_url = get_url(ev, lang)
         city_s = ev["city"][lang]
         country_s = ev["country"][lang]
@@ -2128,13 +2195,16 @@ def build_lang_page(lang: str) -> str:
         )
         tba_cls = ' class="is-tba"' if ev["venue_tba"] else ""
         rec_cls = " is-recommended" if ev["recommended"] else ""
+        hidden_init = " is-hidden" if ev_idx >= 3 else ""
 
         cards_parts.append(
-            f"""          <article class="conf-card{rec_cls}"
+            f"""          <article class="conf-card{rec_cls}{hidden_init}"
                    data-continent="{ev['continent']}"
                    data-country="{escape(country_s)}"
                    data-quarter="{ev['quarter']}"
                    data-format="{ev['format']}"
+                   data-start="{escape(ev_start)}"
+                   data-end="{escape(ev_end)}"
                    data-recommended="{"1" if ev['recommended'] else "0"}"
                    data-search="{escape(search_blob)}">
             <div class="conf-card-badges">
@@ -2203,6 +2273,13 @@ def build_lang_page(lang: str) -> str:
 
     initial_count_html = t["count_tpl"].format(n=len(EVENTS), total=len(EVENTS))
     js_count_tpl = t["count_tpl"].replace('"', '\\"')
+    prev_ui = PREVIEW_UI[lang]
+    initial_preview_html = prev_ui["preview_count_tpl"].format(
+        n=min(3, len(sorted_events)), total=len(sorted_events)
+    )
+    js_preview_tpl = prev_ui["preview_count_tpl"].replace('"', '\\"')
+    js_show_all = prev_ui["show_all"].format(total=len(sorted_events)).replace('"', '\\"')
+    js_show_next3 = prev_ui["show_next3"].replace('"', '\\"')
 
     html = f"""<!DOCTYPE html>
 <html lang="{t['html_lang']}">
@@ -2233,7 +2310,7 @@ def build_lang_page(lang: str) -> str:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261211b">
+  <link rel="stylesheet" href="/assets/style.css?v=20261211c">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -2319,11 +2396,14 @@ def build_lang_page(lang: str) -> str:
           </div>
 
           <div class="conf-status-bar">
-            <span class="conf-status-count" id="conf-count" aria-live="polite">{initial_count_html}</span>
-            <button type="button" class="conf-reset-btn" id="conf-reset">{escape(t['reset_btn'])}</button>
+            <span class="conf-status-count" id="conf-count" aria-live="polite">{initial_preview_html}</span>
+            <div class="conf-status-actions">
+              <button type="button" class="conf-toggle-btn" id="conf-toggle-all" aria-expanded="false">{escape(prev_ui['show_all'].format(total=len(sorted_events)))}</button>
+              <button type="button" class="conf-reset-btn is-hidden" id="conf-reset">{escape(t['reset_btn'])}</button>
+            </div>
           </div>
 
-          <div class="conf-grid" id="conf-grid">
+          <div class="conf-grid is-preview-3" id="conf-grid">
 {cards_html}
           </div>
 
@@ -2419,6 +2499,7 @@ def build_lang_page(lang: str) -> str:
   <script>
     (function () {{
       'use strict';
+      var gridEl = document.getElementById('conf-grid');
       var cards = Array.prototype.slice.call(document.querySelectorAll('#conf-grid .conf-card'));
       var pillsWrap = document.getElementById('conf-continent-pills');
       var statBtns = Array.prototype.slice.call(document.querySelectorAll('.conf-stat-card'));
@@ -2428,13 +2509,22 @@ def build_lang_page(lang: str) -> str:
       var formatSelect = document.getElementById('conf-format');
       var countEl = document.getElementById('conf-count');
       var emptyEl = document.getElementById('conf-empty');
+      var toggleAllBtn = document.getElementById('conf-toggle-all');
       var resetBtn = document.getElementById('conf-reset');
       var emptyResetBtn = document.getElementById('conf-empty-reset');
       var countTpl = "{js_count_tpl}";
+      var previewTpl = "{js_preview_tpl}";
+      var showAllLabel = "{js_show_all}";
+      var showNext3Label = "{js_show_next3}";
 
       if (!cards.length || !pillsWrap || !countrySelect) return;
 
+      var now = new Date();
+      var mm = now.getMonth() + 1;
+      var dd = now.getDate();
+      var todayISO = now.getFullYear() + '-' + (mm < 10 ? '0' + mm : mm) + '-' + (dd < 10 ? '0' + dd : dd);
       var activeContinent = 'all';
+      var showAll = false;
 
       // Populate unique country options from verified cards
       var countrySet = {{}};
@@ -2463,34 +2553,74 @@ def build_lang_page(lang: str) -> str:
         }});
       }}
 
+      function getNextThreeUpcoming() {{
+        var upcoming = cards.filter(function (card) {{
+          var s = card.getAttribute('data-start') || '';
+          var e = card.getAttribute('data-end') || s;
+          return s && e >= todayISO;
+        }}).sort(function (a, b) {{
+          var sa = a.getAttribute('data-start') || '';
+          var sb = b.getAttribute('data-start') || '';
+          return sa < sb ? -1 : (sa > sb ? 1 : 0);
+        }});
+        return upcoming.length ? upcoming.slice(0, 3) : cards.slice(0, 3);
+      }}
+
+      function hasActiveFilter() {{
+        var q = (searchInput ? searchInput.value : '').trim();
+        var countryVal = countrySelect.value || 'all';
+        var quarterVal = quarterSelect ? quarterSelect.value : 'all';
+        var formatVal = formatSelect ? formatSelect.value : 'all';
+        return activeContinent !== 'all' || !!q || countryVal !== 'all' || quarterVal !== 'all' || formatVal !== 'all';
+      }}
+
       function applyFilters() {{
         var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
         var countryVal = countrySelect.value || 'all';
         var quarterVal = quarterSelect ? quarterSelect.value : 'all';
         var formatVal = formatSelect ? formatSelect.value : 'all';
+        var filtering = hasActiveFilter();
+        var isPreview = !filtering && !showAll;
+        var nextThree = isPreview ? getNextThreeUpcoming() : [];
         var visible = 0;
 
         cards.forEach(function (card) {{
-          var okCont = activeContinent === 'all' || card.getAttribute('data-continent') === activeContinent;
-          var okCountry = countryVal === 'all' || card.getAttribute('data-country') === countryVal;
-          var okQuarter = quarterVal === 'all' || card.getAttribute('data-quarter') === quarterVal;
-          var okFormat = true;
-          if (formatVal === 'recommended') {{
-            okFormat = card.getAttribute('data-recommended') === '1';
-          }} else if (formatVal === 'in-person' || formatVal === 'hybrid') {{
-            okFormat = card.getAttribute('data-format') === formatVal;
+          var show;
+          if (isPreview) {{
+            show = nextThree.indexOf(card) !== -1;
+          }} else {{
+            var okCont = activeContinent === 'all' || card.getAttribute('data-continent') === activeContinent;
+            var okCountry = countryVal === 'all' || card.getAttribute('data-country') === countryVal;
+            var okQuarter = quarterVal === 'all' || card.getAttribute('data-quarter') === quarterVal;
+            var okFormat = true;
+            if (formatVal === 'recommended') {{
+              okFormat = card.getAttribute('data-recommended') === '1';
+            }} else if (formatVal === 'in-person' || formatVal === 'hybrid') {{
+              okFormat = card.getAttribute('data-format') === formatVal;
+            }}
+            var okSearch = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
+            show = okCont && okCountry && okQuarter && okFormat && okSearch;
           }}
-          var okSearch = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
-
-          var show = okCont && okCountry && okQuarter && okFormat && okSearch;
           card.classList.toggle('is-hidden', !show);
           if (show) visible += 1;
         }});
 
+        if (gridEl) {{
+          gridEl.classList.toggle('is-preview-3', isPreview);
+        }}
         if (countEl) {{
-          countEl.innerHTML = countTpl
+          var activeTpl = isPreview ? previewTpl : countTpl;
+          countEl.innerHTML = activeTpl
             .replace('{{n}}', String(visible))
             .replace('{{total}}', String(cards.length));
+        }}
+        if (toggleAllBtn) {{
+          toggleAllBtn.classList.toggle('is-hidden', filtering);
+          toggleAllBtn.textContent = showAll ? showNext3Label : showAllLabel;
+          toggleAllBtn.setAttribute('aria-expanded', showAll ? 'true' : 'false');
+        }}
+        if (resetBtn) {{
+          resetBtn.classList.toggle('is-hidden', !filtering);
         }}
         if (emptyEl) {{
           emptyEl.classList.toggle('is-visible', visible === 0);
@@ -2499,6 +2629,7 @@ def build_lang_page(lang: str) -> str:
 
       function resetAll() {{
         activeContinent = 'all';
+        showAll = false;
         if (searchInput) searchInput.value = '';
         countrySelect.value = 'all';
         if (quarterSelect) quarterSelect.value = 'all';
@@ -2510,7 +2641,9 @@ def build_lang_page(lang: str) -> str:
       pillsWrap.addEventListener('click', function (ev) {{
         var btn = ev.target && ev.target.closest ? ev.target.closest('.cat-btn') : null;
         if (!btn) return;
-        activeContinent = btn.getAttribute('data-continent') || 'all';
+        var clicked = btn.getAttribute('data-continent') || 'all';
+        activeContinent = clicked;
+        showAll = (clicked === 'all');
         syncContinentButtons();
         applyFilters();
       }});
@@ -2519,6 +2652,7 @@ def build_lang_page(lang: str) -> str:
         btn.addEventListener('click', function () {{
           var targetCont = btn.getAttribute('data-jump-continent') || 'all';
           activeContinent = (activeContinent === targetCont) ? 'all' : targetCont;
+          showAll = false;
           syncContinentButtons();
           applyFilters();
           var explorer = document.getElementById('conf-explorer');
@@ -2527,6 +2661,13 @@ def build_lang_page(lang: str) -> str:
           }}
         }});
       }});
+
+      if (toggleAllBtn) {{
+        toggleAllBtn.addEventListener('click', function () {{
+          showAll = !showAll;
+          applyFilters();
+        }});
+      }}
 
       if (searchInput) searchInput.addEventListener('input', applyFilters);
       countrySelect.addEventListener('change', applyFilters);
