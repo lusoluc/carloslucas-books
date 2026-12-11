@@ -4,7 +4,7 @@ Pre-Commit SEO, Crawl-Hygiene & Quality Gate for carloslucas.de
 Run before every `git commit`:
     python3 .github/scripts/pre-commit-audit.py
 
-Enforces Master-Dokumentation Sections 3.5, 3.6, 8B.15, 8B.18, and 8B.21.
+Enforces Master-Dokumentation Sections 3.5, 3.6, 3.7, 8B.15, 8B.18, 8B.21, 8B.25, and 8B.27.
 Exits 0 on clean pass, 1 if any blocking rule is violated.
 """
 import json
