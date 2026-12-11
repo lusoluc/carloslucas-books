@@ -49,6 +49,33 @@ MIME_TOKENS = (
     "svg+",
 )
 
+FORBIDDEN_META_LABELS_RE = re.compile(
+    r"(?:primary[\s-]+source[\s-]+verified"
+    r"|primärquelle\s+geprüft"
+    r"|quellengeprüft"
+    r"|fuente\s+(?:oficial|primaria)\s+verificada"
+    r"|fonte\s+(?:oficial|primária)\s+verificada"
+    r"|patikrintas\s+pirminis\s+šaltinis"
+    r"|conf-source-tag"
+    r"|stand\s+der\s+prüfung"
+    r"|revisión\s+verificada"
+    r"|faktencheck-standard"
+    r"|research\s+standard"
+    r"|methodological\s+note"
+    r"|hinweis\s+zur\s+datenprüfung"
+    r"|nota\s+metodológica"
+    r"|duomenų\s+tikrinimo"
+    r"|hinzugedichtet"
+    r"|doppelt\s+(?:verifiziert|bestätigt)"
+    r"|duplamente\s+confirmad"
+    r"|dvigubu\s+oficialiu"
+    r"|non-predatory"
+    r"|spam-verzeichn"
+    r"|spam\s+director"
+    r"|fact-checked)",
+    re.I,
+)
+
 
 def rel_to_url(rel: str) -> str:
     if rel == "index.html":
@@ -102,6 +129,12 @@ def main() -> int:
         # 2c. Zero em-dashes (Handbook Section 3.5)
         if "\u2014" in txt:
             errors.append(f"EM_DASH: {rel} contains typographic em-dash '—' (forbidden by Section 3.5).")
+
+        # 2c2. Zero owner-directed verification/meta-research annotations on public pages
+        m_meta = FORBIDDEN_META_LABELS_RE.search(txt)
+        if m_meta:
+            hit = m_meta.group(0)
+            errors.append(f"OWNER_META_LABEL: {rel} contains forbidden internal/verification label '{hit}' (website copy must address readers, not the site owner).")
 
         # 2d. Zero old /news/ or /tools/ links in HTML body or JSON-LD
         body_no_script = re.sub(r"<script.*?</script>", "", txt, flags=re.S | re.I)
@@ -204,7 +237,7 @@ def main() -> int:
         except Exception as exc:
             errors.append(f"INVALID_SITEMAP_XML: {exc}")
 
-    # 5. Check llms.txt for ?lang=, retired routes, or un-anchored vanity redirects
+    # 5. Check llms.txt for ?lang=, retired routes, un-anchored vanity redirects, or owner meta labels
     llms = ROOT / "llms.txt"
     if llms.is_file():
         lt = llms.read_text(encoding="utf-8")
@@ -213,6 +246,9 @@ def main() -> int:
         for bad_vanity in ("https://carloslucas.de/scrum-cheatsheet", "https://carloslucas.de/newsletter", "https://carloslucas.de/cheatsheet"):
             if bad_vanity in lt:
                 errors.append(f"LLMS_REDIRECT_VANITY: llms.txt links to redirect '{bad_vanity}' - use canonical '#...' anchor.")
+        m_llms_meta = FORBIDDEN_META_LABELS_RE.search(lt)
+        if m_llms_meta:
+            errors.append(f"OWNER_META_LABEL: llms.txt contains forbidden internal/verification label '{m_llms_meta.group(0)}'.")
 
     # Report
     print(f"Pre-Commit Audit: {len(html_files)} HTML files | {len(indexable_urls)} indexable URLs | {len(errors)} errors | {len(warnings)} warnings")

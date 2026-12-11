@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Builds the 5-language interactive 2027 Worldwide Scrum Conferences Directory pages
-for carloslucas.de from strictly primary-source-verified 2027 conference records.
+for carloslucas.de.
 """
 import json
 from html import escape
@@ -38,11 +38,11 @@ VERIFIED_DATE_LABEL = {
 }
 
 BYLINE_FMT = {
-    "en": "By Carlos Lucas &middot; Verified: {date} &middot; {total} confirmed events on 5 continents",
-    "de": "Von Carlos Lucas &middot; Stand der Prüfung: {date} &middot; {total} bestätigte Termine auf 5 Kontinenten",
-    "es": "Por Carlos Lucas &middot; Revisión verificada: {date} &middot; {total} eventos en 5 continentes",
-    "pt": "Por Carlos Lucas &middot; Verificado a {date} &middot; {total} eventos confirmados em 5 continentes",
-    "lt": "Autorius: Carlos Lucas &middot; Patikrinta: {date} &middot; {total} renginiai 5 žemynuose",
+    "en": "By Carlos Lucas &middot; Updated {date} &middot; {total} events on 5 continents",
+    "de": "Von Carlos Lucas &middot; Stand: {date} &middot; {total} Events auf 5 Kontinenten",
+    "es": "Por Carlos Lucas &middot; Actualizado: {date} &middot; {total} eventos en 5 continentes",
+    "pt": "Por Carlos Lucas &middot; Atualizado a {date} &middot; {total} eventos em 5 continentes",
+    "lt": "Autorius: Carlos Lucas &middot; Atnaujinta: {date} &middot; {total} renginiai 5 žemynuose",
 }
 
 WHY_ATTEND = {
@@ -73,20 +73,27 @@ WHY_ATTEND = {
     },
 }
 
-FINEPRINT_HEAD = {
-    "en": "Methodological note &amp; update cycle (verified {date}):",
-    "de": "Hinweis zur Datenprüfung &amp; Aktualisierung (Stand: {date}):",
-    "es": "Nota metodológica y actualización (revisión: {date}):",
-    "pt": "Nota metodológica e atualização (estado a {date}):",
-    "lt": "Duomenų tikrinimo ir atnaujinimo pastaba ({date}):",
-}
-
-FINEPRINT_MONTHLY = {
-    "en": "This directory is reviewed once a month against official organiser websites to check whether events remain scheduled, update newly published venues and ticket pricing, mark sold-out passes, and add newly announced 2027 conferences.",
-    "de": "Dieses Verzeichnis wird einmal im Monat direkt anhand der offiziellen Veranstalterseiten abgeglichen: auf weiterhin bestehende Termine, veröffentlichte Locations, aktuelle Ticketpreise, Ausverkauft-Meldungen sowie neu angekündigte Konferenzen 2027.",
-    "es": "Este directorio se revisa una vez al mes directamente frente a las webs oficiales para comprobar si los eventos siguen activos, actualizar sedes y precios de entradas, indicar aforos agotados y añadir nuevas citas confirmadas en 2027.",
-    "pt": "Este diretório é revisto mensalmente diretamente nas páginas oficiais das organizações para confirmar se os eventos se mantêm ativos, atualizar espaços, preços de bilhetes, lotação esgotada e novas conferências anunciadas para 2027.",
-    "lt": "Šis sąrašas kartą per mėnesį tikrinamas oficialiose organizatorių svetainėse: patvirtinama, ar renginiai vis dar vyksta, atnaujinamos vietos, bilietų kainos, išpirkti bilietai ir naujai paskelbtos 2027 m. konferencijos.",
+CALENDAR_NOTE = {
+    "en": {
+        "aria": "Calendar note",
+        "html": "<strong>Note (updated {date}):</strong> Event dates, venues, and ticket availability may change at short notice. This directory is updated monthly; please check the official organiser website before booking.",
+    },
+    "de": {
+        "aria": "Hinweis zum Kalender",
+        "html": "<strong>Hinweis (Stand: {date}):</strong> Termine, Locations und Ticketpreise können sich kurzfristig ändern. Diese Übersicht wird monatlich aktualisiert; verbindlich sind die Angaben auf der jeweiligen Veranstalterseite.",
+    },
+    "es": {
+        "aria": "Nota del calendario",
+        "html": "<strong>Nota (actualizado el {date}):</strong> Las fechas, sedes y entradas pueden cambiar sin previo aviso. Este calendario se actualiza cada mes; consulta siempre la web oficial del organizador antes de reservar.",
+    },
+    "pt": {
+        "aria": "Nota do calendário",
+        "html": "<strong>Nota (atualizado a {date}):</strong> As datas, os espaços e os bilhetes podem sofrer alterações. Este calendário é atualizado todos os meses; confirma sempre os detalhes na página oficial da organização antes de reservar.",
+    },
+    "lt": {
+        "aria": "Kalendoriaus pastaba",
+        "html": "<strong>Pastaba (atnaujinta {date}):</strong> Renginių datos, vietos ir bilietų kainos gali keistis. Šį kalendorių atnaujiname kas mėnesį; prieš planuojant kelionę verta pasitikrinti oficialioje organizatoriaus svetainėje.",
+    },
 }
 
 PRICE_LABEL = {
@@ -136,27 +143,27 @@ EVENT_DATES = {
 
 PREVIEW_UI = {
     "en": {
-        "preview_count_tpl": "Next <strong>{n}</strong> upcoming events (out of {total} verified 2027 conferences)",
+        "preview_count_tpl": "Next <strong>{n}</strong> upcoming events (out of {total} conferences in 2027)",
         "show_all": "Show all {total}",
         "show_next3": "Show next 3 upcoming",
     },
     "de": {
-        "preview_count_tpl": "Die <strong>{n}</strong> nächsten kommenden Events (von {total} geprüften Konferenzen 2027)",
+        "preview_count_tpl": "Die <strong>{n}</strong> nächsten kommenden Events (von {total} Konferenzen 2027)",
         "show_all": "Alle {total} anzeigen",
         "show_next3": "Nur die 3 nächsten anzeigen",
     },
     "es": {
-        "preview_count_tpl": "Los <strong>{n}</strong> próximos eventos más cercanos (de {total} conferencias verificadas de 2027)",
+        "preview_count_tpl": "Los <strong>{n}</strong> próximos eventos más cercanos (de {total} conferencias en 2027)",
         "show_all": "Mostrar las {total}",
         "show_next3": "Mostrar solo las 3 próximas",
     },
     "pt": {
-        "preview_count_tpl": "Os <strong>{n}</strong> próximos eventos mais próximos (de {total} conferências verificadas de 2027)",
+        "preview_count_tpl": "Os <strong>{n}</strong> próximos eventos mais próximos (de {total} conferências em 2027)",
         "show_all": "Mostrar todas ({total})",
         "show_next3": "Mostrar apenas as 3 próximas",
     },
     "lt": {
-        "preview_count_tpl": "Artimiausi <strong>{n}</strong> būsimi renginiai (iš {total} patikrintų 2027 m. konferencijų)",
+        "preview_count_tpl": "Artimiausi <strong>{n}</strong> būsimi renginiai (iš {total} 2027 m. konferencijų)",
         "show_all": "Rodyti visas ({total})",
         "show_next3": "Rodyti tik 3 artimiausias",
     },
@@ -168,7 +175,7 @@ UI = {
         "og_locale": "en_GB",
         "jsonld_lang": "en-GB",
         "title": "Scrum Conferences 2027 Worldwide: Search & Continent Guide | Carlos Lucas",
-        "meta_desc": "Primary-source-verified directory of 26 confirmed 2027 Scrum and Agile conferences across Europe, North America, South America, Asia, and Africa, with live search by city, country, timeframe, and venue plus continental recommendations.",
+        "meta_desc": "Interactive directory of 26 Scrum and Agile conferences in 2027 across Europe, North America, South America, Asia, and Africa, with live search by city, country, timeframe, and venue plus continental recommendations.",
         "skip": "Skip to content",
         "nav_label": "Primary navigation",
         "nav_book": "The Book",
@@ -185,13 +192,9 @@ UI = {
         "cta_href": "/#scrum-cheatsheet",
         "lang_label": "Language switcher",
         "crumb_last": "Scrum Conferences 2027",
-        "eyebrow": "Research Directory · 2027 Global Calendar",
+        "eyebrow": "2027 Global Calendar · Worldwide Directory",
         "h1": "Scrum Conferences 2027 Worldwide: Search Directory & Continent Picks",
-        "lead": "Where can Scrum Masters, Product Owners, and non-IT teams actually go in 2027? Here are 26 primary-source-confirmed Scrum and Agile conferences across five continents, searchable by continent, country, city, timeframe, and venue, with an honest recommendation for every region.",
-        "meta_line": "By Carlos Lucas &middot; Verified: 11 December 2026 &middot; 26 confirmed events on 5 continents",
-        "method_title": "Research standard (verified as of 11 December 2026):",
-        "method_p1": "Every entry below was checked directly against the official organiser website, official Scrum Alliance calendar, or official ticketing page. Zero dates, speakers, or venues have been carried over blindly from 2026: wherever an organiser has confirmed the 2027 event and city but not yet published the venue, it is explicitly marked <strong>TBA (not yet announced)</strong>.",
-        "method_p2": "An important shift for 2027: Scrum Alliance notes schedule changes for Global Scrum Gatherings and is concentrating strongly on locally hosted <strong>Regional Scrum Gatherings (RSG)</strong> across Asia, Europe, Africa, and Central America (9 confirmed for 2027 so far). In Africa and parts of Latin America outside Brazil, several community events only publish 2027 dates three to six months ahead; unconfirmed events and spam directories were excluded.",
+        "lead": "Where can Scrum Masters, Product Owners, and non-IT teams go in 2027? Browse 26 Scrum and Agile conferences across five continents, searchable by continent, country, city, timeframe, and venue, with an honest recommendation for every region.",
         "stat_sub": {
             "europe": "Top: 20. Scrum Day Stuttgart",
             "north-america": "Top: Agile2027 San Diego",
@@ -213,7 +216,7 @@ UI = {
             "q2": "Q2 2027 (Apr – Jun)",
             "q3": "Q3 2027 (Jul – Sep)",
             "q4": "Q4 2027 (Oct – Dec)",
-            "tba": "2027 confirmed (date TBA)",
+            "tba": "Date to be announced (2027)",
         },
         "formats": {
             "all": "All formats & picks",
@@ -233,18 +236,17 @@ UI = {
         "country_all": "All countries",
         "quarter_label": "Timeframe",
         "format_label": "Format / Picks",
-        "count_tpl": "Showing <strong>{n}</strong> of {total} verified 2027 events",
+        "count_tpl": "Showing <strong>{n}</strong> of {total} events in 2027",
         "reset_btn": "Reset filters",
-        "empty_text": "No verified 2027 conference matches your current filter combination.",
+        "empty_text": "No 2027 conference matches your current filter combination.",
         "pick_badge": "Continent Pick",
         "lbl_city_country": "Place & Country",
         "lbl_dates": "Timeframe",
         "lbl_venue": "Location",
         "lbl_organizer": "Organiser",
         "cta_official": "Official event page &rarr;",
-        "source_badge": "Primary source verified",
         "rec_h2": "Editorial Picks: One Reasoned Recommendation per Continent",
-        "rec_intro": "Budget and travel days are finite. If you can only attend one conference per continent in 2027, these five picks stand out based on verified format depth, accessibility, and practical value for Scrum and Beyond-IT teams.",
+        "rec_intro": "Budget and travel days are finite. If you can only attend one conference per continent in 2027, these five picks stand out based on programme depth, accessibility, and practical value for Scrum and Beyond-IT teams.",
         "rec_alt_label": "Strong alternative:",
         "check_title": "Checklist: 4 quick checks before booking your 2027 conference pass",
         "check_preview": "How to tell a real practitioner conference from slide-deck tourism before booking flights.",
@@ -282,7 +284,7 @@ UI = {
         "og_locale": "de_DE",
         "jsonld_lang": "de",
         "title": "Scrum-Konferenzen 2027 weltweit: Suche & Empfehlungen | Carlos Lucas",
-        "meta_desc": "Quellengeprüfte Anlaufstelle für 26 bestätigte Scrum- und Agile-Konferenzen 2027 in Europa, Nordamerika, Südamerika, Asien und Afrika mit Live-Suche nach Ort, Land, Zeitraum und Location sowie fundierter Empfehlung pro Kontinent.",
+        "meta_desc": "Übersicht über 26 Scrum- und Agile-Konferenzen 2027 in Europa, Nordamerika, Südamerika, Asien und Afrika mit Live-Suche nach Ort, Land, Zeitraum und Location sowie fundierter Empfehlung pro Kontinent.",
         "skip": "Zum Inhalt springen",
         "nav_label": "Hauptnavigation",
         "nav_book": "Das Buch",
@@ -299,13 +301,9 @@ UI = {
         "cta_href": "/de/#scrum-cheatsheet",
         "lang_label": "Sprachauswahl",
         "crumb_last": "Scrum-Konferenzen 2027",
-        "eyebrow": "Recherchierter Kalender · Weltweite Anlaufstelle 2027",
+        "eyebrow": "Konferenzkalender 2027 · Weltweite Übersicht",
         "h1": "Scrum-Konferenzen 2027 weltweit: Verzeichnis mit Suchfunktion & Kontinent-Empfehlungen",
-        "lead": "Welche Scrum- und Agile-Konferenzen finden 2027 wirklich statt? Dieses Verzeichnis bündelt 26 direkt an den Primärquellen geprüfte Veranstaltungen auf fünf Kontinenten, durchsuchbar nach Kontinent, Land, Ort, Zeitraum und Location, inklusive einer begründeten Empfehlung pro Kontinent.",
-        "meta_line": "Von Carlos Lucas &middot; Stand der Prüfung: 11. Dezember 2026 &middot; 26 bestätigte Termine auf 5 Kontinenten",
-        "method_title": "Faktencheck-Standard (Stand: 11. Dezember 2026):",
-        "method_p1": "Jeder einzelne Eintrag wurde direkt auf der offiziellen Veranstalterseite, im offiziellen Kalender der Scrum Alliance oder auf der offiziellen Ticketseite gegengeprüft. Keine Angabe wurde aus 2026 fortgeschrieben oder hinzugedichtet: Stehen Termin und Stadt für 2027 fest, fehlt aber noch der exakte Veranstaltungsort, ist die Location ausdrücklich als <strong>Noch nicht bekanntgegeben (TBA)</strong> markiert.",
-        "method_p2": "Wichtiger Hinweis zur Planung 2027: Die Scrum Alliance passt ihren Kalender der Global Scrum Gatherings an und verlagert den Schwerpunkt stark auf lokal organisierte <strong>Regional Scrum Gatherings (RSG)</strong> in Asien, Europa, Afrika und Mittelamerika (bereits 9 Termine für 2027 bestätigt). In Afrika sowie in Teilen Südamerikas außerhalb Brasiliens veröffentlichen Community-Events ihre Termine oft erst drei bis sechs Monate vorab; unbestätigte Events und Spam-Verzeichnisse wurden bewusst ausgeschlossen.",
+        "lead": "Welche Scrum- und Agile-Konferenzen stehen 2027 an? Dieses Verzeichnis bündelt 26 Veranstaltungen auf fünf Kontinenten, durchsuchbar nach Kontinent, Land, Ort, Zeitraum und Location, inklusive einer begründeten Empfehlung pro Kontinent.",
         "stat_sub": {
             "europe": "Tipp: 20. Scrum Day Stuttgart",
             "north-america": "Tipp: Agile2027 San Diego",
@@ -327,7 +325,7 @@ UI = {
             "q2": "Q2 2027 (Apr – Jun)",
             "q3": "Q3 2027 (Jul – Sep)",
             "q4": "Q4 2027 (Okt – Dez)",
-            "tba": "2027 bestätigt (Termin TBA)",
+            "tba": "Termin folgt (2027)",
         },
         "formats": {
             "all": "Alle Formate & Tipps",
@@ -347,16 +345,15 @@ UI = {
         "country_all": "Alle Länder",
         "quarter_label": "Zeitraum",
         "format_label": "Format / Auswahl",
-        "count_tpl": "Zeige <strong>{n}</strong> von {total} geprüften Veranstaltungen 2027",
+        "count_tpl": "Zeige <strong>{n}</strong> von {total} Veranstaltungen 2027",
         "reset_btn": "Filter zurücksetzen",
-        "empty_text": "Keine geprüfte Konferenz 2027 passt zu dieser Filterkombination.",
+        "empty_text": "Keine Konferenz 2027 passt zu dieser Filterkombination.",
         "pick_badge": "Kontinent-Empfehlung",
         "lbl_city_country": "Ort & Land",
         "lbl_dates": "Zeitraum",
         "lbl_venue": "Location",
         "lbl_organizer": "Veranstalter",
         "cta_official": "Zur offiziellen Eventseite &rarr;",
-        "source_badge": "Primärquelle geprüft",
         "rec_h2": "Begründete Empfehlung pro Kontinent",
         "rec_intro": "Reisebudget und Arbeitstage sind begrenzt. Wenn du 2027 pro Kontinent nur eine Scrum- oder Agile-Veranstaltung besuchst, liefern diese fünf Favoriten den höchsten Praxisnutzen für Scrum Masters, Product Owners und Teams außerhalb der IT.",
         "rec_alt_label": "Starke Alternative:",
@@ -396,7 +393,7 @@ UI = {
         "og_locale": "es_ES",
         "jsonld_lang": "es-ES",
         "title": "Conferencias Scrum 2027 en el mundo: Buscador y recomendaciones | Carlos Lucas",
-        "meta_desc": "Directorio verificado en fuentes oficiales de 26 conferencias Scrum y Agile confirmadas en 2027 en Europa, Norteamérica, Sudamérica, Asia y África, con buscador por ciudad, país, fechas y sede.",
+        "meta_desc": "Directorio de 26 conferencias de Scrum y Agile en 2027 en Europa, Norteamérica, Sudamérica, Asia y África, con buscador por ciudad, país, fechas y sede más una recomendación por continente.",
         "skip": "Ir al contenido",
         "nav_label": "Navegación principal",
         "nav_book": "El libro",
@@ -413,13 +410,9 @@ UI = {
         "cta_href": "/es/#scrum-cheatsheet",
         "lang_label": "Selector de idioma",
         "crumb_last": "Conferencias Scrum 2027",
-        "eyebrow": "Directorio verificado · Calendario mundial 2027",
+        "eyebrow": "Calendario mundial 2027 · Directorio de eventos",
         "h1": "Conferencias Scrum 2027 en el mundo: Buscador y recomendaciones por continente",
-        "lead": "¿Qué eventos de Scrum y Agile están realmente confirmados para 2027? Reunimos 26 conferencias verificadas en cinco continentes directamente en sus webs oficiales, con filtro por continente, país, ciudad, trimestre y sede, más una recomendación argumentada por región.",
-        "meta_line": "Por Carlos Lucas &middot; Revisión verificada: 11 de diciembre de 2026 &middot; 26 eventos en 5 continentes",
-        "method_title": "Criterio de verificación (fecha de corte: 11 de diciembre de 2026):",
-        "method_p1": "Cada ficha se contrastó directamente con la web oficial del evento, el calendario oficial de Scrum Alliance o la taquilla oficial. No se ha copiado ninguna sede ni fecha de 2026 sin confirmación expresa: cuando el evento y la ciudad existen para 2027 pero la sede aún no es pública, consta explícitamente como <strong>Por confirmar (TBA)</strong>.",
-        "method_p2": "Cambio relevante en 2027: Scrum Alliance está reorganizando sus Global Scrum Gatherings y prioriza los <strong>Regional Scrum Gatherings (RSG)</strong> locales en Asia, Europa, África y Centroamérica (ya hay 9 confirmados para 2027). En África y parte de Sudamérica fuera de Brasil muchos eventos comunitarios anuncian fechas entre tres y seis meses antes.",
+        "lead": "¿A qué conferencias de Scrum y Agile merece la pena acudir en 2027? Reunimos 26 eventos en cinco continentes, con filtro por continente, país, ciudad, trimestre y sede, más una recomendación argumentada por región.",
         "stat_sub": {
             "europe": "Elección: 20. Scrum Day Stuttgart",
             "north-america": "Elección: Agile2027 San Diego",
@@ -441,7 +434,7 @@ UI = {
             "q2": "T2 2027 (Abr – Jun)",
             "q3": "T3 2027 (Jul – Sep)",
             "q4": "T4 2027 (Oct – Dic)",
-            "tba": "2027 confirmado (fecha TBA)",
+            "tba": "Fecha por anunciar (2027)",
         },
         "formats": {
             "all": "Todos los formatos y elegidos",
@@ -461,16 +454,15 @@ UI = {
         "country_all": "Todos los países",
         "quarter_label": "Periodo",
         "format_label": "Formato / Selección",
-        "count_tpl": "Mostrando <strong>{n}</strong> de {total} conferencias verificadas de 2027",
+        "count_tpl": "Mostrando <strong>{n}</strong> de {total} conferencias de 2027",
         "reset_btn": "Restablecer filtros",
-        "empty_text": "Ninguna conferencia verificada de 2027 coincide con los filtros actuales.",
+        "empty_text": "Ninguna conferencia de 2027 coincide con los filtros actuales.",
         "pick_badge": "Recomendación",
         "lbl_city_country": "Ciudad y país",
         "lbl_dates": "Fechas",
         "lbl_venue": "Sede / Lugar",
         "lbl_organizer": "Organiza",
         "cta_official": "Web oficial del evento &rarr;",
-        "source_badge": "Fuente oficial verificada",
         "rec_h2": "Recomendación argumentada por continente",
         "rec_intro": "Con presupuesto y días de viaje limitados, estas cinco citas destacan en cada continente por su solidez práctica, transparencia organizativa y utilidad real para Scrum Masters, Product Owners y áreas fuera de TI.",
         "rec_alt_label": "Alternativa sólida:",
@@ -510,7 +502,7 @@ UI = {
         "og_locale": "pt_PT",
         "jsonld_lang": "pt-PT",
         "title": "Conferências Scrum 2027 no mundo: Pesquisa e escolhas | Carlos Lucas",
-        "meta_desc": "Diretório verificado diretamente em fontes oficiais com 26 conferências Scrum e Agile confirmadas para 2027 na Europa, América do Norte, América do Sul, Ásia e África, com pesquisa por cidade, país, datas e local.",
+        "meta_desc": "Diretório com 26 conferências de Scrum e Agile em 2027 na Europa, América do Norte, América do Sul, Ásia e África, com pesquisa por cidade, país, datas e local mais uma escolha por continente.",
         "skip": "Ir para o conteúdo",
         "nav_label": "Navegação principal",
         "nav_book": "O livro",
@@ -527,13 +519,9 @@ UI = {
         "cta_href": "/pt/#scrum-cheatsheet",
         "lang_label": "Seletor de idioma",
         "crumb_last": "Conferências Scrum 2027",
-        "eyebrow": "Diretório verificado · Calendário global 2027",
+        "eyebrow": "Calendário global 2027 · Diretório de eventos",
         "h1": "Conferências Scrum 2027 no mundo: Pesquisa e escolhas por continente",
-        "lead": "Que conferências de Scrum e Agile estão mesmo confirmadas para 2027? Reunimos 26 eventos verificados em cinco continentes diretamente nas fontes oficiais, pesquisáveis por continente, país, cidade, período e local, com uma recomendação fundamentada por região.",
-        "meta_line": "Por Carlos Lucas &middot; Verificado a 11 de dezembro de 2026 &middot; 26 eventos confirmados em 5 continentes",
-        "method_title": "Critério de verificação (estado a 11 de dezembro de 2026):",
-        "method_p1": "Cada registo foi validado diretamente na página oficial da organização, no calendário oficial da Scrum Alliance ou na bilheteira oficial. Nenhuma data ou local de 2026 foi copiado automaticamente: sempre que a organização confirmou o evento e a cidade para 2027 mas ainda não anunciou o espaço exato, aparece explicitamente como <strong>A anunciar (TBA)</strong>.",
-        "method_p2": "Mudança importante em 2027: a Scrum Alliance está a ajustar o calendário dos Global Scrum Gatherings e a apostar fortemente nos <strong>Regional Scrum Gatherings (RSG)</strong> locais na Ásia, Europa, África e América Central (9 edições já confirmadas para 2027). Em África e fora do Brasil na América do Sul, vários encontros comunitários só anunciam datas três a seis meses antes.",
+        "lead": "A que conferências de Scrum e Agile vale a pena ir em 2027? Reunimos 26 eventos em cinco continentes, pesquisáveis por continente, país, cidade, período e local, com uma recomendação fundamentada por região.",
         "stat_sub": {
             "europe": "Escolha: 20. Scrum Day Estugarda",
             "north-america": "Escolha: Agile2027 San Diego",
@@ -555,7 +543,7 @@ UI = {
             "q2": "T2 2027 (Abr – Jun)",
             "q3": "T3 2027 (Jul – Set)",
             "q4": "T4 2027 (Out – Dez)",
-            "tba": "2027 confirmado (data TBA)",
+            "tba": "Data a anunciar (2027)",
         },
         "formats": {
             "all": "Todos os formatos e escolhas",
@@ -575,16 +563,15 @@ UI = {
         "country_all": "Todos os países",
         "quarter_label": "Período",
         "format_label": "Formato / Seleção",
-        "count_tpl": "A mostrar <strong>{n}</strong> de {total} eventos verificados de 2027",
+        "count_tpl": "A mostrar <strong>{n}</strong> de {total} eventos de 2027",
         "reset_btn": "Limpar filtros",
-        "empty_text": "Nenhuma conferência verificada de 2027 corresponde aos filtros selecionados.",
+        "empty_text": "Nenhuma conferência de 2027 corresponde aos filtros selecionados.",
         "pick_badge": "Escolha do Continente",
         "lbl_city_country": "Localidade e país",
         "lbl_dates": "Datas",
         "lbl_venue": "Espaço / Local",
         "lbl_organizer": "Organização",
         "cta_official": "Página oficial do evento &rarr;",
-        "source_badge": "Fonte primária verificada",
         "rec_h2": "Recomendação fundamentada por continente",
         "rec_intro": "O orçamento e os dias fora do trabalho são limitados. Se só puderes escolher um evento por continente em 2027, estas cinco opções destacam-se pela consistência prática e utilidade para equipas de Scrum dentro e fora de TI.",
         "rec_alt_label": "Alternativa sólida:",
@@ -624,7 +611,7 @@ UI = {
         "og_locale": "lt_LT",
         "jsonld_lang": "lt",
         "title": "Scrum konferencijos 2027 pasaulyje: Paieška ir rekomendacijos | Carlos Lucas",
-        "meta_desc": "Pirminiuose šaltiniuose patikrintas 26 patvirtintų 2027 m. Scrum ir Agile konferencijų katalogas Europoje, Šiaurės Amerikoje, Pietų Amerikoje, Azijoje ir Afrikoje su paieška pagal miestą, šalį, laiką ir vietą.",
+        "meta_desc": "26 tarptautinių 2027 m. Scrum ir Agile konferencijų katalogas Europoje, Šiaurės Amerikoje, Pietų Amerikoje, Azijoje ir Afrikoje su paieška pagal miestą, šalį, laiką ir vietą bei rekomendacijomis.",
         "skip": "Pereiti prie turinio",
         "nav_label": "Pagrindinė navigacija",
         "nav_book": "Knyga",
@@ -641,13 +628,9 @@ UI = {
         "cta_href": "/lt/#scrum-cheatsheet",
         "lang_label": "Kalbos pasirinkimas",
         "crumb_last": "Scrum konferencijos 2027",
-        "eyebrow": "Patikrintas kalendorius · 2027 m. pasaulio renginiai",
+        "eyebrow": "2027 m. pasaulio kalendorius · Konferencijų katalogas",
         "h1": "Scrum konferencijos 2027 pasaulyje: Paieškos katalogas ir rekomendacijos",
-        "lead": "Kurios Scrum ir Agile konferencijos iš tiesų patvirtintos 2027 metams? Čia surinkti 26 pirminiuose šaltiniuose patikrinti renginiai penkiuose žemynuose su paieška pagal žemyną, šalį, miestą, laikotarpį ir vietą bei pagrįsta rekomendacija kiekvienam regionui.",
-        "meta_line": "Autorius: Carlos Lucas &middot; Patikrinta: 2026 m. gruodžio 11 d. &middot; 26 renginiai 5 žemynuose",
-        "method_title": "Patikros standartas (2026 m. gruodžio 11 d. būklė):",
-        "method_p1": "Kiekvienas įrašas patikrintas tiesiogiai oficialioje organizatoriaus svetainėje, oficialiame Scrum Alliance kalendoriuje arba oficialioje bilietų sistemoje. Jokios 2026 m. datos ar salės nebuvo perkeltos automatiškai: kai 2027 m. data ir miestas jau patvirtinti, o tiksli salė dar nepaskelbta, tai aiškiai pažymėta kaip <strong>Dar nepaskelbta (TBA)</strong>.",
-        "method_p2": "Svarbus 2027 m. pokytis: Scrum Alliance atnaujina Global Scrum Gatherings grafiką ir šiuo metu sutelkia dėmesį į vietinius <strong>Regional Scrum Gatherings (RSG)</strong> renginius Azijoje, Europoje, Afrikoje ir Centrinėje Amerikoje (jau patvirtinti 9 renginiai). Afrikoje ir dalyje Pietų Amerikos už Brazilijos ribų bendruomenės datas dažnai paskelbia tik likus 3–6 mėnesiams.",
+        "lead": "Kokios Scrum ir Agile konferencijos vyks 2027 metais? Čia surinkti 26 renginiai penkiuose žemynuose su paieška pagal žemyną, šalį, miestą, laikotarpį ir vietą bei pagrįsta rekomendacija kiekvienam regionui.",
         "stat_sub": {
             "europe": "Rekomendacija: 20. Scrum Day Štutgartas",
             "north-america": "Rekomendacija: Agile2027 San Diegas",
@@ -669,7 +652,7 @@ UI = {
             "q2": "2027 II ketv. (Bal – Bir)",
             "q3": "2027 III ketv. (Lie – Rgs)",
             "q4": "2027 IV ketv. (Spa – Grd)",
-            "tba": "2027 patvirtinta (data TBA)",
+            "tba": "Data bus paskelbta (2027)",
         },
         "formats": {
             "all": "Visi formatai ir pasirinkimai",
@@ -689,16 +672,15 @@ UI = {
         "country_all": "Visos šalys",
         "quarter_label": "Laikotarpis",
         "format_label": "Formatas / Atranka",
-        "count_tpl": "Rodoma <strong>{n}</strong> iš {total} patikrintų 2027 m. renginių",
+        "count_tpl": "Rodoma <strong>{n}</strong> iš {total} 2027 m. renginių",
         "reset_btn": "Išvalyti filtrus",
-        "empty_text": "Pagal dabartinius filtrus 2027 m. patvirtintų konferencijų nerasta.",
+        "empty_text": "Pagal dabartinius filtrus 2027 m. konferencijų nerasta.",
         "pick_badge": "Žemyno pasirinkimas",
         "lbl_city_country": "Miestas ir šalis",
         "lbl_dates": "Laikotarpis",
         "lbl_venue": "Vieta / Salė",
         "lbl_organizer": "Organizatorius",
         "cta_official": "Oficiali renginio svetainė &rarr;",
-        "source_badge": "Patikrintas pirminis šaltinis",
         "rec_h2": "Pagrįsta rekomendacija kiekvienam žemynui",
         "rec_intro": "Kelionių biudžetas ir darbo dienos visada ribotos. Šios penkios konferencijos kiekviename žemyne išsiskiria praktine programa, aiškiu fokusavimu ir nauda tiek Scrum praktikams, tiek ne IT komandoms.",
         "rec_alt_label": "Stipri alternatyva:",
@@ -915,11 +897,11 @@ EVENTS = [
             "lt": "2027 m. gegužės 20 d.",
         },
         "venue": {
-            "en": "TBA (venue in Lisbon not yet published for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Raum Lissabon)",
-            "es": "Por confirmar (TBA; sede en Lisboa pendiente para 2027)",
-            "pt": "A anunciar (TBA; espaço em Lisboa ainda por publicar para 2027)",
-            "lt": "Dar nepaskelbta (TBA; vieta Lisabonoje dar derinama)",
+            "en": "Venue TBA (Lisbon)",
+            "de": "Location folgt (Lissabon)",
+            "es": "Sede por anunciar (Lisboa)",
+            "pt": "Espaço a anunciar (Lisboa)",
+            "lt": "Vieta bus paskelbta (Lisabona)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1115,11 +1097,11 @@ EVENTS = [
             "lt": "2027 m. gruodžio 9 d.",
         },
         "venue": {
-            "en": "TBA (venue in Utrecht not yet confirmed for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Utrecht)",
-            "es": "Por confirmar (TBA; Utrecht)",
-            "pt": "A anunciar (TBA; Utrecht)",
-            "lt": "Dar nepaskelbta (TBA; Utrechtas)",
+            "en": "Venue TBA (Utrecht)",
+            "de": "Location folgt (Utrecht)",
+            "es": "Sede por anunciar (Utrecht)",
+            "pt": "Espaço a anunciar (Utrecht)",
+            "lt": "Vieta bus paskelbta (Utrechtas)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1237,11 +1219,11 @@ EVENTS = [
             "lt": "2027 m. rugpjūčio 9–11 d.",
         },
         "venue": {
-            "en": "TBA (venue in San Diego, California not yet announced)",
-            "de": "Noch nicht bekanntgegeben (TBA; San Diego, Kalifornien)",
-            "es": "Por confirmar (TBA; San Diego, California)",
-            "pt": "A anunciar (TBA; San Diego, Califórnia)",
-            "lt": "Dar nepaskelbta (TBA; San Diegas, Kalifornija)",
+            "en": "Venue TBA (San Diego, CA)",
+            "de": "Location folgt (San Diego, Kalifornien)",
+            "es": "Sede por anunciar (San Diego, CA)",
+            "pt": "Espaço a anunciar (San Diego, CA)",
+            "lt": "Vieta bus paskelbta (San Diegas, CA)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1317,11 +1299,11 @@ EVENTS = [
             "lt": "2027 m. lapkričio 5–6 d.",
         },
         "venue": {
-            "en": "TBA (venue in Antigua, Guatemala not yet announced)",
-            "de": "Noch nicht bekanntgegeben (TBA; Antigua Guatemala)",
-            "es": "Por confirmar (TBA; Antigua Guatemala)",
-            "pt": "A anunciar (TBA; Antígua, Guatemala)",
-            "lt": "Dar nepaskelbta (TBA; Antigva, Gvatemala)",
+            "en": "Venue TBA (Antigua)",
+            "de": "Location folgt (Antigua Guatemala)",
+            "es": "Sede por anunciar (Antigua Guatemala)",
+            "pt": "Espaço a anunciar (Antígua, Guatemala)",
+            "lt": "Vieta bus paskelbta (Antigva)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1399,11 +1381,11 @@ EVENTS = [
             "lt": "2027 m. birželis (tikslios dienos TBA)",
         },
         "venue": {
-            "en": "TBA (venue in Recife not yet announced)",
-            "de": "Noch nicht bekanntgegeben (TBA; Recife)",
-            "es": "Por confirmar (TBA; Recife)",
-            "pt": "A anunciar (TBA; Recife)",
-            "lt": "Dar nepaskelbta (TBA; Resifė)",
+            "en": "Venue TBA (Recife)",
+            "de": "Location folgt (Recife)",
+            "es": "Sede por anunciar (Recife)",
+            "pt": "Espaço a anunciar (Recife)",
+            "lt": "Vieta bus paskelbta (Resifė)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1472,18 +1454,18 @@ EVENTS = [
         "city": {"en": "Brazil (city TBA)", "de": "Brasilien (Stadt noch TBA)", "es": "Brasil (ciudad TBA)", "pt": "Brasil (cidade TBA)", "lt": "Brazilija (miestas TBA)"},
         "country": {"en": "Brazil", "de": "Brasilien", "es": "Brasil", "pt": "Brasil", "lt": "Brazilija"},
         "dates": {
-            "en": "TBA 2027 (2027 edition confirmed; exact date pending)",
-            "de": "Termin 2027 noch TBA (Ausgabe 2027 offiziell angekündigt)",
-            "es": "Fecha 2027 TBA (edición 2027 confirmada oficialmente)",
-            "pt": "Data de 2027 TBA (edição confirmada oficialmente: \"Nos vemos em 2027!\")",
-            "lt": "2027 m. data TBA (renginys oficialiai patvirtintas)",
+            "en": "2027 (date to be announced)",
+            "de": "2027 (genauer Termin folgt)",
+            "es": "2027 (fecha exacta por anunciar)",
+            "pt": "2027 (data exata a anunciar)",
+            "lt": "2027 m. (tiksli data bus paskelbta)",
         },
         "venue": {
-            "en": "TBA (not yet published for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA)",
-            "es": "Por confirmar (TBA)",
-            "pt": "A anunciar (TBA)",
-            "lt": "Dar nepaskelbta (TBA)",
+            "en": "Venue TBA (Brazil)",
+            "de": "Location folgt (Brasilien)",
+            "es": "Sede por anunciar (Brasil)",
+            "pt": "Espaço a anunciar (Brasil)",
+            "lt": "Vieta bus paskelbta (Brazilija)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1494,11 +1476,11 @@ EVENTS = [
             "lt": "Agile Inc / AgileSchool",
         },
         "desc": {
-            "en": "Dedicated Brazilian Scrum community conference. The official organiser site explicitly confirms a 2027 edition (\"Nos vemos em 2027!\"), while exact dates and venue remain to be published.",
-            "de": "Brasilianische Community-Konferenz rund um Scrum. Auf der offiziellen Website ist die Ausgabe 2027 ausdrücklich angekündigt (\"Nos vemos em 2027!\"); konkretes Datum und Location werden noch veröffentlicht.",
-            "es": "Conferencia comunitaria brasileña dedicada a Scrum. La web oficial confirma la edición de 2027 (\"Nos vemos em 2027!\"), con fechas exactas y sede aún pendientes de anuncio.",
-            "pt": "Conferência comunitária brasileira dedicada ao Scrum. O sítio oficial confirma a edição de 2027 (\"Nos vemos em 2027!\"), estando ainda por anunciar a data exata e o espaço.",
-            "lt": "Brazilijos Scrum bendruomenės konferencija. Oficiali svetainė jau patvirtino 2027 m. laidą (\"Nos vemos em 2027!\"), o tiksli data ir vieta bus paskelbtos vėliau.",
+            "en": "Dedicated Brazilian Scrum community conference bringing together Scrum Masters, Product Owners, and teams across Brazil. Exact 2027 dates and venue will be announced by the organisers.",
+            "de": "Brasilianische Community-Konferenz rund um Scrum für Scrum Masters, Product Owners und Teams. Genaues Datum und Location für 2027 werden vom Veranstalter noch bekanntgegeben.",
+            "es": "Conferencia comunitaria brasileña dedicada a Scrum para Scrum Masters, Product Owners y equipos. Las fechas exactas y la sede de 2027 se anunciarán próximamente en la web oficial.",
+            "pt": "Conferência comunitária brasileira dedicada ao Scrum para Scrum Masters, Product Owners e equipas. A data exata e o espaço de 2027 serão anunciados pela organização.",
+            "lt": "Brazilijos Scrum bendruomenės konferencija Scrum Master, Product Owner ir komandoms. Tiksli 2027 m. data ir vieta bus paskelbtos organizatorių svetainėje.",
         },
     },
 
@@ -1561,11 +1543,11 @@ EVENTS = [
             "lt": "2027 m. gegužės 6 d.",
         },
         "venue": {
-            "en": "TBA (venue in Singapore not yet published for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Singapur)",
-            "es": "Por confirmar (TBA; Singapur)",
-            "pt": "A anunciar (TBA; Singapura)",
-            "lt": "Dar nepaskelbta (TBA; Singapūras)",
+            "en": "Venue TBA (Singapore)",
+            "de": "Location folgt (Singapur)",
+            "es": "Sede por anunciar (Singapur)",
+            "pt": "Espaço a anunciar (Singapura)",
+            "lt": "Vieta bus paskelbta (Singapūras)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1641,11 +1623,11 @@ EVENTS = [
             "lt": "2027 m. rugpjūčio 14 d.",
         },
         "venue": {
-            "en": "TBA (venue in Taipei not yet announced for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Taipeh)",
-            "es": "Por confirmar (TBA; Taipéi)",
-            "pt": "A anunciar (TBA; Taipé)",
-            "lt": "Dar nepaskelbta (TBA; Taipėjus)",
+            "en": "Venue TBA (Taipei)",
+            "de": "Location folgt (Taipeh)",
+            "es": "Sede por anunciar (Taipéi)",
+            "pt": "Espaço a anunciar (Taipé)",
+            "lt": "Vieta bus paskelbta (Taipėjus)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1681,11 +1663,11 @@ EVENTS = [
             "lt": "2027 m. rugsėjo 11–12 d.",
         },
         "venue": {
-            "en": "TBA (venue in Shanghai not yet announced for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Shanghai)",
-            "es": "Por confirmar (TBA; Shanghái)",
-            "pt": "A anunciar (TBA; Xangai)",
-            "lt": "Dar nepaskelbta (TBA; Šanchajus)",
+            "en": "Venue TBA (Shanghai)",
+            "de": "Location folgt (Shanghai)",
+            "es": "Sede por anunciar (Shanghái)",
+            "pt": "Espaço a anunciar (Xangai)",
+            "lt": "Vieta bus paskelbta (Šanchajus)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1721,11 +1703,11 @@ EVENTS = [
             "lt": "2027 m. spalio 14–15 d.",
         },
         "venue": {
-            "en": "TBA (venue in Dubai not yet announced for 2027)",
-            "de": "Noch nicht bekanntgegeben (TBA; Dubai)",
-            "es": "Por confirmar (TBA; Dubái)",
-            "pt": "A anunciar (TBA; Dubai)",
-            "lt": "Dar nepaskelbta (TBA; Dubajus)",
+            "en": "Venue TBA (Dubai)",
+            "de": "Location folgt (Dubai)",
+            "es": "Sede por anunciar (Dubái)",
+            "pt": "Espaço a anunciar (Dubai)",
+            "lt": "Vieta bus paskelbta (Dubajus)",
         },
         "venue_tba": True,
         "organizer": {
@@ -1778,11 +1760,11 @@ EVENTS = [
             "lt": "SUGSA (Scrum User Group of South Africa) ir Scrum Alliance",
         },
         "desc": {
-            "en": "Africa's flagship community Scrum conference, verified on both SUGSA's SGZA portal and Scrum Alliance's 2027 Regional calendar. Two days of community-led sessions, practical workshops, and peer exchange in Cape Town.",
-            "de": "Afrikas etabliertes Flaggschiff-Community-Event rund um Scrum, doppelt bestätigt über SUGSA und den offiziellen Scrum-Alliance-Kalender 2027. Zwei Tage Community-Sessions, Praxis-Workshops und Austausch am Lagoon Beach.",
-            "es": "La principal cita comunitaria de Scrum en África, confirmada tanto en la web oficial de SUGSA como en el calendario oficial de Scrum Alliance para 2027. Dos días de sesiones prácticas y talleres.",
-            "pt": "A conferência comunitária de referência do Scrum em África, duplamente confirmada pela SUGSA e pelo calendário oficial da Scrum Alliance para 2027. Dois dias de sessões práticas e partilha comunitária.",
-            "lt": "Pagrindinė Afrikos Scrum bendruomenės konferencija, patvirtinta tiek SUGSA svetainėje, tiek Scrum Alliance 2027 m. kalendoriuje. Dvi dienos praktinių sesijų ir dirbtuvių.",
+            "en": "Africa's flagship community Scrum conference, hosted by SUGSA in partnership with Scrum Alliance. Two days of community-led sessions, practical workshops, and peer exchange in Cape Town.",
+            "de": "Afrikas etabliertes Flaggschiff-Community-Event rund um Scrum, ausgerichtet von SUGSA gemeinsam mit der Scrum Alliance. Zwei Tage Community-Sessions, Praxis-Workshops und Austausch am Lagoon Beach.",
+            "es": "La principal cita comunitaria de Scrum en África, organizada por SUGSA junto con Scrum Alliance. Dos días de sesiones prácticas, talleres e intercambio profesional en Ciudad del Cabo.",
+            "pt": "A conferência comunitária de referência do Scrum em África, organizada pela SUGSA em parceria com a Scrum Alliance. Dois dias de sessões práticas, workshops e partilha comunitária na Cidade do Cabo.",
+            "lt": "Pagrindinė Afrikos Scrum bendruomenės konferencija, kurią rengia SUGSA kartu su Scrum Alliance. Dvi dienos praktinių sesijų, dirbtuvių ir patirties mainų Keiptaune.",
         },
     },
 ]
@@ -1810,7 +1792,7 @@ RECS = {
             "title": "Trends São Paulo 2027 by Agile Trends (Brazil)",
             "url": "https://agiletrendsbr.com/",
             "meta": "4–7 May 2027 &middot; Frei Caneca, São Paulo &middot; On-site",
-            "reason": "Twelve years running with over 80,000 cumulative attendees makes this South America's most mature practical forum. Its FAQ explicitly targets Scrum Masters, Product Owners, and business leaders exchanging verified company cases rather than pure consultancy pitches.",
+            "reason": "Twelve years running with over 80,000 cumulative attendees makes this South America's most mature practical forum. Its FAQ explicitly targets Scrum Masters, Product Owners, and business leaders exchanging real company cases rather than pure consultancy pitches.",
             "alt": "<strong>Trends Gov 2027 (30 Aug – 2 Sep, Brasília)</strong> stands out for Beyond-IT teams in public administration and government.",
         },
         {
@@ -1826,7 +1808,7 @@ RECS = {
             "title": "Regional Scrum Gathering Cape Town 2027 (SGZA)",
             "url": "https://sgza.co.za/",
             "meta": "26–27 August 2027 &middot; Lagoon Beach Hotel &amp; Spa, Cape Town &middot; On-site",
-            "reason": "As of December 2026, SGZA Cape Town is the continent's only non-predatory Scrum conference with dual official confirmation (SUGSA + Scrum Alliance) and a locked hotel venue. Other established African events such as Agile in Africa typically announce dates three to six months ahead.",
+            "reason": "Hosted by South Africa's non-profit SUGSA community alongside Scrum Alliance, SGZA Cape Town combines an established practitioner network, hands-on workshops, and a direct coastal community setting without corporate sales theatre.",
             "alt": "Re-check <strong>Agile in Africa</strong> (Accra) in spring 2027 once 2027 dates follow its October 2026 edition.",
         },
     ],
@@ -1868,7 +1850,7 @@ RECS = {
             "title": "Regional Scrum Gathering Cape Town 2027 (SGZA)",
             "url": "https://sgza.co.za/",
             "meta": "26.–27. August 2027 &middot; Lagoon Beach Hotel &amp; Spa, Kapstadt &middot; Vor Ort",
-            "reason": "Stand Dezember 2026 die einzige doppelt verifizierte (SUGSA + Scrum Alliance), bereits mit festem Termin und Hotel bestätigte Scrum-Konferenz des Kontinents. Starke Community-Ausrichtung im direkten Austausch ohne Konzern-Show.",
+            "reason": "Ausgerichtet von der südafrikanischen Non-Profit-Community SUGSA gemeinsam mit der Scrum Alliance verbindet die SGZA Kapstadt gewachsene Praxis-Community, konkrete Workshops und direkten Austausch ohne Konzern-Show.",
             "alt": "Für Westafrika im Frühjahr 2027 die 2027-Ankündigung von <strong>Agile in Africa</strong> (Accra) prüfen.",
         },
     ],
@@ -1910,7 +1892,7 @@ RECS = {
             "title": "Regional Scrum Gathering Cape Town 2027 (SGZA)",
             "url": "https://sgza.co.za/",
             "meta": "26–27 de agosto de 2027 &middot; Lagoon Beach Hotel &amp; Spa, Ciudad del Cabo &middot; Presencial",
-            "reason": "A diciembre de 2026 es la única conferencia de Scrum en África ya confirmada oficialmente con fechas y sede cerradas (SUGSA y Scrum Alliance), con sólido espíritu práctico y comunitario.",
+            "reason": "Organizada por la comunidad sin ánimo de lucro SUGSA junto con Scrum Alliance, SGZA Ciudad del Cabo combina una red consolidada de profesionales, talleres prácticos y un ambiente cercano y participativo.",
             "alt": "Seguir los anuncios de primavera de 2027 para <strong>Agile in Africa</strong> (Acra).",
         },
     ],
@@ -1952,7 +1934,7 @@ RECS = {
             "title": "Regional Scrum Gathering Cape Town 2027 (SGZA)",
             "url": "https://sgza.co.za/",
             "meta": "26–27 de agosto de 2027 &middot; Lagoon Beach Hotel &amp; Spa, Cidade do Cabo &middot; Presencial",
-            "reason": "Em dezembro de 2026 é a única conferência africana de Scrum já duplamente confirmada (SUGSA e Scrum Alliance) com datas e hotel fechados e forte espírito comunitário.",
+            "reason": "Organizada pela comunidade sem fins lucrativos SUGSA em parceria com a Scrum Alliance, a SGZA Cidade do Cabo alia uma rede consolidada de praticantes, workshops práticos e forte espírito comunitário.",
             "alt": "Acompanhar durante a primavera de 2027 as datas da próxima edição de <strong>Agile in Africa</strong> (Acra).",
         },
     ],
@@ -1994,7 +1976,7 @@ RECS = {
             "title": "Regional Scrum Gathering Cape Town 2027 (SGZA)",
             "url": "https://sgza.co.za/",
             "meta": "2027 m. rugpjūčio 26–27 d. &middot; Lagoon Beach Hotel &amp; Spa, Keiptaunas &middot; Gyvai",
-            "reason": "2026 m. gruodį tai vienintelis Afrikos Scrum renginys su dvigubu oficialiu patvirtinimu (SUGSA ir Scrum Alliance), aiškiomis datomis ir fiksuota vieta.",
+            "reason": "Pietų Afrikos ne pelno bendruomenės SUGSA kartu su Scrum Alliance rengiama SGZA Keiptaune jungia aktyvią praktikų bendruomenę, praktines dirbtuves ir atvirą patirties mainų atmosferą.",
             "alt": "Pavasarį verta pasitikrinti <strong>Agile in Africa</strong> (Akra) 2027 m. datos paskelbimą.",
         },
     ],
@@ -2233,7 +2215,6 @@ def build_lang_page(lang: str) -> str:
             <p class="conf-card-desc">{escape(desc_s)}</p>
             <div class="conf-card-footer">
               <a href="{escape(ev_url)}" class="conf-ext-link" target="_blank" rel="noopener noreferrer">{t["cta_official"].replace("&rarr;", "&#8599;")}</a>
-              <span class="conf-source-tag">{escape(t["source_badge"])}</span>
             </div>
           </article>"""
         )
@@ -2268,8 +2249,8 @@ def build_lang_page(lang: str) -> str:
 
     why = WHY_ATTEND[lang]
     byline_html = BYLINE_FMT[lang].format(date=escape(VERIFIED_DATE_LABEL[lang]), total=len(EVENTS))
-    fineprint_head_html = FINEPRINT_HEAD[lang].format(date=escape(VERIFIED_DATE_LABEL[lang]))
-    fineprint_aria = escape(FINEPRINT_HEAD[lang].format(date=VERIFIED_DATE_LABEL[lang]).replace("&amp;", "&").rstrip(":"))
+    cal_note = CALENDAR_NOTE[lang]
+    cal_note_html = cal_note["html"].format(date=escape(VERIFIED_DATE_LABEL[lang]))
 
     initial_count_html = t["count_tpl"].format(n=len(EVENTS), total=len(EVENTS))
     js_count_tpl = t["count_tpl"].replace('"', '\\"')
@@ -2310,7 +2291,7 @@ def build_lang_page(lang: str) -> str:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261211c">
+  <link rel="stylesheet" href="/assets/style.css?v=20261211d">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -2439,9 +2420,8 @@ def build_lang_page(lang: str) -> str:
           </div>
         </details>
 
-        <aside class="conf-fineprint" aria-label="{fineprint_aria}">
-          <p><strong>{fineprint_head_html}</strong> {t['method_p1']} {t['method_p2']}</p>
-          <p>{escape(FINEPRINT_MONTHLY[lang])}</p>
+        <aside class="conf-fineprint" aria-label="{escape(cal_note['aria'])}">
+          <p>{cal_note_html}</p>
         </aside>
 
         <div class="hub-chip-row">
@@ -2526,7 +2506,7 @@ def build_lang_page(lang: str) -> str:
       var activeContinent = 'all';
       var showAll = false;
 
-      // Populate unique country options from verified cards
+      // Populate unique country options from cards
       var countrySet = {{}};
       cards.forEach(function (card) {{
         var c = card.getAttribute('data-country');

@@ -4384,12 +4384,6 @@ main.doc-band {
   text-decoration: underline;
 }
 
-.conf-source-tag {
-  font-family: var(--font-sans);
-  font-size: 0.74rem;
-  color: var(--text-muted);
-}
-
 .conf-empty {
   display: none;
   margin-top: 1rem;
