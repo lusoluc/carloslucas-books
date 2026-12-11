@@ -928,7 +928,9 @@
 
       var params = new URLSearchParams(window.location.search);
       var initLang = readRequestedLang();
-      applyLang(initLang && uiDict[initLang] ? initLang : 'en');
+      var resolvedLang = (initLang && uiDict[initLang]) ? initLang : 'en';
+      applyLang(resolvedLang);
+      if (params.has('lang')) syncLangUrl(resolvedLang);
       document.getElementById('in-xml').value = samples.order.xml;
       document.getElementById('in-xsd').value = samples.order.xsd;
       runValidation();

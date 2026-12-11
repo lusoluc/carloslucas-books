@@ -3051,7 +3051,9 @@
 
       var params = new URLSearchParams(window.location.search);
       var initLang = readRequestedLang();
-      applyLang(initLang && uiDict[initLang] ? initLang : 'en');
+      var resolvedLang = (initLang && uiDict[initLang]) ? initLang : 'en';
+      applyLang(resolvedLang);
+      if (params.has('lang')) syncLangUrl(resolvedLang);
       var restored = params.get('f') ? decodeFlow(params.get('f')) : null;
       if (restored) {
         state.diagramType = restored.d;

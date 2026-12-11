@@ -1041,7 +1041,9 @@
 
       var params = new URLSearchParams(window.location.search);
       var initLang = readRequestedLang();
-      applyLang(uiDict[initLang] ? initLang : 'en');
+      var resolvedLang = uiDict[initLang] ? initLang : 'en';
+      applyLang(resolvedLang);
+      if (params.has('lang')) syncLangUrl(resolvedLang);
 
       var bParam = params.get('b');
       if (!bParam || !decodeBoardFromUrl(bParam)) {

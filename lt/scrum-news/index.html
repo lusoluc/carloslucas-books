@@ -381,7 +381,7 @@
 
         <div class="note-box">
           <strong>Mieliau gautum glaustą santrauką maždaug penkis kartus per metus?</strong><br>
-          Naujus praktinius gidus ir svarbiausias įžvalgas siunčiame skaitytojų sąraše kartu su nemokama <a href="/scrum-cheatsheet">One-Page Scrum Cheat Sheet</a> atmintine (šiuo metu anglų kalba).
+          Naujus praktinius gidus ir svarbiausias įžvalgas siunčiame skaitytojų sąraše kartu su nemokama <a href="/#scrum-cheatsheet">One-Page Scrum Cheat Sheet</a> atmintine (šiuo metu anglų kalba).
         </div>
 
         <a href="/lt/" class="back-link">Atgal į <em>The Number on the Wall</em></a>
@@ -437,7 +437,9 @@
       var activeCat = "all";
       var query = "";
       var params = new URLSearchParams(window.location.search);
-      var currentPage = Math.max(1, parseInt(params.get("page"), 10) || 1);
+      var hasLegacyPageParam = params.has("page");
+      var hashPageMatch = window.location.hash.match(/(?:^#|&)page=(\d+)(?:&|$)/i);
+      var currentPage = Math.max(1, parseInt(hashPageMatch ? hashPageMatch[1] : params.get("page"), 10) || 1);
 
       entries.forEach(function (entry, idx) {
         entry.id = "article-" + (idx + 1);
@@ -564,9 +566,9 @@
 
         if (updateUrl) {
           var url = new URL(window.location.href);
-          if (currentPage === 1) url.searchParams.delete("page");
-          else url.searchParams.set("page", String(currentPage));
-          window.history.replaceState({}, "", url.toString());
+          url.searchParams.delete("page");
+          url.hash = currentPage === 1 ? "" : ("page=" + currentPage);
+          window.history.replaceState({}, "", url.pathname + url.search + url.hash);
         }
       }
 
@@ -588,7 +590,7 @@
       }
 
       buildCatButtons();
-      render(currentPage, false);
+      render(currentPage, hasLegacyPageParam);
     })();
   </script>
 </body>

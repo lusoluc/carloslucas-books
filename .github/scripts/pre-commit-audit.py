@@ -113,19 +113,20 @@ def main() -> int:
             clean = path_part.split("#")[0].split("?")[0]
             if clean in ("/news", "/tools") or clean.startswith(("/news/", "/de/news/", "/es/news/", "/pt/news/", "/tools/")):
                 errors.append(f"OLD_ROUTE_LINK: {rel} links to retired path '{h}'.")
-            if clean.startswith("/"):
+            elif clean in ("/newsletter", "/cheatsheet", "/scrum-cheatsheet", "/impressum", "/datenschutz"):
+                errors.append(f"REDIRECT_VANITY_LINK: {rel} links to redirect URL '{h}' - link directly to the canonical destination instead.")
+            elif clean.startswith("/"):
                 p = unquote(clean.lstrip("/"))
                 exists = (
                     (p == "" and (ROOT / "index.html").is_file())
                     or (ROOT / p).is_file()
                     or (ROOT / p / "index.html").is_file()
                     or (ROOT / (p + ".html")).is_file()
-                    or clean in ("/newsletter", "/cheatsheet", "/scrum-cheatsheet")
                 )
                 if not exists:
                     errors.append(f"BROKEN_INTERNAL_LINK: {rel} -> '{h}'.")
 
-        # 2e. Check inline <script> for crawlable bogus path literals (/word/{param} or /word/word)
+        # 2e. Check inline <script> for crawlable bogus path literals (/word/{param} or /word/word) and ?page= query mutation
         for m in re.finditer(r"<script(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", txt, re.S | re.I):
             js = m.group(1)
             # Detect /segment/{param} anywhere in JS
@@ -134,6 +135,9 @@ def main() -> int:
             # Detect #/components/... JSON Schema / OpenAPI ref literals
             for hit in set(re.findall(r"#/[a-zA-Z0-9_-]+/[a-zA-Z0-9_-]+", js)):
                 errors.append(f"JS_CRAWLABLE_REF_PATH: {rel} contains literal '{hit}' in <script>.")
+            # Detect ?page= query parameter mutation in JS (use #page= hash instead)
+            if re.search(r'searchParams\.set\(\s*["\']page["\']', js):
+                errors.append(f"QUERY_PAGE_IN_JS: {rel} writes '?page=' into URL via searchParams.set (use '#page=' hash instead).")
 
         # 2f. Validate JSON-LD syntax & retired URLs
         for m in re.finditer(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', txt, re.S | re.I):
@@ -200,12 +204,15 @@ def main() -> int:
         except Exception as exc:
             errors.append(f"INVALID_SITEMAP_XML: {exc}")
 
-    # 5. Check llms.txt for ?lang= or retired routes
+    # 5. Check llms.txt for ?lang=, retired routes, or un-anchored vanity redirects
     llms = ROOT / "llms.txt"
     if llms.is_file():
         lt = llms.read_text(encoding="utf-8")
         if "?lang=" in lt:
             errors.append("LLMS_QUERY_LANG: llms.txt contains '?lang='.")
+        for bad_vanity in ("https://carloslucas.de/scrum-cheatsheet", "https://carloslucas.de/newsletter", "https://carloslucas.de/cheatsheet"):
+            if bad_vanity in lt:
+                errors.append(f"LLMS_REDIRECT_VANITY: llms.txt links to redirect '{bad_vanity}' - use canonical '#...' anchor.")
 
     # Report
     print(f"Pre-Commit Audit: {len(html_files)} HTML files | {len(indexable_urls)} indexable URLs | {len(errors)} errors | {len(warnings)} warnings")

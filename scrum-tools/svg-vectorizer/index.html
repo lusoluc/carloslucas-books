@@ -2116,7 +2116,11 @@
         });
       });
 
-      applyLang(getInitialLang());
+      var resolvedLang = getInitialLang();
+      applyLang(resolvedLang);
+      if (new URLSearchParams(window.location.search).has('lang')) {
+        syncLangUrl(resolvedLang);
+      }
       syncColorModeVisibility();
       updateControlReadouts();
       window.addEventListener('hashchange', function () {

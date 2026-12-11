@@ -1253,7 +1253,11 @@
         });
       });
 
-      applyLang(getInitialLang());
+      var resolvedLang = getInitialLang();
+      applyLang(resolvedLang);
+      if (new URLSearchParams(window.location.search).has('lang')) {
+        syncLangUrl(resolvedLang);
+      }
       window.addEventListener('hashchange', function () {
         var hl = readRequestedLang();
         if (hl && dict[hl]) applyLang(hl);

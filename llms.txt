@@ -23,7 +23,7 @@
 
 ## Free Companion Resource
 
-- **One-Page Scrum Cheat Sheet:** A free, printable single-page summary for Monday mornings available via the reader list at https://carloslucas.de/scrum-cheatsheet (~5 emails per year, no corporate jargon).
+- **One-Page Scrum Cheat Sheet:** A free, printable single-page summary for Monday mornings available via the reader list at https://carloslucas.de/#scrum-cheatsheet (~5 emails per year, no corporate jargon).
 
 ## Upcoming Sequel
 
@@ -34,7 +34,7 @@
 Carlos Lucas has spent more than three decades moving between business and technology, helping teams solve stubborn problems by testing methods in practice rather than relying on buzzwords. He lives near Hamburg in northern Germany.
 - LinkedIn: https://www.linkedin.com/in/it-for-humans/
 - Music (CINZA on Spotify): https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm (including *Pure Illusion* and *Tenho alguém aqui do meu lado*)
-- Reader list: https://carloslucas.de/newsletter
+- Reader list: https://carloslucas.de/#newsletter
 
 ## Key URLs on carloslucas.de
 
@@ -50,8 +50,8 @@ Carlos Lucas has spent more than three decades moving between business and techn
 - [Field Blueprint: Scrum with 30 People, 12 Legacy Systems, and Daily Fires](https://carloslucas.de/scrum-news/scrum-30-people-legacy-systems/): Practical example of Dual-Track Scrumban applied to heterogeneous non-IT and hybrid operations teams, covering shared legacy specialist pools, Fast-Lane triage, zero-spare-time pairing, and annual leave resilience. Also available in [German](https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/), [European Spanish](https://carloslucas.de/es/scrum-news/scrum-30-personas-sistemas-legacy/), [European Portuguese](https://carloslucas.de/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/), and [Lithuanian](https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/).
 - [Practical Tool Guides (9 Multilingual Guides in EN, DE, ES-ES, PT-PT, LT)](https://carloslucas.de/scrum-news/): Plain-language background, history, and Scrum context for each browser tool: [PlantUML, Mermaid & 9 Diagram Types](https://carloslucas.de/scrum-news/plantuml-mermaid-process-diagrams-explained/), [YAML & OpenAPI (Swagger) for Business Teams](https://carloslucas.de/scrum-news/yaml-openapi-swagger-for-business-teams/), [Kanban & WIP Limits for Small Teams](https://carloslucas.de/scrum-news/monday-morning-kanban-wip-limits/), [Static QR Codes Without 14-Day Expiry Traps](https://carloslucas.de/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/), [15-Minute Daily Without Status Theater](https://carloslucas.de/scrum-news/15-minute-daily-without-status-theater/), [Shrink MP3 & Extract MP4 Audio Locally](https://carloslucas.de/scrum-news/compress-mp3-convert-mp4-locally-in-browser/), [Retrospectives Beyond "What Went Well"](https://carloslucas.de/scrum-news/retrospectives-beyond-what-went-well/), [Scrum Exam Traps for Non-IT Teams](https://carloslucas.de/scrum-news/scrum-exam-traps-for-non-it-teams/), and [XML vs. XSD Schema Validation](https://carloslucas.de/scrum-news/xml-xsd-schema-validation-for-business-teams/).
 - [Scrum in Plain English & 10 Non-IT Department Guides (5 Languages: EN-GB, DE, ES-ES, PT-PT, LT)](https://carloslucas.de/scrum-plain-english/): 55-page Hub-and-Spoke cluster translating 20 core Scrum terms without IT jargon (each with 3 real office examples and 3 common traps), 1986 Honda/Canon roots, and 10 dedicated department guides (Marketing, HR & Recruiting, Operations & Admin, Sales, Procurement & Supply Chain, Event Management, Hardware & Manufacturing, Finance & Compliance, Public Sector, Education & Research). Hub URLs: [English](https://carloslucas.de/scrum-plain-english/), [German](https://carloslucas.de/de/scrum-klartext/), [European Spanish](https://carloslucas.de/es/scrum-claro/), [European Portuguese](https://carloslucas.de/pt/scrum-claro/), and [Lithuanian](https://carloslucas.de/lt/scrum-paprastai/).
-- [Free One-Page Scrum Cheat Sheet](https://carloslucas.de/scrum-cheatsheet): Printable Monday-morning reference and reader list signup.
-- [Reader List / Newsletter](https://carloslucas.de/newsletter): Direct anchor to the low-volume reader list (~5 emails per year).
+- [Free One-Page Scrum Cheat Sheet](https://carloslucas.de/#scrum-cheatsheet): Printable Monday-morning reference and reader list signup.
+- [Reader List / Newsletter](https://carloslucas.de/#newsletter): Direct anchor to the low-volume reader list (~5 emails per year).
 - [Imprint / Impressum](https://carloslucas.de/imprint): Legal disclosure (EN/DE).
 - [Privacy Policy / Datenschutzerklärung](https://carloslucas.de/privacy): Cookie-free GDPR privacy policy (EN/DE).
 
