@@ -3577,6 +3577,10 @@ main.doc-band {
   gap: 0.45rem;
 }
 
+.series-steps.series-steps-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .series-step {
   display: flex;
   flex-direction: column;
@@ -3764,6 +3768,9 @@ main.doc-band {
   .series-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .series-steps.series-steps-3 {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 440px) {
@@ -3772,7 +3779,8 @@ main.doc-band {
   }
 }
 
-.sketch-media-img {
+.sketch-media-img,
+.remote-svg {
   display: block;
   width: 100%;
   height: auto;

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho | Carlos Lucas</title>
+  <meta name="description" content="Parte 1 da minissérie Trabalho remoto sem microgestão: porque os pontos verdes no chat escondem bloqueios em Compras e RH, e como um quadro simples resolve.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-13">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/">
+  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/">
+  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">
+  <meta property="og:title" content="Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho">
+  <meta property="og:description" content="Parte 1 da minissérie Trabalho remoto sem microgestão: porque os pontos verdes no chat escondem bloqueios em Compras e RH, e como um quadro simples resolve.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum prático fora de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho">
+  <meta name="twitter:description" content="Parte 1 da minissérie Trabalho remoto sem microgestão: porque os pontos verdes no chat escondem bloqueios em Compras e RH, e como um quadro simples resolve.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261213">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho",
+    "description": "Parte 1 da minissérie Trabalho remoto sem microgestão: porque os pontos verdes no chat escondem bloqueios em Compras e RH, e como um quadro simples resolve.",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "inLanguage": "pt-PT",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/pt/#book",
+      "name": "The Number on the Wall: Romance empresarial sobre Scrum fora de TI",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "O livro",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Notícias",
+        "item": "https://carloslucas.de/pt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho",
+        "item": "https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/#lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-news/remote-teams-green-dot-red-bottleneck/" lang="en">EN</a>
+          <a href="/de/scrum-news/remote-teams-gruener-punkt-roter-stau/" lang="de">DE</a>
+          <a href="/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/" lang="es-ES">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/pt/">O livro</a> / <a href="/pt/scrum-news/">Notícias</a> / <span>Remoto e híbrido (Parte 1/3)</span>
+        </nav>
+
+        <nav class="series-banner" aria-label="Minissérie Trabalho remoto e híbrido sem microgestão">
+          <div class="series-banner-head">Minissérie · Trabalho remoto e híbrido sem microgestão (3 partes)</div>
+          <div class="series-steps series-steps-3">
+            <span class="series-step is-current" aria-current="page"><strong>Parte 1 de 3</strong><span>Visibilidade (Ponto verde)</span></span>
+            <a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/" class="series-step"><strong>Parte 2 de 3</strong><span>Foco e entrega semanal</span></a>
+            <a href="/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/" class="series-step"><strong>Parte 3 de 3</strong><span>Confiança sem quizzes</span></a>
+          </div>
+        </nav>
+
+        <header class="article-header">
+          <span class="eyebrow">Minissérie: Trabalho remoto e híbrido sem microgestão · Parte 1 de 3</span>
+          <h1>Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho</h1>
+          <p class="article-lead">Em teletrabalho todos os pontos no ecrã ficam verdes, enquanto filas invisíveis crescem nos bastidores. Porque é que pedir resumos diários no chat apenas agrava o ruído, e como um quadro partilhado devolve clareza sem vigiar ninguém.</p>
+          <span class="article-meta">Por Carlos Lucas · 13 de dezembro de 2026 · 5 min de leitura · Sem jargão de TI</span>
+        </header>
+
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <span class="sketch-label">Esquema · Parte 1: Ilusão de presença vs. bloqueio visível</span>
+          </div>
+          <svg class="remote-svg" viewBox="0 0 960 430" role="img" aria-labelledby="p1-svg-title p1-svg-desc">
+            <title id="p1-svg-title">Comparação entre pontos verdes no chat e um quadro partilhado com coluna A aguardar aprovação</title>
+            <desc id="p1-svg-desc">À esquerda, pontos verdes no chat escondem contratos e candidatos parados. À direita, o quadro partilhado mostra claramente os bloqueios na coluna 3.</desc>
+            <rect width="960" height="430" fill="#FAF6F0"/>
+            <rect x="24" y="24" width="380" height="382" rx="4" fill="#FFFFFF" stroke="#D7CBB8" stroke-width="1.5"/>
+            <rect x="24" y="24" width="380" height="42" rx="4" fill="#F2ECE1"/>
+            <rect x="24" y="54" width="380" height="12" fill="#F2ECE1"/>
+            <text x="44" y="51" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#5A5A5A" letter-spacing="0.8">ILUSÃO NO CHAT (SEM QUADRO)</text>
+            <circle cx="52" cy="100" r="8" fill="#2E6F40"/>
+            <text x="72" y="105" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B2A4A">Compras: online às 08:45</text>
+            <circle cx="52" cy="136" r="8" fill="#2E6F40"/>
+            <text x="72" y="141" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B2A4A">Recrutamento: 8 CVs vistos</text>
+            <circle cx="52" cy="172" r="8" fill="#2E6F40"/>
+            <text x="72" y="177" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B2A4A">Finanças: em chamada mensal</text>
+            <rect x="44" y="210" width="340" height="72" rx="4" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1.2"/>
+            <text x="60" y="238" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2E6F40">MAPA DE ESTADO: TUDO VERDE</text>
+            <text x="60" y="262" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#4A4A4A">«Estão todos com ponto verde.»</text>
+            <rect x="44" y="302" width="340" height="82" rx="4" fill="#FDF2F2" stroke="#9B1B20" stroke-width="1.8"/>
+            <text x="60" y="330" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#9B1B20">O QUE FICA ESCONDIDO:</text>
+            <text x="60" y="354" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13" fill="#1B2A4A">Contrato parado no Jurídico (dia 6)</text>
+            <text x="60" y="373" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13" fill="#1B2A4A">2 finalistas há 11 dias sem resposta</text>
+
+            <path d="M 416 215 L 444 215 M 436 207 L 445 215 L 436 223" fill="none" stroke="#9B1B20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <rect x="456" y="24" width="480" height="382" rx="4" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"/>
+            <rect x="456" y="24" width="480" height="42" rx="4" fill="#1B2A4A"/>
+            <rect x="456" y="54" width="480" height="12" fill="#1B2A4A"/>
+            <text x="476" y="51" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">QUADRO PARTILHADO (CLAREZA NA PAREDE)</text>
+
+            <rect x="470" y="80" width="106" height="310" rx="3" fill="#FAF6F0" stroke="#E5DDD0" stroke-width="1"/>
+            <text x="523" y="102" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">Planeado</text>
+            <rect x="478" y="118" width="90" height="44" rx="2" fill="#FFFFFF" stroke="#D5CBB8"/>
+            <text x="523" y="144" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">Stand feira</text>
+            <rect x="478" y="172" width="90" height="44" rx="2" fill="#FFFFFF" stroke="#D5CBB8"/>
+            <text x="523" y="198" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">Orç. T1</text>
+
+            <rect x="584" y="80" width="108" height="310" rx="3" fill="#FAF6F0" stroke="#1B2A4A" stroke-width="1.3"/>
+            <text x="638" y="102" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1B2A4A">Em curso</text>
+            <text x="638" y="118" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">WIP max 2</text>
+            <rect x="592" y="130" width="92" height="50" rx="2" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="1.2"/>
+            <text x="638" y="159" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">Preçário 27</text>
+
+            <rect x="700" y="80" width="116" height="310" rx="3" fill="#FDF2F2" stroke="#9B1B20" stroke-width="1.8"/>
+            <text x="758" y="102" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20">Aguarda aval</text>
+            <rect x="708" y="118" width="100" height="72" rx="2" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.5"/>
+            <text x="758" y="142" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20">Contrato logíst.</text>
+            <text x="758" y="160" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#1B2A4A">Cláusula 8 aberta</text>
+            <text x="758" y="177" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">Dia 6</text>
+            <rect x="708" y="202" width="100" height="72" rx="2" fill="#FFFFFF" stroke="#9B1B20" stroke-width="1.5"/>
+            <text x="758" y="226" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9B1B20">2 finalistas RH</text>
+            <text x="758" y="244" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" fill="#1B2A4A">Falta feedback</text>
+            <text x="758" y="261" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9B1B20">Dia 11</text>
+            <text x="758" y="370" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9B1B20">Desbloquear aqui!</text>
+
+            <rect x="824" y="80" width="98" height="310" rx="3" fill="#F2F7F3" stroke="#2E6F40" stroke-width="1.2"/>
+            <text x="873" y="102" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2E6F40">Concluído</text>
+            <rect x="832" y="118" width="82" height="44" rx="2" fill="#FFFFFF" stroke="#2E6F40"/>
+            <text x="873" y="144" text-anchor="middle" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#2E6F40">Aduana OK</text>
+          </svg>
+          <figcaption class="sketch-caption"><strong>O fluxo visível vale mais do que pontos verdes:</strong> No chat parece estar tudo ativo mesmo com aprovações paradas há dias. No quadro partilhado a coluna 3 denuncia o bloqueio de imediato.</figcaption>
+        </figure>
+
+        <section class="article-prose">
+<h2>09:04 da manhã, oito pontos verdes e zero clareza</h2>
+          <p>São pouco mais de nove da manhã em dia de trabalho remoto. No Microsoft Teams brilham oito pontos verdes. Todos os portáteis estão ligados e todas as agendas preenchidas. No papel, o departamento parece a funcionar na perfeição.</p>
+          <p>Até que às 11:30 se descobre que um contrato-quadro urgente está há quase duas semanas por abrir no departamento jurídico. Até que no recrutamento os dois melhores candidatos desistem porque ninguém da área técnica respondeu ao fim de onze dias. E até que a chefia, inquieta por não sentir o pulso ao trabalho, marca mais uma reunião semanal onde dez pessoas passam sessenta minutos a explicar o quanto estão ocupadas.</p>
+          <p>No escritório, o olhar rápido por cima da secretária criava uma ilusão confortável de controlo. Em casa essa referência desaparece. Muitas chefias compensam a perguntar pelo ponto de situação com o dobro da frequência. O resultado não é maior rigor: são interrupções constantes, desconfiança silenciosa e uma equipa que passa metade da manhã a justificar o que está a fazer.</p>
+
+          <h2>Porque «escrevam de manhã no chat» agrava o problema</h2>
+          <p>O primeiro reflexo em equipas distribuídas costuma soar sensato: <em>«Escrevam duas linhas no grupo de manhã e ao almoço sobre o que estão a tratar.»</em> Parece simples e transparente, mas ao fim de duas semanas transforma-se em burocracia disfarçada.</p>
+          <p>Em primeiro lugar, com oito colegas a escrever todos os dias num canal movimentado, quase ninguém lê o histórico até ao fim. Em segundo lugar, raramente alguém admite num chat público que um dossiê está encravado desde terça-feira. Escrevem-se frases polidas sobre esforço enquanto a fila real cresce em silêncio. No fundo, o ponto verde no ecrã é apenas o sucessor moderno do relatório pintado de verde de <em>The Number on the Wall</em>: tudo parece calmo até o prazo rebentar.</p>
+
+          <h2>Dois casos concretos em que o ponto verde engana</h2>
+          <p>Assim que as equipas fora de TI deixam de vigiar pessoas e passam a acompanhar o percurso real dos processos, as decisões mudam de imediato:</p>
+          <ul>
+            <li><strong>Compras e Logística:</strong> Um contrato anual com um transportador aparece três semanas seguidas na folha de cálculo como «Em curso, dentro do prazo». Num quadro honesto, esse cartão avança logo ao terceiro dia para a coluna <strong>A aguardar aprovação</strong> com uma nota curta: <em>«Jurídico: cláusula 8 de responsabilidade por fechar.»</em> Ninguém desconfia de atrasos individuais. A coordenação vê no ecrã onde precisa de intervir, liga diretamente ao jurídico e deixa a equipa de compras trabalhar em paz.</li>
+            <li><strong>RH e Recrutamento:</strong> Oito vagas abertas em simultâneo. Toda a equipa está ligada e o chat continua animado. Ao colocar essas vagas num quadro com um <a href="/pt/scrum-claro/#wip-limit">limite WIP</a> explícito, o verdadeiro estrangulamento salta à vista: seis candidaturas finalistas aguardam há nove a onze dias validação de dois diretores de área. Em vez de lançar novos anúncios para encher ainda mais a fila, a equipa trava novas entradas durante dois dias e despacha primeiro o que está retido.</li>
+          </ul>
+
+          <h2>Quatro colunas simples em vez de microgestão</h2>
+          <p>Para ter visibilidade remota sem controlo policial não faz falta software de monitorização. Basta um único quadro partilhado com quatro colunas diretas, que podes experimentar agora mesmo no <a href="/scrum-tools/kanban-board/#lang=pt">Quadro Kanban gratuito</a>:</p>
+          <ol>
+            <li><strong>Planeado:</strong> Os poucos entregáveis acordados para esta semana, ordenados por prioridade clara.</li>
+            <li><strong>Em curso (com teto):</strong> No máximo um ou dois assuntos por pessoa ao mesmo tempo. Quem tenta empurrar quatro frentes em paralelo perde o rasto aos bloqueios.</li>
+            <li><strong>A aguardar aprovação ou contributo:</strong> A coluna mais valiosa fora do escritório. Qualquer cartão parado aqui há mais de 48 horas leva motivo visível e abre a conversa da manhã.</li>
+            <li><strong>Concluído:</strong> Só entra aqui quando está mesmo aprovado, enviado ou pronto a usar, nunca quando ainda é apenas um primeiro rascunho.</li>
+          </ol>
+          <p>Deste modo o papel da liderança em trabalho remoto muda por completo: deixa de perguntar quem está ao teclado e passa a limpar bloqueios vermelhos na coluna 3 em conjunto com a equipa. Na Parte 2 vamos ver como acabar com as chamadas de «tens dois minutos?» e entregar trabalho verificável todas as semanas.</p>
+        </section>
+
+        <details class="praxis-fold" open>
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">Teste de segunda-feira de manhã: três perguntas para a tua semana remota</span>
+              <span class="praxis-step-preview">Verifica em cinco minutos se a equipa vê os bloqueios reais ou faz teatro de ponto de situação.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">3 perguntas</span>
+          </summary>
+          <div class="praxis-body">
+            <ol>
+              <li><strong>O que está parado neste momento sem dar nas vistas?</strong> Conta quantos processos da tua equipa aguardam hoje uma assinatura, um preço ou uma resposta de outra área.</li>
+              <li><strong>O que revelam realmente as atualizações no chat?</strong> Mostram apenas atividade («estou a rever o documento») ou apontam logo onde falta desbloquear algo hoje?</li>
+              <li><strong>Quantos cartões tem cada colega em «Em curso»?</strong> Acima de duas ou três tarefas simultâneas por pessoa, os atrasos escondem-se uns atrás dos outros.</li>
+            </ol>
+            <div class="note-box">
+              <strong>Regra de segunda-feira de manhã:</strong> Se em teletrabalho sentes necessidade de perguntar pelo ponto de situação com o dobro da frequência do escritório, o problema não é falta de disciplina. Falta um sítio partilhado onde as esperas apareçam antes da urgência.
+            </div>
+          </div>
+        </details>
+
+        <details class="praxis-fold">
+          <summary class="praxis-summary">
+            <div class="praxis-summary-main">
+              <span class="praxis-step-title">Continuar a ler: guias por departamento e artigos complementares</span>
+              <span class="praxis-step-preview">Exemplos reais de 2 semanas e listas práticas fora da área tecnológica.</span>
+            </div>
+            <span class="fold-badge" aria-hidden="true">Guias</span>
+          </summary>
+          <div class="praxis-body">
+            <p>Explora exemplos detalhados em <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">Kanban de segunda-feira e limites WIP</a> e fluxos reais de 2 semanas no <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/">Guia de Compras e Abastecimento</a> e no <a href="/pt/scrum-pratica/rh-recrutamento/">Guia de RH e Recrutamento</a>.</p>
+          </div>
+        </details>
+
+        <div class="hub-chip-row">
+            <a href="/scrum-tools/kanban-board/#lang=pt" class="hub-chip">Quadro Kanban (sem registo)</a>
+            <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/" class="hub-chip">Kanban de segunda-feira e limites WIP</a>
+            <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" class="hub-chip">Guia de Compras e Abastecimento</a>
+            <a href="/pt/scrum-pratica/rh-recrutamento/" class="hub-chip">Guia de RH e Recrutamento</a>
+            <a href="/pt/scrum-claro/" class="hub-chip">Os 20 termos sem jargão</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Descobre o Scrum fora de TI através de uma história</h3>
+              <p>Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa de peças sobressalentes em Hamburgo descobre o que muda quando caem os relatórios pintados de verde e a verdade passa finalmente para a parede.</p>
+              <div class="cta-row">
+                <a href="/pt/" class="cta-btn-primary">Conhecer The Number on the Wall</a>
+                <a href="/pt/#scrum-cheatsheet" class="cta-btn-secondary">Folha resumo gratuita de 1 página</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegação da série">
+          <a href="/pt/scrum-news/">&larr; Todas as notícias</a>
+          <a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/">Parte 2: Foco e entrega semanal &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/#lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/scrum-claro/">Scrum sem jargão</a>
+          <a href="/imprint">Ficha legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/remote-teams-green-dot-red-bottleneck/" lang="en">EN</a>
+          <a href="/de/scrum-news/remote-teams-gruener-punkt-roter-stau/" lang="de">DE</a>
+          <a href="/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/" lang="es-ES">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/" lang="lt">LT</a>
+        </div>
+        <span>Primeira edição em inglês ativa. Edições em português, alemão, espanhol e lituano previstas.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

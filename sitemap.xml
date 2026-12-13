@@ -75,7 +75,7 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -1675,7 +1675,7 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1686,7 +1686,7 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1697,7 +1697,7 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1708,7 +1708,7 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1764,6 +1764,171 @@
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-konferencijos-2027-pasaulyje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-conferences-2027-worldwide/"/>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-punto-verde-atasco-rojo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-green-dot-red-bottleneck/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-proteger-foco-entregar-cada-semana/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-focus-blocks-weekly-delivery/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/scrum-news/equipos-remotos-confianza-sin-concursos-viernes/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/remote-teams-trust-without-friday-quizzes/"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
