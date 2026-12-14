@@ -21,8 +21,8 @@ SLUGS = {
 HREFLANG_MAP = [
     ("en", DOMAIN + SLUGS["en"]),
     ("de", DOMAIN + SLUGS["de"]),
-    ("es-ES", DOMAIN + SLUGS["es"]),
-    ("pt-PT", DOMAIN + SLUGS["pt"]),
+    ("es", DOMAIN + SLUGS["es"]),
+    ("pt", DOMAIN + SLUGS["pt"]),
     ("lt", DOMAIN + SLUGS["lt"]),
     ("x-default", DOMAIN + SLUGS["en"]),
 ]
@@ -389,9 +389,9 @@ UI = {
         "footer_privacy": "Datenschutz",
     },
     "es": {
-        "html_lang": "es-ES",
+        "html_lang": "es",
         "og_locale": "es_ES",
-        "jsonld_lang": "es-ES",
+        "jsonld_lang": "es",
         "title": "Conferencias Scrum 2027 en el mundo: Buscador y recomendaciones | Carlos Lucas",
         "meta_desc": "Directorio de 26 conferencias de Scrum y Agile en 2027 en Europa, Norteamérica, Sudamérica, Asia y África, con buscador por ciudad, país, fechas y sede más una recomendación por continente.",
         "skip": "Ir al contenido",
@@ -498,9 +498,9 @@ UI = {
         "footer_privacy": "Privacidad",
     },
     "pt": {
-        "html_lang": "pt-PT",
+        "html_lang": "pt",
         "og_locale": "pt_PT",
-        "jsonld_lang": "pt-PT",
+        "jsonld_lang": "pt",
         "title": "Conferências Scrum 2027 no mundo: Pesquisa e escolhas | Carlos Lucas",
         "meta_desc": "Diretório com 26 conferências de Scrum e Agile em 2027 na Europa, América do Norte, América do Sul, Ásia e África, com pesquisa por cidade, país, datas e local mais uma escolha por continente.",
         "skip": "Ir para o conteúdo",
@@ -2075,11 +2075,11 @@ def build_lang_page(lang: str) -> str:
     lang_map_ui = [
         ("en", "EN", SLUGS["en"]),
         ("de", "DE", SLUGS["de"]),
-        ("es-ES", "ES", SLUGS["es"]),
-        ("pt-PT", "PT", SLUGS["pt"]),
+        ("es", "ES", SLUGS["es"]),
+        ("pt", "PT", SLUGS["pt"]),
         ("lt", "LT", SLUGS["lt"]),
     ]
-    current_hl = {"en": "en", "de": "de", "es": "es-ES", "pt": "pt-PT", "lt": "lt"}[lang]
+    current_hl = {"en": "en", "de": "de", "es": "es", "pt": "pt", "lt": "lt"}[lang]
 
     header_langs_html = "\n          ".join(
         f'<span class="lang-current" aria-current="page">{label}</span>'
@@ -2291,7 +2291,7 @@ def build_lang_page(lang: str) -> str:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261211d">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}

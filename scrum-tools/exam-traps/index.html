@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=20261201d">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
 
   <script type="application/ld+json">
   {
@@ -31,8 +31,8 @@
   "inLanguage": [
     "en-GB",
     "de",
-    "es-ES",
-    "pt-PT",
+    "es",
+    "pt",
     "lt"
   ],
   "author": {
@@ -290,6 +290,16 @@
               <button type="button" class="quiz-btn is-primary hidden" id="ui-retry-wrong">Replay Missed Questions</button>
               <button type="button" class="quiz-btn is-navy" id="ui-restart">New Shuffled Run</button>
             </div>
+            <div class="quiz-book-cta" id="quiz-book-cta">
+              <h3 id="quiz-cta-title">Take the Cheat Sheet &amp; the Story to Monday Morning</h3>
+              <p id="quiz-cta-body">Grab the free 1-page Scrum Cheat Sheet summarizing these exact non-IT traps, or explore <em>The Number on the Wall</em> on Amazon.</p>
+              <div class="closing-buy-row">
+                <a href="/#scrum-cheatsheet" id="quiz-cta-sheet" class="closing-buy-btn is-accent">Get Free 1-Page Cheat Sheet</a>
+                <a href="/go/paperback?src=exam-traps&amp;lang=en" id="quiz-cta-pb" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+                <a href="/go/kindle?src=exam-traps&amp;lang=en" id="quiz-cta-kd" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+                <a href="/sample/" id="quiz-cta-sample" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -300,6 +310,11 @@
             Side 2 of our free printable Scrum Cheat Sheet summarises these exact traps for Monday mornings without IT jargon.
           </p>
           <p><a href="/#scrum-cheatsheet" id="bridge-link">Get the free one-page Scrum Cheat Sheet</a> &middot; <a href="/scrum-tools/" id="back-tools">All free tools</a></p>
+          <div class="closing-buy-row">
+            <a href="/go/paperback?src=tool&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+            <a href="/go/kindle?src=tool&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+            <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
+          </div>
         </aside>
       </article>
     </div>
@@ -369,7 +384,13 @@
           bridgeTitle: 'Want the 1-page reminder for your desk?',
           bridgeBody: 'Side 2 of our free printable Scrum Cheat Sheet summarises these exact traps for Monday mornings without IT jargon.',
           bridgeLink: 'Get the free one-page Scrum Cheat Sheet',
-          backTools: 'All free tools'
+          backTools: 'All free tools',
+          quizCtaTitle: 'Take the Cheat Sheet & the Story to Monday Morning',
+          quizCtaBody: 'Grab the free 1-page Scrum Cheat Sheet summarizing these exact non-IT traps, or explore <em>The Number on the Wall</em> on Amazon.',
+          quizCtaSheet: 'Get Free 1-Page Cheat Sheet',
+          quizCtaPb: 'Paperback on Amazon ($12.99)',
+          quizCtaKd: 'Kindle ($8.99) · Free with KU',
+          quizCtaSample: 'Read Chapter 1 Free'
         },
         de: {
           htmlLang: 'de',
@@ -401,7 +422,13 @@
           bridgeTitle: 'Die 1-Seiten-Erinnerung für deinen Schreibtisch',
           bridgeBody: 'Seite 2 unseres kostenlosen Scrum Cheat Sheets fasst genau diese Denkfehler für Montagmorgen ohne IT-Jargon zusammen.',
           bridgeLink: 'Kostenloses 1-Seiten-Cheat-Sheet holen',
-          backTools: 'Alle kostenlosen Tools'
+          backTools: 'Alle kostenlosen Tools',
+          quizCtaTitle: 'Cheat Sheet & das Buch für den Montagmorgen',
+          quizCtaBody: 'Hol dir das kostenlose 1-Seiten-Cheat-Sheet gegen genau diese Fallen oder entdecke <em>The Number on the Wall</em> auf Amazon.',
+          quizCtaSheet: 'Kostenloses Cheat Sheet holen',
+          quizCtaPb: 'Taschenbuch auf Amazon (EN)',
+          quizCtaKd: 'Kindle & Kindle Unlimited',
+          quizCtaSample: 'Kapitel 1 gratis lesen (EN)'
         },
         es: {
           htmlLang: 'es',
@@ -433,7 +460,13 @@
           bridgeTitle: '¿Quieres la ficha de una página para tu mesa?',
           bridgeBody: 'La cara 2 de nuestra hoja resumen gratuita condensa estas trampas sin tecnicismos para el lunes por la mañana.',
           bridgeLink: 'Descargar hoja resumen gratuita',
-          backTools: 'Todas las herramientas'
+          backTools: 'Todas las herramientas',
+          quizCtaTitle: 'Llévate la hoja resumen y la novela al lunes',
+          quizCtaBody: 'Descarga gratis la hoja resumen de una página sobre estas trampas o descubre <em>The Number on the Wall</em> en Amazon.',
+          quizCtaSheet: 'Descargar hoja resumen gratis',
+          quizCtaPb: 'Tapa blanda en Amazon (EN)',
+          quizCtaKd: 'Kindle y Kindle Unlimited',
+          quizCtaSample: 'Leer Capítulo 1 gratis (EN)'
         },
         pt: {
           htmlLang: 'pt',
@@ -465,7 +498,13 @@
           bridgeTitle: 'Queres o resumo de uma página para a secretária?',
           bridgeBody: 'O verso da nossa folha resumo gratuita sintetiza estas armadilhas para segunda-feira de manhã sem jargão técnico.',
           bridgeLink: 'Obter folha resumo gratuita',
-          backTools: 'Todas as ferramentas'
+          backTools: 'Todas as ferramentas',
+          quizCtaTitle: 'Leva a folha resumo e o livro para segunda-feira',
+          quizCtaBody: 'Obtém grátis a folha resumo de uma página sobre estas armadilhas ou descobre <em>The Number on the Wall</em> na Amazon.',
+          quizCtaSheet: 'Obter folha resumo grátis',
+          quizCtaPb: 'Capa mole na Amazon (EN)',
+          quizCtaKd: 'Kindle e Kindle Unlimited',
+          quizCtaSample: 'Ler Capítulo 1 grátis (EN)'
         },
         lt: {
           htmlLang: 'lt',
@@ -497,7 +536,13 @@
           bridgeTitle: 'Nori vieno puslapio atmintinės ant savo stalo?',
           bridgeBody: 'Antroje mūsų nemokamos spausdinamos Scrum atmintinės pusėje apibendrinti būtent šie pirmadienio spąstai be jokio IT žargono.',
           bridgeLink: 'Gauti nemokamą vieno puslapio Scrum atmintinę',
-          backTools: 'Visi nemokami įrankiai'
+          backTools: 'Visi nemokami įrankiai',
+          quizCtaTitle: 'Pasiimk atmintinę ir knygą pirmadieniui',
+          quizCtaBody: 'Parsisiųsk nemokamą vieno puslapio Scrum atmintinę apie šiuos spąstus arba atrask <em>The Number on the Wall</em> Amazon parduotuvėje.',
+          quizCtaSheet: 'Gauti nemokamą atmintinę',
+          quizCtaPb: 'Popierinė knyga Amazon (EN)',
+          quizCtaKd: 'Kindle ir Kindle Unlimited',
+          quizCtaSample: 'Skaityti 1 skyrių nemokamai (EN)'
         }
       };
 
@@ -1280,6 +1325,16 @@
         document.getElementById('bridge-link').setAttribute('href', t.sheetHref);
         document.getElementById('back-tools').textContent = t.backTools;
         document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
+
+        document.getElementById('quiz-cta-title').textContent = t.quizCtaTitle;
+        document.getElementById('quiz-cta-body').innerHTML = t.quizCtaBody;
+        document.getElementById('quiz-cta-sheet').textContent = t.quizCtaSheet;
+        document.getElementById('quiz-cta-sheet').setAttribute('href', t.sheetHref);
+        document.getElementById('quiz-cta-pb').textContent = t.quizCtaPb;
+        document.getElementById('quiz-cta-pb').setAttribute('href', '/go/paperback?src=exam-traps&lang=' + state.lang);
+        document.getElementById('quiz-cta-kd').textContent = t.quizCtaKd;
+        document.getElementById('quiz-cta-kd').setAttribute('href', '/go/kindle?src=exam-traps&lang=' + state.lang);
+        document.getElementById('quiz-cta-sample').textContent = t.quizCtaSample;
 
         if (state.queue.length > 0) {
           if (!document.getElementById('quiz-summary-view').classList.contains('hidden')) {

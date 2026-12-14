@@ -5,6 +5,7 @@ User-agent: *
 Allow: /
 Disallow: /.github/
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 # AI Search & Citation Crawlers
 User-agent: OAI-SearchBot

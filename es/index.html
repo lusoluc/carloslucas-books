@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-ES">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +10,8 @@
   <link rel="canonical" href="https://carloslucas.de/es/">
   <link rel="alternate" hreflang="en" href="https://carloslucas.de/">
   <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/">
-  <link rel="alternate" hreflang="es-ES" href="https://carloslucas.de/es/">
-  <link rel="alternate" hreflang="pt-PT" href="https://carloslucas.de/pt/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/">
   <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/">
   <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/">
 
@@ -34,8 +34,8 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="/assets/cover-the-number-on-the-wall.webp?v=20261201" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/style.css?v=20261209">
+  <link rel="preload" as="image" href="/assets/cover-the-number-on-the-wall-380.webp?v=20261214" imagesrcset="/assets/cover-the-number-on-the-wall-380.webp?v=20261214 380w, /assets/cover-the-number-on-the-wall.webp?v=20261201 682w" imagesizes="(max-width: 768px) 260px, 340px" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
 
   <!-- Structured Data: Person, Book -->
   <script type="application/ld+json">
@@ -67,7 +67,7 @@
       },
       "url": "https://carloslucas.de/es/",
       "image": "https://carloslucas.de/assets/cover-the-number-on-the-wall.jpg",
-      "inLanguage": "es-ES",
+      "inLanguage": "es",
       "genre": [
         "Novela empresarial",
         "Gestión y liderazgo",
@@ -147,7 +147,7 @@
           <a href="/" lang="en">EN</a>
           <a href="/de/" lang="de">DE</a>
           <span class="lang-current" aria-current="page">ES</span>
-          <a href="/pt/" lang="pt-PT">PT</a>
+          <a href="/pt/" lang="pt">PT</a>
           <a href="/lt/" lang="lt">LT</a>
         </div>
       </div>
@@ -163,7 +163,7 @@
           <div class="hero-cover-col">
             <div class="book-object">
               <picture>
-                <source srcset="/assets/cover-the-number-on-the-wall.webp?v=20261201" type="image/webp">
+                <source srcset="/assets/cover-the-number-on-the-wall-380.webp?v=20261214 380w, /assets/cover-the-number-on-the-wall.webp?v=20261201 682w" sizes="(max-width: 768px) 260px, 340px" type="image/webp">
                 <img
                   src="/assets/cover-the-number-on-the-wall.jpg?v=20261201"
                   alt="Portada de The Number on the Wall: A Business Novel About Scrum Beyond IT de Carlos Lucas, con una ficha rayada y el número 38 escrito a mano en rojo"
@@ -191,20 +191,24 @@
 
             <div class="buy-block">
               <div class="action-row-editions">
-                <a href="https://www.amazon.es/dp/B0HV5WLMLL" class="btn btn-edition" data-status="live" target="_blank" rel="noopener noreferrer">
+                <a href="/go/paperback?src=home&amp;lang=es" class="btn btn-edition" data-status="live" target="_blank" rel="nofollow noopener noreferrer">
                   <span>Tapa blanda en Amazon (EN)</span>
+                  <span class="btn-edition-meta">Impreso &middot; tienda local</span>
                 </a>
-                <a href="https://www.amazon.es/dp/B0HVFS7JDH" class="btn btn-edition" data-status="live" target="_blank" rel="noopener noreferrer">
+                <a href="/go/hardcover?src=home&amp;lang=es" class="btn btn-edition" data-status="live" target="_blank" rel="nofollow noopener noreferrer">
                   <span>Tapa dura en Amazon (EN)</span>
+                  <span class="btn-edition-meta">Tapa dura &middot; tienda local</span>
                 </a>
-                <a href="https://www.amazon.es/dp/B0HTVJ825M" class="btn btn-edition" data-status="live" target="_blank" rel="noopener noreferrer">
+                <a href="/go/kindle?src=home&amp;lang=es" class="btn btn-edition" data-status="live" target="_blank" rel="nofollow noopener noreferrer">
                   <span>Kindle y Kindle Unlimited (EN)</span>
+                  <span class="btn-edition-meta">Gratis con KU</span>
                 </a>
               </div>
 
               <div class="action-row">
-                <a href="/#scrum-cheatsheet" class="btn btn-primary">Guía rápida gratuita y lista de lectores</a>
-                <a href="/es/scrum-news/" class="btn btn-outline">Leer guías prácticas en español</a>
+                <a href="#scrum-cheatsheet" class="btn btn-primary">Guía rápida gratuita y lista de lectores</a>
+                <a href="/sample/" class="btn btn-outline">Leer Capítulo 1 gratis (EN)</a>
+                <a href="/es/scrum-news/" class="btn btn-outline">Guías prácticas en español</a>
               </div>
 
               <p class="edition-note">
@@ -318,6 +322,7 @@
     <!-- CHEAT SHEET & FIELD BLUEPRINT BRIDGE (EXACTLY ONE .index-card) -->
     <section id="scrum-cheatsheet" class="cheatsheet-band" aria-labelledby="cheatsheet-heading">
       <span id="cheatsheet" aria-hidden="true"></span>
+      <span id="newsletter" class="anchor-target" aria-hidden="true"></span>
       <div class="container">
         <div class="index-card">
           <span class="index-card-pin" aria-hidden="true"></span>
@@ -328,19 +333,34 @@
               <h2 id="cheatsheet-heading">Una hoja junto a tu pared</h2>
               <p>Si quieres un recordatorio imprimible para el lunes por la mañana sin tener que volver a hojear la guía práctica, puedes descargar gratis el <strong>One-Page Scrum Cheat Sheet</strong> (actualmente en inglés, en PDF a doble cara) al unirte a la lista de lectores.</p>
               <p class="cheatsheet-cadence">
-                Unos cinco correos al año: ideas prácticas de Scrum fuera de TI, avisos de lanzamiento de <em>The Number on the Wall</em> (incluida la edición en español) y adelantos de la segunda parte. Puedes darte de baja con un solo clic.
+                Unos cinco correos al año: ideas prácticas de Scrum fuera de TI, avisos de lanzamiento de la edición en español de <em>The Number on the Wall</em> y adelantos de la segunda parte. Puedes darte de baja con un solo clic.
               </p>
             </div>
 
-            <div>
-              <h3 class="cs-card-h3">Empieza hoy mismo</h3>
-              <p class="cs-card-p">
-                El formulario de alta con descarga inmediata del PDF está activo en la página principal en inglés. En cuanto preparemos el lanzamiento en español, activaremos aquí la lista específica en español.
-              </p>
-              <div class="action-row cs-action-col">
-                <a href="/#scrum-cheatsheet" class="btn btn-primary">Descargar el Cheat Sheet y apuntarte (EN)</a>
-                <a href="/es/scrum-news/scrum-30-personas-sistemas-legacy/" class="btn btn-outline">Leer la guía práctica en español</a>
-              </div>
+            <div class="brevo-form">
+              <form method="POST" action="https://dbe1776a.sibforms.com/serve/MUIFAIjY06Dy97UlOy50XRK7_tKWz4EtsgXzQSyFGiSFOXrhE1Wmx4xDGNWdcmg0_5vuYGQOxF-bClSjx7rRYzx-aGV8DZmlP8OQlaiJl3LkTkyEi6wUH3eXOWoiMqiOIcXEAbn_lwq6AlifsVmWXndq51Ir-rYQoZHY_kvdgeiOXepI4dptbKrhb0iod17GFCBhkI-O0GgemsGnRQ==">
+                <div class="form-group">
+                  <label for="VORNAME">Nombre (opcional)</label>
+                  <input type="text" id="VORNAME" name="VORNAME" maxlength="200" placeholder="George">
+                </div>
+
+                <div class="form-group">
+                  <label for="EMAIL">Correo electrónico *</label>
+                  <input type="email" id="EMAIL" name="EMAIL" placeholder="tu@ejemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="checkbox-label" for="OPT_IN">
+                    <input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required>
+                    <span>Acepto recibir correos ocasionales (~5 al año) sobre <em>The Number on the Wall</em> (incluido el lanzamiento en español) y Scrum fuera de TI. Puedo cancelar la suscripción con un clic. Más información en <a href="/privacy">Privacidad</a>.</span>
+                  </label>
+                </div>
+
+                <input type="text" name="email_address_check" value="" class="hp-field" tabindex="-1" autocomplete="off">
+                <input type="hidden" name="locale" value="en">
+
+                <button type="submit" class="btn btn-primary">Enviar el Cheat Sheet y apuntarme</button>
+              </form>
             </div>
           </div>
         </div>
@@ -370,7 +390,7 @@
           <div class="sequel-body">
             <h2 id="sequel-heading">More Trouble Ahead</h2>
             <p>Poner orden en un servicio de recambios es solo el primer obstáculo. En el segundo libro, el equipo descubre qué pasa cuando la transparencia honesta de un departamento choca con los hábitos, la política y las dependencias del resto de la organización.</p>
-            <a href="/#newsletter" class="sequel-link">Seguir novedades del libro 2 en la lista de lectores</a>
+            <a href="#newsletter" class="sequel-link">Seguir novedades del libro 2 en la lista de lectores</a>
           </div>
         </div>
       </div>
@@ -392,7 +412,7 @@
                 <span class="home-fold-badge" aria-hidden="true">Bio y música (CINZA)</span>
               </summary>
               <div class="home-fold-body">
-                <p>Carlos Lucas lleva más de tres décadas moviéndose con naturalidad entre negocio y tecnología, ayudando a equipos a resolver problemas persistentes mirando fuera de los esquemas obvios. Siempre atraído por nuevos retos, cree que la única forma real de entender un método es probarlo en la práctica, equivocarse y aprender de la experiencia. Vive en el norte de Alemania, cerca de Hamburgo. Mientras George hornea pan los sábados para despejar la cabeza, Carlos prefiere buscar nuevas experiencias o dar una caminata rápida alrededor del lago Alster o junto al Elba. Puedes encontrarlo en <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">linkedin.com/in/it-for-humans/</a> o unirte a su lista de lectores en <a href="/#newsletter">carloslucas.de/newsletter</a>.</p>
+                <p>Carlos Lucas lleva más de tres décadas moviéndose con naturalidad entre negocio y tecnología, ayudando a equipos a resolver problemas persistentes mirando fuera de los esquemas obvios. Siempre atraído por nuevos retos, cree que la única forma real de entender un método es probarlo en la práctica, equivocarse y aprender de la experiencia. Vive en el norte de Alemania, cerca de Hamburgo. Mientras George hornea pan los sábados para despejar la cabeza, Carlos prefiere buscar nuevas experiencias o dar una caminata rápida alrededor del lago Alster o junto al Elba. Puedes encontrarlo en <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">linkedin.com/in/it-for-humans/</a> o unirte a su lista de lectores en <a href="#newsletter">carloslucas.de/newsletter</a>.</p>
             <p>Fuera de los libros y los proyectos prácticos, también publica música en Spotify bajo el nombre artístico <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA</a>, con temas como <a href="https://open.spotify.com/track/3RLH4FlGKKD9kBwKIP4Ra0" target="_blank" rel="noopener noreferrer"><em>Pure Illusion</em></a> y <a href="https://open.spotify.com/track/5tTnZj357vcMEtiWBZr41K" target="_blank" rel="noopener noreferrer"><em>Tenho alguém aqui do meu lado</em></a>.</p>
               </div>
             </details>
@@ -425,7 +445,7 @@
           <a href="/" lang="en">EN</a>
           <a href="/de/" lang="de">DE</a>
           <span class="edition-current" aria-current="page">ES</span>
-          <a href="/pt/" lang="pt-PT">PT</a>
+          <a href="/pt/" lang="pt">PT</a>
           <a href="/lt/" lang="lt">LT</a>
         </div>
         <span>Primera edición en inglés activa. Ediciones en español, alemán y portugués previstas.</span>
