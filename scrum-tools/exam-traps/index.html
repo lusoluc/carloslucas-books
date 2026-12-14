@@ -214,6 +214,27 @@
       color: var(--brand-navy);
       margin-bottom: 0.4rem;
     }
+    .quiz-share-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      margin-top: 1.05rem;
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .quiz-share-label {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 0.25rem;
+    }
+    a.quiz-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
     .hidden { display: none !important; }
   </style>
 </head>
@@ -289,6 +310,12 @@
             <div class="quiz-actions">
               <button type="button" class="quiz-btn is-primary hidden" id="ui-retry-wrong">Replay Missed Questions</button>
               <button type="button" class="quiz-btn is-navy" id="ui-restart">New Shuffled Run</button>
+            </div>
+            <div class="quiz-share-row" id="quiz-share-row">
+              <span class="quiz-share-label" id="ui-share-label">Share your score:</span>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcarloslucas.de%2Fscrum-tools%2Fexam-traps%2F" id="ui-share-linkedin" class="quiz-btn" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
+              <a href="https://wa.me/" id="ui-share-whatsapp" class="quiz-btn" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <button type="button" class="quiz-btn" id="ui-share-copy">Copy score &amp; link</button>
             </div>
             <div class="quiz-book-cta" id="quiz-book-cta">
               <h3 id="quiz-cta-title">Take the Cheat Sheet &amp; the Story to Monday Morning</h3>
@@ -390,7 +417,13 @@
           quizCtaSheet: 'Get Free 1-Page Cheat Sheet',
           quizCtaPb: 'Paperback on Amazon ($12.99)',
           quizCtaKd: 'Kindle ($8.99) · Free with KU',
-          quizCtaSample: 'Read Chapter 1 Free'
+          quizCtaSample: 'Read Chapter 1 Free',
+          shareLabel: 'Share your score:',
+          shareLinkedin: 'Share on LinkedIn',
+          shareWhatsapp: 'WhatsApp',
+          shareCopy: 'Copy score & link',
+          shareCopied: 'Copied!',
+          shareText: function (s, n) { return 'I scored ' + s + '/' + n + ' on the Scrum Exam Traps Quiz (non-IT scenarios). How well do you spot these traps?'; }
         },
         de: {
           htmlLang: 'de',
@@ -428,7 +461,13 @@
           quizCtaSheet: 'Kostenloses Cheat Sheet holen',
           quizCtaPb: 'Taschenbuch auf Amazon (EN)',
           quizCtaKd: 'Kindle & Kindle Unlimited',
-          quizCtaSample: 'Kapitel 1 gratis lesen (EN)'
+          quizCtaSample: 'Kapitel 1 gratis lesen (EN)',
+          shareLabel: 'Ergebnis teilen:',
+          shareLinkedin: 'Auf LinkedIn teilen',
+          shareWhatsapp: 'WhatsApp',
+          shareCopy: 'Score & Link kopieren',
+          shareCopied: 'Kopiert!',
+          shareText: function (s, n) { return 'Ich habe ' + s + '/' + n + ' im Scrum-Prüfungsfallen-Quiz (Praxis außerhalb der IT) erreicht. Wie schneidest du ab?'; }
         },
         es: {
           htmlLang: 'es',
@@ -466,7 +505,13 @@
           quizCtaSheet: 'Descargar hoja resumen gratis',
           quizCtaPb: 'Tapa blanda en Amazon (EN)',
           quizCtaKd: 'Kindle y Kindle Unlimited',
-          quizCtaSample: 'Leer Capítulo 1 gratis (EN)'
+          quizCtaSample: 'Leer Capítulo 1 gratis (EN)',
+          shareLabel: 'Compartir resultado:',
+          shareLinkedin: 'Compartir en LinkedIn',
+          shareWhatsapp: 'WhatsApp',
+          shareCopy: 'Copiar nota y enlace',
+          shareCopied: '¡Copiado!',
+          shareText: function (s, n) { return 'He sacado ' + s + '/' + n + ' en el Test de trampas de examen Scrum (equipos fuera de TI). ¿Cuántas aciertas tú?'; }
         },
         pt: {
           htmlLang: 'pt',
@@ -504,7 +549,13 @@
           quizCtaSheet: 'Obter folha resumo grátis',
           quizCtaPb: 'Capa mole na Amazon (EN)',
           quizCtaKd: 'Kindle e Kindle Unlimited',
-          quizCtaSample: 'Ler Capítulo 1 grátis (EN)'
+          quizCtaSample: 'Ler Capítulo 1 grátis (EN)',
+          shareLabel: 'Partilhar resultado:',
+          shareLinkedin: 'Partilhar no LinkedIn',
+          shareWhatsapp: 'WhatsApp',
+          shareCopy: 'Copiar pontuação e link',
+          shareCopied: 'Copiado!',
+          shareText: function (s, n) { return 'Fiz ' + s + '/' + n + ' no Teste de armadilhas de exame Scrum (equipas fora de TI). Quantas acertas?'; }
         },
         lt: {
           htmlLang: 'lt',
@@ -542,7 +593,13 @@
           quizCtaSheet: 'Gauti nemokamą atmintinę',
           quizCtaPb: 'Popierinė knyga Amazon (EN)',
           quizCtaKd: 'Kindle ir Kindle Unlimited',
-          quizCtaSample: 'Skaityti 1 skyrių nemokamai (EN)'
+          quizCtaSample: 'Skaityti 1 skyrių nemokamai (EN)',
+          shareLabel: 'Dalintis rezultatu:',
+          shareLinkedin: 'Dalintis LinkedIn',
+          shareWhatsapp: 'WhatsApp',
+          shareCopy: 'Kopijuoti rezultatą ir nuorodą',
+          shareCopied: 'Nukopijuota!',
+          shareText: function (s, n) { return 'Surinkau ' + s + '/' + n + ' Scrum egzamino spąstų teste (ne IT komandoms). Kiek surinktum tu?'; }
         }
       };
 
@@ -1257,6 +1314,22 @@
         });
       }
 
+      var lastSharePayload = '';
+      var copyTimer = null;
+
+      function fallbackCopy(text, done) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (done) done();
+      }
+
       function showSummary() {
         var t = uiDict[state.lang];
         document.getElementById('quiz-play-view').classList.add('hidden');
@@ -1275,6 +1348,13 @@
           retryBtn.classList.add('hidden');
         }
         document.getElementById('ui-restart').textContent = t.restart;
+
+        var shareUrl = 'https://carloslucas.de' + toolHref('/scrum-tools/exam-traps/', state.lang);
+        var shareMsg = t.shareText(state.score, total);
+        lastSharePayload = shareMsg + ' ' + shareUrl;
+        document.getElementById('ui-share-linkedin').setAttribute('href', 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl));
+        document.getElementById('ui-share-whatsapp').setAttribute('href', 'https://wa.me/?text=' + encodeURIComponent(lastSharePayload));
+        document.getElementById('ui-share-copy').textContent = t.shareCopy;
       }
 
       function toolHref(path, lang) {
@@ -1326,6 +1406,11 @@
         document.getElementById('back-tools').textContent = t.backTools;
         document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
+        document.getElementById('ui-share-label').textContent = t.shareLabel;
+        document.getElementById('ui-share-linkedin').textContent = t.shareLinkedin;
+        document.getElementById('ui-share-whatsapp').textContent = t.shareWhatsapp;
+        document.getElementById('ui-share-copy').textContent = t.shareCopy;
+
         document.getElementById('quiz-cta-title').textContent = t.quizCtaTitle;
         document.getElementById('quiz-cta-body').innerHTML = t.quizCtaBody;
         document.getElementById('quiz-cta-sheet').textContent = t.quizCtaSheet;
@@ -1344,6 +1429,26 @@
           }
         }
       }
+
+      document.getElementById('ui-share-copy').addEventListener('click', function () {
+        var btn = this;
+        var t = uiDict[state.lang];
+        var payload = lastSharePayload || (document.title + ' https://carloslucas.de' + toolHref('/scrum-tools/exam-traps/', state.lang));
+        function markCopied() {
+          btn.textContent = t.shareCopied;
+          if (copyTimer) clearTimeout(copyTimer);
+          copyTimer = setTimeout(function () {
+            btn.textContent = uiDict[state.lang].shareCopy;
+          }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(payload).then(markCopied, function () {
+            fallbackCopy(payload, markCopied);
+          });
+        } else {
+          fallbackCopy(payload, markCopied);
+        }
+      });
 
       document.getElementById('ui-next-btn').addEventListener('click', function () {
         if (state.idx + 1 < state.queue.length) {
