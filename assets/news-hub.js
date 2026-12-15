@@ -23,18 +23,32 @@
   var countFmt = app.getAttribute('data-count-fmt') || '{n} items';
 
   var activeTab = 'news';
+  var tabBeforeSearch = null;
   var query = '';
   var params = new URLSearchParams(window.location.search);
   var hasLegacyPageParam = params.has('page');
   var hashPageMatch = window.location.hash.match(/(?:^#|&)page=(\d+)(?:&|$)/i);
   var currentPage = Math.max(1, parseInt(hashPageMatch ? hashPageMatch[1] : params.get('page'), 10) || 1);
 
+  function normalizeText(str) {
+    var s = (str || '').toLowerCase();
+    if (s.normalize) {
+      s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+    return s.replace(/\u00df/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+
+  cards.forEach(function (card) {
+    var extra = card.getAttribute('data-search') || '';
+    card._nhHaystack = normalizeText((card.textContent || '') + ' ' + extra);
+  });
+
   function cardMatchesTab(card, tabId, hasQuery) {
     var groups = (card.getAttribute('data-groups') || '').trim().split(/\s+/);
     var isHeroDup = card.getAttribute('data-hero-dup') === 'true';
 
     if (hasQuery) {
-      if (tabId === 'news' || tabId === 'all') return true;
+      if (tabId === 'all') return true;
       return groups.indexOf(tabId) !== -1;
     }
 
@@ -64,12 +78,16 @@
   }
 
   function getMatches() {
-    var q = query.trim().toLowerCase();
-    var hasQ = q.length > 0;
+    var tokens = normalizeText(query).split(' ').filter(Boolean);
+    var hasQ = tokens.length > 0;
     return cards.filter(function (card) {
       if (!cardMatchesTab(card, activeTab, hasQ)) return false;
       if (!hasQ) return true;
-      return card.textContent.toLowerCase().indexOf(q) !== -1;
+      var hay = card._nhHaystack || '';
+      for (var i = 0; i < tokens.length; i++) {
+        if (hay.indexOf(tokens[i]) === -1) return false;
+      }
+      return true;
     });
   }
 
@@ -170,12 +188,14 @@
 
   tabBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
+      tabBeforeSearch = null;
       setTab(btn.getAttribute('data-tab'));
     });
   });
 
   document.querySelectorAll('.nh-dept-jump').forEach(function (jumpBtn) {
     jumpBtn.addEventListener('click', function () {
+      tabBeforeSearch = null;
       query = '';
       if (searchInput) searchInput.value = '';
       setTab('departments');
@@ -187,13 +207,25 @@
 
   if (searchInput) {
     searchInput.addEventListener('input', function () {
+      var prevEmpty = !query.trim();
       query = searchInput.value;
+      var nowEmpty = !query.trim();
+      if (prevEmpty && !nowEmpty) {
+        tabBeforeSearch = activeTab;
+        activeTab = 'all';
+        updateTabCounts();
+      } else if (!prevEmpty && nowEmpty) {
+        activeTab = tabBeforeSearch || 'news';
+        tabBeforeSearch = null;
+        updateTabCounts();
+      }
       render(1, true);
     });
   }
 
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
+      tabBeforeSearch = null;
       query = '';
       if (searchInput) searchInput.value = '';
       setTab('news');
