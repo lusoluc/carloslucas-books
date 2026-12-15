@@ -35,7 +35,7 @@
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
-  <link rel="stylesheet" href="/assets/news-hub.css?v=20261215">
+  <link rel="stylesheet" href="/assets/news-hub.css?v=20261215b">
 
 
   <!-- Structured Data: CollectionPage -->
@@ -143,13 +143,39 @@
         </header>
 
         <section class="nh-hero-grid" aria-label="Featured">
-          <article class="nh-lead-card">
-            <div>
-              <span class="nh-lead-tag">Featured Guide &middot; Open Standard</span>
-              <h2><a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a></h2>
-              <p>Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.</p>
+          <article class="nh-lead-card" id="nh-lead-card">
+            <div class="nh-cover-media">
+              <a id="nh-lead-img-link" class="nh-cover-media-link" href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">
+                <img id="nh-lead-img" class="nh-cover-img" src="/assets/news-covers/cover-mcp-usb.webp" alt="Editorial ink and watercolour illustration of an orderly desk connected via universal plug to a luminous crystal prism" width="960" height="540" decoding="async" fetchpriority="high">
+              </a>
             </div>
-            <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="nh-lead-cta">Read MCP guide &amp; copy URL &rarr;</a>
+            <div class="nh-lead-body">
+              <div>
+                <div class="nh-lead-bar">
+                  <span class="nh-lead-tag" id="nh-lead-tag">Featured Guide · Open Standard</span>
+                  <div class="nh-cover-nav" aria-label="Switch featured story">
+                    <span class="nh-cover-counter" id="nh-cover-counter">1 / 6</span>
+                    <button type="button" class="nh-cover-btn" id="nh-cover-prev" aria-label="Previous cover story">&lsaquo;</button>
+                    <button type="button" class="nh-cover-btn" id="nh-cover-next" aria-label="Next cover story">Next pick &rsaquo;</button>
+                  </div>
+                </div>
+                <div class="nh-lead-copy">
+                  <h2><a id="nh-lead-title-link" href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a></h2>
+                  <p id="nh-lead-desc">Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.</p>
+                </div>
+              </div>
+              <div class="nh-lead-foot">
+                <a id="nh-lead-cta" href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="nh-lead-cta">Read MCP guide &amp; copy URL &rarr;</a>
+                <div class="nh-cover-dots" id="nh-cover-dots" role="group" aria-label="Featured cover stories">
+                  <button type="button" class="nh-cover-dot" data-cover-idx="0" aria-label="Story 1" aria-pressed="true"></button>
+                  <button type="button" class="nh-cover-dot" data-cover-idx="1" aria-label="Story 2" aria-pressed="false"></button>
+                  <button type="button" class="nh-cover-dot" data-cover-idx="2" aria-label="Story 3" aria-pressed="false"></button>
+                  <button type="button" class="nh-cover-dot" data-cover-idx="3" aria-label="Story 4" aria-pressed="false"></button>
+                  <button type="button" class="nh-cover-dot" data-cover-idx="4" aria-label="Story 5" aria-pressed="false"></button>
+                  <button type="button" class="nh-cover-dot" data-cover-idx="5" aria-label="Story 6" aria-pressed="false"></button>
+                </div>
+              </div>
+            </div>
           </article>
 
           <div class="nh-anchors">
@@ -178,7 +204,7 @@
           </div>
         </section>
 
-        <div id="nh-app" data-prev="Prev" data-next="Next" data-page-label="Page" data-reset-label="Reset filter" data-count-fmt="{n} items">
+        <div id="nh-app" data-prev="Prev" data-next="Next" data-page-label="Page" data-reset-label="Reset filter" data-count-fmt="{n} articles">
           <nav class="nh-filter-bar" id="nh-filter-bar" aria-label="Filter">
             <div class="nh-tabs" id="nh-tabs" role="group" aria-label="Categories">
             <button type="button" class="nh-tab-btn" data-tab="news" aria-pressed="true">Latest <span class="nh-tab-count"></span></button>
@@ -198,7 +224,7 @@
               <button type="button" class="nh-tab-btn" id="news-reset-btn">Reset filter</button>
             </div>
 
-          <article class="nh-card" data-groups="news ai-tools all" data-hero-dup="true">
+          <article class="nh-card" data-groups="news ai-tools all">
             <div>
               <span class="nh-card-meta">AI &amp; Scrum Tools · Open Standard · 15 December 2026 · 4 min read</span>
               <h2><a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a></h2>
@@ -207,7 +233,7 @@
             <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="nh-card-link">Read MCP guide &amp; copy URL</a>
           </article>
 
-          <article class="nh-card is-series" data-groups="news practice all">
+          <article class="nh-card is-series" data-article-count="3" data-groups="news practice all">
             <div>
               <span class="nh-card-meta">3-Part Mini-Series &middot; Remote &amp; Hybrid &middot; 13 December 2026</span>
               <h2><a href="/scrum-news/remote-teams-green-dot-red-bottleneck/">Remote Work Without Control Obsession: The 3-Part Field Guide for Distributed Non-IT Teams</a></h2>
@@ -238,7 +264,7 @@
             <a href="/scrum-news/agentic-ai-scrum-not-dead/" class="nh-card-link">Read essay &amp; view animation</a>
           </article>
 
-          <article class="nh-card is-series" data-groups="news ai-tools all">
+          <article class="nh-card is-series" data-article-count="4" data-groups="news ai-tools all">
             <div>
               <span class="nh-card-meta">4-Part Series &middot; AI &amp; Agile Roles &middot; 1 December 2026</span>
               <h2><a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/">AI &amp; Agile Roles: How Product Owners, Scrum Masters, and Delivery Teams Shift Together</a></h2>
@@ -550,6 +576,7 @@
       </div>
     </div>
   </footer>
-  <script src="/assets/news-hub.js?v=20261215" defer></script>
+  <script type="application/json" id="nh-covers-data">[{"img": "/assets/news-covers/cover-mcp-usb.webp", "alt": "Editorial ink and watercolour illustration of an orderly desk connected via universal plug to a luminous crystal prism", "tag": "Featured Guide · Open Standard", "title": "USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)", "desc": "Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.", "href": "/scrum-news/connect-ai-to-free-scrum-tools-mcp/", "cta": "Read MCP guide & copy URL"}, {"img": "/assets/news-covers/cover-remote-focus.webp", "alt": "Editorial ink and watercolour illustration contrasting noisy chat dots on the left with two calm colleagues at a structured four-column board", "tag": "3-Part Mini-Series · Remote & Hybrid", "title": "Remote Work Without Control Obsession: The 3-Part Field Guide for Distributed Non-IT Teams", "desc": "Why green chat dots hide stalling approvals, how weekly focus blocks protect deep work, and how trust grows without awkward Friday quizzes. All three parts bundled in order.", "href": "/scrum-news/remote-teams-green-dot-red-bottleneck/", "cta": "Start Part 1 of 3"}, {"img": "/assets/ai-series/teil-4-motor-static.webp", "alt": "Editorial ink and watercolour illustration of the three Scrum roles aligning unstructured input through a prism into steady execution", "tag": "4-Part Series · AI & Agile Roles", "title": "AI & Agile Roles: How Product Owners, Scrum Masters, and Delivery Teams Shift Together", "desc": "When AI drafts options in seconds, value shifts from busywork to strategic filtering, calm moderation, and genuine domain craft. Read all four interactive parts with animations.", "href": "/scrum-news/ai-and-product-owner-from-order-taker-to-filter/", "cta": "Start Part 1 of 4"}, {"img": "/assets/news-covers/cover-agentic-steering.webp", "alt": "Editorial ink and watercolour illustration of a fast mechanical engine steered by a calm navigator with steering wheel and brake toward an open road", "tag": "Editorial Essay · Agentic AI", "title": "Is Agentic AI Killing Scrum? Only the Busywork.", "desc": "Two generalists with Agentic AI now produce in days what used to take a team a month. Why AI ends ritual busywork, not Scrum, plus an animated editorial satire.", "href": "/scrum-news/agentic-ai-scrum-not-dead/", "cta": "Read essay & view animation"}, {"img": "/assets/news-covers/cover-legacy-control.webp", "alt": "Editorial ink and watercolour illustration of dense antique gears on the left contrasted with three colleagues organising clean plan lanes on a blueprint desk", "tag": "Field Blueprint · 30 People & Legacy", "title": "Scrum with 30 People, 12 Legacy Systems, and Daily Fires", "desc": "How to organise a 30-person hybrid business and technical unit without breaking your rare legacy specialists. Includes interactive Dual-Track Scrumban and team topology diagrams, a 3-Question Fast-Lane Filter, an 80/20 Safe-Hands Deputy model for annual leave and sick days, a 1-Page Emergency Card, and a seven-step Monday morning checklist.", "href": "/scrum-news/scrum-30-people-legacy-systems/", "cta": "Read the full Field Blueprint"}, {"img": "/assets/news-covers/cover-meeting-time.webp", "alt": "Editorial ink and watercolour illustration of a glass hourglass turning tumbled meeting chairs and clocks into neat stacked time blocks below", "tag": "Practice Essay · Time Calculator", "title": "Hidden Time Drains in Meetings: Why Ad-Hoc Chaos Costs More Than Scrum", "desc": "Calculate how late starts, context switching across scattered calls, and constant rescheduling quietly drain whole days from non-IT teams, and what fixed Scrum cadence wins back.", "href": "/scrum-news/hidden-meeting-time-drains/", "cta": "Open the interactive calculator & essay"}]</script>
+  <script src="/assets/news-hub.js?v=20261215b" defer></script>
 </body>
 </html>

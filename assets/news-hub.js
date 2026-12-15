@@ -44,14 +44,21 @@
     return groups.indexOf(tabId) !== -1;
   }
 
+  function countArticles(list) {
+    return list.reduce(function (sum, card) {
+      var n = parseInt(card.getAttribute('data-article-count') || '1', 10);
+      return sum + (isNaN(n) || n < 1 ? 1 : n);
+    }, 0);
+  }
+
   function updateTabCounts() {
     tabBtns.forEach(function (btn) {
       var id = btn.getAttribute('data-tab');
-      var count = cards.filter(function (c) {
+      var matching = cards.filter(function (c) {
         return cardMatchesTab(c, id, false);
-      }).length;
+      });
       var cntEl = btn.querySelector('.nh-tab-count');
-      if (cntEl) cntEl.textContent = '(' + count + ')';
+      if (cntEl) cntEl.textContent = '(' + countArticles(matching) + ')';
       btn.setAttribute('aria-pressed', activeTab === id ? 'true' : 'false');
     });
   }
@@ -68,6 +75,7 @@
 
   function render(page, updateUrl) {
     var matches = getMatches();
+    var totalArticles = countArticles(matches);
     var totalPages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
     currentPage = Math.min(totalPages, Math.max(1, page));
     var start = (currentPage - 1) * PER_PAGE;
@@ -90,7 +98,7 @@
     }
 
     if (pagInfo) {
-      var cntText = countFmt.replace('{n}', String(matches.length));
+      var cntText = countFmt.replace('{n}', String(totalArticles));
       pagInfo.textContent = matches.length
         ? (pageLabel + ' ' + currentPage + ' / ' + totalPages + ' \u00B7 ' + cntText)
         : '0 / 0';
@@ -194,4 +202,117 @@
 
   updateTabCounts();
   render(currentPage, hasLegacyPageParam);
+
+  function initCoverRotation() {
+    var dataEl = document.getElementById('nh-covers-data');
+    var leadCard = document.getElementById('nh-lead-card');
+    if (!dataEl || !leadCard) return;
+
+    var covers = [];
+    try {
+      covers = JSON.parse(dataEl.textContent || '[]');
+    } catch (_) {
+      return;
+    }
+    if (!Array.isArray(covers) || !covers.length) return;
+
+    var imgEl = document.getElementById('nh-lead-img');
+    var imgLinkEl = document.getElementById('nh-lead-img-link');
+    var tagEl = document.getElementById('nh-lead-tag');
+    var titleLinkEl = document.getElementById('nh-lead-title-link');
+    var descEl = document.getElementById('nh-lead-desc');
+    var ctaEl = document.getElementById('nh-lead-cta');
+    var counterEl = document.getElementById('nh-cover-counter');
+    var prevCoverBtn = document.getElementById('nh-cover-prev');
+    var nextCoverBtn = document.getElementById('nh-cover-next');
+    var dotBtns = Array.prototype.slice.call(document.querySelectorAll('#nh-cover-dots .nh-cover-dot'));
+
+    var currentCover = 0;
+    var coverParam = params.get('cover');
+    if (coverParam !== null && /^\d+$/.test(coverParam)) {
+      var parsed = parseInt(coverParam, 10);
+      if (parsed >= 0 && parsed < covers.length) {
+        currentCover = parsed;
+      }
+    } else if (covers.length > 1) {
+      var lastRaw = null;
+      try {
+        lastRaw = window.sessionStorage.getItem('nh_last_cover');
+      } catch (_) {}
+      var lastIdx = (lastRaw !== null && /^\d+$/.test(lastRaw)) ? parseInt(lastRaw, 10) : -1;
+      var pool = [];
+      for (var i = 0; i < covers.length; i++) {
+        if (i !== lastIdx) pool.push(i);
+      }
+      currentCover = pool[Math.floor(Math.random() * pool.length)];
+    }
+
+    try {
+      window.sessionStorage.setItem('nh_last_cover', String(currentCover));
+    } catch (_) {}
+
+    function paintCover(idx) {
+      var item = covers[idx];
+      if (!item) return;
+      if (imgEl) {
+        imgEl.setAttribute('src', item.img);
+        imgEl.setAttribute('alt', item.alt || item.title);
+      }
+      if (imgLinkEl) imgLinkEl.setAttribute('href', item.href);
+      if (tagEl) tagEl.textContent = item.tag || '';
+      if (titleLinkEl) {
+        titleLinkEl.setAttribute('href', item.href);
+        titleLinkEl.textContent = item.title || '';
+      }
+      if (descEl) descEl.textContent = item.desc || '';
+      if (ctaEl) {
+        ctaEl.setAttribute('href', item.href);
+        ctaEl.textContent = (item.cta || '') + ' \u2192';
+      }
+      if (counterEl) counterEl.textContent = (idx + 1) + ' / ' + covers.length;
+      dotBtns.forEach(function (dot, dIdx) {
+        dot.setAttribute('aria-pressed', dIdx === idx ? 'true' : 'false');
+      });
+    }
+
+    function applyCover(idx, animate) {
+      currentCover = ((idx % covers.length) + covers.length) % covers.length;
+      try {
+        window.sessionStorage.setItem('nh_last_cover', String(currentCover));
+      } catch (_) {}
+      if (animate) {
+        leadCard.classList.add('is-switching');
+        window.setTimeout(function () {
+          paintCover(currentCover);
+          leadCard.classList.remove('is-switching');
+        }, 150);
+      } else {
+        paintCover(currentCover);
+      }
+    }
+
+    if (prevCoverBtn) {
+      prevCoverBtn.addEventListener('click', function () {
+        applyCover(currentCover - 1, true);
+      });
+    }
+    if (nextCoverBtn) {
+      nextCoverBtn.addEventListener('click', function () {
+        applyCover(currentCover + 1, true);
+      });
+    }
+    dotBtns.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        var idx = parseInt(dot.getAttribute('data-cover-idx') || '0', 10);
+        if (!isNaN(idx) && idx !== currentCover) {
+          applyCover(idx, true);
+        }
+      });
+    });
+
+    applyCover(currentCover, false);
+  }
+
+  initCoverRotation();
 })();
+
