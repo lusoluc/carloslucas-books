@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Tool 11: Local Browser Video Editor & Restoration Studio
+   Tool 11: Local Browser Video Editor & Restoration Studio (Minimal Studio v2)
    Matches Editorial Book & Paper Design System (#FAF6F0, #FFFFFF, #1B2A4A, #9B1B20)
    ========================================================================== */
 
@@ -31,8 +31,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding-bottom: 1rem;
-  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.1rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -61,50 +61,26 @@
   border-color: var(--brand-navy);
 }
 
-/* Quick Help & Demo Sub-header */
-.ve-intro-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  background: var(--bg-paper);
-  border: 1px solid var(--border-subtle);
-  border-left: 4px solid var(--brand-navy);
-  padding: 0.75rem 1rem;
-  margin-bottom: 1rem;
-  border-radius: 3px;
-  font-family: var(--font-sans);
-  font-size: 0.86rem;
-  color: var(--text-main);
-}
-
-.ve-intro-note {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex: 1 1 260px;
-}
-
-.ve-help-sample-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--brand-navy);
-  color: var(--bg-card);
-  font-size: 0.75rem;
-  font-weight: 800;
+/* Crisp Inline SVG Sizing */
+.ve-svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
   flex: 0 0 auto;
 }
 
-.ve-intro-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
+.ve-svg-lg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Main Workspace Container */
@@ -112,20 +88,21 @@
   background: var(--bg-paper);
   border: 1px solid var(--border-subtle);
   border-top: 3px solid var(--brand-navy);
-  padding: 1rem;
+  padding: 0.85rem 0.95rem 0.95rem;
   margin: 0 0 2rem;
-  border-radius: 4px;
+  border-radius: 5px;
   min-width: 0;
   max-width: 100%;
   overflow-x: hidden;
+  box-shadow: 0 6px 24px rgba(27, 42, 74, 0.05);
 }
 
-/* Control Button Wrappers & Buttons */
+/* Core Buttons & Compact Icon Buttons */
 .ve-ctl-group {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.35rem;
   min-width: 0;
   max-width: 100%;
 }
@@ -139,7 +116,7 @@
   border: 1px solid #C8BFAF;
   background: var(--bg-card);
   color: var(--brand-navy);
-  border-radius: 3px;
+  border-radius: 4px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -147,7 +124,7 @@
   gap: 0.35rem;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.1s ease;
 }
 
 .ve-btn:hover:not(:disabled) {
@@ -157,26 +134,40 @@
 }
 
 .ve-btn:focus-visible,
-.ve-help-btn:focus-visible,
+.ve-icon-btn:focus-visible,
+.ve-studio-tab:focus-visible,
+.ve-pf-chip:focus-visible,
+.ve-tr-icon-btn:focus-visible,
+.ve-play-btn:focus-visible,
+.ve-speed-pill:focus-visible,
+.ve-zoom-step:focus-visible,
+.ve-zoom-fit-btn:focus-visible,
 .lang-pill:focus-visible,
 .ve-tab-btn:focus-visible {
   outline: 2px solid var(--accent-red);
   outline-offset: 2px;
 }
 
-.ve-btn:disabled {
-  opacity: 0.45;
+.ve-btn:disabled,
+.ve-icon-btn:disabled,
+.ve-studio-tab:disabled,
+.ve-tr-icon-btn:disabled,
+.ve-play-btn:disabled,
+.ve-speed-pill:disabled,
+.ve-zoom-step:disabled,
+.ve-zoom-fit-btn:disabled {
+  opacity: 0.42;
   cursor: not-allowed;
 }
 
 .ve-btn.is-sm {
   font-size: 0.78rem;
-  padding: 0.34rem 0.62rem;
+  padding: 0.36rem 0.68rem;
 }
 
 .ve-btn.is-xs {
   font-size: 0.74rem;
-  padding: 0.24rem 0.48rem;
+  padding: 0.24rem 0.52rem;
 }
 
 .ve-btn.is-primary {
@@ -227,45 +218,38 @@
   color: var(--bg-card);
 }
 
+.ve-btn.is-ghost-link {
+  background: transparent;
+  border-color: transparent;
+  color: var(--brand-navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ve-btn.is-ghost-link:hover:not(:disabled) {
+  background: var(--bg-paper-deep);
+  border-color: var(--border-subtle);
+}
+
 .ve-btn[aria-pressed="true"] {
   background: var(--brand-navy);
   border-color: var(--brand-navy);
   color: var(--bg-card);
 }
 
-.ve-btn[aria-pressed="true"]:hover:not(:disabled) {
-  background: #131F38;
-  border-color: #131F38;
-  color: var(--bg-card);
-}
-
-.ve-active-badge {
-  display: inline-block;
-  font-size: 0.68rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  background: var(--accent-red);
-  color: var(--bg-card);
-  padding: 0.08rem 0.35rem;
-  border-radius: 2px;
-  margin-left: 0.2rem;
-}
-
-/* Clickable '?' Help Button */
-.ve-help-btn {
+.ve-icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 20px;
-  height: 20px;
+  width: 31px;
+  height: 31px;
   padding: 0;
-  border-radius: 50%;
-  border: 1px solid #C2B8A8;
+  border-radius: 4px;
+  border: 1px solid #C8BFAF;
   background: var(--bg-card);
   color: var(--brand-navy);
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   font-weight: 800;
   line-height: 1;
   cursor: pointer;
@@ -273,14 +257,192 @@
   transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 
-.ve-help-btn:hover,
-.ve-help-btn[aria-expanded="true"] {
+.ve-icon-btn:hover:not(:disabled) {
+  background: var(--bg-paper-deep);
+  border-color: var(--brand-navy);
+}
+
+.ve-icon-btn.is-xs {
+  width: 24px;
+  height: 24px;
+  font-size: 0.9rem;
+}
+
+.ve-icon-btn.is-danger-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.ve-icon-btn.is-danger-ghost:hover:not(:disabled) {
+  background: #FDF2F2;
+  border-color: #D9A4A6;
+  color: var(--accent-red);
+}
+
+.ve-icon-btn.is-help-toggle {
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.ve-icon-btn.is-help-toggle[aria-pressed="true"] {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+  color: var(--bg-card);
+  box-shadow: 0 0 0 3px rgba(155, 27, 32, 0.16);
+}
+
+/* Single-Row Studio Top Bar & Connected Tab Switcher */
+.ve-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  padding-bottom: 0.72rem;
+  margin-bottom: 0.72rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ve-bar-left,
+.ve-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  flex-wrap: wrap;
+}
+
+.ve-undo-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ve-studio-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+  padding: 3px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.ve-studio-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  padding: 0.32rem 0.65rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.ve-studio-tab:hover:not(:disabled) {
+  color: var(--brand-navy);
+  background: var(--bg-paper);
+}
+
+.ve-studio-tab[aria-selected="true"] {
   background: var(--brand-navy);
   border-color: var(--brand-navy);
   color: var(--bg-card);
 }
 
-/* Popover Card for '?' Help */
+.ve-tab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  flex: 0 0 auto;
+}
+
+.ve-studio-tab[aria-selected="true"] .ve-tab-dot {
+  background: #F6A6A8;
+}
+
+.ve-tab-count {
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.1;
+  background: var(--accent-red);
+  color: var(--bg-card);
+  padding: 0.1rem 0.34rem;
+  border-radius: 999px;
+}
+
+/* Interactive Help Mode Banner & Cursor Cues */
+.ve-help-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  background: #FFF9F0;
+  border: 1px solid #E2B8B9;
+  border-left: 4px solid var(--accent-red);
+  border-radius: 4px;
+  padding: 0.52rem 0.75rem;
+  margin-bottom: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--brand-navy);
+}
+
+.ve-help-banner-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 1 1 240px;
+}
+
+.ve-help-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ve-help-sample-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  color: var(--bg-card);
+  font-size: 0.74rem;
+  font-weight: 800;
+  flex: 0 0 auto;
+}
+
+.ve-workspace.is-help-mode [data-help] {
+  cursor: help !important;
+  outline: 1.5px dashed rgba(27, 42, 74, 0.42);
+  outline-offset: 2px;
+}
+
+.ve-workspace.is-help-mode [data-help]:hover {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 2px;
+}
+
+.ve-workspace.is-help-mode button:disabled,
+.ve-workspace.is-help-mode input:disabled {
+  pointer-events: none;
+}
+
+/* Floating Help Popover */
 .ve-help-popover {
   position: fixed;
   z-index: 9999;
@@ -288,7 +450,7 @@
   background: var(--bg-card);
   border: 2px solid var(--brand-navy);
   border-top: 4px solid var(--accent-red);
-  border-radius: 4px;
+  border-radius: 5px;
   padding: 0.85rem 0.95rem;
   box-shadow: 0 12px 30px rgba(27, 42, 74, 0.24);
   font-family: var(--font-sans);
@@ -361,40 +523,13 @@
   background: #FDF7F4;
 }
 
-/* Top Action Bar */
-.ve-top-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.55rem;
-  padding-bottom: 0.8rem;
-  margin-bottom: 0.85rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.ve-bar-left,
-.ve-bar-right {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-}
-
-.ve-bar-sep {
-  width: 1px;
-  height: 22px;
-  background: var(--border-subtle);
-  margin: 0 0.15rem;
-}
-
-/* Instant Pre-Flight Check Banner */
+/* Pre-Flight Check Banner (Auto on Warnings / Expandable on Chip Click) */
 .ve-preflight {
   border: 1px solid var(--border-subtle);
   border-left-width: 4px;
-  border-radius: 3px;
-  padding: 0.6rem 0.78rem;
-  margin-bottom: 0.85rem;
+  border-radius: 4px;
+  padding: 0.58rem 0.78rem;
+  margin-bottom: 0.72rem;
   min-width: 0;
   max-width: 100%;
   font-family: var(--font-sans);
@@ -429,8 +564,7 @@
   gap: 0.5rem;
 }
 
-.ve-preflight-left,
-.ve-preflight-right {
+.ve-preflight-left {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -441,7 +575,7 @@
 
 .ve-preflight-badge {
   display: inline-block;
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -472,163 +606,26 @@
 }
 
 .ve-preflight-list {
-  margin: 0.55rem 0 0 1.15rem;
+  margin: 0.45rem 0 0 1.15rem;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.28rem;
-  font-size: 0.81rem;
-  line-height: 1.45;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  line-height: 1.44;
   color: var(--text-main);
 }
 
-/* Studio Two-Column Split (Clips Queue + Stage Monitor) */
-.ve-studio-grid {
-  display: grid;
-  grid-template-columns: 255px minmax(0, 1fr);
-  gap: 0.85rem;
-  align-items: stretch;
-  margin-bottom: 0.85rem;
-}
-
-.ve-clips-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: 3px;
-  padding: 0.72rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  min-width: 0;
-}
-
-.ve-card-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.4rem;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.ve-card-title {
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--brand-navy);
-  margin: 0;
-}
-
-.ve-clip-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  max-height: 270px;
-  overflow-y: auto;
-  padding: 0;
-  margin: 0;
-  flex: 1 1 auto;
-}
-
-.ve-clip-empty {
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  text-align: center;
-  padding: 1.4rem 0.5rem;
-  border: 1px dashed var(--border-subtle);
-  border-radius: 3px;
-  background: var(--bg-ivory);
-}
-
-.ve-clip-item {
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-ivory);
-  border-radius: 3px;
-  padding: 0.46rem 0.52rem;
-  cursor: pointer;
-  transition: border-color 0.14s ease, background-color 0.14s ease;
-}
-
-.ve-clip-item:hover {
-  border-color: var(--brand-navy);
-}
-
-.ve-clip-item.is-selected {
-  border-color: var(--brand-navy);
-  border-left: 4px solid var(--accent-red);
-  background: var(--bg-paper-deep);
-}
-
-.ve-clip-item.is-dragging {
-  opacity: 0.5;
-}
-
-.ve-clip-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem;
-  margin-bottom: 0.18rem;
-}
-
-.ve-clip-name {
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--brand-navy);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.ve-clip-meta {
-  font-family: monospace;
-  font-size: 0.72rem;
-  color: var(--text-muted);
-  margin-bottom: 0.32rem;
-}
-
-.ve-clip-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.ve-clips-footer {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  padding-top: 0.45rem;
-  border-top: 1px solid var(--border-subtle);
-}
-
-.ve-summary-line {
-  font-family: monospace;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--brand-navy);
-}
-
-.ve-summary-sub {
-  font-family: var(--font-sans);
-  font-size: 0.74rem;
-  color: var(--accent-red);
-  font-weight: 700;
-}
-
-/* Stage Monitor Card */
+/* Full-Width Video Stage Card */
 .ve-stage-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
-  border-radius: 3px;
-  padding: 0.65rem;
+  border-radius: 4px;
+  padding: 0.6rem;
+  margin-bottom: 0.72rem;
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.5rem;
   min-width: 0;
 }
 
@@ -637,30 +634,101 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
-.ve-clip-spec-pill {
-  font-family: monospace;
+.ve-hud-left,
+.ve-hud-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ve-pf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-family: var(--font-sans);
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--brand-navy);
   background: var(--bg-paper);
   border: 1px solid var(--border-subtle);
-  padding: 0.24rem 0.55rem;
-  border-radius: 3px;
+  padding: 0.24rem 0.58rem;
+  border-radius: 999px;
+  cursor: pointer;
   max-width: 100%;
+  min-width: 0;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ve-pf-chip:hover {
+  border-color: var(--brand-navy);
+  background: var(--bg-paper-deep);
+}
+
+.ve-pf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1B5E3A;
+  flex: 0 0 auto;
+}
+
+.ve-pf-dot.is-warn {
+  background: #B45309;
+}
+
+.ve-pf-dot.is-danger {
+  background: #9B1B20;
+}
+
+.ve-pf-chip-text {
+  font-family: monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ve-pf-chip-state {
+  font-weight: 800;
+  color: #164E30;
+  padding-left: 0.35rem;
+  border-left: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.ve-pf-chip.is-warn .ve-pf-chip-state {
+  color: #9A4104;
+}
+
+.ve-pf-chip.is-danger .ve-pf-chip-state {
+  color: #9B1B20;
+}
+
+.ve-kept-pill {
+  font-family: monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  background: #FDF2F2;
+  border: 1px solid #E9CACA;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
   white-space: nowrap;
 }
 
 .ve-stage-frame {
   position: relative;
   width: 100%;
-  height: 360px;
+  height: 390px;
   background: #11151E;
-  border-radius: 3px;
+  border-radius: 4px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -690,9 +758,14 @@
   text-align: center;
   padding: 1.5rem;
   background: rgba(250, 246, 240, 0.96);
-  border: 2px dashed var(--brand-navy);
-  border-radius: 3px;
-  gap: 0.6rem;
+  border: 2px dashed rgba(27, 42, 74, 0.45);
+  border-radius: 4px;
+  gap: 0.55rem;
+}
+
+.ve-drop-icon {
+  color: var(--brand-navy);
+  opacity: 0.85;
 }
 
 .ve-drop-title {
@@ -715,6 +788,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
   gap: 0.55rem;
   margin-top: 0.25rem;
 }
@@ -743,24 +817,74 @@
   text-align: center;
 }
 
-/* Transport Controls Row */
+/* Single-Row Cinema Transport Bar */
 .ve-transport-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  padding: 0.45rem 0.55rem;
+  padding: 0.38rem 0.55rem;
   background: var(--bg-paper);
   border: 1px solid var(--border-subtle);
-  border-radius: 3px;
+  border-radius: 4px;
 }
 
-.ve-tr-group {
+.ve-tr-left,
+.ve-tr-right {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.28rem;
+  gap: 0.32rem;
+}
+
+.ve-tr-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ve-tr-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--brand-navy);
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.ve-tr-icon-btn:hover:not(:disabled) {
+  background: var(--bg-card);
+  border-color: var(--border-subtle);
+}
+
+.ve-tr-icon-btn.is-sm {
+  width: 26px;
+  height: 26px;
+}
+
+.ve-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 32px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid var(--brand-navy);
+  background: var(--brand-navy);
+  color: var(--bg-card);
+  cursor: pointer;
+  transition: background-color 0.14s ease, transform 0.1s ease;
+}
+
+.ve-play-btn:hover:not(:disabled) {
+  background: #131F38;
 }
 
 .ve-timecode {
@@ -768,12 +892,288 @@
   font-size: 0.84rem;
   font-weight: 800;
   color: var(--brand-navy);
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  padding: 0.24rem 0.55rem;
-  border-radius: 3px;
+  letter-spacing: 0.01em;
 }
 
+.ve-speed-pill {
+  font-family: Consolas, ui-monospace, monospace;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--brand-navy);
+  background: var(--bg-card);
+  border: 1px solid #C8BFAF;
+  border-radius: 999px;
+  padding: 0.22rem 0.56rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ve-speed-pill:hover:not(:disabled) {
+  background: var(--bg-paper-deep);
+  border-color: var(--brand-navy);
+}
+
+.ve-vol-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ve-vol-range {
+  width: 76px;
+  accent-color: var(--brand-navy);
+  cursor: pointer;
+}
+
+/* Precision Timeline & Lean Cutting Bar */
+.ve-timeline-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 0.65rem 0.72rem;
+  margin-bottom: 0.72rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ve-cut-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.ve-cut-actions,
+.ve-timeline-opts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.36rem;
+}
+
+.ve-zoom-pill {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-paper);
+  border: 1px solid #C8BFAF;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.ve-zoom-step,
+.ve-zoom-fit-btn {
+  font-family: Consolas, ui-monospace, monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: transparent;
+  border: none;
+  color: var(--brand-navy);
+  padding: 0.28rem 0.5rem;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.ve-zoom-step:hover:not(:disabled),
+.ve-zoom-fit-btn:hover:not(:disabled) {
+  background: var(--bg-paper-deep);
+}
+
+.ve-zoom-fit-btn {
+  border-left: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
+  min-width: 44px;
+  text-align: center;
+}
+
+.ve-tl-opts-wrap {
+  position: relative;
+}
+
+.ve-tl-opts-pop {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 50;
+  min-width: 215px;
+  background: var(--bg-card);
+  border: 1px solid var(--brand-navy);
+  border-radius: 4px;
+  padding: 0.6rem 0.72rem;
+  box-shadow: 0 10px 24px rgba(27, 42, 74, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ve-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
+.ve-check input {
+  accent-color: var(--brand-navy);
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.ve-timeline-canvas-wrap {
+  width: 100%;
+  height: 152px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--bg-paper);
+}
+
+#timeline-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.ve-timeline-scroll {
+  width: 100%;
+  margin-top: 0.35rem;
+  accent-color: var(--brand-navy);
+  cursor: pointer;
+}
+
+/* Contextual Horizontal Clip Strip (2+ clips) */
+.ve-clips-strip-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 0.65rem 0.72rem;
+  margin-bottom: 0.72rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ve-clips-strip-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.ve-clips-strip-left,
+.ve-clips-strip-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.ve-card-title {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--brand-navy);
+  margin: 0;
+}
+
+.ve-summary-line {
+  font-family: monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+}
+
+.ve-summary-sub {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  color: var(--accent-red);
+  font-weight: 700;
+}
+
+.ve-clip-list {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0 0 0.2rem;
+  margin: 0;
+}
+
+.ve-clip-empty {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding: 0.65rem 0.9rem;
+}
+
+.ve-clip-item {
+  flex: 0 0 210px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-ivory);
+  border-radius: 4px;
+  padding: 0.45rem 0.55rem;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ve-clip-item:hover {
+  border-color: var(--brand-navy);
+}
+
+.ve-clip-item.is-selected {
+  border-color: var(--brand-navy);
+  border-left: 4px solid var(--accent-red);
+  background: var(--bg-paper-deep);
+}
+
+.ve-clip-item.is-dragging {
+  opacity: 0.5;
+}
+
+.ve-clip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 0.16rem;
+}
+
+.ve-clip-name {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ve-clip-meta {
+  font-family: monospace;
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.ve-clip-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Studio Inputs & Drawers */
 .ve-select-compact,
 .ve-select,
 .ve-input-num {
@@ -796,104 +1196,13 @@
   text-overflow: ellipsis;
 }
 
-.ve-select-compact {
-  font-size: 0.78rem;
-  padding: 0.24rem 0.4rem;
-}
-
-.ve-vol-range {
-  width: 78px;
-  accent-color: var(--brand-navy);
-  cursor: pointer;
-}
-
-/* Timeline Section */
-.ve-timeline-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: 3px;
-  padding: 0.72rem;
-  margin-bottom: 0.85rem;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.ve-cut-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-bottom: 0.6rem;
-}
-
-.ve-cut-actions,
-.ve-timeline-opts {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.38rem;
-}
-
-.ve-check {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--text-main);
-  cursor: pointer;
-  user-select: none;
-}
-
-.ve-check input {
-  accent-color: var(--brand-navy);
-  width: 15px;
-  height: 15px;
-  cursor: pointer;
-}
-
-.ve-zoom-readout {
-  font-family: monospace;
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--brand-navy);
-  min-width: 36px;
-  text-align: center;
-}
-
-.ve-timeline-canvas-wrap {
-  width: 100%;
-  height: 156px;
-  border: 1px solid var(--border-subtle);
-  border-radius: 3px;
-  overflow: hidden;
-  background: var(--bg-paper);
-}
-
-#timeline-canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-  touch-action: none;
-}
-
-.ve-timeline-scroll {
-  width: 100%;
-  margin-top: 0.35rem;
-  accent-color: var(--brand-navy);
-  cursor: pointer;
-}
-
-/* Collapsible Panels (Enhance Studio, Export Studio, Shortcuts) */
 .ve-drawer-panel {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-top: 3px solid var(--accent-red);
-  border-radius: 3px;
-  padding: 0.95rem 1.05rem;
-  margin-bottom: 0.85rem;
+  border-radius: 4px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.72rem;
   min-width: 0;
   max-width: 100%;
   overflow-x: hidden;
@@ -905,14 +1214,14 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.6rem;
-  padding-bottom: 0.65rem;
-  margin-bottom: 0.85rem;
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.8rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .ve-drawer-title {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 700;
   color: var(--brand-navy);
   margin: 0;
@@ -926,9 +1235,9 @@
   gap: 0.6rem;
   background: var(--bg-paper);
   border: 1px solid var(--border-subtle);
-  padding: 0.6rem 0.75rem;
+  padding: 0.58rem 0.72rem;
   border-radius: 3px;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.8rem;
 }
 
 .ve-preset-left,
@@ -946,14 +1255,14 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   border-bottom: 2px solid var(--border-subtle);
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.85rem;
 }
 
 .ve-tab-btn {
   font-family: var(--font-sans);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  padding: 0.5rem 0.9rem;
+  padding: 0.46rem 0.85rem;
   border: 1px solid transparent;
   border-bottom: none;
   background: transparent;
@@ -979,7 +1288,7 @@
 .ve-fields-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem 1.15rem;
+  gap: 0.8rem 1.05rem;
 }
 
 .ve-field-box {
@@ -989,7 +1298,7 @@
   padding: 0.65rem 0.75rem;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.48rem;
   min-width: 0;
   max-width: 100%;
 }
@@ -1058,7 +1367,6 @@
   color: var(--text-muted);
 }
 
-/* Segmented 3-Way Sound Switcher & Text Overlay Studio */
 .ve-seg-group {
   display: inline-flex;
   flex-wrap: wrap;
@@ -1070,10 +1378,10 @@
 
 .ve-seg-label {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: var(--text-muted);
-  margin-right: 0.12rem;
+  margin-right: 0.1rem;
 }
 
 .ve-audio-pill {
@@ -1095,7 +1403,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.8rem;
 }
 
 .ve-text-chip {
@@ -1131,7 +1439,7 @@
   color: var(--text-muted);
   background: var(--bg-ivory);
   border: 1px dashed var(--border-subtle);
-  padding: 0.75rem;
+  padding: 0.72rem;
   border-radius: 3px;
 }
 
@@ -1390,14 +1698,6 @@
 
 /* Responsive Breakpoints */
 @media (max-width: 900px) {
-  .ve-studio-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .ve-clip-list {
-    max-height: 180px;
-  }
-
   .ve-stage-frame {
     height: 300px;
   }
@@ -1410,7 +1710,32 @@
 
 @media (max-width: 560px) {
   .ve-workspace {
-    padding: 0.68rem;
+    padding: 0.62rem;
+  }
+
+  .ve-studio-tabs {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .ve-studio-tab {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0.32rem 0.38rem;
+    font-size: 0.74rem;
+  }
+
+  .ve-stage-frame {
+    height: 225px;
+  }
+
+  .ve-transport-bar {
+    gap: 0.35rem;
+  }
+
+  .ve-vol-range {
+    width: 58px;
   }
 
   .ve-drawer-panel {
@@ -1430,10 +1755,6 @@
     min-width: 0;
   }
 
-  .ve-stage-frame {
-    height: 230px;
-  }
-
   .ve-slider-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.2rem;
@@ -1444,8 +1765,8 @@
   }
 
   .ve-btn {
-    font-size: 0.78rem;
-    padding: 0.38rem 0.62rem;
+    font-size: 0.76rem;
+    padding: 0.36rem 0.58rem;
     white-space: normal;
     text-align: center;
   }

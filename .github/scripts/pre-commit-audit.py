@@ -37,6 +37,7 @@ VALID_ROUTE_PREFIXES = (
     "/cheatsheet",
     "/scrum-cheatsheet",
     "/go/",
+    "/mcp",
 )
 
 MIME_TOKENS = (
@@ -152,7 +153,7 @@ def main() -> int:
             elif clean.startswith("/"):
                 p = unquote(clean.lstrip("/"))
                 exists = (
-                    clean in ("/go/paperback", "/go/hardcover", "/go/kindle")
+                    clean in ("/go/paperback", "/go/hardcover", "/go/kindle", "/mcp")
                     or (p == "" and (ROOT / "index.html").is_file())
                     or (ROOT / p).is_file()
                     or (ROOT / p / "index.html").is_file()
