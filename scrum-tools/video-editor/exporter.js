@@ -156,6 +156,55 @@
     };
   }
 
+  async function probeAudioFile(file) {
+    var objUrl = URL.createObjectURL(file);
+    var a = document.createElement('audio');
+    a.preload = 'metadata';
+
+    var metaDur = await new Promise(function (resolve, reject) {
+      var settled = false;
+      var timer = setTimeout(function () {
+        if (!settled) { settled = true; reject(new Error('Timeout loading audio metadata')); }
+      }, 10000);
+      a.onloadedmetadata = function () {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        resolve(isFinite(a.duration) && a.duration > 0 ? a.duration : 0);
+      };
+      a.onerror = function () {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        reject(new Error('Browser cannot decode this audio file'));
+      };
+      a.src = objUrl;
+    });
+
+    var dur = metaDur;
+    if (!dur) {
+      var OfflineCtx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+      if (OfflineCtx) {
+        try {
+          var ctx = new OfflineCtx(1, 1024, 44100);
+          var buf = await ctx.decodeAudioData(await file.arrayBuffer());
+          dur = buf.duration || 0;
+        } catch (_) {}
+      }
+    }
+    if (!dur || dur <= 0) {
+      try { URL.revokeObjectURL(objUrl); } catch (_) {}
+      throw new Error('Could not read audio duration');
+    }
+
+    return {
+      objectUrl: objUrl,
+      duration: dur,
+      name: file.name || 'audio-track.wav',
+      sizeBytes: file.size || 0
+    };
+  }
+
   async function extractWaveform(clip, onWaveform, cancelCheck) {
     if (!clip.file || clip.sizeBytes > 240 * 1024 * 1024 || !clip.info.hasAudio) {
       return;
@@ -325,6 +374,12 @@
     var enh = opts.enhancement;
     if (enh && M.isEnhancementActive(enh)) {
       return { ok: false, reasonKey: 'compatFiltersNeedExact' };
+    }
+    if (opts.extraAudio && opts.extraAudio.file && opts.extraAudio.mode !== 'video') {
+      return { ok: false, reasonKey: 'compatAudioOverlayNeedExact' };
+    }
+    if (opts.textOverlays && opts.textOverlays.length > 0) {
+      return { ok: false, reasonKey: 'compatTextOverlayNeedExact' };
     }
     var targetClips = (opts.scope === 'current' && opts.currentClipId)
       ? clips.filter(function (c) { return c.id === opts.currentClipId; })
@@ -663,10 +718,14 @@
       totalOutDur = Math.max(totalOutDur, plan[i].outEnd);
     }
 
+    var extraAudioArg = options.extraAudio && options.extraAudio.file && options.extraAudio.mode !== 'video'
+      ? Object.assign({}, options.extraAudio, { timeBaseOffset: options.overlayTimeBase || 0 })
+      : null;
+
     if (progressCb) progressCb(0.03, 'stageAudio');
     var masterAudio = await F.renderMasterAudioBuffer(plan, settings, {
       fadeDuration: options.fadeDuration || 0.5
-    }, sampleRate);
+    }, sampleRate, extraAudioArg);
     if (cancelCheck && cancelCheck()) throw new ExportCancelledError();
 
     // Optional Pass 1: Motion analysis per segment if stabilization is enabled
@@ -712,7 +771,7 @@
 
       var backend = await detectExactEncoderBackend(outW, outH, fps, vBitrate);
       if (backend.container === 'mediarecorder') {
-        return await exportViaMediaRecorder(plan, masterAudio, outW, outH, fps, vBitrate, settings, totalOutDur, getSeekVideo, progressCb, cancelCheck);
+        return await exportViaMediaRecorder(plan, masterAudio, outW, outH, fps, vBitrate, settings, totalOutDur, getSeekVideo, progressCb, cancelCheck, options);
       }
 
       // Check audio encoder support for container (AAC or Opus fallback on Linux MP4)
@@ -850,6 +909,10 @@
           outCtx.restore();
         }
 
+        if (options.textOverlays && options.textOverlays.length) {
+          F.drawTextOverlays(outCtx, outW, outH, options.textOverlays, (options.overlayTimeBase || 0) + outT);
+        }
+
         var vf = new VideoFrame(outCanvas, {
           timestamp: Math.round((f * 1000000) / fps),
           duration: Math.round(1000000 / fps)
@@ -922,7 +985,7 @@
   }
 
   // Real-time fallback for browsers without WebCodecs VideoEncoder
-  async function exportViaMediaRecorder(plan, masterAudio, outW, outH, fps, vBitrate, settings, totalOutDur, getSeekVideo, progressCb, cancelCheck) {
+  async function exportViaMediaRecorder(plan, masterAudio, outW, outH, fps, vBitrate, settings, totalOutDur, getSeekVideo, progressCb, cancelCheck, options) {
     var outCanvas = document.createElement('canvas');
     outCanvas.width = outW;
     outCanvas.height = outH;
@@ -970,6 +1033,9 @@
           await F.seekVideoTo(vEl, M.clamp(seg.srcStart + localOffset, 0, seg.clip.info.duration - 0.005));
           var rendered = F.drawSourceToBuffer(vEl, seg.clip.info.width, seg.clip.info.height, outW, outH, settings, null, false);
           outCtx.drawImage(rendered, 0, 0, outW, outH);
+          if (options && options.textOverlays && options.textOverlays.length) {
+            F.drawTextOverlays(outCtx, outW, outH, options.textOverlays, (options.overlayTimeBase || 0) + outT);
+          }
           break;
         }
       }
@@ -1001,7 +1067,7 @@
     };
   }
 
-  function exportStillFrame(videoEl, clip, settings, format) {
+  function exportStillFrame(videoEl, clip, settings, format, textOverlays, overlayTimeSec) {
     if (!videoEl || !clip) return null;
     var srcW = videoEl.videoWidth || clip.info.width;
     var srcH = videoEl.videoHeight || clip.info.height;
@@ -1012,6 +1078,9 @@
     var ctx = c.getContext('2d');
     var rendered = F.drawSourceToBuffer(videoEl, srcW, srcH, dims.width, dims.height, settings, null, false);
     ctx.drawImage(rendered, 0, 0, dims.width, dims.height);
+    if (textOverlays && textOverlays.length) {
+      F.drawTextOverlays(ctx, dims.width, dims.height, textOverlays, overlayTimeSec || 0);
+    }
 
     var fmt = format === 'jpeg' ? 'image/jpeg' : 'image/png';
     var ext = format === 'jpeg' ? 'jpg' : 'png';
@@ -1064,9 +1133,12 @@
     var plan = collectExportPlan(clips, options);
     if (!plan.length) throw new Error('No kept segments');
     var sr = 48000;
+    var extraAudioArg = options.extraAudio && options.extraAudio.file && options.extraAudio.mode !== 'video'
+      ? Object.assign({}, options.extraAudio, { timeBaseOffset: options.overlayTimeBase || 0 })
+      : null;
     var audioBuf = await F.renderMasterAudioBuffer(plan, options.enhancement || M.defaultEnhancements(), {
       fadeDuration: options.fadeDuration || 0.5
-    }, sr);
+    }, sr, extraAudioArg);
     if (!audioBuf) throw new Error('No audio available');
     var totalDur = plan[plan.length - 1].outEnd;
     return {
@@ -1112,6 +1184,7 @@
     LosslessIncompatibleError: LosslessIncompatibleError,
     ExportCancelledError: ExportCancelledError,
     probeVideoFile: probeVideoFile,
+    probeAudioFile: probeAudioFile,
     extractWaveform: extractWaveform,
     extractThumbnails: extractThumbnails,
     collectExportPlan: collectExportPlan,

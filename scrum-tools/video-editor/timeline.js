@@ -15,6 +15,7 @@
     this.zoom = 1.0;
     this.viewStart = 0.0;
     this.snapEnabled = true;
+    this.textOverlays = [];
 
     this.dragMode = 'none'; // 'none' | 'scrub' | 'boundary' | 'trim_left' | 'trim_right'
     this.dragBoundaryIndex = -1;
@@ -239,6 +240,11 @@
 
   TimelineComponent.prototype.setSnapEnabled = function (enabled) {
     this.snapEnabled = Boolean(enabled);
+  };
+
+  TimelineComponent.prototype.setTextOverlays = function (list) {
+    this.textOverlays = Array.isArray(list) ? list : [];
+    this.draw();
   };
 
   TimelineComponent.prototype._syncScrollbar = function () {
@@ -664,6 +670,22 @@
       ctx.moveTo(pex, rect.top);
       ctx.lineTo(pex, rect.bottom);
       ctx.stroke();
+    }
+
+    if (this.textOverlays && this.textOverlays.length) {
+      for (var ti = 0; ti < this.textOverlays.length; ti++) {
+        var ov = this.textOverlays[ti];
+        if (!ov || ov.end <= viewStart || ov.start >= viewEnd) continue;
+        var ox0 = M.clamp(this._timeToX(Math.max(0, ov.start)), rect.left, rect.right);
+        var ox1 = M.clamp(this._timeToX(Math.min(dur, ov.end)), rect.left, rect.right);
+        var ow = ox1 - ox0;
+        if (ow >= 2) {
+          ctx.fillStyle = 'rgba(27, 42, 74, 0.86)';
+          ctx.fillRect(ox0, rect.bottom - 10, ow, 8);
+          ctx.fillStyle = '#9B1B20';
+          ctx.fillRect(ox0, rect.bottom - 10, Math.min(4, ow), 8);
+        }
+      }
     }
 
     ctx.restore();

@@ -19,7 +19,7 @@
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
-  <link rel="stylesheet" href="./video-editor.css?v=20261215a">
+  <link rel="stylesheet" href="./video-editor.css?v=20261215c">
 
   <script type="application/ld+json">
   {
@@ -96,10 +96,12 @@
           </div>
         </div>
 
-        <!-- Hidden video decoder & file inputs -->
+        <!-- Hidden video decoder, extra audio & file inputs -->
         <video id="master-video" class="ve-hidden-video" playsinline preload="auto"></video>
+        <audio id="extra-audio" class="ve-hidden-video" preload="auto"></audio>
         <input type="file" id="file-input-open" class="ve-file-input" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mp4,.mov,.m4v,.webm,.mkv" multiple>
         <input type="file" id="file-input-add" class="ve-file-input" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mp4,.mov,.m4v,.webm,.mkv" multiple>
+        <input type="file" id="file-input-audio" class="ve-file-input" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac,.webm">
 
         <section class="ve-workspace" aria-label="Local Browser Video Editor Workspace">
           <!-- Top Toolbar -->
@@ -130,6 +132,20 @@
                 <button type="button" class="ve-help-btn" data-help="h_snapshot" aria-expanded="false" aria-label="Help: Save Frame">?</button>
               </span>
               <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-toggle-audio-track" aria-pressed="false" aria-expanded="false" disabled>
+                  <span id="lbl-btn-audio-track">Audio Track</span>
+                  <span class="ve-active-badge is-hidden" id="badge-audio-active">Active</span>
+                </button>
+                <button type="button" class="ve-help-btn" data-help="h_audio_track_toggle" aria-expanded="false" aria-label="Help: Extra Audio Track">?</button>
+              </span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-toggle-text" aria-pressed="false" aria-expanded="false" disabled>
+                  <span id="lbl-btn-text">Text &amp; Titles</span>
+                  <span class="ve-active-badge is-hidden" id="badge-text-count">0</span>
+                </button>
+                <button type="button" class="ve-help-btn" data-help="h_text_toggle" aria-expanded="false" aria-label="Help: Animated Text & Titles">?</button>
+              </span>
+              <span class="ve-ctl-group">
                 <button type="button" class="ve-btn" id="btn-toggle-enhance" aria-pressed="false" aria-expanded="false" disabled>
                   <span id="lbl-btn-enhance">Enhance &amp; Restore</span>
                   <span class="ve-active-badge is-hidden" id="badge-enhance-active">Active</span>
@@ -141,6 +157,22 @@
                 <button type="button" class="ve-help-btn" data-help="h_export_toggle" aria-expanded="false" aria-label="Help: Export Video">?</button>
               </span>
             </div>
+          </div>
+
+          <!-- Instant Pre-Flight File & System Check -->
+          <div class="ve-preflight is-hidden" id="ve-preflight-bar" role="status" aria-live="polite">
+            <div class="ve-preflight-head">
+              <div class="ve-preflight-left">
+                <span class="ve-preflight-badge" id="pf-badge">OK</span>
+                <strong class="ve-preflight-title" id="pf-title">Pre-flight check</strong>
+                <span class="ve-preflight-specs" id="pf-specs"></span>
+              </div>
+              <div class="ve-preflight-right">
+                <button type="button" class="ve-btn is-xs" id="btn-pf-details" aria-expanded="false">Details</button>
+                <button type="button" class="ve-help-btn" data-help="h_preflight" aria-expanded="false" aria-label="Help: Pre-flight check">?</button>
+              </div>
+            </div>
+            <ul class="ve-preflight-list is-hidden" id="pf-list"></ul>
           </div>
 
           <!-- Two-Column Studio: Clips Queue & Live Stage -->
@@ -169,6 +201,13 @@
             <div class="ve-stage-card">
               <div class="ve-stage-hud">
                 <span class="ve-clip-spec-pill" id="stage-spec-pill">100% Local &middot; MP4 / MOV / WebM</span>
+                <span class="ve-seg-group is-hidden" id="stage-sound-switch" role="group" aria-label="Audio Source Switch">
+                  <span class="ve-seg-label" id="lbl-stage-sound-switch">Sound:</span>
+                  <button type="button" class="ve-btn is-sm is-active" id="btn-q-snd-video" aria-pressed="true">Video</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-q-snd-extra" aria-pressed="false">Audio</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-q-snd-mix" aria-pressed="false">Mix</button>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_switch" aria-expanded="false" aria-label="Help: Switch Sound Source">?</button>
+                </span>
                 <span class="ve-ctl-group">
                   <button type="button" class="ve-btn is-sm" id="btn-split-preview" aria-pressed="false" disabled>Before / After Split</button>
                   <button type="button" class="ve-help-btn" data-help="h_stage_split" aria-expanded="false" aria-label="Help: Before After Split">?</button>
@@ -287,6 +326,183 @@
             </div>
             <input type="range" class="ve-timeline-scroll is-hidden" id="timeline-scroll" min="0" max="10000" value="0" aria-label="Scroll zoomed timeline">
           </div>
+
+          <!-- Extra Audio Track & Sound Switch Studio Panel -->
+          <section class="ve-drawer-panel is-hidden" id="panel-audio-track" aria-label="Extra Audio Track and Sound Switch">
+            <div class="ve-drawer-head">
+              <h2 class="ve-drawer-title" id="ui-audio-track-title">Audio Track &amp; Sound Switch</h2>
+              <button type="button" class="ve-btn is-sm" id="btn-audio-close">Close</button>
+            </div>
+
+            <div class="ve-fields-grid">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-audio-file-group">Extra Audio File (MP3 / WAV / M4A)</span>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_upload" aria-expanded="false" aria-label="Help: Load Extra Audio">?</button>
+                </div>
+                <div class="ve-audio-pill is-hidden" id="audio-track-pill"></div>
+                <div class="ve-row-wrap">
+                  <button type="button" class="ve-btn is-sm is-primary" id="btn-audio-load">Choose Audio</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-audio-demo">12s Demo Music</button>
+                  <button type="button" class="ve-btn is-sm is-danger" id="btn-audio-remove" disabled>Remove</button>
+                </div>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-audio-switch-group">Active Sound Source</span>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_switch" aria-expanded="false" aria-label="Help: Switch Sound Source">?</button>
+                </div>
+                <div class="ve-seg-group" id="panel-sound-switch" role="group" aria-label="Sound Source Mode">
+                  <button type="button" class="ve-btn is-sm is-active" id="btn-snd-video" aria-pressed="true">Video Sound</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-snd-extra" aria-pressed="false">Extra Audio</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-snd-mix" aria-pressed="false">Mix Both</button>
+                </div>
+                <label class="ve-slider-row">
+                  <span id="lbl-mix-video">Video Volume</span>
+                  <input type="range" id="rng-mix-video" min="0" max="150" step="5" value="100">
+                  <span class="ve-val-badge" id="val-mix-video">100%</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-mix-extra">Extra Audio Volume</span>
+                  <input type="range" id="rng-mix-extra" min="0" max="150" step="5" value="85">
+                  <span class="ve-val-badge" id="val-mix-extra">85%</span>
+                </label>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-audio-timing-group">Timing, Loop &amp; Audio Fades</span>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_timing" aria-expanded="false" aria-label="Help: Audio Timing and Fades">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <label class="ve-mini-field">
+                    <span id="lbl-audio-offset">Start at (s)</span>
+                    <input type="number" class="ve-input-num" id="num-audio-offset" min="0" max="36000" step="0.1" value="0">
+                  </label>
+                  <button type="button" class="ve-btn is-sm" id="btn-audio-offset-now">= Playhead</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <label class="ve-mini-field">
+                    <span id="lbl-audio-fi">Fade In (s)</span>
+                    <input type="number" class="ve-input-num" id="num-audio-fi" min="0" max="30" step="0.1" value="0.3">
+                  </label>
+                  <label class="ve-mini-field">
+                    <span id="lbl-audio-fo">Fade Out (s)</span>
+                    <input type="number" class="ve-input-num" id="num-audio-fo" min="0" max="30" step="0.1" value="0.5">
+                  </label>
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-audio-loop">
+                    <span id="lbl-audio-loop">Loop to end of video</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Animated Titles & Subtitles Studio Panel -->
+          <section class="ve-drawer-panel is-hidden" id="panel-text" aria-label="Animated Titles and Text Overlays">
+            <div class="ve-drawer-head">
+              <h2 class="ve-drawer-title" id="ui-text-title">Animated Titles &amp; Text Overlays</h2>
+              <div class="ve-ctl-group">
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm is-primary" id="btn-text-add">+ Title Here</button>
+                  <button type="button" class="ve-help-btn" data-help="h_text_add" aria-expanded="false" aria-label="Help: Add Text Overlay">?</button>
+                </span>
+                <button type="button" class="ve-btn is-sm is-danger" id="btn-text-del" disabled>Delete</button>
+                <button type="button" class="ve-btn is-sm" id="btn-text-close">Close</button>
+              </div>
+            </div>
+
+            <div class="ve-text-list" id="text-overlay-list"></div>
+
+            <div class="ve-fields-grid" id="text-editor-fields">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="inp-text-main">
+                    <span id="lbl-text-content-group">Text &amp; Time Range</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_text_add" aria-expanded="false" aria-label="Help: Text Content and Timing">?</button>
+                </div>
+                <textarea class="ve-textarea" id="inp-text-main" rows="2" maxlength="160" placeholder="Headline or speaker name"></textarea>
+                <input type="text" class="ve-textarea" id="inp-text-sub" maxlength="140" placeholder="Optional subtitle or role">
+                <div class="ve-row-wrap">
+                  <label class="ve-mini-field">
+                    <span id="lbl-text-start">From (s)</span>
+                    <input type="number" class="ve-input-num" id="num-text-start" min="0" max="36000" step="0.1" value="0">
+                  </label>
+                  <button type="button" class="ve-btn is-sm" id="btn-text-start-now">= Now</button>
+                  <label class="ve-mini-field">
+                    <span id="lbl-text-end">To (s)</span>
+                    <input type="number" class="ve-input-num" id="num-text-end" min="0.2" max="36000" step="0.1" value="3">
+                  </label>
+                  <button type="button" class="ve-btn is-sm" id="btn-text-end-now">= Now</button>
+                </div>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-text-anim">
+                    <span id="lbl-text-anim-group">Fade-In &amp; Fade-Out Animation</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_text_anim" aria-expanded="false" aria-label="Help: Text Animation">?</button>
+                </div>
+                <select class="ve-select" id="sel-text-anim">
+                  <option value="fade">Smooth Fade</option>
+                  <option value="slide_up">Slide Up + Fade</option>
+                  <option value="slide_left">Slide Sideways + Fade</option>
+                  <option value="zoom">Zoom-In + Fade</option>
+                  <option value="typewriter">Typewriter</option>
+                  <option value="none">Instant (no fade)</option>
+                </select>
+                <div class="ve-row-wrap">
+                  <label class="ve-mini-field">
+                    <span id="lbl-text-fi">Fade In (s)</span>
+                    <input type="number" class="ve-input-num" id="num-text-fi" min="0" max="5" step="0.05" value="0.5">
+                  </label>
+                  <label class="ve-mini-field">
+                    <span id="lbl-text-fo">Fade Out (s)</span>
+                    <input type="number" class="ve-input-num" id="num-text-fo" min="0" max="5" step="0.05" value="0.5">
+                  </label>
+                </div>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-text-style">
+                    <span id="lbl-text-style-group">Design, Position &amp; Size</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_text_style" aria-expanded="false" aria-label="Help: Text Design and Position">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-text-style">
+                    <option value="editorial_card">Dark Card</option>
+                    <option value="lower_third">Speaker Lower-Third</option>
+                    <option value="highlight_pill">Coral Highlight Badge</option>
+                    <option value="cinema_clean">Shadow Only (Clean)</option>
+                  </select>
+                  <select class="ve-select" id="sel-text-pos">
+                    <option value="bottom">Bottom Centre</option>
+                    <option value="lower_left">Bottom Left</option>
+                    <option value="center">Screen Centre</option>
+                    <option value="top">Top Centre</option>
+                  </select>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-text-size">
+                    <option value="sm">Small</option>
+                    <option value="md">Medium</option>
+                    <option value="lg">Large</option>
+                    <option value="xl">Extra Large</option>
+                  </select>
+                  <label class="ve-mini-field">
+                    <span id="lbl-text-color">Text Colour</span>
+                    <input type="color" class="ve-color-input" id="inp-text-color" value="#ffffff">
+                  </label>
+                </div>
+              </div>
+            </div>
+          </section>
 
           <!-- Enhance & Restoration Studio Panel -->
           <section class="ve-drawer-panel is-hidden" id="panel-enhance" aria-label="Image, Framing and Audio Restoration Studio">
@@ -768,12 +984,12 @@
   <script src="./vendor/mp4-muxer.min.js"></script>
   <script src="./vendor/webm-muxer.min.js"></script>
   <script src="./vendor/mp4box.all.min.js"></script>
-  <script src="./model.js"></script>
-  <script src="./filters.js"></script>
-  <script src="./timeline.js"></script>
-  <script src="./demo-generator.js"></script>
-  <script src="./exporter.js"></script>
-  <script src="./i18n.js"></script>
-  <script src="./app.js"></script>
+  <script src="./model.js?v=20261215c"></script>
+  <script src="./filters.js?v=20261215c"></script>
+  <script src="./timeline.js?v=20261215c"></script>
+  <script src="./demo-generator.js?v=20261215c"></script>
+  <script src="./exporter.js?v=20261215c"></script>
+  <script src="./i18n.js?v=20261215c"></script>
+  <script src="./app.js?v=20261215c"></script>
 </body>
 </html>

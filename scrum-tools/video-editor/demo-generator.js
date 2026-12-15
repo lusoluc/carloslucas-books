@@ -396,7 +396,85 @@
     });
   }
 
+  function generateDemoSoundtrackFile(lang) {
+    var fileMap = {
+      en: 'demo_background_music.wav',
+      de: 'hintergrundmusik_demo.wav',
+      es: 'musica_fondo_demo.wav',
+      pt: 'musica_fundo_demo.wav',
+      lt: 'fonine_muzika_demo.wav'
+    };
+    var fname = fileMap[lang] || fileMap.en;
+    var sr = 44100;
+    var dur = 12;
+    var numCh = 2;
+    var len = sr * dur;
+    var byteLen = 44 + len * numCh * 2;
+    var ab = new ArrayBuffer(byteLen);
+    var dv = new DataView(ab);
+
+    function writeStr(off, s) {
+      for (var i = 0; i < s.length; i++) dv.setUint8(off + i, s.charCodeAt(i));
+    }
+    writeStr(0, 'RIFF');
+    dv.setUint32(4, byteLen - 8, true);
+    writeStr(8, 'WAVE');
+    writeStr(12, 'fmt ');
+    dv.setUint32(16, 16, true);
+    dv.setUint16(20, 1, true);
+    dv.setUint16(22, numCh, true);
+    dv.setUint32(24, sr, true);
+    dv.setUint32(28, sr * numCh * 2, true);
+    dv.setUint16(32, numCh * 2, true);
+    dv.setUint16(34, 16, true);
+    writeStr(36, 'data');
+    dv.setUint32(40, len * numCh * 2, true);
+
+    // Warm 4-bar chord pad + gentle pluck beat (C - G - Am - F)
+    var chords = [
+      [261.63, 329.63, 392.00],
+      [196.00, 293.66, 392.00],
+      [220.00, 261.63, 329.63],
+      [174.61, 261.63, 349.23]
+    ];
+    var offset = 44;
+    for (var s = 0; s < len; s++) {
+      var t = s / sr;
+      var barIdx = Math.min(3, Math.floor(t / 3.0));
+      var ch = chords[barIdx];
+      var barT = t - barIdx * 3.0;
+      var envBar = Math.sin(Math.min(1, barT * 2.5) * Math.PI * 0.5) * Math.min(1, (3.0 - barT) * 3.5);
+      var masterFade = Math.min(1, t / 0.6) * Math.min(1, (dur - t) / 0.8);
+
+      var pad = (
+        Math.sin(2 * Math.PI * ch[0] * t) * 0.14 +
+        Math.sin(2 * Math.PI * ch[1] * t) * 0.11 +
+        Math.sin(2 * Math.PI * ch[2] * t) * 0.09
+      ) * envBar;
+
+      // Gentle rhythmic acoustic pulse every 0.5s
+      var beatPhase = t % 0.5;
+      var beatEnv = Math.exp(-beatPhase * 8.5);
+      var arpFreq = ch[Math.floor((t * 2) % 3)] * 2;
+      var pluck = Math.sin(2 * Math.PI * arpFreq * t) * 0.13 * beatEnv;
+
+      var stereoWidener = Math.sin(2 * Math.PI * 0.35 * t) * 0.03;
+      var l = (pad + pluck) * masterFade * (0.95 + stereoWidener);
+      var r = (pad + pluck) * masterFade * (0.95 - stereoWidener);
+
+      var il = Math.max(-1, Math.min(1, l));
+      var ir = Math.max(-1, Math.min(1, r));
+      dv.setInt16(offset, il < 0 ? il * 0x8000 : il * 0x7FFF, true);
+      dv.setInt16(offset + 2, ir < 0 ? ir * 0x8000 : ir * 0x7FFF, true);
+      offset += 4;
+    }
+
+    var blob = new Blob([ab], { type: 'audio/wav' });
+    return new File([blob], fname, { type: 'audio/wav' });
+  }
+
   ns.DemoGenerator = {
-    generateDemoClipFile: generateDemoClipFile
+    generateDemoClipFile: generateDemoClipFile,
+    generateDemoSoundtrackFile: generateDemoSoundtrackFile
   };
 })(window.CLVideoEditor = window.CLVideoEditor || {});

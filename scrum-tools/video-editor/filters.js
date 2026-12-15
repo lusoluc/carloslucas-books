@@ -295,6 +295,15 @@
       targetCtx.globalAlpha = fadeAlpha;
       targetCtx.drawImage(processed, 0, 0, outDims.width, outDims.height, dx, dy, dispW, dispH);
       targetCtx.restore();
+      if (opts.overlays && opts.overlays.length) {
+        targetCtx.save();
+        targetCtx.beginPath();
+        targetCtx.rect(dx, dy, dispW, dispH);
+        targetCtx.clip();
+        targetCtx.translate(dx, dy);
+        drawTextOverlays(targetCtx, dispW, dispH, opts.overlays, opts.overlayTimeSec || 0);
+        targetCtx.restore();
+      }
       return { left: dx, top: dy, width: dispW, height: dispH };
     }
 
@@ -323,6 +332,10 @@
     targetCtx.rect(splitX, dy, Math.max(0, dx + dispW - splitX), dispH);
     targetCtx.clip();
     targetCtx.drawImage(processed, 0, 0, outDims.width, outDims.height, dx, dy, dispW, dispH);
+    if (opts.overlays && opts.overlays.length) {
+      targetCtx.translate(dx, dy);
+      drawTextOverlays(targetCtx, dispW, dispH, opts.overlays, opts.overlayTimeSec || 0);
+    }
     targetCtx.restore();
 
     // Split line and handle
@@ -354,6 +367,188 @@
     targetCtx.restore();
 
     return { left: dx, top: dy, width: dispW, height: dispH };
+  }
+
+  function easeOutCubic(p) {
+    var inv = 1 - Math.max(0, Math.min(1, p));
+    return 1 - inv * inv * inv;
+  }
+
+  function wrapLinesForWidth(ctx, rawText, maxW) {
+    if (!rawText) return [];
+    var paras = String(rawText).split(/\r?\n/);
+    var out = [];
+    for (var pi = 0; pi < paras.length; pi++) {
+      var words = paras[pi].trim().split(/\s+/);
+      if (!words.length || (words.length === 1 && words[0] === '')) continue;
+      var line = words[0];
+      for (var wi = 1; wi < words.length; wi++) {
+        var test = line + ' ' + words[wi];
+        if (ctx.measureText(test).width <= maxW) {
+          line = test;
+        } else {
+          out.push(line);
+          line = words[wi];
+        }
+      }
+      out.push(line);
+    }
+    return out;
+  }
+
+  function drawTextOverlays(ctx, width, height, overlays, timeSec) {
+    if (!overlays || !overlays.length || width <= 0 || height <= 0) return;
+    var tNow = Number(timeSec) || 0;
+
+    for (var i = 0; i < overlays.length; i++) {
+      var ov = overlays[i];
+      if (!ov || (!ov.text && !ov.subtext)) continue;
+      if (tNow < ov.start || tNow > ov.end) continue;
+
+      var dur = Math.max(0.15, ov.end - ov.start);
+      var localT = tNow - ov.start;
+      var anim = ov.anim || 'fade';
+
+      var fIn = anim === 'none' ? 0 : Math.min(ov.fadeIn !== undefined ? ov.fadeIn : 0.5, dur * 0.45);
+      var fOut = anim === 'none' ? 0 : Math.min(ov.fadeOut !== undefined ? ov.fadeOut : 0.5, dur * 0.45);
+
+      var enterP = fIn > 0.01 ? easeOutCubic(Math.min(1, localT / fIn)) : 1;
+      var exitP = fOut > 0.01 ? easeOutCubic(Math.min(1, (dur - localT) / fOut)) : 1;
+      var alpha = Math.max(0, Math.min(1, Math.min(enterP, exitP)));
+      if (alpha <= 0.01) continue;
+
+      var sizeMult = ov.size === 'xl' ? 0.086 : (ov.size === 'lg' ? 0.068 : (ov.size === 'sm' ? 0.038 : 0.052));
+      var titlePx = Math.max(13, Math.round(height * sizeMult));
+      var subPx = Math.max(11, Math.round(titlePx * 0.62));
+      var maxTextW = Math.max(100, width * 0.8);
+
+      var mainRaw = ov.text || '';
+      var subRaw = ov.subtext || '';
+      if (anim === 'typewriter') {
+        var revDur = Math.max(0.35, Math.min(dur * 0.72, Math.max(0.45, fIn * 2.2)));
+        var charFrac = Math.min(1, localT / revDur);
+        var totalChars = mainRaw.length + subRaw.length;
+        var visibleChars = Math.max(1, Math.round(totalChars * charFrac));
+        mainRaw = mainRaw.slice(0, visibleChars);
+        var rem = Math.max(0, visibleChars - (ov.text || '').length);
+        subRaw = subRaw.slice(0, rem);
+      }
+
+      ctx.save();
+      ctx.font = '700 ' + titlePx + 'px Georgia, "Times New Roman", serif';
+      var titleLines = wrapLinesForWidth(ctx, mainRaw, maxTextW);
+      var maxWMeasured = 0;
+      for (var tl = 0; tl < titleLines.length; tl++) {
+        maxWMeasured = Math.max(maxWMeasured, ctx.measureText(titleLines[tl]).width);
+      }
+
+      ctx.font = '600 ' + subPx + 'px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      var subLines = wrapLinesForWidth(ctx, subRaw, maxTextW);
+      for (var sl = 0; sl < subLines.length; sl++) {
+        maxWMeasured = Math.max(maxWMeasured, ctx.measureText(subLines[sl]).width);
+      }
+
+      if (!titleLines.length && !subLines.length) {
+        ctx.restore();
+        continue;
+      }
+
+      var padX = Math.max(12, Math.round(titlePx * 0.75));
+      var padY = Math.max(8, Math.round(titlePx * 0.45));
+      var lineGap = Math.round(titlePx * 1.24);
+      var subGap = Math.round(subPx * 1.3);
+      var extraGap = titleLines.length && subLines.length ? Math.round(titlePx * 0.25) : 0;
+
+      var boxW = Math.min(width - 24, maxWMeasured + padX * 2);
+      var boxH = padY * 2 + titleLines.length * lineGap + subLines.length * subGap + extraGap;
+
+      var pos = ov.pos || 'bottom';
+      var centerAlign = pos !== 'lower_left';
+      var boxX = pos === 'lower_left' ? Math.round(width * 0.05) : Math.round((width - boxW) / 2);
+      var boxY = pos === 'top'
+        ? Math.round(height * 0.08)
+        : (pos === 'center'
+          ? Math.round((height - boxH) / 2)
+          : Math.round(height - boxH - height * 0.085));
+
+      var tx = 0;
+      var ty = 0;
+      var sc = 1;
+      if (anim === 'slide_up') {
+        var slideDist = Math.max(18, height * 0.09);
+        ty = (1 - enterP) * slideDist - (1 - exitP) * (slideDist * 0.35);
+      } else if (anim === 'slide_left') {
+        var slideX = Math.max(24, width * 0.14);
+        tx = (1 - enterP) * slideX - (1 - exitP) * (slideX * 0.4);
+      } else if (anim === 'zoom') {
+        sc = (0.82 + 0.18 * enterP) * (0.94 + 0.06 * exitP);
+      }
+
+      ctx.globalAlpha = alpha;
+      var pivX = boxX + boxW / 2;
+      var pivY = boxY + boxH / 2;
+      ctx.translate(pivX + tx, pivY + ty);
+      if (sc !== 1) ctx.scale(sc, sc);
+      ctx.translate(-pivX, -pivY);
+
+      var st = ov.style || 'editorial_card';
+      if (st === 'editorial_card') {
+        ctx.fillStyle = 'rgba(27, 42, 74, 0.9)';
+        roundRect(ctx, boxX, boxY, boxW, boxH, 5);
+        ctx.fill();
+        ctx.fillStyle = '#9B1B20';
+        ctx.fillRect(boxX, boxY, Math.max(4, Math.round(titlePx * 0.2)), boxH);
+      } else if (st === 'lower_third') {
+        ctx.fillStyle = 'rgba(14, 18, 28, 0.86)';
+        ctx.fillRect(boxX, boxY, boxW, boxH);
+        ctx.fillStyle = '#9B1B20';
+        ctx.fillRect(boxX, boxY, boxW, Math.max(3, Math.round(titlePx * 0.12)));
+      } else if (st === 'highlight_pill') {
+        ctx.fillStyle = 'rgba(250, 246, 240, 0.95)';
+        ctx.strokeStyle = '#1B2A4A';
+        ctx.lineWidth = 2;
+        roundRect(ctx, boxX, boxY, boxW, boxH, 5);
+        ctx.fill();
+        ctx.stroke();
+      }
+
+      var textCol = st === 'highlight_pill'
+        ? '#1B2A4A'
+        : (ov.color || '#FFFFFF');
+      var subCol = st === 'highlight_pill'
+        ? '#9B1B20'
+        : 'rgba(250, 246, 240, 0.92)';
+
+      if (st === 'cinema_clean') {
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.82)';
+        ctx.shadowBlur = Math.max(4, Math.round(titlePx * 0.3));
+        ctx.shadowOffsetY = 2;
+      }
+
+      ctx.textAlign = centerAlign ? 'center' : 'left';
+      ctx.textBaseline = 'middle';
+      var textX = centerAlign ? (boxX + boxW / 2) : (boxX + padX);
+      var curY = boxY + padY + lineGap * 0.5;
+
+      ctx.fillStyle = textCol;
+      ctx.font = '700 ' + titlePx + 'px Georgia, "Times New Roman", serif';
+      for (var k = 0; k < titleLines.length; k++) {
+        ctx.fillText(titleLines[k], textX, curY);
+        curY += lineGap;
+      }
+
+      if (subLines.length) {
+        curY = boxY + padY + titleLines.length * lineGap + extraGap + subGap * 0.5;
+        ctx.fillStyle = subCol;
+        ctx.font = '600 ' + subPx + 'px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        for (var m = 0; m < subLines.length; m++) {
+          ctx.fillText(subLines[m], textX, curY);
+          curY += subGap;
+        }
+      }
+
+      ctx.restore();
+    }
   }
 
   function drawSourceToBufferRaw(source, srcW, srcH, targetW, targetH, origSettings) {
@@ -607,8 +802,8 @@
     this.gain.gain.setValueAtTime(g, now);
   };
 
-  // Offline Audio Rendering across stitched clips & segments with DSP cleanup and transitions
-  async function renderMasterAudioBuffer(planSegments, settings, transitionOpts, sampleRate) {
+  // Offline Audio Rendering across stitched clips & segments + optional extra soundtrack track
+  async function renderMasterAudioBuffer(planSegments, settings, transitionOpts, sampleRate, extraAudioOpts) {
     var sr = sampleRate || 48000;
     var totalOutDur = 0;
     for (var i = 0; i < planSegments.length; i++) {
@@ -616,116 +811,197 @@
     }
     var totalFrames = Math.max(1, Math.ceil(totalOutDur * sr));
 
-    // Pre-decode audio from unique files referenced
-    var decodedByClipId = {};
     var AudioCtx = window.AudioContext || window.webkitAudioContext;
     var OfflineCtx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
     if (!AudioCtx || !OfflineCtx) return null;
 
     var helperCtx = new OfflineCtx(2, 1024, sr);
+    var decodedByClipId = {};
     var anyAudio = false;
-    for (var j = 0; j < planSegments.length; j++) {
-      var seg = planSegments[j];
-      if (decodedByClipId[seg.clip.id] !== undefined) {
-        if (decodedByClipId[seg.clip.id]) anyAudio = true;
-        continue;
-      }
-      if (!seg.clip.info.hasAudio || !seg.clip.file) {
-        decodedByClipId[seg.clip.id] = null;
-        continue;
-      }
-      try {
-        var ab = await seg.clip.file.arrayBuffer();
-        var buf = await helperCtx.decodeAudioData(ab);
-        decodedByClipId[seg.clip.id] = buf;
-        anyAudio = true;
-      } catch (_) {
-        decodedByClipId[seg.clip.id] = null;
+
+    var extraCfg = extraAudioOpts && extraAudioOpts.file && extraAudioOpts.mode !== 'video' ? extraAudioOpts : null;
+    var mixMode = extraCfg ? extraCfg.mode : 'video';
+
+    if (mixMode !== 'extra') {
+      for (var j = 0; j < planSegments.length; j++) {
+        var seg = planSegments[j];
+        if (decodedByClipId[seg.clip.id] !== undefined) {
+          if (decodedByClipId[seg.clip.id]) anyAudio = true;
+          continue;
+        }
+        if (!seg.clip.info.hasAudio || !seg.clip.file) {
+          decodedByClipId[seg.clip.id] = null;
+          continue;
+        }
+        try {
+          var ab = await seg.clip.file.arrayBuffer();
+          var buf = await helperCtx.decodeAudioData(ab);
+          decodedByClipId[seg.clip.id] = buf;
+          anyAudio = true;
+        } catch (_) {
+          decodedByClipId[seg.clip.id] = null;
+        }
       }
     }
 
-    if (!anyAudio || settings.audioMute) {
-      // Return silent stereo buffer if muted or no audio tracks
+    var extraBuf = null;
+    if (extraCfg && extraCfg.file) {
+      try {
+        var extraAb = await extraCfg.file.arrayBuffer();
+        extraBuf = await helperCtx.decodeAudioData(extraAb);
+      } catch (_) {
+        extraBuf = null;
+      }
+    }
+
+    var includeVideo = (mixMode !== 'extra') && anyAudio;
+    var includeExtra = Boolean(extraBuf) && (mixMode === 'extra' || mixMode === 'mix');
+
+    if ((!includeVideo && !includeExtra) || settings.audioMute) {
       var emptyCtx = new OfflineCtx(2, totalFrames, sr);
       return emptyCtx.startRendering();
     }
 
     var offline = new OfflineCtx(2, totalFrames, sr);
-    var hp = offline.createBiquadFilter();
-    hp.type = 'highpass';
-    hp.frequency.value = settings.audioDenoise === 'strong' ? 95 : (settings.audioDenoise === 'light' ? 75 : 10);
-
-    var lp = offline.createBiquadFilter();
-    lp.type = 'lowpass';
-    lp.frequency.value = settings.audioDenoise === 'strong' ? 9500 : (settings.audioDenoise === 'light' ? 14000 : 20000);
-
-    var pres = offline.createBiquadFilter();
-    pres.type = 'peaking';
-    pres.frequency.value = 2800;
-    pres.Q.value = 1.1;
-    pres.gain.value = settings.audioDenoise === 'strong' ? 3.5 : (settings.audioDenoise === 'light' ? 2.0 : 0);
-
-    var comp = offline.createDynamicsCompressor();
-    if (settings.audioNormalize) {
-      comp.threshold.value = -20;
-      comp.knee.value = 16;
-      comp.ratio.value = 4;
-      comp.attack.value = 0.005;
-      comp.release.value = 0.18;
-    } else {
-      comp.threshold.value = 0;
-      comp.ratio.value = 1;
-    }
-
     var masterGain = offline.createGain();
     var dbFactor = Math.pow(10, (settings.audioGain || 0) / 20);
     masterGain.gain.value = Math.min(3.5, dbFactor);
-
-    hp.connect(lp);
-    lp.connect(pres);
-    pres.connect(comp);
-    comp.connect(masterGain);
     masterGain.connect(offline.destination);
 
-    var fadeDur = transitionOpts.fadeDuration || 0.5;
-    for (var sIdx = 0; sIdx < planSegments.length; sIdx++) {
-      var item = planSegments[sIdx];
-      var srcBuf = decodedByClipId[item.clip.id];
-      if (!srcBuf) continue;
+    if (includeVideo) {
+      var hp = offline.createBiquadFilter();
+      hp.type = 'highpass';
+      hp.frequency.value = settings.audioDenoise === 'strong' ? 95 : (settings.audioDenoise === 'light' ? 75 : 10);
 
-      var srcNode = offline.createBufferSource();
-      srcNode.buffer = srcBuf;
-      var segGain = offline.createGain();
-      var sliceDur = Math.max(0.01, item.srcEnd - item.srcStart);
+      var lp = offline.createBiquadFilter();
+      lp.type = 'lowpass';
+      lp.frequency.value = settings.audioDenoise === 'strong' ? 9500 : (settings.audioDenoise === 'light' ? 14000 : 20000);
 
-      segGain.gain.setValueAtTime(1, item.outStart);
+      var pres = offline.createBiquadFilter();
+      pres.type = 'peaking';
+      pres.frequency.value = 2800;
+      pres.Q.value = 1.1;
+      pres.gain.value = settings.audioDenoise === 'strong' ? 3.5 : (settings.audioDenoise === 'light' ? 2.0 : 0);
 
-      // Gentle 12ms micro-ramp at splice boundaries to prevent click artifacts
-      segGain.gain.setValueAtTime(0, item.outStart);
-      segGain.gain.linearRampToValueAtTime(1, item.outStart + Math.min(0.015, sliceDur * 0.2));
-
-      if (item.fadeIn > 0) {
-        segGain.gain.setValueAtTime(0, item.outStart);
-        segGain.gain.linearRampToValueAtTime(1, item.outStart + Math.min(item.fadeIn, sliceDur * 0.45));
-      }
-      if (item.fadeOut > 0) {
-        var fadeStart = Math.max(item.outStart, item.outEnd - Math.min(item.fadeOut, sliceDur * 0.45));
-        segGain.gain.setValueAtTime(1, fadeStart);
-        segGain.gain.linearRampToValueAtTime(0, item.outEnd);
+      var comp = offline.createDynamicsCompressor();
+      if (settings.audioNormalize) {
+        comp.threshold.value = -20;
+        comp.knee.value = 16;
+        comp.ratio.value = 4;
+        comp.attack.value = 0.005;
+        comp.release.value = 0.18;
       } else {
-        var microEnd = Math.max(item.outStart, item.outEnd - Math.min(0.015, sliceDur * 0.2));
-        segGain.gain.setValueAtTime(1, microEnd);
-        segGain.gain.linearRampToValueAtTime(0, item.outEnd);
+        comp.threshold.value = 0;
+        comp.ratio.value = 1;
       }
 
-      srcNode.connect(segGain);
-      segGain.connect(hp);
-      srcNode.start(item.outStart, item.srcStart, sliceDur);
+      var videoMixGain = offline.createGain();
+      var vVol = extraAudioOpts && extraAudioOpts.videoVolume !== undefined
+        ? ns.Model.clamp(extraAudioOpts.videoVolume, 0, 1.5)
+        : 1.0;
+      videoMixGain.gain.value = vVol;
+
+      hp.connect(lp);
+      lp.connect(pres);
+      pres.connect(comp);
+      comp.connect(videoMixGain);
+      videoMixGain.connect(masterGain);
+
+      for (var sIdx = 0; sIdx < planSegments.length; sIdx++) {
+        var item = planSegments[sIdx];
+        var srcBuf = decodedByClipId[item.clip.id];
+        if (!srcBuf) continue;
+
+        var srcNode = offline.createBufferSource();
+        srcNode.buffer = srcBuf;
+        var segGain = offline.createGain();
+        var sliceDur = Math.max(0.01, item.srcEnd - item.srcStart);
+
+        segGain.gain.setValueAtTime(0, item.outStart);
+        segGain.gain.linearRampToValueAtTime(1, item.outStart + Math.min(0.015, sliceDur * 0.2));
+
+        if (item.fadeIn > 0) {
+          segGain.gain.setValueAtTime(0, item.outStart);
+          segGain.gain.linearRampToValueAtTime(1, item.outStart + Math.min(item.fadeIn, sliceDur * 0.45));
+        }
+        if (item.fadeOut > 0) {
+          var fadeStart = Math.max(item.outStart, item.outEnd - Math.min(item.fadeOut, sliceDur * 0.45));
+          segGain.gain.setValueAtTime(1, fadeStart);
+          segGain.gain.linearRampToValueAtTime(0, item.outEnd);
+        } else {
+          var microEnd = Math.max(item.outStart, item.outEnd - Math.min(0.015, sliceDur * 0.2));
+          segGain.gain.setValueAtTime(1, microEnd);
+          segGain.gain.linearRampToValueAtTime(0, item.outEnd);
+        }
+
+        srcNode.connect(segGain);
+        segGain.connect(hp);
+        srcNode.start(item.outStart, item.srcStart, sliceDur);
+      }
+    }
+
+    if (includeExtra) {
+      var outTimeBase = Number(extraCfg.timeBaseOffset) || 0;
+      var startOffset = Number(extraCfg.startOffset) || 0;
+      var relStart = startOffset - outTimeBase;
+      var extDur = Math.max(0.05, extraBuf.duration || 0);
+      var extVol = ns.Model.clamp(extraCfg.extraVolume !== undefined ? extraCfg.extraVolume : 0.85, 0, 1.5);
+      var fadeInDur = Math.max(0, Number(extraCfg.fadeIn) || 0);
+      var fadeOutDur = Math.max(0, Number(extraCfg.fadeOut) || 0);
+      var playWhen = Math.max(0, relStart);
+      var playEnd = 0;
+
+      if (extraCfg.loop && playWhen < totalOutDur) {
+        var extraSrcLoop = offline.createBufferSource();
+        extraSrcLoop.buffer = extraBuf;
+        extraSrcLoop.loop = true;
+        extraSrcLoop.loopStart = 0;
+        extraSrcLoop.loopEnd = extDur;
+        var fileOffsetLoop = relStart < 0 ? ((-relStart) % extDur) : 0;
+        playEnd = totalOutDur;
+
+        var extGainLoop = offline.createGain();
+        var loopDur = Math.max(0.02, playEnd - playWhen);
+        var fInL = Math.min(fadeInDur, loopDur * 0.4);
+        var fOutL = Math.min(fadeOutDur, loopDur * 0.4);
+        extGainLoop.gain.setValueAtTime(fInL > 0 ? 0 : extVol, playWhen);
+        if (fInL > 0) extGainLoop.gain.linearRampToValueAtTime(extVol, playWhen + fInL);
+        if (fOutL > 0 && playEnd - fOutL >= playWhen + fInL) {
+          extGainLoop.gain.setValueAtTime(extVol, playEnd - fOutL);
+          extGainLoop.gain.linearRampToValueAtTime(0, playEnd);
+        }
+        extraSrcLoop.connect(extGainLoop);
+        extGainLoop.connect(masterGain);
+        extraSrcLoop.start(playWhen, fileOffsetLoop);
+        extraSrcLoop.stop(playEnd);
+      } else if (!extraCfg.loop && playWhen < totalOutDur) {
+        var skipIn = relStart < 0 ? -relStart : 0;
+        if (skipIn < extDur) {
+          var avail = Math.min(extDur - skipIn, totalOutDur - playWhen);
+          if (avail > 0.02) {
+            var extraSrcOnce = offline.createBufferSource();
+            extraSrcOnce.buffer = extraBuf;
+            playEnd = playWhen + avail;
+
+            var extGainOnce = offline.createGain();
+            var fInO = Math.min(fadeInDur, avail * 0.4);
+            var fOutO = Math.min(fadeOutDur, avail * 0.4);
+            extGainOnce.gain.setValueAtTime(fInO > 0 ? 0 : extVol, playWhen);
+            if (fInO > 0) extGainOnce.gain.linearRampToValueAtTime(extVol, playWhen + fInO);
+            if (fOutO > 0 && playEnd - fOutO >= playWhen + fInO) {
+              extGainOnce.gain.setValueAtTime(extVol, playEnd - fOutO);
+              extGainOnce.gain.linearRampToValueAtTime(0, playEnd);
+            }
+            extraSrcOnce.connect(extGainOnce);
+            extGainOnce.connect(masterGain);
+            extraSrcOnce.start(playWhen, skipIn, avail);
+          }
+        }
+      }
     }
 
     var rendered = await offline.startRendering();
 
-    // Post-render peak + RMS loudness normalization if enabled
     if (settings.audioNormalize) {
       normalizeAudioBufferInPlace(rendered);
     }
@@ -763,6 +1039,7 @@
     safeCropValues: safeCropValues,
     computeOutputDimensions: computeOutputDimensions,
     drawSourceToBuffer: drawSourceToBuffer,
+    drawTextOverlays: drawTextOverlays,
     renderStageFrame: renderStageFrame,
     analyzeStabilizationMotion: analyzeStabilizationMotion,
     seekVideoTo: seekVideoTo,

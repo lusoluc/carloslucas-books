@@ -388,6 +388,100 @@
   margin: 0 0.15rem;
 }
 
+/* Instant Pre-Flight Check Banner */
+.ve-preflight {
+  border: 1px solid var(--border-subtle);
+  border-left-width: 4px;
+  border-radius: 3px;
+  padding: 0.6rem 0.78rem;
+  margin-bottom: 0.85rem;
+  min-width: 0;
+  max-width: 100%;
+  font-family: var(--font-sans);
+}
+
+.ve-preflight.is-ok {
+  background: #F4F9F5;
+  border-color: #B7D6BE;
+  border-left-color: #1B5E3A;
+  color: #14472C;
+}
+
+.ve-preflight.is-warn {
+  background: #FEF9EE;
+  border-color: #E5C78B;
+  border-left-color: #B45309;
+  color: #6B3106;
+}
+
+.ve-preflight.is-danger {
+  background: #FDF2F2;
+  border-color: #D9A4A6;
+  border-left-color: #9B1B20;
+  color: #7A1418;
+}
+
+.ve-preflight-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ve-preflight-left,
+.ve-preflight-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ve-preflight-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.14rem 0.46rem;
+  border-radius: 2px;
+  color: #FFFFFF;
+  background: #1B5E3A;
+}
+
+.ve-preflight.is-warn .ve-preflight-badge {
+  background: #B45309;
+}
+
+.ve-preflight.is-danger .ve-preflight-badge {
+  background: #9B1B20;
+}
+
+.ve-preflight-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.ve-preflight-specs {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: var(--text-main);
+  word-break: break-word;
+}
+
+.ve-preflight-list {
+  margin: 0.55rem 0 0 1.15rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  font-size: 0.81rem;
+  line-height: 1.45;
+  color: var(--text-main);
+}
+
 /* Studio Two-Column Split (Clips Queue + Stage Monitor) */
 .ve-studio-grid {
   display: grid;
@@ -962,6 +1056,108 @@
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--text-muted);
+}
+
+/* Segmented 3-Way Sound Switcher & Text Overlay Studio */
+.ve-seg-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.22rem;
+  align-items: center;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ve-seg-label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 0.12rem;
+}
+
+.ve-audio-pill {
+  font-family: monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  background: var(--bg-paper);
+  border: 1px solid var(--border-subtle);
+  padding: 0.24rem 0.52rem;
+  border-radius: 3px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ve-text-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.85rem;
+}
+
+.ve-text-chip {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.34rem 0.65rem;
+  border: 1px solid #C8BFAF;
+  border-radius: 3px;
+  background: var(--bg-paper);
+  color: var(--brand-navy);
+  cursor: pointer;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ve-text-chip:hover {
+  border-color: var(--brand-navy);
+  background: var(--bg-paper-deep);
+}
+
+.ve-text-chip[aria-pressed="true"] {
+  background: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: var(--bg-card);
+}
+
+.ve-text-empty {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: var(--bg-ivory);
+  border: 1px dashed var(--border-subtle);
+  padding: 0.75rem;
+  border-radius: 3px;
+}
+
+.ve-textarea {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-main);
+  background: var(--bg-card);
+  border: 1px solid #C8BFAF;
+  border-radius: 3px;
+  padding: 0.42rem 0.55rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  resize: vertical;
+}
+
+.ve-color-input {
+  width: 44px;
+  height: 30px;
+  padding: 2px;
+  border: 1px solid #C8BFAF;
+  border-radius: 3px;
+  background: var(--bg-card);
+  cursor: pointer;
 }
 
 /* Export Studio */

@@ -408,18 +408,84 @@
     return null;
   };
 
+  function defaultAudioMix() {
+    return {
+      mode: 'video',      // 'video' | 'extra' | 'mix'
+      videoVolume: 1.0,   // 0..1.5
+      extraVolume: 0.85,  // 0..1.5
+      startOffset: 0,     // seconds on output timeline
+      loop: false,
+      fadeIn: 0.3,
+      fadeOut: 0.5
+    };
+  }
+
+  function cloneAudioMix(m) {
+    return Object.assign(defaultAudioMix(), m || {});
+  }
+
+  function createTextOverlay(opts) {
+    var o = opts || {};
+    var start = Math.max(0, Number(o.start) || 0);
+    var end = Math.max(start + 0.3, Number(o.end) || (start + 3.0));
+    return {
+      id: o.id || ('txt-' + Date.now()),
+      text: o.text !== undefined ? String(o.text) : 'Key Takeaway',
+      subtext: o.subtext !== undefined ? String(o.subtext) : '',
+      start: start,
+      end: end,
+      anim: o.anim || 'fade',           // 'fade' | 'slide_up' | 'slide_left' | 'zoom' | 'typewriter' | 'none'
+      fadeIn: clamp(Number(o.fadeIn !== undefined ? o.fadeIn : 0.5), 0.1, 2.5),
+      fadeOut: clamp(Number(o.fadeOut !== undefined ? o.fadeOut : 0.5), 0.1, 2.5),
+      pos: o.pos || 'bottom',           // 'bottom' | 'lower_left' | 'center' | 'top'
+      style: o.style || 'editorial_card', // 'editorial_card' | 'lower_third' | 'cinema_clean' | 'highlight_pill'
+      size: o.size || 'md',             // 'sm' | 'md' | 'lg' | 'xl'
+      color: o.color || '#FFFFFF'
+    };
+  }
+
+  function cloneTextOverlays(list) {
+    if (!Array.isArray(list)) return [];
+    return list.map(function (item) {
+      return Object.assign({}, item);
+    });
+  }
+
+  function computeOutputTime(clips, clipId, localSec, playAllClips) {
+    if (!clips || !clips.length || !clipId) return Math.max(0, Number(localSec) || 0);
+    var tLocal = Math.max(0, Number(localSec) || 0);
+    var acc = 0;
+    for (var i = 0; i < clips.length; i++) {
+      var c = clips[i];
+      if (c.id !== clipId) {
+        if (playAllClips) acc += c.effectiveDuration();
+        continue;
+      }
+      var kr = c.keptRanges();
+      for (var j = 0; j < kr.length; j++) {
+        var r = kr[j];
+        if (tLocal <= r.start) break;
+        acc += Math.max(0, Math.min(r.end, tLocal) - r.start);
+      }
+      return acc;
+    }
+    return acc;
+  }
+
   function UndoStack(limit) {
     this.limit = Math.max(1, limit || 50);
     this.undoList = [];
     this.redoList = [];
   }
 
-  UndoStack.capture = function (clips, selectedClipId, selectedSegmentIndex, enhancement) {
+  UndoStack.capture = function (clips, selectedClipId, selectedSegmentIndex, enhancement, audioMix, textOverlays) {
     return {
       clips: clips.map(function (c) { return c.clone(); }),
       selectedClipId: selectedClipId,
       selectedSegmentIndex: selectedSegmentIndex,
-      enhancement: cloneSettingsObj(enhancement || defaultEnhancements())
+      enhancement: cloneSettingsObj(enhancement || defaultEnhancements()),
+      audioMix: cloneAudioMix(audioMix),
+      textOverlays: cloneTextOverlays(textOverlays)
     };
   };
 
@@ -496,6 +562,11 @@
     hasAudioEnhancements: hasAudioEnhancements,
     isEnhancementActive: isEnhancementActive,
     detectMatchingPreset: detectMatchingPreset,
+    defaultAudioMix: defaultAudioMix,
+    cloneAudioMix: cloneAudioMix,
+    createTextOverlay: createTextOverlay,
+    cloneTextOverlays: cloneTextOverlays,
+    computeOutputTime: computeOutputTime,
     ClipItem: ClipItem,
     UndoStack: UndoStack,
     formatTime: formatTime,
