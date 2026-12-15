@@ -35,6 +35,7 @@
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
+  <link rel="stylesheet" href="/assets/news-hub.css?v=20261215">
 
 
   <!-- Structured Data: CollectionPage -->
@@ -135,309 +136,374 @@
   <main id="main-content" class="doc-band">
     <div class="container">
       <article class="doc-sheet">
-        <span class="eyebrow">Scrum fora de TI · Arquivo</span>
-        <h1>Notícias e Guias Práticos</h1>
-        <p class="news-lead">
-          Guias práticos e resumos mensais claros e práticos para responsáveis de operações, equipas de negócio e profissionais que aplicam Scrum fora do desenvolvimento de software. Sem ruído diário nem jargão de consultoria, apenas formas de trabalhar testadas sob pressão real.
-        </p>
+        <header class="nh-head">
+          <span class="eyebrow">Scrum fora de TI &middot; Revista</span>
+          <h1>Notícias e Guias Práticos</h1>
+          <p class="nh-lead">Guias de terreno e análises diretas para responsáveis de operações, áreas de negócio e profissionais que aplicam Scrum fora do software, sem ruído diário nem jargão de consultoria.</p>
+        </header>
 
-        <section class="klartext-spotlight" aria-labelledby="klartext-spot-title">
-          <div class="klartext-spotlight-head">
+        <section class="nh-hero-grid" aria-label="Featured">
+          <article class="nh-lead-card">
             <div>
-              <span class="eyebrow">Novo no Scrum fora de TI? · Arranque rápido</span>
-              <h2 id="klartext-spot-title">Scrum em claro e 10 áreas fora de TI</h2>
-              <p>Os 20 termos essenciais sem jargão informático (3 exemplos de escritório e 3 armadilhas cada um, desdobráveis) mais guias reais de Sprint de 2 semanas para dez departamentos.</p>
+              <span class="nh-lead-tag">Destaque editorial &middot; Norma aberta</span>
+              <h2><a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/">USB-C para assistentes de IA: porque as nossas ferramentas Scrum falam MCP (e quais ficam 100 % locais)</a></h2>
+              <p>Ligue o Claude, o ChatGPT ou o Cursor uma só vez a carloslucas.de/mcp: conferências Scrum 2027 verificadas, glossário sem jargão, cartas retro, QR SVG e validadores XML/YAML. Vídeo, áudio e vetorizador permanecem 100 % locais.</p>
             </div>
-            <a href="/pt/scrum-claro/" class="klartext-cta-btn">Abrir tradutor em claro</a>
-          </div>
-          <div class="klartext-chips-label">Salta diretamente para o teu departamento (10 guias práticos):</div>
-          <div class="klartext-spoke-chips">
-            <a href="/pt/scrum-pratica/marketing/" class="klartext-spoke-chip">1. Marketing</a>
-            <a href="/pt/scrum-pratica/rh-recrutamento/" class="klartext-spoke-chip">2. RH</a>
-            <a href="/pt/scrum-pratica/operacoes-administracao/" class="klartext-spoke-chip">3. Operações</a>
-            <a href="/pt/scrum-pratica/vendas/" class="klartext-spoke-chip">4. Vendas</a>
-            <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" class="klartext-spoke-chip">5. Compras</a>
-            <a href="/pt/scrum-pratica/gestao-eventos/" class="klartext-spoke-chip">6. Eventos</a>
-            <a href="/pt/scrum-pratica/hardware-industria/" class="klartext-spoke-chip">7. Indústria</a>
-            <a href="/pt/scrum-pratica/financas-conformidade/" class="klartext-spoke-chip">8. Finanças</a>
-            <a href="/pt/scrum-pratica/setor-publico/" class="klartext-spoke-chip">9. Setor Público</a>
-            <a href="/pt/scrum-pratica/educacao-investigacao/" class="klartext-spoke-chip">10. Educação</a>
+            <a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/" class="nh-lead-cta">Ler guia MCP e copiar URL &rarr;</a>
+          </article>
+
+          <div class="nh-anchors">
+            <article class="nh-anchor-card">
+              <div>
+                <span class="nh-anchor-eyebrow">Base e glossário</span>
+                <h2><a href="/pt/scrum-claro/">Scrum em claro: Os 20 conceitos-chave sem jargão informático (3 exemplos e 3 armadilhas cada)</a></h2>
+                <p>Papéis, reuniões, artefactos e regras em cartões desdobráveis, esboço animado de 5 passos e a origem industrial de 1986 na Honda e Canon.</p>
+              </div>
+              <div class="nh-anchor-actions">
+                <a href="/pt/scrum-claro/" class="nh-anchor-link">Abrir tradutor em claro &rarr;</a>
+                <button type="button" class="nh-dept-jump">Ver 10 áreas de negócio</button>
+              </div>
+            </article>
+
+            <article class="nh-anchor-card">
+              <div>
+                <span class="nh-anchor-eyebrow">Calendário e pesquisa</span>
+                <h2><a href="/pt/scrum-news/conferencias-scrum-2027-mundo/">Conferências Scrum 2027 no mundo: Pesquisa e escolhas por continente</a></h2>
+                <p>Diretório interativo com 26 conferências Scrum e Agile em 2027 na Europa, América do Norte, América do Sul, Ásia e África, com filtro por cidade, país, período e local.</p>
+              </div>
+              <div class="nh-anchor-actions">
+                <a href="/pt/scrum-news/conferencias-scrum-2027-mundo/" class="nh-anchor-link">Abrir pesquisa de conferências 2027 &rarr;</a>
+              </div>
+            </article>
           </div>
         </section>
 
-        <nav class="news-hub-box" aria-label="Filtro de artigos e índice rápido">
-          <div class="news-controls" id="news-controls">
-            <div class="cat-pills" id="cat-pills" role="group" aria-label="Filtro por categoria"></div>
-            <input type="search" class="news-search-input" id="news-search" aria-label="Filtrar por palavra..." placeholder="Filtrar por palavra...">
-          </div>
-          <div class="news-toc-title">Índice rápido (Todos os artigos)</div>
-          <ol class="news-toc-list" id="news-toc-list"></ol>
-        </nav>
+        <div id="nh-app" data-prev="Anterior" data-next="Seguinte" data-page-label="Página" data-reset-label="Repor filtro" data-count-fmt="{n} artigos">
+          <nav class="nh-filter-bar" id="nh-filter-bar" aria-label="Filter">
+            <div class="nh-tabs" id="nh-tabs" role="group" aria-label="Categories">
+            <button type="button" class="nh-tab-btn" data-tab="news" aria-pressed="true">Atualidade <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="ai-tools" aria-pressed="false">IA e ferramentas <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="practice" aria-pressed="false">Remoto e prática <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="departments" aria-pressed="false">Áreas <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="all" aria-pressed="false">Todos <span class="nh-tab-count"></span></button>
+            </div>
+            <div class="nh-search-wrap">
+              <input type="search" class="nh-search-input" id="nh-search" aria-label="Filtrar artigos e séries por palavra-chave" placeholder="Pesquisar palavra, ferramenta, papel...">
+            </div>
+          </nav>
 
-        <section class="news-ledger" aria-label="Artigos e guias publicados">
-          <div class="news-empty" id="news-empty">
-            <span>Nenhum artigo corresponde ao filtro.</span>
-            <button type="button" class="cat-btn" id="news-reset-btn">Repor filtro</button>
-          </div>
-          <article class="news-entry is-featured" data-category="guide tools ai scrum">
-            <span class="news-entry-meta">IA e Ferramentas Práticas · Norma Aberta · 15 de dezembro de 2026 · 4 min</span>
-            <h2>
-              <a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/">USB-C para assistentes de IA: porque as nossas ferramentas Scrum falam MCP (e quais ficam 100 % locais)</a>
-            </h2>
-            <p>Ligue o Claude, o ChatGPT ou o Cursor uma só vez a carloslucas.de/mcp: conferências Scrum 2027 verificadas, glossário sem jargão, cartas retro, QR SVG e validadores XML/YAML. Vídeo, áudio e vetorizador permanecem 100 % locais.</p>
-            <a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/" class="news-entry-link">Ler guia MCP e copiar URL</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Minissérie: Remoto e híbrido (Parte 1/3) · 13 de dezembro de 2026 · 5 min</span>
-            <h2>
-              <a href="/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho</a>
-            </h2>
-            <p>Todos os pontos ficam verdes enquanto contratos em Compras e aprovações em RH param sem aviso. Porque pedir resumos no chat cria apenas ruído e como um quadro simples de quatro colunas devolve clareza.</p>
-            <a href="/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/" class="news-entry-link">Ler Parte 1 e ver esquema</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Minissérie: Remoto e híbrido (Parte 2/3) · 13 de dezembro de 2026 · 5 min</span>
-            <h2>
-              <a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/">«Tens dois minutos?»: como proteger o foco em remoto e entregar todas as semanas</a>
-            </h2>
-            <p>Sem portas fechadas, chamadas improvisadas partem a manhã enquanto o «está a 90 %» esconde atrasos. Como Finanças e Marketing defendem blocos de foco após a Daily de 15 minutos e entregam marcos semanais.</p>
-            <a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/" class="news-entry-link">Ler Parte 2 e ver esquema</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Minissérie: Remoto e híbrido (Parte 3/3) · 13 de dezembro de 2026 · 5 min</span>
-            <h2>
-              <a href="/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/">Sem quizzes à sexta-feira: como nasce confiança real em equipas remotas</a>
-            </h2>
-            <p>Equipas cansadas querem alívio prático e não jogos obrigatórios de fim de semana. Como trabalhar trinta minutos a pares em casos complexos e retrospetivas objetivas constroem confiança duradoura.</p>
-            <a href="/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/" class="news-entry-link">Ler Parte 3 e ver esquema</a>
-          </article>
-          <article class="news-entry is-featured" data-category="scrum review operations">
-            <span class="news-entry-meta">Diretório e pesquisa · Calendário 2027 · 11 de dezembro de 2026 · 26 eventos</span>
-            <h2>
-              <a href="/pt/scrum-news/conferencias-scrum-2027-mundo/">Conferências Scrum 2027 no mundo: Pesquisa e escolhas por continente</a>
-            </h2>
-            <p>Diretório interativo com 26 conferências Scrum e Agile em 2027 na Europa, América do Norte, América do Sul, Ásia e África, com filtro por cidade, país, período e local.</p>
-            <a href="/pt/scrum-news/conferencias-scrum-2027-mundo/" class="news-entry-link">Abrir pesquisa de conferências 2027</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Ensaio · IA agêntica e Scrum fora de TI · 7 de dezembro de 2026 · 4 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/ia-agentica-scrum-nao-morreu/">A IA agêntica está a matar o Scrum? Só a burocracia.</a>
-            </h2>
-            <p>Dois generalistas com IA agêntica produzem hoje em dias o que antes demorava um mês a uma equipa. Porque a IA acaba com a burocracia e não com o Scrum, com sátira animada.</p>
-            <a href="/pt/scrum-news/ia-agentica-scrum-nao-morreu/" class="news-entry-link">Ler ensaio e ver animação</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Série: IA e papéis ágeis (Parte 1/4) · 1 de dezembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/">O Product Owner na era da IA: de recetor de pedidos a filtro estratégico</a>
-            </h2>
-            <p>Quando a IA gera ideias e textos em segundos, o papel do Product Owner fora de TI muda: menos anotações de pedidos e muito mais filtragem estratégica.</p>
-            <a href="/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/" class="news-entry-link">Ler parte 1 e ver animação</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Série: IA e papéis ágeis (Parte 2/4) · 1 de dezembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/">O Scrum Master na era da IA: de fiscal de regras a guardião da calma e do foco</a>
-            </h2>
-            <p>Quando a IA assume convites, listas e atas, o Scrum Master concentra-se no essencial: segurança psicológica, resolução de atritos e calma no meio da tempestade.</p>
-            <a href="/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/" class="news-entry-link">Ler parte 2 e ver animação</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Série: IA e papéis ágeis (Parte 3/4) · 1 de dezembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/">A equipa de execução na era da IA: do trabalho mecânico ao rigor profissional</a>
-            </h2>
-            <p>Quando a IA produz rascunhos, análises e modelos em segundos, destaca-se o verdadeiro ofício: critério, síntese e responsabilidade pela qualidade na equipa.</p>
-            <a href="/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/" class="news-entry-link">Ler parte 3 e ver animação</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Série: IA e papéis ágeis (Parte 4/4) · 1 de dezembro de 2026 · 6 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/">O quadro completo na era da IA: porque é que os papéis ágeis se tornam finalmente sérios</a>
-            </h2>
-            <p>Conclusão da série «IA e papéis ágeis»: como Product Owner, Scrum Master e equipa encaixam na era da IA, mais 3 perguntas realistas para equipas fora de TI.</p>
-            <a href="/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/" class="news-entry-link">Ler parte 4 e ver animação</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Guia prático · EDI, Faturas e Dados · 29 de novembro de 2026 · 6 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/">Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos</a>
-            </h2>
-            <p>Porque os portais de fornecedores rejeitam encomendas XML, diferença entre bem formado e válido e como saltar direto para a linha certa.</p>
-            <a href="/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/" class="news-entry-link">Ler guia e abrir ferramenta</a>
+          <section class="nh-grid" id="nh-grid">
+            <div class="nh-empty" id="nh-empty">
+              <span>Nenhum artigo corresponde ao filtro.</span>
+              <button type="button" class="nh-tab-btn" id="news-reset-btn">Repor filtro</button>
+            </div>
+
+          <article class="nh-card" data-groups="news ai-tools all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">IA e Ferramentas Práticas · Norma Aberta · 15 de dezembro de 2026 · 4 min</span>
+              <h2><a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/">USB-C para assistentes de IA: porque as nossas ferramentas Scrum falam MCP (e quais ficam 100 % locais)</a></h2>
+              <p>Ligue o Claude, o ChatGPT ou o Cursor uma só vez a carloslucas.de/mcp: conferências Scrum 2027 verificadas, glossário sem jargão, cartas retro, QR SVG e validadores XML/YAML. Vídeo, áudio e vetorizador permanecem 100 % locais.</p>
+            </div>
+            <a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/" class="nh-card-link">Ler guia MCP e copiar URL</a>
           </article>
 
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Guia prático · Diagramas de Processo e UML · 29 de novembro de 2026 · 7 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/">Porque desesperam as setas no PowerPoint: PlantUML, Mermaid e os 9 tipos de diagrama sem jargão</a>
-            </h2>
-            <p>Adeus a arrastar caixas à mão: como funcionam PlantUML e Mermaid, para que serve cada um dos 9 tipos de diagrama com Swimlanes e como testar em 60 segundos.</p>
-            <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Guia prático · Interfaces e Dados · 29 de novembro de 2026 · 6 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/">A área de TI enviou um ficheiro ".yaml"? Como ler Swagger e OpenAPI sem programar</a>
-            </h2>
-            <p>Porque os técnicos enviam YAML em vez de Excel, o que significam GET, POST e required para o negócio e como abrir em segurança.</p>
-            <a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum operations">
-            <span class="news-entry-meta">Guia prático · Trabalho Visual e Fluxo · 29 de novembro de 2026 · 6 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">38 tarefas abertas na segunda-feira? Porque um Kanban simples vence software caro</a>
-            </h2>
-            <p>Como 4 colunas, cores por urgência e um limite WIP travam o caos de começar sem acabar.</p>
-            <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Guia prático · Workshops e Impressão · 29 de novembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/">Porque muitos QR "grátis" param após 14 dias (e como criar códigos com logótipo em PNG, JPG e SVG)</a>
-            </h2>
-            <p>Evita a armadilha das ligações intermédias: como funcionam os QR estáticos, porque ECC H (30 %) protege o teu logótipo e como exportar até 3200 px ou SVG vetorial localmente.</p>
-            <a href="/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum meetings">
-            <span class="news-entry-meta">Guia prático · Eventos Scrum · 29 de novembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/">Como uma Daily de 15 minutos acaba em 45 minutos de relatório (e como recuperar o foco)</a>
-            </h2>
-            <p>Porque as reuniões diárias viram relatórios para a chefia e como uma reserva verde/vermelha com lista After-Daily devolve o ritmo.</p>
-            <a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools audio">
-            <span class="news-entry-meta">Guia prático · Áudio e Privacidade · 29 de novembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/">Anexo grande demais? Reduz MP3 e extrai áudio de MP4 sem enviar gravações para servidores</a>
-            </h2>
-            <p>Porque gravações de reuniões ultrapassam o limite do email, o que significa 64/96/128 kbps e como converter localmente no navegador.</p>
-            <a href="/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum meetings">
-            <span class="news-entry-meta">Guia prático · Retrospetivas · 29 de novembro de 2026 · 5 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)</a>
-            </h2>
-            <p>Quando "o que correu bem e mal" só gera silêncio ao fim de três Sprints, cartões focados devolvem melhorias práticas.</p>
-            <a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/" class="news-entry-link">Ler guia e abrir ferramenta</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum">
-            <span class="news-entry-meta">Guia prático · Certificação e Prática Scrum · 29 de novembro de 2026 · 6 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/">Porque gestores experientes caem nas armadilhas do exame Scrum (4 reflexos de escritório)</a>
-            </h2>
-            <p>Como os hábitos tradicionais de gestão colidem com as perguntas do PSM I e CSPO.</p>
-            <a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/" class="news-entry-link">Ler guia e abrir ferramenta</a>
+          <article class="nh-card is-series" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Minissérie de 3 partes &middot; Remoto e híbrido &middot; 13 de dezembro de 2026</span>
+              <h2><a href="/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">Trabalho remoto sem obsessão pelo controlo: a minissérie em 3 partes para equipas distribuídas</a></h2>
+              <p>Porque os pontos verdes escondem bloqueios reais, como proteger blocos semanais de foco e como nasce confiança genuína sem quizzes à sexta-feira. As três partes reunidas por ordem.</p>
+            </div>
+            <div class="nh-series-parts">
+              <a href="/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/" class="nh-part-chip">Parte 1: Ponto verde</a>
+              <a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/" class="nh-part-chip">Parte 2: Proteger foco</a>
+              <a href="/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/" class="nh-part-chip">Parte 3: Confiança real</a>
+            </div>
           </article>
 
-          <article class="news-entry" data-category="essay meetings video scrum">
-            <span class="news-entry-meta">Ensaio prático · 27 de novembro de 2026 · Calculadora interativa</span>
-            <h2>
-              <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">Ladrões ocultos de tempo em reuniões: Porque o caos custa mais do que o Scrum</a>
-            </h2>
-            <p>
-              Calcula quanto tempo se perde com atrasos ao iniciar, trocas de contexto e alterações de horário face a uma cadência Scrum fixa.
-            </p>
-            <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/" class="news-entry-link">Abrir calculadora e ensaio</a>
+          <article class="nh-card" data-groups="news practice all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">Diretório e pesquisa · Calendário 2027 · 11 de dezembro de 2026 · 26 eventos</span>
+              <h2><a href="/pt/scrum-news/conferencias-scrum-2027-mundo/">Conferências Scrum 2027 no mundo: Pesquisa e escolhas por continente</a></h2>
+              <p>Diretório interativo com 26 conferências Scrum e Agile em 2027 na Europa, América do Norte, América do Sul, Ásia e África, com filtro por cidade, país, período e local.</p>
+            </div>
+            <a href="/pt/scrum-news/conferencias-scrum-2027-mundo/" class="nh-card-link">Abrir pesquisa de conferências 2027</a>
           </article>
 
-          <article class="news-entry" data-category="review ai operations scrum">
-            <span class="news-entry-meta">Balanço anual · 27 de novembro de 2026 · 10 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/scrum-balanco-anual-2026/">Balanço de Scrum 2026: Menos peso em TI, mais procura noutras áreas</a>
-            </h2>
-            <p>
-              Análise global entre Europa, América do Norte, América do Sul e Ásia: porque o Scrum rígido recua na área tecnológica enquanto ganha terreno em compras, RH, operações e setor público, com lista de acerto para 2027.
-            </p>
-            <a href="/pt/scrum-news/scrum-balanco-anual-2026/" class="news-entry-link">Ler o balanço anual 2026</a>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Ensaio · IA agêntica e Scrum fora de TI · 7 de dezembro de 2026 · 4 min de leitura</span>
+              <h2><a href="/pt/scrum-news/ia-agentica-scrum-nao-morreu/">A IA agêntica está a matar o Scrum? Só a burocracia.</a></h2>
+              <p>Dois generalistas com IA agêntica produzem hoje em dias o que antes demorava um mês a uma equipa. Porque a IA acaba com a burocracia e não com o Scrum, com sátira animada.</p>
+            </div>
+            <a href="/pt/scrum-news/ia-agentica-scrum-nao-morreu/" class="nh-card-link">Ler ensaio e ver animação</a>
           </article>
 
-          <article class="news-entry" data-category="blueprint operations legacy scrum">
-            <span class="news-entry-meta">Guia prático · 26 de novembro de 2026 · 12 min de leitura</span>
-            <h2>
-              <a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/">Scrum com 30 pessoas, 12 sistemas legacy e urgências diárias</a>
-            </h2>
-            <p>
-              Como organizar uma unidade híbrida de 30 pessoas entre negócio e tecnologia sem esgotar os poucos especialistas em sistemas legacy. Inclui três diagramas interativos, o filtro de três perguntas contra falsas urgências, o modelo de substituto 80/20 para férias e baixas médicas, uma ficha de emergência de uma página e uma lista de sete passos para segunda-feira de manhã.
-            </p>
-            <a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/" class="news-entry-link">Ler o guia prático completo</a>
+          <article class="nh-card is-series" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Série de 4 partes &middot; IA e papéis ágeis &middot; 1 de dezembro de 2026</span>
+              <h2><a href="/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/">IA e papéis ágeis: como mudam Product Owner, Scrum Master e equipa de execução</a></h2>
+              <p>Quando a IA gera opções em segundos, o valor passa da rotina mecânica para o filtro estratégico, a calma operacional e o rigor técnico. As quatro partes interativas reunidas.</p>
+            </div>
+            <div class="nh-series-parts">
+              <a href="/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/" class="nh-part-chip">Parte 1: Product Owner</a>
+              <a href="/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/" class="nh-part-chip">Parte 2: Scrum Master</a>
+              <a href="/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/" class="nh-part-chip">Parte 3: Equipa</a>
+              <a href="/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/" class="nh-part-chip">Parte 4: Quadro global</a>
+            </div>
           </article>
 
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Hub Scrum em claro · Glossário e origem 1986 · 30 de novembro de 2026 · 20 termos</span>
-            <h2><a href="/pt/scrum-claro/">Scrum em claro: Os 20 conceitos-chave sem jargão informático (3 exemplos e 3 armadilhas cada)</a></h2>
-            <p>Papéis, reuniões, artefactos e regras em cartões desdobráveis, esboço animado de 5 passos e a origem industrial de 1986 na Honda e Canon.</p>
-            <a href="/pt/scrum-claro/" class="news-entry-link">Abrir tradutor em claro</a>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Guia prático · EDI, Faturas e Dados · 29 de novembro de 2026 · 6 min de leitura</span>
+              <h2><a href="/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/">Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos</a></h2>
+              <p>Porque os portais de fornecedores rejeitam encomendas XML, diferença entre bem formado e válido e como saltar direto para a linha certa.</p>
+            </div>
+            <a href="/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/" class="nh-card-link">Ler guia e abrir ferramenta</a>
           </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Marketing e Comunicação · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/marketing/">Scrum em Marketing e Comunicação: Chega de 14 campanhas inacabadas</a></h2>
-            <p>Como aplicar Scrum em marketing e comunicação apesar de pedidos urgentes: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras pragmáticas e esboço.</p>
-            <a href="/pt/scrum-pratica/marketing/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · RH e Recrutamento · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/rh-recrutamento/">Scrum em RH e Recrutamento: Contratar mais depressa sem perder candidatos</a></h2>
-            <p>Como funciona o Scrum em RH e recrutamento respeitando a privacidade: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras práticas e esboço.</p>
-            <a href="/pt/scrum-pratica/rh-recrutamento/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Operações e Administração · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/operacoes-administracao/">Scrum em Operações e Administração: Quando as urgências devoram qualquer plano</a></h2>
-            <p>Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/operacoes-administracao/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Vendas e Desenvolvimento de Negócio · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/vendas/">Scrum em Vendas: Fechar propostas complexas em dias em vez de semanas</a></h2>
-            <p>Como aplicar Scrum em vendas B2B e desenvolvimento de negócio apesar de deslocações: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/vendas/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Compras e Cadeia de Abastecimento · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/compras-cadeia-abastecimento/">Scrum em Compras e Cadeia de Abastecimento: Negociar com calma apesar das ruturas</a></h2>
-            <p>Como aplicar Scrum em compras e cadeia de abastecimento com ruturas e erros EDI: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Gestão de Eventos e Feiras · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/gestao-eventos/">Scrum em Gestão de Eventos: A data é inamovível, o caos não</a></h2>
-            <p>Como aplicar Scrum em gestão de eventos e feiras com datas fixas e fornecedores externos: Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/gestao-eventos/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Hardware, Engenharia e Indústria · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/hardware-industria/">Scrum em Hardware e Indústria: Agilidade real apesar de prazos longos de peças</a></h2>
-            <p>Como aplicar Scrum em engenharia, hardware e indústria com peças físicas e prazos longos: exemplo de Sprint, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/hardware-industria/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Finanças, Controlo e Conformidade · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/financas-conformidade/">Scrum em Finanças e Conformidade: Fechos mensais limpos sem atalhos</a></h2>
-            <p>Como aplicar Scrum em finanças, controlo de gestão e conformidade junto ao fecho mensal e auditorias: Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/financas-conformidade/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Setor Público e Autarquias · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/setor-publico/">Scrum no Setor Público: Desbloquear processos sem jargão importado</a></h2>
-            <p>Como aplicar Scrum em câmaras municipais e setor público com regras legais e despachos cruzados: exemplo de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/setor-publico/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum na prática · Educação, Investigação e Consultoria · 30 de novembro de 2026 · 6 min</span>
-            <h2><a href="/pt/scrum-pratica/educacao-investigacao/">Scrum em Educação, Investigação e Consultoria: Vencer o perfecionismo com testes cedo</a></h2>
-            <p>Como aplicar Scrum em formação, investigação e consultoria com agendas partidas: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
-            <a href="/pt/scrum-pratica/educacao-investigacao/" class="news-entry-link">Abrir guia da área</a>
-          </article>
-        </section>
 
-        <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
-          <span class="pag-info" id="pag-info"></span>
-          <div class="pag-controls" id="pag-controls"></div>
-        </nav>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Diagramas de Processo e UML · 29 de novembro de 2026 · 7 min de leitura</span>
+              <h2><a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/">Porque desesperam as setas no PowerPoint: PlantUML, Mermaid e os 9 tipos de diagrama sem jargão</a></h2>
+              <p>Adeus a arrastar caixas à mão: como funcionam PlantUML e Mermaid, para que serve cada um dos 9 tipos de diagrama com Swimlanes e como testar em 60 segundos.</p>
+            </div>
+            <a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Interfaces e Dados · 29 de novembro de 2026 · 6 min de leitura</span>
+              <h2><a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/">A área de TI enviou um ficheiro ".yaml"? Como ler Swagger e OpenAPI sem programar</a></h2>
+              <p>Porque os técnicos enviam YAML em vez de Excel, o que significam GET, POST e required para o negócio e como abrir em segurança.</p>
+            </div>
+            <a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Trabalho Visual e Fluxo · 29 de novembro de 2026 · 6 min de leitura</span>
+              <h2><a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">38 tarefas abertas na segunda-feira? Porque um Kanban simples vence software caro</a></h2>
+              <p>Como 4 colunas, cores por urgência e um limite WIP travam o caos de começar sem acabar.</p>
+            </div>
+            <a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Workshops e Impressão · 29 de novembro de 2026 · 5 min de leitura</span>
+              <h2><a href="/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/">Porque muitos QR "grátis" param após 14 dias (e como criar códigos com logótipo em PNG, JPG e SVG)</a></h2>
+              <p>Evita a armadilha das ligações intermédias: como funcionam os QR estáticos, porque ECC H (30 %) protege o teu logótipo e como exportar até 3200 px ou SVG vetorial localmente.</p>
+            </div>
+            <a href="/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Eventos Scrum · 29 de novembro de 2026 · 5 min de leitura</span>
+              <h2><a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/">Como uma Daily de 15 minutos acaba em 45 minutos de relatório (e como recuperar o foco)</a></h2>
+              <p>Porque as reuniões diárias viram relatórios para a chefia e como uma reserva verde/vermelha com lista After-Daily devolve o ritmo.</p>
+            </div>
+            <a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Áudio e Privacidade · 29 de novembro de 2026 · 5 min de leitura</span>
+              <h2><a href="/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/">Anexo grande demais? Reduz MP3 e extrai áudio de MP4 sem enviar gravações para servidores</a></h2>
+              <p>Porque gravações de reuniões ultrapassam o limite do email, o que significa 64/96/128 kbps e como converter localmente no navegador.</p>
+            </div>
+            <a href="/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Retrospetivas · 29 de novembro de 2026 · 5 min de leitura</span>
+              <h2><a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)</a></h2>
+              <p>Quando "o que correu bem e mal" só gera silêncio ao fim de três Sprints, cartões focados devolvem melhorias práticas.</p>
+            </div>
+            <a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Guia prático · Certificação e Prática Scrum · 29 de novembro de 2026 · 6 min de leitura</span>
+              <h2><a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/">Porque gestores experientes caem nas armadilhas do exame Scrum (4 reflexos de escritório)</a></h2>
+              <p>Como os hábitos tradicionais de gestão colidem com as perguntas do PSM I e CSPO.</p>
+            </div>
+            <a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/" class="nh-card-link">Ler guia e abrir ferramenta</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Ensaio prático · 27 de novembro de 2026 · Calculadora interativa</span>
+              <h2><a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">Ladrões ocultos de tempo em reuniões: Porque o caos custa mais do que o Scrum</a></h2>
+              <p>Calcula quanto tempo se perde com atrasos ao iniciar, trocas de contexto e alterações de horário face a uma cadência Scrum fixa.</p>
+            </div>
+            <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/" class="nh-card-link">Abrir calculadora e ensaio</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Balanço anual · 27 de novembro de 2026 · 10 min de leitura</span>
+              <h2><a href="/pt/scrum-news/scrum-balanco-anual-2026/">Balanço de Scrum 2026: Menos peso em TI, mais procura noutras áreas</a></h2>
+              <p>Análise global entre Europa, América do Norte, América do Sul e Ásia: porque o Scrum rígido recua na área tecnológica enquanto ganha terreno em compras, RH, operações e setor público, com lista de acerto para 2027.</p>
+            </div>
+            <a href="/pt/scrum-news/scrum-balanco-anual-2026/" class="nh-card-link">Ler o balanço anual 2026</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Guia prático · 26 de novembro de 2026 · 12 min de leitura</span>
+              <h2><a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/">Scrum com 30 pessoas, 12 sistemas legacy e urgências diárias</a></h2>
+              <p>Como organizar uma unidade híbrida de 30 pessoas entre negócio e tecnologia sem esgotar os poucos especialistas em sistemas legacy. Inclui três diagramas interativos, o filtro de três perguntas contra falsas urgências, o modelo de substituto 80/20 para férias e baixas médicas, uma ficha de emergência de uma página e uma lista de sete passos para segunda-feira de manhã.</p>
+            </div>
+            <a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/" class="nh-card-link">Ler o guia prático completo</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">Hub Scrum em claro · Glossário e origem 1986 · 30 de novembro de 2026 · 20 termos</span>
+              <h2><a href="/pt/scrum-claro/">Scrum em claro: Os 20 conceitos-chave sem jargão informático (3 exemplos e 3 armadilhas cada)</a></h2>
+              <p>Papéis, reuniões, artefactos e regras em cartões desdobráveis, esboço animado de 5 passos e a origem industrial de 1986 na Honda e Canon.</p>
+            </div>
+            <a href="/pt/scrum-claro/" class="nh-card-link">Abrir tradutor em claro</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Marketing e Comunicação · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/marketing/">Scrum em Marketing e Comunicação: Chega de 14 campanhas inacabadas</a></h2>
+              <p>Como aplicar Scrum em marketing e comunicação apesar de pedidos urgentes: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras pragmáticas e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/marketing/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · RH e Recrutamento · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/rh-recrutamento/">Scrum em RH e Recrutamento: Contratar mais depressa sem perder candidatos</a></h2>
+              <p>Como funciona o Scrum em RH e recrutamento respeitando a privacidade: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras práticas e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/rh-recrutamento/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Operações e Administração · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/operacoes-administracao/">Scrum em Operações e Administração: Quando as urgências devoram qualquer plano</a></h2>
+              <p>Como aplicar Scrum em operações, backoffice e administração apesar de imprevistos diários: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/operacoes-administracao/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Vendas e Desenvolvimento de Negócio · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/vendas/">Scrum em Vendas: Fechar propostas complexas em dias em vez de semanas</a></h2>
+              <p>Como aplicar Scrum em vendas B2B e desenvolvimento de negócio apesar de deslocações: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/vendas/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Compras e Cadeia de Abastecimento · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/compras-cadeia-abastecimento/">Scrum em Compras e Cadeia de Abastecimento: Negociar com calma apesar das ruturas</a></h2>
+              <p>Como aplicar Scrum em compras e cadeia de abastecimento com ruturas e erros EDI: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/compras-cadeia-abastecimento/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Gestão de Eventos e Feiras · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/gestao-eventos/">Scrum em Gestão de Eventos: A data é inamovível, o caos não</a></h2>
+              <p>Como aplicar Scrum em gestão de eventos e feiras com datas fixas e fornecedores externos: Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/gestao-eventos/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Hardware, Engenharia e Indústria · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/hardware-industria/">Scrum em Hardware e Indústria: Agilidade real apesar de prazos longos de peças</a></h2>
+              <p>Como aplicar Scrum em engenharia, hardware e indústria com peças físicas e prazos longos: exemplo de Sprint, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/hardware-industria/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Finanças, Controlo e Conformidade · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/financas-conformidade/">Scrum em Finanças e Conformidade: Fechos mensais limpos sem atalhos</a></h2>
+              <p>Como aplicar Scrum em finanças, controlo de gestão e conformidade junto ao fecho mensal e auditorias: Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/financas-conformidade/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Setor Público e Autarquias · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/setor-publico/">Scrum no Setor Público: Desbloquear processos sem jargão importado</a></h2>
+              <p>Como aplicar Scrum em câmaras municipais e setor público com regras legais e despachos cruzados: exemplo de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/setor-publico/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum na prática · Educação, Investigação e Consultoria · 30 de novembro de 2026 · 6 min</span>
+              <h2><a href="/pt/scrum-pratica/educacao-investigacao/">Scrum em Educação, Investigação e Consultoria: Vencer o perfecionismo com testes cedo</a></h2>
+              <p>Como aplicar Scrum em formação, investigação e consultoria com agendas partidas: exemplo de Sprint de 2 semanas, 3 entraves, 3 regras e esboço.</p>
+            </div>
+            <a href="/pt/scrum-pratica/educacao-investigacao/" class="nh-card-link">Abrir guia da área</a>
+          </article>
+          </section>
+
+          <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
+            <span class="pag-info" id="pag-info"></span>
+            <div class="pag-controls" id="pag-controls"></div>
+          </nav>
+        </div>
+
+        <details class="nh-archive-drawer">
+          <summary>Índice cronológico completo (todos os 33 artigos e guias por área)</summary>
+          <ol class="nh-archive-list">
+          <li><a href="/pt/scrum-news/ligar-ia-ferramentas-scrum-gratuitas-mcp/">1. USB-C para assistentes de IA: porque as nossas ferramentas Scrum falam MCP (e quais ficam 100 % locais)</a><span class="nh-archive-meta">(IA e Ferramentas Práticas)</span></li>
+          <li><a href="/pt/scrum-news/equipas-remotas-ponto-verde-bloqueio-vermelho/">2. Ponto verde, bloqueio vermelho: porque o controlo de presença falha no teletrabalho</a><span class="nh-archive-meta">(Minissérie: Remoto e híbrido (Parte 1/3))</span></li>
+          <li><a href="/pt/scrum-news/equipas-remotas-proteger-foco-entregar-todas-semanas/">3. «Tens dois minutos?»: como proteger o foco em remoto e entregar todas as semanas</a><span class="nh-archive-meta">(Minissérie: Remoto e híbrido (Parte 2/3))</span></li>
+          <li><a href="/pt/scrum-news/equipas-remotas-confianca-sem-quizzes-sexta/">4. Sem quizzes à sexta-feira: como nasce confiança real em equipas remotas</a><span class="nh-archive-meta">(Minissérie: Remoto e híbrido (Parte 3/3))</span></li>
+          <li><a href="/pt/scrum-news/conferencias-scrum-2027-mundo/">5. Conferências Scrum 2027 no mundo: Pesquisa e escolhas por continente</a><span class="nh-archive-meta">(Diretório e pesquisa)</span></li>
+          <li><a href="/pt/scrum-news/ia-agentica-scrum-nao-morreu/">6. A IA agêntica está a matar o Scrum? Só a burocracia.</a><span class="nh-archive-meta">(Ensaio)</span></li>
+          <li><a href="/pt/scrum-news/ia-e-product-owner-de-recetor-de-pedidos-a-filtro/">7. O Product Owner na era da IA: de recetor de pedidos a filtro estratégico</a><span class="nh-archive-meta">(Série: IA e papéis ágeis (Parte 1/4))</span></li>
+          <li><a href="/pt/scrum-news/ia-e-scrum-master-calma-na-tempestade/">8. O Scrum Master na era da IA: de fiscal de regras a guardião da calma e do foco</a><span class="nh-archive-meta">(Série: IA e papéis ágeis (Parte 2/4))</span></li>
+          <li><a href="/pt/scrum-news/ia-e-equipa-scrum-do-trabalho-mecanico-ao-rigor/">9. A equipa de execução na era da IA: do trabalho mecânico ao rigor profissional</a><span class="nh-archive-meta">(Série: IA e papéis ágeis (Parte 3/4))</span></li>
+          <li><a href="/pt/scrum-news/ia-e-papeis-ageis-como-funcionam-sem-exagero/">10. O quadro completo na era da IA: porque é que os papéis ágeis se tornam finalmente sérios</a><span class="nh-archive-meta">(Série: IA e papéis ágeis (Parte 4/4))</span></li>
+          <li><a href="/pt/scrum-news/validacao-xml-xsd-para-equipas-negocio/">11. Sexta-feira, 16:40: "Falha na validação XSD": Como corrigir ficheiros XML rejeitados em segundos</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/plantuml-mermaid-diagramas-processo/">12. Porque desesperam as setas no PowerPoint: PlantUML, Mermaid e os 9 tipos de diagrama sem jargão</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/yaml-openapi-swagger-para-equipas/">13. A área de TI enviou um ficheiro ".yaml"? Como ler Swagger e OpenAPI sem programar</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/kanban-segunda-feira-limites-wip/">14. 38 tarefas abertas na segunda-feira? Porque um Kanban simples vence software caro</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/codigos-qr-seguros-png-jpg-svg-sem-armadilhas/">15. Porque muitos QR "grátis" param após 14 dias (e como criar códigos com logótipo em PNG, JPG e SVG)</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/daily-15-minutos-sem-relatorio-estado/">16. Como uma Daily de 15 minutos acaba em 45 minutos de relatório (e como recuperar o foco)</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/comprimir-mp3-converter-mp4-local-navegador/">17. Anexo grande demais? Reduz MP3 e extrai áudio de MP4 sem enviar gravações para servidores</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/retrospetivas-alem-do-que-correu-bem/">18. Porque já ninguém fala na tua Retrospetiva (e 4 focos que trazem ações reais)</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/">19. Porque gestores experientes caem nas armadilhas do exame Scrum (4 reflexos de escritório)</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">20. Ladrões ocultos de tempo em reuniões: Porque o caos custa mais do que o Scrum</a><span class="nh-archive-meta">(Ensaio prático)</span></li>
+          <li><a href="/pt/scrum-news/scrum-balanco-anual-2026/">21. Balanço de Scrum 2026: Menos peso em TI, mais procura noutras áreas</a><span class="nh-archive-meta">(Balanço anual)</span></li>
+          <li><a href="/pt/scrum-news/scrum-30-pessoas-sistemas-legacy/">22. Scrum com 30 pessoas, 12 sistemas legacy e urgências diárias</a><span class="nh-archive-meta">(Guia prático)</span></li>
+          <li><a href="/pt/scrum-claro/">23. Scrum em claro: Os 20 conceitos-chave sem jargão informático (3 exemplos e 3 armadilhas cada)</a><span class="nh-archive-meta">(Hub Scrum em claro)</span></li>
+          <li><a href="/pt/scrum-pratica/marketing/">24. Scrum em Marketing e Comunicação: Chega de 14 campanhas inacabadas</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/rh-recrutamento/">25. Scrum em RH e Recrutamento: Contratar mais depressa sem perder candidatos</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/operacoes-administracao/">26. Scrum em Operações e Administração: Quando as urgências devoram qualquer plano</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/vendas/">27. Scrum em Vendas: Fechar propostas complexas em dias em vez de semanas</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/compras-cadeia-abastecimento/">28. Scrum em Compras e Cadeia de Abastecimento: Negociar com calma apesar das ruturas</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/gestao-eventos/">29. Scrum em Gestão de Eventos: A data é inamovível, o caos não</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/hardware-industria/">30. Scrum em Hardware e Indústria: Agilidade real apesar de prazos longos de peças</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/financas-conformidade/">31. Scrum em Finanças e Conformidade: Fechos mensais limpos sem atalhos</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/setor-publico/">32. Scrum no Setor Público: Desbloquear processos sem jargão importado</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          <li><a href="/pt/scrum-pratica/educacao-investigacao/">33. Scrum em Educação, Investigação e Consultoria: Vencer o perfecionismo com testes cedo</a><span class="nh-archive-meta">(Scrum na prática)</span></li>
+          </ol>
+        </details>
 
         <div class="note-box">
           <strong>Preferes a versão curta cerca de cinco vezes por ano?</strong><br>
@@ -484,180 +550,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      'use strict';
-      var PER_PAGE = 6;
-      var FILTER_GROUPS = [{"id": "all", "label": "Todos", "tags": []}, {"id": "klartext", "label": "Scrum claro e áreas", "tags": ["klartext", "praxis"]}, {"id": "guides", "label": "Guias de ferramentas", "tags": ["guide", "tools"]}, {"id": "scrum", "label": "Scrum e reuniões", "tags": ["scrum", "meetings"]}, {"id": "operations", "label": "Operações e fluxo", "tags": ["operations", "blueprint", "legacy"]}, {"id": "essays", "label": "Ensaios, IA e áudio", "tags": ["essay", "review", "ai", "audio", "video"]}];
-      var entries = Array.prototype.slice.call(document.querySelectorAll(".news-ledger .news-entry"));
-      var tocList = document.getElementById("news-toc-list");
-      var pagNav = document.getElementById("news-pagination");
-      var pagInfo = document.getElementById("pag-info");
-      var pagControls = document.getElementById("pag-controls");
-      var searchInput = document.getElementById("news-search");
-      var emptyBox = document.getElementById("news-empty");
-      var resetBtn = document.getElementById("news-reset-btn");
-      var catWrap = document.getElementById("cat-pills");
-      if (!entries.length || !tocList || !pagNav || !catWrap) return;
-
-      var activeCat = "all";
-      var query = "";
-      var params = new URLSearchParams(window.location.search);
-      var hasLegacyPageParam = params.has("page");
-      var hashPageMatch = window.location.hash.match(/(?:^#|&)page=(\d+)(?:&|$)/i);
-      var currentPage = Math.max(1, parseInt(hashPageMatch ? hashPageMatch[1] : params.get("page"), 10) || 1);
-
-      entries.forEach(function (entry, idx) {
-        entry.id = "article-" + (idx + 1);
-      });
-
-      function matchesGroup(entry, groupId) {
-        if (groupId === "all") return true;
-        var grp = null;
-        for (var i = 0; i < FILTER_GROUPS.length; i++) {
-          if (FILTER_GROUPS[i].id === groupId) {
-            grp = FILTER_GROUPS[i];
-            break;
-          }
-        }
-        if (!grp || !grp.tags.length) return true;
-        var cats = (entry.getAttribute("data-category") || "").trim().split(/\s+/);
-        for (var j = 0; j < grp.tags.length; j++) {
-          if (cats.indexOf(grp.tags[j]) !== -1) return true;
-        }
-        return false;
-      }
-
-      function buildCatButtons() {
-        catWrap.innerHTML = "";
-        FILTER_GROUPS.forEach(function (grp) {
-          var count = entries.filter(function (e) { return matchesGroup(e, grp.id); }).length;
-          var btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "cat-btn";
-          btn.setAttribute("data-cat", grp.id);
-          btn.setAttribute("aria-pressed", activeCat === grp.id ? "true" : "false");
-          btn.textContent = grp.label + " (" + count + ")";
-          btn.addEventListener("click", function () {
-            activeCat = grp.id;
-            Array.prototype.slice.call(catWrap.querySelectorAll(".cat-btn")).forEach(function (b) {
-              b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-            });
-            render(1, true);
-          });
-          catWrap.appendChild(btn);
-        });
-      }
-
-      function getMatches() {
-        var q = query.trim().toLowerCase();
-        return entries.filter(function (entry) {
-          var catOk = matchesGroup(entry, activeCat);
-          var txtOk = !q || entry.textContent.toLowerCase().indexOf(q) !== -1;
-          return catOk && txtOk;
-        });
-      }
-
-      function render(page, updateUrl) {
-        var matches = getMatches();
-        var totalPages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
-        currentPage = Math.min(totalPages, Math.max(1, page));
-        var start = (currentPage - 1) * PER_PAGE;
-        var end = start + PER_PAGE;
-
-        entries.forEach(function (entry) {
-          entry.classList.add("is-filtered-out");
-          entry.classList.remove("is-paged-out");
-        });
-
-        matches.forEach(function (entry, mIdx) {
-          entry.classList.remove("is-filtered-out");
-          if (mIdx < start || mIdx >= end) {
-            entry.classList.add("is-paged-out");
-          }
-        });
-
-        emptyBox.classList.toggle("is-visible", matches.length === 0);
-
-        tocList.innerHTML = "";
-        matches.forEach(function (entry, mIdx) {
-          var link = entry.querySelector("h2 a");
-          var meta = entry.querySelector(".news-entry-meta");
-          var li = document.createElement("li");
-          var a = document.createElement("a");
-          a.href = link ? link.getAttribute("href") : ("#" + entry.id);
-          a.textContent = (mIdx + 1) + ". " + (link ? link.textContent.trim() : ("Artigo" + " " + (mIdx + 1)));
-
-          li.appendChild(a);
-          if (meta) {
-            var span = document.createElement("span");
-            span.className = "news-toc-meta";
-            span.textContent = "(" + meta.textContent.split("·")[0].trim() + ")";
-            li.appendChild(span);
-          }
-          tocList.appendChild(li);
-        });
-
-        pagInfo.textContent = matches.length ? ("Página" + " " + currentPage + " / " + totalPages) : "0 / 0";
-        pagControls.innerHTML = "";
-
-        var prevBtn = document.createElement("button");
-        prevBtn.type = "button";
-        prevBtn.className = "pag-btn";
-        prevBtn.textContent = "Anterior";
-        prevBtn.disabled = currentPage <= 1 || matches.length === 0;
-        prevBtn.addEventListener("click", function () { render(currentPage - 1, true); });
-        pagControls.appendChild(prevBtn);
-
-        for (var i = 1; i <= totalPages; i++) {
-          (function (pNum) {
-            var b = document.createElement("button");
-            b.type = "button";
-            b.className = "pag-btn";
-            b.textContent = String(pNum);
-            if (pNum === currentPage) b.setAttribute("aria-current", "page");
-            b.disabled = matches.length === 0;
-            b.addEventListener("click", function () { render(pNum, true); });
-            pagControls.appendChild(b);
-          })(i);
-        }
-
-        var nextBtn = document.createElement("button");
-        nextBtn.type = "button";
-        nextBtn.className = "pag-btn";
-        nextBtn.textContent = "Seguinte";
-        nextBtn.disabled = currentPage >= totalPages || matches.length === 0;
-        nextBtn.addEventListener("click", function () { render(currentPage + 1, true); });
-        pagControls.appendChild(nextBtn);
-
-        if (updateUrl) {
-          var url = new URL(window.location.href);
-          url.searchParams.delete("page");
-          url.hash = currentPage === 1 ? "" : ("page=" + currentPage);
-          window.history.replaceState({}, "", url.pathname + url.search + url.hash);
-        }
-      }
-
-      if (searchInput) {
-        searchInput.addEventListener("input", function () {
-          query = searchInput.value;
-          render(1, true);
-        });
-      }
-
-      if (resetBtn) {
-        resetBtn.addEventListener("click", function () {
-          activeCat = "all";
-          query = "";
-          if (searchInput) searchInput.value = "";
-          buildCatButtons();
-          render(1, true);
-        });
-      }
-
-      buildCatButtons();
-      render(currentPage, hasLegacyPageParam);
-    })();
-  </script>
+  <script src="/assets/news-hub.js?v=20261215" defer></script>
 </body>
 </html>

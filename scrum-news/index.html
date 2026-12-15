@@ -35,6 +35,7 @@
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
+  <link rel="stylesheet" href="/assets/news-hub.css?v=20261215">
 
 
   <!-- Structured Data: CollectionPage -->
@@ -135,309 +136,374 @@
   <main id="main-content" class="doc-band">
     <div class="container">
       <article class="doc-sheet">
-        <span class="eyebrow">Scrum Beyond IT · Dispatch</span>
-        <h1>News &amp; Field Blueprints</h1>
-        <p class="news-lead">
-          Practical field blueprints and concise monthly briefings for operations leads, business teams, and practitioners testing Scrum outside software development. No daily noise, no consultancy jargon, just workable mechanics tested against real operational pressure.
-        </p>
+        <header class="nh-head">
+          <span class="eyebrow">Scrum Beyond IT &middot; Magazine</span>
+          <h1>News &amp; Field Blueprints</h1>
+          <p class="nh-lead">Practical field blueprints and concise briefings for operations leads, business teams, and practitioners applying Scrum outside software development &ndash; free of daily noise or consultancy jargon.</p>
+        </header>
 
-        <section class="klartext-spotlight" aria-labelledby="klartext-spot-title">
-          <div class="klartext-spotlight-head">
+        <section class="nh-hero-grid" aria-label="Featured">
+          <article class="nh-lead-card">
             <div>
-              <span class="eyebrow">New to Scrum Beyond IT? · Quick Start</span>
-              <h2 id="klartext-spot-title">Scrum in Plain English &amp; 10 Non-IT Departments</h2>
-              <p>All 20 core Scrum terms without IT jargon (3 office examples &amp; 3 traps each, collapsible) plus real 2-week Sprint guides for ten non-IT departments.</p>
+              <span class="nh-lead-tag">Featured Guide &middot; Open Standard</span>
+              <h2><a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a></h2>
+              <p>Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.</p>
             </div>
-            <a href="/scrum-plain-english/" class="klartext-cta-btn">Open Plain-English Translator</a>
-          </div>
-          <div class="klartext-chips-label">Jump straight into your department (10 field guides):</div>
-          <div class="klartext-spoke-chips">
-            <a href="/scrum-practice/marketing/" class="klartext-spoke-chip">1. Marketing</a>
-            <a href="/scrum-practice/hr-recruiting/" class="klartext-spoke-chip">2. HR &amp; Recruiting</a>
-            <a href="/scrum-practice/operations-admin/" class="klartext-spoke-chip">3. Operations</a>
-            <a href="/scrum-practice/sales/" class="klartext-spoke-chip">4. Sales</a>
-            <a href="/scrum-practice/procurement-supply-chain/" class="klartext-spoke-chip">5. Procurement</a>
-            <a href="/scrum-practice/event-management/" class="klartext-spoke-chip">6. Events</a>
-            <a href="/scrum-practice/hardware-manufacturing/" class="klartext-spoke-chip">7. Industry</a>
-            <a href="/scrum-practice/finance-compliance/" class="klartext-spoke-chip">8. Finance</a>
-            <a href="/scrum-practice/public-sector/" class="klartext-spoke-chip">9. Public Sector</a>
-            <a href="/scrum-practice/education-research/" class="klartext-spoke-chip">10. Education</a>
+            <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="nh-lead-cta">Read MCP guide &amp; copy URL &rarr;</a>
+          </article>
+
+          <div class="nh-anchors">
+            <article class="nh-anchor-card">
+              <div>
+                <span class="nh-anchor-eyebrow">Foundation &amp; Glossary</span>
+                <h2><a href="/scrum-plain-english/">Scrum in Plain English: All 20 Core Terms Without Software Jargon (3 Examples &amp; 3 Traps Each)</a></h2>
+                <p>Roles, meetings, artefacts, and core rules in collapsible cards, animated 5-step whiteboard sketch, and the 1986 Honda &amp; Canon history check.</p>
+              </div>
+              <div class="nh-anchor-actions">
+                <a href="/scrum-plain-english/" class="nh-anchor-link">Open Plain-English Translator &rarr;</a>
+                <button type="button" class="nh-dept-jump">10 Business Departments</button>
+              </div>
+            </article>
+
+            <article class="nh-anchor-card">
+              <div>
+                <span class="nh-anchor-eyebrow">Calendar &amp; Search</span>
+                <h2><a href="/scrum-news/scrum-conferences-2027-worldwide/">Scrum Conferences 2027 Worldwide: Search Directory &amp; Continent Picks</a></h2>
+                <p>Interactive directory of 26 Scrum and Agile conferences in 2027 across Europe, North America, South America, Asia, and Africa, searchable by city, country, timeframe, and venue, with a reasoned recommendation per continent.</p>
+              </div>
+              <div class="nh-anchor-actions">
+                <a href="/scrum-news/scrum-conferences-2027-worldwide/" class="nh-anchor-link">Open interactive 2027 conference finder &rarr;</a>
+              </div>
+            </article>
           </div>
         </section>
 
-        <nav class="news-hub-box" aria-label="Article filter and quick index">
-          <div class="news-controls" id="news-controls">
-            <div class="cat-pills" id="cat-pills" role="group" aria-label="Category filter"></div>
-            <input type="search" class="news-search-input" id="news-search" aria-label="Filter by keyword..." placeholder="Filter by keyword...">
-          </div>
-          <div class="news-toc-title">Quick Index (All Articles)</div>
-          <ol class="news-toc-list" id="news-toc-list"></ol>
-        </nav>
+        <div id="nh-app" data-prev="Prev" data-next="Next" data-page-label="Page" data-reset-label="Reset filter" data-count-fmt="{n} items">
+          <nav class="nh-filter-bar" id="nh-filter-bar" aria-label="Filter">
+            <div class="nh-tabs" id="nh-tabs" role="group" aria-label="Categories">
+            <button type="button" class="nh-tab-btn" data-tab="news" aria-pressed="true">Latest <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="ai-tools" aria-pressed="false">AI &amp; Tools <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="practice" aria-pressed="false">Remote &amp; Practice <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="departments" aria-pressed="false">Departments <span class="nh-tab-count"></span></button>
+            <button type="button" class="nh-tab-btn" data-tab="all" aria-pressed="false">All <span class="nh-tab-count"></span></button>
+            </div>
+            <div class="nh-search-wrap">
+              <input type="search" class="nh-search-input" id="nh-search" aria-label="Filter articles and series by keyword" placeholder="Search articles, tools, roles...">
+            </div>
+          </nav>
 
-        <section class="news-ledger" aria-label="Published articles and briefings">
-          <div class="news-empty" id="news-empty">
-            <span>No articles match your filter.</span>
-            <button type="button" class="cat-btn" id="news-reset-btn">Reset filter</button>
-          </div>
-          <article class="news-entry is-featured" data-category="guide tools ai scrum">
-            <span class="news-entry-meta">AI &amp; Scrum Tools · Open Standard · 15 December 2026 · 4 min read</span>
-            <h2>
-              <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a>
-            </h2>
-            <p>Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.</p>
-            <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="news-entry-link">Read MCP guide &amp; copy URL</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Mini-Series: Remote &amp; Hybrid (Part 1/3) · 13 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/remote-teams-green-dot-red-bottleneck/">Green Dot, Red Bottleneck: Why Surveillance Fails in Remote Teams</a>
-            </h2>
-            <p>Every chat dot glows green while quiet approvals stall for days in Procurement and HR. Why morning chat check-ins recreate status theatre and how one 4-column shared board brings clarity back without surveillance.</p>
-            <a href="/scrum-news/remote-teams-green-dot-red-bottleneck/" class="news-entry-link">Read Part 1 &amp; view diagram</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Mini-Series: Remote &amp; Hybrid (Part 2/3) · 13 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/remote-teams-focus-blocks-weekly-delivery/">&ldquo;Got Two Minutes?&rdquo;: How Remote Teams Protect Focus and Ship Weekly</a>
-            </h2>
-            <p>Without closed doors, ad-hoc calls fracture every morning while &ldquo;90% done&rdquo; hides crossed wires. How Finance and Marketing teams guard morning focus blocks after a sharp 15-minute Daily and ship verified weekly slices.</p>
-            <a href="/scrum-news/remote-teams-focus-blocks-weekly-delivery/" class="news-entry-link">Read Part 2 &amp; view diagram</a>
-          </article>
-          <article class="news-entry" data-category="scrum operations meetings">
-            <span class="news-entry-meta">Mini-Series: Remote &amp; Hybrid (Part 3/3) · 13 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/remote-teams-trust-without-friday-quizzes/">No Friday Quiz Required: How Remote Teams Build Genuine Trust</a>
-            </h2>
-            <p>Exhausted remote teams want practical relief, not compulsory Friday trivia. How 30-minute working pairs on knotty cases and crisp fortnightly Retrospectives rebuild durable rapport without awkward online games.</p>
-            <a href="/scrum-news/remote-teams-trust-without-friday-quizzes/" class="news-entry-link">Read Part 3 &amp; view diagram</a>
-          </article>
-          <article class="news-entry is-featured" data-category="scrum review operations">
-            <span class="news-entry-meta">Global Directory &amp; Search · 2027 Calendar · 11 December 2026 · 26 events</span>
-            <h2>
-              <a href="/scrum-news/scrum-conferences-2027-worldwide/">Scrum Conferences 2027 Worldwide: Search Directory &amp; Continent Picks</a>
-            </h2>
-            <p>Interactive directory of 26 Scrum and Agile conferences in 2027 across Europe, North America, South America, Asia, and Africa, searchable by city, country, timeframe, and venue, with a reasoned recommendation per continent.</p>
-            <a href="/scrum-news/scrum-conferences-2027-worldwide/" class="news-entry-link">Open interactive 2027 conference finder</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Essay · Agentic AI &amp; Scrum Beyond IT · 7 December 2026 · 4 min read</span>
-            <h2>
-              <a href="/scrum-news/agentic-ai-scrum-not-dead/">Is Agentic AI Killing Scrum? Only the Busywork.</a>
-            </h2>
-            <p>Two generalists with Agentic AI now produce in days what used to take a team a month. Why AI ends ritual busywork, not Scrum, plus an animated editorial satire.</p>
-            <a href="/scrum-news/agentic-ai-scrum-not-dead/" class="news-entry-link">Read essay &amp; view animation</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Series: AI &amp; Agile Roles (Part 1/4) · 1 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/">The Product Owner in the Age of AI: From Order Taker to Strategic Filter</a>
-            </h2>
-            <p>When AI produces dozens of ideas and polished drafts in seconds, the Product Owner's value outside IT shifts from typing up requests to filtering ruthlessly.</p>
-            <a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/" class="news-entry-link">Read Part 1 &amp; view animation</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Series: AI &amp; Agile Roles (Part 2/4) · 1 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/ai-and-scrum-master-calm-in-the-storm/">The Scrum Master in the Age of AI: From Rule Enforcer to Guardian of Calm and Focus</a>
-            </h2>
-            <p>When AI takes care of invitations, checklists, and meeting notes, the Scrum Master can focus on what matters most: psychological safety, conflict resolution, and calm focus.</p>
-            <a href="/scrum-news/ai-and-scrum-master-calm-in-the-storm/" class="news-entry-link">Read Part 2 &amp; view animation</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Series: AI &amp; Agile Roles (Part 3/4) · 1 December 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/ai-and-scrum-team-from-busywork-to-craft/">The Delivery Team in the Age of AI: From Routine Busywork to Genuine Craft</a>
-            </h2>
-            <p>When AI delivers first drafts, analyses, and templates in seconds, genuine expertise shines through: judgement, synthesis, and ownership of quality.</p>
-            <a href="/scrum-news/ai-and-scrum-team-from-busywork-to-craft/" class="news-entry-link">Read Part 3 &amp; view animation</a>
-          </article>
-          <article class="news-entry" data-category="essay ai scrum">
-            <span class="news-entry-meta">Series: AI &amp; Agile Roles (Part 4/4) · 1 December 2026 · 6 min read</span>
-            <h2>
-              <a href="/scrum-news/ai-and-agile-roles-working-together-without-hype/">The Bigger Picture in the Age of AI: Why Agile Roles Are Finally Getting Serious</a>
-            </h2>
-            <p>Conclusion of the series: how Product Owner, Scrum Master, and Delivery Team interlock calmly in the age of AI, plus 3 honest reality-check questions for non-IT teams.</p>
-            <a href="/scrum-news/ai-and-agile-roles-working-together-without-hype/" class="news-entry-link">Read Part 4 &amp; view animation</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Field Guide · EDI, Invoices & Data Quality · 29 November 2026 · 6 min read</span>
-            <h2>
-              <a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/">Friday 4:40 PM: "XSD Validation Failed": How Business Teams Fix Rejected XML Orders Fast</a>
-            </h2>
-            <p>Why supplier portals and e-invoicing reject XML files with cryptic XSD errors, the difference between well-formed and XSD-valid, and how to locate and fix the exact line locally.</p>
-            <a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/" class="news-entry-link">Read guide & open tool</a>
+          <section class="nh-grid" id="nh-grid">
+            <div class="nh-empty" id="nh-empty">
+              <span>No articles match your filter.</span>
+              <button type="button" class="nh-tab-btn" id="news-reset-btn">Reset filter</button>
+            </div>
+
+          <article class="nh-card" data-groups="news ai-tools all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">AI &amp; Scrum Tools · Open Standard · 15 December 2026 · 4 min read</span>
+              <h2><a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a></h2>
+              <p>Connect Claude, ChatGPT, or Cursor once to carloslucas.de/mcp for verified 2027 Scrum conferences, plain-English terms, retro cards, static QR SVGs, and XML/YAML validators. Video, audio, and image tools stay 100 % browser-local.</p>
+            </div>
+            <a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/" class="nh-card-link">Read MCP guide &amp; copy URL</a>
           </article>
 
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Field Guide · Process & UML Diagrams · 29 November 2026 · 7 min read</span>
-            <h2>
-              <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/">PlantUML, Mermaid & All 9 Diagram Types Explained Without the Jargon</a>
-            </h2>
-            <p>Why Visio and PowerPoint diagrams break after every change, how PlantUML and Mermaid fix it, all 9 diagram types plus Swimlanes with real office examples, and how to try them in 60 seconds.</p>
-            <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Field Guide · Interfaces & Data · 29 November 2026 · 6 min read</span>
-            <h2>
-              <a href="/scrum-news/yaml-openapi-swagger-for-business-teams/">IT Sent You a ".yaml" File? How Business Teams Read Swagger & OpenAPI Without Coding</a>
-            </h2>
-            <p>Why developers send YAML and Swagger/OpenAPI files instead of Excel, what GET, POST, and required fields mean in plain English, and how to inspect them safely.</p>
-            <a href="/scrum-news/yaml-openapi-swagger-for-business-teams/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum operations">
-            <span class="news-entry-meta">Field Guide · Visual Work & Flow · 29 November 2026 · 6 min read</span>
-            <h2>
-              <a href="/scrum-news/monday-morning-kanban-wip-limits/">38 Open Tasks on Monday Morning? Why a Simple Kanban Board Beats Expensive Software</a>
-            </h2>
-            <p>How a 4-column board with colour tags and a WIP limit stops teams from starting task 39 before finishing task 1, without buying complex enterprise tools.</p>
-            <a href="/scrum-news/monday-morning-kanban-wip-limits/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools operations">
-            <span class="news-entry-meta">Field Guide · Workshops & Print · 29 November 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)</a>
-            </h2>
-            <p>Avoid the 14-day redirect trap on printed handouts: how static QR codes work, why ECC Level H makes centre logos safe, and how to export 3200 px PNG or vector SVG locally.</p>
-            <a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum meetings">
-            <span class="news-entry-meta">Field Guide · Scrum Events · 29 November 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/15-minute-daily-without-status-theater/">How a 15-Minute Daily Turns Into a 45-Minute Status Call (And How to Win It Back)</a>
-            </h2>
-            <p>Why non-IT teams drift into calendar recitals during the Daily Scrum, and how a Green/Red buffer plus an After-Daily parking lot restores focus.</p>
-            <a href="/scrum-news/15-minute-daily-without-status-theater/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools audio">
-            <span class="news-entry-meta">Field Guide · Audio & Privacy · 29 November 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/compress-mp3-convert-mp4-locally-in-browser/">Attachment Too Big? How to Shrink MP3s & Extract MP4 Audio Without Uploading Company Calls</a>
-            </h2>
-            <p>Why 30-minute voice recordings hit email size limits, what 64/96/128 kbps and Mono actually do, and how to convert locally in your browser without privacy leaks.</p>
-            <a href="/scrum-news/compress-mp3-convert-mp4-locally-in-browser/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum meetings">
-            <span class="news-entry-meta">Field Guide · Sprint Retrospectives · 29 November 2026 · 5 min read</span>
-            <h2>
-              <a href="/scrum-news/retrospectives-beyond-what-went-well/">Why Nobody Talks in Your Retrospective Anymore (And 4 Better Prompts for Monday)</a>
-            </h2>
-            <p>When "What went well, what went badly" turns into polite silence after three Sprints, targeted non-IT retro cards bring back real Monday fixes.</p>
-            <a href="/scrum-news/retrospectives-beyond-what-went-well/" class="news-entry-link">Read guide & open tool</a>
-          </article>
-          <article class="news-entry" data-category="guide tools scrum">
-            <span class="news-entry-meta">Field Guide · Scrum Certification & Practice · 29 November 2026 · 6 min read</span>
-            <h2>
-              <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/">Why Experienced Managers Fail Scrum Exam Traps (4 Office Reflexes That Clash With Scrum)</a>
-            </h2>
-            <p>How seasoned operations, HR, and procurement leads stumble over PSM I and CSPO questions because classic command habits contradict the Scrum Guide.</p>
-            <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/" class="news-entry-link">Read guide & open tool</a>
+          <article class="nh-card is-series" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">3-Part Mini-Series &middot; Remote &amp; Hybrid &middot; 13 December 2026</span>
+              <h2><a href="/scrum-news/remote-teams-green-dot-red-bottleneck/">Remote Work Without Control Obsession: The 3-Part Field Guide for Distributed Non-IT Teams</a></h2>
+              <p>Why green chat dots hide stalling approvals, how weekly focus blocks protect deep work, and how trust grows without awkward Friday quizzes. All three parts bundled in order.</p>
+            </div>
+            <div class="nh-series-parts">
+              <a href="/scrum-news/remote-teams-green-dot-red-bottleneck/" class="nh-part-chip">Part 1: Presence Trap</a>
+              <a href="/scrum-news/remote-teams-focus-blocks-weekly-delivery/" class="nh-part-chip">Part 2: Protect Focus</a>
+              <a href="/scrum-news/remote-teams-trust-without-friday-quizzes/" class="nh-part-chip">Part 3: Real Trust</a>
+            </div>
           </article>
 
-          <article class="news-entry" data-category="essay meetings scrum">
-            <span class="news-entry-meta">Field Essay · 27 November 2026 · Interactive Calculator</span>
-            <h2>
-              <a href="/scrum-news/hidden-meeting-time-drains/">Hidden Time Drains in Meetings: Why Ad-Hoc Chaos Costs More Than Scrum</a>
-            </h2>
-            <p>
-              Calculate how late starts, context switching across scattered calls, and constant rescheduling quietly drain whole days from non-IT teams, and what fixed Scrum cadence wins back.
-            </p>
-            <a href="/scrum-news/hidden-meeting-time-drains/" class="news-entry-link">Open the interactive calculator & essay</a>
+          <article class="nh-card" data-groups="news practice all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">Global Directory &amp; Search · 2027 Calendar · 11 December 2026 · 26 events</span>
+              <h2><a href="/scrum-news/scrum-conferences-2027-worldwide/">Scrum Conferences 2027 Worldwide: Search Directory &amp; Continent Picks</a></h2>
+              <p>Interactive directory of 26 Scrum and Agile conferences in 2027 across Europe, North America, South America, Asia, and Africa, searchable by city, country, timeframe, and venue, with a reasoned recommendation per continent.</p>
+            </div>
+            <a href="/scrum-news/scrum-conferences-2027-worldwide/" class="nh-card-link">Open interactive 2027 conference finder</a>
           </article>
 
-          <article class="news-entry" data-category="review ai operations scrum">
-            <span class="news-entry-meta">Year in Review · 27 November 2026 · 10 min read</span>
-            <h2>
-              <a href="/scrum-news/scrum-year-in-review-2026/">Scrum Year in Review 2026: Fading in Big Tech, Growing Outside IT</a>
-            </h2>
-            <p>
-              A global 2026 analysis across North America, Europe, South America, and Asia: why ceremony-heavy Scrum is receding inside IT while practical Scrum gains traction in procurement, HR, operations, and public services, plus a 2027 Board Reset checklist.
-            </p>
-            <a href="/scrum-news/scrum-year-in-review-2026/" class="news-entry-link">Read the 2026 Year in Review</a>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Essay · Agentic AI &amp; Scrum Beyond IT · 7 December 2026 · 4 min read</span>
+              <h2><a href="/scrum-news/agentic-ai-scrum-not-dead/">Is Agentic AI Killing Scrum? Only the Busywork.</a></h2>
+              <p>Two generalists with Agentic AI now produce in days what used to take a team a month. Why AI ends ritual busywork, not Scrum, plus an animated editorial satire.</p>
+            </div>
+            <a href="/scrum-news/agentic-ai-scrum-not-dead/" class="nh-card-link">Read essay &amp; view animation</a>
           </article>
 
-          <article class="news-entry" data-category="blueprint operations legacy audio scrum">
-            <span class="news-entry-meta">Field Blueprint · 26 November 2026 · 12 min read</span>
-            <h2>
-              <a href="/scrum-news/scrum-30-people-legacy-systems/">Scrum with 30 People, 12 Legacy Systems, and Daily Fires</a>
-            </h2>
-            <p>
-              How to organise a 30-person hybrid business and technical unit without breaking your rare legacy specialists. Includes interactive Dual-Track Scrumban and team topology diagrams, a 3-Question Fast-Lane Filter, an 80/20 Safe-Hands Deputy model for annual leave and sick days, a 1-Page Emergency Card, and a seven-step Monday morning checklist.
-            </p>
-            <a href="/scrum-news/scrum-30-people-legacy-systems/" class="news-entry-link">Read the full Field Blueprint</a>
+          <article class="nh-card is-series" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">4-Part Series &middot; AI &amp; Agile Roles &middot; 1 December 2026</span>
+              <h2><a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/">AI &amp; Agile Roles: How Product Owners, Scrum Masters, and Delivery Teams Shift Together</a></h2>
+              <p>When AI drafts options in seconds, value shifts from busywork to strategic filtering, calm moderation, and genuine domain craft. Read all four interactive parts with animations.</p>
+            </div>
+            <div class="nh-series-parts">
+              <a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/" class="nh-part-chip">Part 1: Product Owner</a>
+              <a href="/scrum-news/ai-and-scrum-master-calm-in-the-storm/" class="nh-part-chip">Part 2: Scrum Master</a>
+              <a href="/scrum-news/ai-and-scrum-team-from-busywork-to-craft/" class="nh-part-chip">Part 3: Delivery Team</a>
+              <a href="/scrum-news/ai-and-agile-roles-working-together-without-hype/" class="nh-part-chip">Part 4: Big Picture</a>
+            </div>
           </article>
 
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Plain-English Hub · Glossary &amp; 1986 Roots · 30 November 2026 · 20 Terms</span>
-            <h2><a href="/scrum-plain-english/">Scrum in Plain English: All 20 Core Terms Without Software Jargon (3 Examples &amp; 3 Traps Each)</a></h2>
-            <p>Roles, meetings, artefacts, and core rules in collapsible cards, animated 5-step whiteboard sketch, and the 1986 Honda &amp; Canon history check.</p>
-            <a href="/scrum-plain-english/" class="news-entry-link">Open Plain-English Translator</a>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Field Guide · EDI, Invoices & Data Quality · 29 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/">Friday 4:40 PM: "XSD Validation Failed": How Business Teams Fix Rejected XML Orders Fast</a></h2>
+              <p>Why supplier portals and e-invoicing reject XML files with cryptic XSD errors, the difference between well-formed and XSD-valid, and how to locate and fix the exact line locally.</p>
+            </div>
+            <a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/" class="nh-card-link">Read guide & open tool</a>
           </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Marketing &amp; Communications · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/marketing/">Scrum in Marketing &amp; Communications: Stop Running 14 Half-Finished Campaigns</a></h2>
-            <p>How Scrum works in marketing and communications despite urgent ad-hoc requests: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
-            <a href="/scrum-practice/marketing/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · HR &amp; Recruiting · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/hr-recruiting/">Scrum in HR &amp; Recruiting: Hire Faster Without Losing Great Candidates</a></h2>
-            <p>How Scrum works in HR, recruiting, and onboarding while respecting privacy: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
-            <a href="/scrum-practice/hr-recruiting/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Operations &amp; Admin · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/operations-admin/">Scrum in Operations &amp; Admin: When Daily Fires Swallow Every Plan</a></h2>
-            <p>How Scrum works in operations, backoffice, and admin despite daily disruptions: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated board.</p>
-            <a href="/scrum-practice/operations-admin/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Sales &amp; Business Development · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/sales/">Scrum in Sales: Turn Complex Proposals Around in Days Instead of Weeks</a></h2>
-            <p>How Scrum works in B2B sales and business development despite travel days: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
-            <a href="/scrum-practice/sales/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Procurement &amp; Supply Chain · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/procurement-supply-chain/">Scrum in Procurement &amp; Supply Chain: Protect Strategic Sourcing From Daily Fires</a></h2>
-            <p>How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
-            <a href="/scrum-practice/procurement-supply-chain/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Event &amp; Trade Show Management · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/event-management/">Scrum in Event Management: The Opening Hour Is Fixed, the Chaos Is Optional</a></h2>
-            <p>How Scrum works in event and trade show management despite fixed dates and external vendors: 2-week Sprint example, 3 hurdles, 3 rules, and animated sketch.</p>
-            <a href="/scrum-practice/event-management/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Hardware &amp; Manufacturing · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/hardware-manufacturing/">Scrum in Hardware &amp; Manufacturing: Move Faster Despite Physical Lead Times</a></h2>
-            <p>How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
-            <a href="/scrum-practice/hardware-manufacturing/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Finance, Controlling &amp; Compliance · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/finance-compliance/">Scrum in Finance &amp; Compliance: Calm Month-End Closes Without Cutting Corners</a></h2>
-            <p>How Scrum works in finance, controlling, and compliance alongside month-end closes and audit trails: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
-            <a href="/scrum-practice/finance-compliance/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Public Sector &amp; Local Government · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/public-sector/">Scrum in the Public Sector: Clear Application Backlogs Without Corporate Jargon</a></h2>
-            <p>How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.</p>
-            <a href="/scrum-practice/public-sector/" class="news-entry-link">Open department guide</a>
-          </article>
-          <article class="news-entry" data-category="klartext praxis scrum">
-            <span class="news-entry-meta">Scrum in Practice · Education, Research &amp; Consulting · 30 November 2026 · 6 min read</span>
-            <h2><a href="/scrum-practice/education-research/">Scrum in Education, Research &amp; Consulting: Beat Perfectionism With Early Pilots</a></h2>
-            <p>How Scrum works in education, research, and consulting despite fragmented calendars and open-ended study: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
-            <a href="/scrum-practice/education-research/" class="news-entry-link">Open department guide</a>
-          </article>
-        </section>
 
-        <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
-          <span class="pag-info" id="pag-info"></span>
-          <div class="pag-controls" id="pag-controls"></div>
-        </nav>
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Process & UML Diagrams · 29 November 2026 · 7 min read</span>
+              <h2><a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/">PlantUML, Mermaid & All 9 Diagram Types Explained Without the Jargon</a></h2>
+              <p>Why Visio and PowerPoint diagrams break after every change, how PlantUML and Mermaid fix it, all 9 diagram types plus Swimlanes with real office examples, and how to try them in 60 seconds.</p>
+            </div>
+            <a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Interfaces & Data · 29 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-news/yaml-openapi-swagger-for-business-teams/">IT Sent You a ".yaml" File? How Business Teams Read Swagger & OpenAPI Without Coding</a></h2>
+              <p>Why developers send YAML and Swagger/OpenAPI files instead of Excel, what GET, POST, and required fields mean in plain English, and how to inspect them safely.</p>
+            </div>
+            <a href="/scrum-news/yaml-openapi-swagger-for-business-teams/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Visual Work & Flow · 29 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-news/monday-morning-kanban-wip-limits/">38 Open Tasks on Monday Morning? Why a Simple Kanban Board Beats Expensive Software</a></h2>
+              <p>How a 4-column board with colour tags and a WIP limit stops teams from starting task 39 before finishing task 1, without buying complex enterprise tools.</p>
+            </div>
+            <a href="/scrum-news/monday-morning-kanban-wip-limits/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Workshops & Print · 29 November 2026 · 5 min read</span>
+              <h2><a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)</a></h2>
+              <p>Avoid the 14-day redirect trap on printed handouts: how static QR codes work, why ECC Level H makes centre logos safe, and how to export 3200 px PNG or vector SVG locally.</p>
+            </div>
+            <a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Scrum Events · 29 November 2026 · 5 min read</span>
+              <h2><a href="/scrum-news/15-minute-daily-without-status-theater/">How a 15-Minute Daily Turns Into a 45-Minute Status Call (And How to Win It Back)</a></h2>
+              <p>Why non-IT teams drift into calendar recitals during the Daily Scrum, and how a Green/Red buffer plus an After-Daily parking lot restores focus.</p>
+            </div>
+            <a href="/scrum-news/15-minute-daily-without-status-theater/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Audio & Privacy · 29 November 2026 · 5 min read</span>
+              <h2><a href="/scrum-news/compress-mp3-convert-mp4-locally-in-browser/">Attachment Too Big? How to Shrink MP3s & Extract MP4 Audio Without Uploading Company Calls</a></h2>
+              <p>Why 30-minute voice recordings hit email size limits, what 64/96/128 kbps and Mono actually do, and how to convert locally in your browser without privacy leaks.</p>
+            </div>
+            <a href="/scrum-news/compress-mp3-convert-mp4-locally-in-browser/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Sprint Retrospectives · 29 November 2026 · 5 min read</span>
+              <h2><a href="/scrum-news/retrospectives-beyond-what-went-well/">Why Nobody Talks in Your Retrospective Anymore (And 4 Better Prompts for Monday)</a></h2>
+              <p>When "What went well, what went badly" turns into polite silence after three Sprints, targeted non-IT retro cards bring back real Monday fixes.</p>
+            </div>
+            <a href="/scrum-news/retrospectives-beyond-what-went-well/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news ai-tools practice all">
+            <div>
+              <span class="nh-card-meta">Field Guide · Scrum Certification & Practice · 29 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-news/scrum-exam-traps-for-non-it-teams/">Why Experienced Managers Fail Scrum Exam Traps (4 Office Reflexes That Clash With Scrum)</a></h2>
+              <p>How seasoned operations, HR, and procurement leads stumble over PSM I and CSPO questions because classic command habits contradict the Scrum Guide.</p>
+            </div>
+            <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/" class="nh-card-link">Read guide & open tool</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Field Essay · 27 November 2026 · Interactive Calculator</span>
+              <h2><a href="/scrum-news/hidden-meeting-time-drains/">Hidden Time Drains in Meetings: Why Ad-Hoc Chaos Costs More Than Scrum</a></h2>
+              <p>Calculate how late starts, context switching across scattered calls, and constant rescheduling quietly drain whole days from non-IT teams, and what fixed Scrum cadence wins back.</p>
+            </div>
+            <a href="/scrum-news/hidden-meeting-time-drains/" class="nh-card-link">Open the interactive calculator & essay</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Year in Review · 27 November 2026 · 10 min read</span>
+              <h2><a href="/scrum-news/scrum-year-in-review-2026/">Scrum Year in Review 2026: Fading in Big Tech, Growing Outside IT</a></h2>
+              <p>A global 2026 analysis across North America, Europe, South America, and Asia: why ceremony-heavy Scrum is receding inside IT while practical Scrum gains traction in procurement, HR, operations, and public services, plus a 2027 Board Reset checklist.</p>
+            </div>
+            <a href="/scrum-news/scrum-year-in-review-2026/" class="nh-card-link">Read the 2026 Year in Review</a>
+          </article>
+
+          <article class="nh-card" data-groups="news practice all">
+            <div>
+              <span class="nh-card-meta">Field Blueprint · 26 November 2026 · 12 min read</span>
+              <h2><a href="/scrum-news/scrum-30-people-legacy-systems/">Scrum with 30 People, 12 Legacy Systems, and Daily Fires</a></h2>
+              <p>How to organise a 30-person hybrid business and technical unit without breaking your rare legacy specialists. Includes interactive Dual-Track Scrumban and team topology diagrams, a 3-Question Fast-Lane Filter, an 80/20 Safe-Hands Deputy model for annual leave and sick days, a 1-Page Emergency Card, and a seven-step Monday morning checklist.</p>
+            </div>
+            <a href="/scrum-news/scrum-30-people-legacy-systems/" class="nh-card-link">Read the full Field Blueprint</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all" data-hero-dup="true">
+            <div>
+              <span class="nh-card-meta">Plain-English Hub · Glossary &amp; 1986 Roots · 30 November 2026 · 20 Terms</span>
+              <h2><a href="/scrum-plain-english/">Scrum in Plain English: All 20 Core Terms Without Software Jargon (3 Examples &amp; 3 Traps Each)</a></h2>
+              <p>Roles, meetings, artefacts, and core rules in collapsible cards, animated 5-step whiteboard sketch, and the 1986 Honda &amp; Canon history check.</p>
+            </div>
+            <a href="/scrum-plain-english/" class="nh-card-link">Open Plain-English Translator</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Marketing &amp; Communications · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/marketing/">Scrum in Marketing &amp; Communications: Stop Running 14 Half-Finished Campaigns</a></h2>
+              <p>How Scrum works in marketing and communications despite urgent ad-hoc requests: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
+            </div>
+            <a href="/scrum-practice/marketing/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · HR &amp; Recruiting · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/hr-recruiting/">Scrum in HR &amp; Recruiting: Hire Faster Without Losing Great Candidates</a></h2>
+              <p>How Scrum works in HR, recruiting, and onboarding while respecting privacy: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
+            </div>
+            <a href="/scrum-practice/hr-recruiting/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Operations &amp; Admin · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/operations-admin/">Scrum in Operations &amp; Admin: When Daily Fires Swallow Every Plan</a></h2>
+              <p>How Scrum works in operations, backoffice, and admin despite daily disruptions: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated board.</p>
+            </div>
+            <a href="/scrum-practice/operations-admin/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Sales &amp; Business Development · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/sales/">Scrum in Sales: Turn Complex Proposals Around in Days Instead of Weeks</a></h2>
+              <p>How Scrum works in B2B sales and business development despite travel days: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
+            </div>
+            <a href="/scrum-practice/sales/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Procurement &amp; Supply Chain · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/procurement-supply-chain/">Scrum in Procurement &amp; Supply Chain: Protect Strategic Sourcing From Daily Fires</a></h2>
+              <p>How Scrum works in procurement and supply chain despite shortages and EDI errors: 2-week Sprint example, 3 hurdles, 3 pragmatic rules, and animated sketch.</p>
+            </div>
+            <a href="/scrum-practice/procurement-supply-chain/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Event &amp; Trade Show Management · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/event-management/">Scrum in Event Management: The Opening Hour Is Fixed, the Chaos Is Optional</a></h2>
+              <p>How Scrum works in event and trade show management despite fixed dates and external vendors: 2-week Sprint example, 3 hurdles, 3 rules, and animated sketch.</p>
+            </div>
+            <a href="/scrum-practice/event-management/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Hardware &amp; Manufacturing · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/hardware-manufacturing/">Scrum in Hardware &amp; Manufacturing: Move Faster Despite Physical Lead Times</a></h2>
+              <p>How Scrum works in mechanical engineering, hardware, and industry despite long part lead times: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
+            </div>
+            <a href="/scrum-practice/hardware-manufacturing/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Finance, Controlling &amp; Compliance · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/finance-compliance/">Scrum in Finance &amp; Compliance: Calm Month-End Closes Without Cutting Corners</a></h2>
+              <p>How Scrum works in finance, controlling, and compliance alongside month-end closes and audit trails: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
+            </div>
+            <a href="/scrum-practice/finance-compliance/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Public Sector &amp; Local Government · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/public-sector/">Scrum in the Public Sector: Clear Application Backlogs Without Corporate Jargon</a></h2>
+              <p>How Scrum works in local government and public administration despite statutory rules and multi-office sign-offs: 2-week example, 3 hurdles, 3 rules, and sketch.</p>
+            </div>
+            <a href="/scrum-practice/public-sector/" class="nh-card-link">Open department guide</a>
+          </article>
+
+          <article class="nh-card" data-groups="departments all">
+            <div>
+              <span class="nh-card-meta">Scrum in Practice · Education, Research &amp; Consulting · 30 November 2026 · 6 min read</span>
+              <h2><a href="/scrum-practice/education-research/">Scrum in Education, Research &amp; Consulting: Beat Perfectionism With Early Pilots</a></h2>
+              <p>How Scrum works in education, research, and consulting despite fragmented calendars and open-ended study: 2-week Sprint example, 3 hurdles, 3 rules, and sketch.</p>
+            </div>
+            <a href="/scrum-practice/education-research/" class="nh-card-link">Open department guide</a>
+          </article>
+          </section>
+
+          <nav class="news-pagination" id="news-pagination" aria-label="Pagination">
+            <span class="pag-info" id="pag-info"></span>
+            <div class="pag-controls" id="pag-controls"></div>
+          </nav>
+        </div>
+
+        <details class="nh-archive-drawer">
+          <summary>Complete Chronological Index (all 33 individual articles &amp; department guides)</summary>
+          <ol class="nh-archive-list">
+          <li><a href="/scrum-news/connect-ai-to-free-scrum-tools-mcp/">1. USB-C for AI Assistants: Why Our Free Scrum Tools Now Speak MCP (and Which Ones Stay Strictly Local)</a><span class="nh-archive-meta">(AI &amp; Scrum Tools)</span></li>
+          <li><a href="/scrum-news/remote-teams-green-dot-red-bottleneck/">2. Green Dot, Red Bottleneck: Why Surveillance Fails in Remote Teams</a><span class="nh-archive-meta">(Mini-Series: Remote &amp; Hybrid (Part 1/3))</span></li>
+          <li><a href="/scrum-news/remote-teams-focus-blocks-weekly-delivery/">3. &ldquo;Got Two Minutes?&rdquo;: How Remote Teams Protect Focus and Ship Weekly</a><span class="nh-archive-meta">(Mini-Series: Remote &amp; Hybrid (Part 2/3))</span></li>
+          <li><a href="/scrum-news/remote-teams-trust-without-friday-quizzes/">4. No Friday Quiz Required: How Remote Teams Build Genuine Trust</a><span class="nh-archive-meta">(Mini-Series: Remote &amp; Hybrid (Part 3/3))</span></li>
+          <li><a href="/scrum-news/scrum-conferences-2027-worldwide/">5. Scrum Conferences 2027 Worldwide: Search Directory &amp; Continent Picks</a><span class="nh-archive-meta">(Global Directory &amp; Search)</span></li>
+          <li><a href="/scrum-news/agentic-ai-scrum-not-dead/">6. Is Agentic AI Killing Scrum? Only the Busywork.</a><span class="nh-archive-meta">(Essay)</span></li>
+          <li><a href="/scrum-news/ai-and-product-owner-from-order-taker-to-filter/">7. The Product Owner in the Age of AI: From Order Taker to Strategic Filter</a><span class="nh-archive-meta">(Series: AI &amp; Agile Roles (Part 1/4))</span></li>
+          <li><a href="/scrum-news/ai-and-scrum-master-calm-in-the-storm/">8. The Scrum Master in the Age of AI: From Rule Enforcer to Guardian of Calm and Focus</a><span class="nh-archive-meta">(Series: AI &amp; Agile Roles (Part 2/4))</span></li>
+          <li><a href="/scrum-news/ai-and-scrum-team-from-busywork-to-craft/">9. The Delivery Team in the Age of AI: From Routine Busywork to Genuine Craft</a><span class="nh-archive-meta">(Series: AI &amp; Agile Roles (Part 3/4))</span></li>
+          <li><a href="/scrum-news/ai-and-agile-roles-working-together-without-hype/">10. The Bigger Picture in the Age of AI: Why Agile Roles Are Finally Getting Serious</a><span class="nh-archive-meta">(Series: AI &amp; Agile Roles (Part 4/4))</span></li>
+          <li><a href="/scrum-news/xml-xsd-schema-validation-for-business-teams/">11. Friday 4:40 PM: "XSD Validation Failed": How Business Teams Fix Rejected XML Orders Fast</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/plantuml-mermaid-process-diagrams-explained/">12. PlantUML, Mermaid & All 9 Diagram Types Explained Without the Jargon</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/yaml-openapi-swagger-for-business-teams/">13. IT Sent You a ".yaml" File? How Business Teams Read Swagger & OpenAPI Without Coding</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/monday-morning-kanban-wip-limits/">14. 38 Open Tasks on Monday Morning? Why a Simple Kanban Board Beats Expensive Software</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/">15. Why "Free" QR Codes Stop Working After 14 Days (And How to Create Logo-Ready PNG, JPG & SVG Codes)</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/15-minute-daily-without-status-theater/">16. How a 15-Minute Daily Turns Into a 45-Minute Status Call (And How to Win It Back)</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/compress-mp3-convert-mp4-locally-in-browser/">17. Attachment Too Big? How to Shrink MP3s & Extract MP4 Audio Without Uploading Company Calls</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/retrospectives-beyond-what-went-well/">18. Why Nobody Talks in Your Retrospective Anymore (And 4 Better Prompts for Monday)</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/scrum-exam-traps-for-non-it-teams/">19. Why Experienced Managers Fail Scrum Exam Traps (4 Office Reflexes That Clash With Scrum)</a><span class="nh-archive-meta">(Field Guide)</span></li>
+          <li><a href="/scrum-news/hidden-meeting-time-drains/">20. Hidden Time Drains in Meetings: Why Ad-Hoc Chaos Costs More Than Scrum</a><span class="nh-archive-meta">(Field Essay)</span></li>
+          <li><a href="/scrum-news/scrum-year-in-review-2026/">21. Scrum Year in Review 2026: Fading in Big Tech, Growing Outside IT</a><span class="nh-archive-meta">(Year in Review)</span></li>
+          <li><a href="/scrum-news/scrum-30-people-legacy-systems/">22. Scrum with 30 People, 12 Legacy Systems, and Daily Fires</a><span class="nh-archive-meta">(Field Blueprint)</span></li>
+          <li><a href="/scrum-plain-english/">23. Scrum in Plain English: All 20 Core Terms Without Software Jargon (3 Examples &amp; 3 Traps Each)</a><span class="nh-archive-meta">(Plain-English Hub)</span></li>
+          <li><a href="/scrum-practice/marketing/">24. Scrum in Marketing &amp; Communications: Stop Running 14 Half-Finished Campaigns</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/hr-recruiting/">25. Scrum in HR &amp; Recruiting: Hire Faster Without Losing Great Candidates</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/operations-admin/">26. Scrum in Operations &amp; Admin: When Daily Fires Swallow Every Plan</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/sales/">27. Scrum in Sales: Turn Complex Proposals Around in Days Instead of Weeks</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/procurement-supply-chain/">28. Scrum in Procurement &amp; Supply Chain: Protect Strategic Sourcing From Daily Fires</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/event-management/">29. Scrum in Event Management: The Opening Hour Is Fixed, the Chaos Is Optional</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/hardware-manufacturing/">30. Scrum in Hardware &amp; Manufacturing: Move Faster Despite Physical Lead Times</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/finance-compliance/">31. Scrum in Finance &amp; Compliance: Calm Month-End Closes Without Cutting Corners</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/public-sector/">32. Scrum in the Public Sector: Clear Application Backlogs Without Corporate Jargon</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          <li><a href="/scrum-practice/education-research/">33. Scrum in Education, Research &amp; Consulting: Beat Perfectionism With Early Pilots</a><span class="nh-archive-meta">(Scrum in Practice)</span></li>
+          </ol>
+        </details>
 
         <div class="note-box">
           <strong>Want the short version roughly five times a year?</strong><br>
@@ -484,180 +550,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      'use strict';
-      var PER_PAGE = 6;
-      var FILTER_GROUPS = [{"id": "all", "label": "All", "tags": []}, {"id": "klartext", "label": "Plain English & Teams", "tags": ["klartext", "praxis"]}, {"id": "guides", "label": "Tool Guides", "tags": ["guide", "tools"]}, {"id": "scrum", "label": "Scrum & Meetings", "tags": ["scrum", "meetings"]}, {"id": "operations", "label": "Operations & Flow", "tags": ["operations", "blueprint", "legacy"]}, {"id": "essays", "label": "Essays, AI & Audio", "tags": ["essay", "review", "ai", "audio", "video"]}];
-      var entries = Array.prototype.slice.call(document.querySelectorAll(".news-ledger .news-entry"));
-      var tocList = document.getElementById("news-toc-list");
-      var pagNav = document.getElementById("news-pagination");
-      var pagInfo = document.getElementById("pag-info");
-      var pagControls = document.getElementById("pag-controls");
-      var searchInput = document.getElementById("news-search");
-      var emptyBox = document.getElementById("news-empty");
-      var resetBtn = document.getElementById("news-reset-btn");
-      var catWrap = document.getElementById("cat-pills");
-      if (!entries.length || !tocList || !pagNav || !catWrap) return;
-
-      var activeCat = "all";
-      var query = "";
-      var params = new URLSearchParams(window.location.search);
-      var hasLegacyPageParam = params.has("page");
-      var hashPageMatch = window.location.hash.match(/(?:^#|&)page=(\d+)(?:&|$)/i);
-      var currentPage = Math.max(1, parseInt(hashPageMatch ? hashPageMatch[1] : params.get("page"), 10) || 1);
-
-      entries.forEach(function (entry, idx) {
-        entry.id = "article-" + (idx + 1);
-      });
-
-      function matchesGroup(entry, groupId) {
-        if (groupId === "all") return true;
-        var grp = null;
-        for (var i = 0; i < FILTER_GROUPS.length; i++) {
-          if (FILTER_GROUPS[i].id === groupId) {
-            grp = FILTER_GROUPS[i];
-            break;
-          }
-        }
-        if (!grp || !grp.tags.length) return true;
-        var cats = (entry.getAttribute("data-category") || "").trim().split(/\s+/);
-        for (var j = 0; j < grp.tags.length; j++) {
-          if (cats.indexOf(grp.tags[j]) !== -1) return true;
-        }
-        return false;
-      }
-
-      function buildCatButtons() {
-        catWrap.innerHTML = "";
-        FILTER_GROUPS.forEach(function (grp) {
-          var count = entries.filter(function (e) { return matchesGroup(e, grp.id); }).length;
-          var btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "cat-btn";
-          btn.setAttribute("data-cat", grp.id);
-          btn.setAttribute("aria-pressed", activeCat === grp.id ? "true" : "false");
-          btn.textContent = grp.label + " (" + count + ")";
-          btn.addEventListener("click", function () {
-            activeCat = grp.id;
-            Array.prototype.slice.call(catWrap.querySelectorAll(".cat-btn")).forEach(function (b) {
-              b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-            });
-            render(1, true);
-          });
-          catWrap.appendChild(btn);
-        });
-      }
-
-      function getMatches() {
-        var q = query.trim().toLowerCase();
-        return entries.filter(function (entry) {
-          var catOk = matchesGroup(entry, activeCat);
-          var txtOk = !q || entry.textContent.toLowerCase().indexOf(q) !== -1;
-          return catOk && txtOk;
-        });
-      }
-
-      function render(page, updateUrl) {
-        var matches = getMatches();
-        var totalPages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
-        currentPage = Math.min(totalPages, Math.max(1, page));
-        var start = (currentPage - 1) * PER_PAGE;
-        var end = start + PER_PAGE;
-
-        entries.forEach(function (entry) {
-          entry.classList.add("is-filtered-out");
-          entry.classList.remove("is-paged-out");
-        });
-
-        matches.forEach(function (entry, mIdx) {
-          entry.classList.remove("is-filtered-out");
-          if (mIdx < start || mIdx >= end) {
-            entry.classList.add("is-paged-out");
-          }
-        });
-
-        emptyBox.classList.toggle("is-visible", matches.length === 0);
-
-        tocList.innerHTML = "";
-        matches.forEach(function (entry, mIdx) {
-          var link = entry.querySelector("h2 a");
-          var meta = entry.querySelector(".news-entry-meta");
-          var li = document.createElement("li");
-          var a = document.createElement("a");
-          a.href = link ? link.getAttribute("href") : ("#" + entry.id);
-          a.textContent = (mIdx + 1) + ". " + (link ? link.textContent.trim() : ("Article" + " " + (mIdx + 1)));
-
-          li.appendChild(a);
-          if (meta) {
-            var span = document.createElement("span");
-            span.className = "news-toc-meta";
-            span.textContent = "(" + meta.textContent.split("·")[0].trim() + ")";
-            li.appendChild(span);
-          }
-          tocList.appendChild(li);
-        });
-
-        pagInfo.textContent = matches.length ? ("Page" + " " + currentPage + " / " + totalPages) : "0 / 0";
-        pagControls.innerHTML = "";
-
-        var prevBtn = document.createElement("button");
-        prevBtn.type = "button";
-        prevBtn.className = "pag-btn";
-        prevBtn.textContent = "Prev";
-        prevBtn.disabled = currentPage <= 1 || matches.length === 0;
-        prevBtn.addEventListener("click", function () { render(currentPage - 1, true); });
-        pagControls.appendChild(prevBtn);
-
-        for (var i = 1; i <= totalPages; i++) {
-          (function (pNum) {
-            var b = document.createElement("button");
-            b.type = "button";
-            b.className = "pag-btn";
-            b.textContent = String(pNum);
-            if (pNum === currentPage) b.setAttribute("aria-current", "page");
-            b.disabled = matches.length === 0;
-            b.addEventListener("click", function () { render(pNum, true); });
-            pagControls.appendChild(b);
-          })(i);
-        }
-
-        var nextBtn = document.createElement("button");
-        nextBtn.type = "button";
-        nextBtn.className = "pag-btn";
-        nextBtn.textContent = "Next";
-        nextBtn.disabled = currentPage >= totalPages || matches.length === 0;
-        nextBtn.addEventListener("click", function () { render(currentPage + 1, true); });
-        pagControls.appendChild(nextBtn);
-
-        if (updateUrl) {
-          var url = new URL(window.location.href);
-          url.searchParams.delete("page");
-          url.hash = currentPage === 1 ? "" : ("page=" + currentPage);
-          window.history.replaceState({}, "", url.pathname + url.search + url.hash);
-        }
-      }
-
-      if (searchInput) {
-        searchInput.addEventListener("input", function () {
-          query = searchInput.value;
-          render(1, true);
-        });
-      }
-
-      if (resetBtn) {
-        resetBtn.addEventListener("click", function () {
-          activeCat = "all";
-          query = "";
-          if (searchInput) searchInput.value = "";
-          buildCatButtons();
-          render(1, true);
-        });
-      }
-
-      buildCatButtons();
-      render(currentPage, hasLegacyPageParam);
-    })();
-  </script>
+  <script src="/assets/news-hub.js?v=20261215" defer></script>
 </body>
 </html>
