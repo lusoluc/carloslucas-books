@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Local Browser Video Editor &amp; Restoration Studio | Carlos Lucas</title>
+  <meta name="description" content="Trim, split, merge MP4/MOV/WebM videos, restore old VHS footage, clean audio, and compare Before/After 100% locally in your browser. Zero server uploads, zero cookies.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-15">
+  <link rel="canonical" href="https://carloslucas.de/scrum-tools/video-editor/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:url" content="https://carloslucas.de/scrum-tools/video-editor/">
+  <meta property="og:title" content="Free Local Browser Video Editor &amp; Restoration Studio | Carlos Lucas">
+  <meta property="og:description" content="Trim, split, merge videos, clean webcam or VHS audio/image, and compare Before/After live inside your browser with zero uploads and zero watermarks.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
+  <link rel="stylesheet" href="./video-editor.css?v=20261215a">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Local Browser Video Editor & Restoration Studio",
+    "url": "https://carloslucas.de/scrum-tools/video-editor/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "All",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en-GB", "de", "es", "pt", "lt"],
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "isBasedOn": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-band">
+    <div class="container">
+      <article class="doc-sheet">
+        <div class="tool-lang-bar">
+          <span class="eyebrow" id="ui-eyebrow">Scrum Beyond IT &middot; Tool 11 &middot; Private Video Studio</span>
+        </div>
+
+        <h1 id="ui-title">Local Browser Video Editor &amp; Restoration Studio</h1>
+        <p class="doc-lead" id="ui-lead">
+          Trim recordings, remove middle pauses, merge multiple clips, clean up dark webcams or old VHS tapes, and compare Before/After live. Runs 100% locally in your browser with zero uploads, zero watermarks, and clickable ? help guides on every control.
+        </p>
+
+        <div class="ve-intro-bar">
+          <div class="ve-intro-note">
+            <span class="ve-help-sample-badge" aria-hidden="true">?</span>
+            <span id="ui-help-bar-note">Click any ? icon to see what a button does, when to use it, and its keyboard shortcut.</span>
+          </div>
+          <div class="ve-intro-actions">
+            <span class="ve-ctl-group">
+              <button type="button" class="ve-btn is-sm is-navy" id="btn-load-demo-top">Load 10s Demo Clip</button>
+              <button type="button" class="ve-help-btn" data-help="h_demo" aria-expanded="false" aria-label="Help: Load 10s Demo Clip">?</button>
+            </span>
+            <button type="button" class="ve-btn is-sm" id="btn-toggle-shortcuts" aria-expanded="false">Keyboard Shortcuts</button>
+          </div>
+        </div>
+
+        <!-- Hidden video decoder & file inputs -->
+        <video id="master-video" class="ve-hidden-video" playsinline preload="auto"></video>
+        <input type="file" id="file-input-open" class="ve-file-input" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mp4,.mov,.m4v,.webm,.mkv" multiple>
+        <input type="file" id="file-input-add" class="ve-file-input" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mp4,.mov,.m4v,.webm,.mkv" multiple>
+
+        <section class="ve-workspace" aria-label="Local Browser Video Editor Workspace">
+          <!-- Top Toolbar -->
+          <div class="ve-top-bar">
+            <div class="ve-bar-left">
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn is-primary" id="btn-open">Open Video(s)...</button>
+                <button type="button" class="ve-help-btn" data-help="h_open" aria-expanded="false" aria-label="Help: Open Videos">?</button>
+              </span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-add-clip" disabled>+ Add Video(s)</button>
+                <button type="button" class="ve-help-btn" data-help="h_open" aria-expanded="false" aria-label="Help: Add Videos">?</button>
+              </span>
+              <span class="ve-bar-sep" aria-hidden="true"></span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-undo" disabled>Undo</button>
+                <button type="button" class="ve-help-btn" data-help="h_undo" aria-expanded="false" aria-label="Help: Undo">?</button>
+              </span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-redo" disabled>Redo</button>
+                <button type="button" class="ve-help-btn" data-help="h_redo" aria-expanded="false" aria-label="Help: Redo">?</button>
+              </span>
+            </div>
+
+            <div class="ve-bar-right">
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-snapshot" disabled>Save Frame</button>
+                <button type="button" class="ve-help-btn" data-help="h_snapshot" aria-expanded="false" aria-label="Help: Save Frame">?</button>
+              </span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn" id="btn-toggle-enhance" aria-pressed="false" aria-expanded="false" disabled>
+                  <span id="lbl-btn-enhance">Enhance &amp; Restore</span>
+                  <span class="ve-active-badge is-hidden" id="badge-enhance-active">Active</span>
+                </button>
+                <button type="button" class="ve-help-btn" data-help="h_enhance_toggle" aria-expanded="false" aria-label="Help: Enhance Studio">?</button>
+              </span>
+              <span class="ve-ctl-group">
+                <button type="button" class="ve-btn is-navy" id="btn-toggle-export" aria-pressed="false" aria-expanded="false" disabled>Export Video...</button>
+                <button type="button" class="ve-help-btn" data-help="h_export_toggle" aria-expanded="false" aria-label="Help: Export Video">?</button>
+              </span>
+            </div>
+          </div>
+
+          <!-- Two-Column Studio: Clips Queue & Live Stage -->
+          <div class="ve-studio-grid">
+            <aside class="ve-clips-card" aria-label="Clip sequence queue">
+              <div class="ve-card-head">
+                <h2 class="ve-card-title" id="ui-clips-title">Clips (Order)</h2>
+                <button type="button" class="ve-help-btn" data-help="h_clips_panel" aria-expanded="false" aria-label="Help: Clips Order">?</button>
+              </div>
+              <ul class="ve-clip-list" id="clip-list">
+                <li class="ve-clip-empty" id="clip-empty-note">No clips loaded yet</li>
+              </ul>
+              <div class="ve-clips-footer">
+                <div class="ve-ctl-group">
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-play-all" checked>
+                    <span id="lbl-play-all">Play all clips in sequence</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_play_all" aria-expanded="false" aria-label="Help: Play all clips">?</button>
+                </div>
+                <div class="ve-summary-line" id="summary-kept">-</div>
+                <div class="ve-summary-sub" id="summary-saved">-</div>
+              </div>
+            </aside>
+
+            <div class="ve-stage-card">
+              <div class="ve-stage-hud">
+                <span class="ve-clip-spec-pill" id="stage-spec-pill">100% Local &middot; MP4 / MOV / WebM</span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-split-preview" aria-pressed="false" disabled>Before / After Split</button>
+                  <button type="button" class="ve-help-btn" data-help="h_stage_split" aria-expanded="false" aria-label="Help: Before After Split">?</button>
+                </span>
+              </div>
+
+              <div class="ve-stage-frame" id="stage-drop-area">
+                <canvas id="stage-canvas" aria-label="Video preview monitor"></canvas>
+
+                <div class="ve-drop-overlay" id="drop-overlay">
+                  <h2 class="ve-drop-title" id="ui-drop-title">Drop MP4, MOV, or WebM videos here</h2>
+                  <p class="ve-drop-sub" id="ui-drop-sub">Or choose files from your computer. Load multiple clips to combine them in one clean export.</p>
+                  <div class="ve-drop-btns">
+                    <button type="button" class="ve-btn is-primary" id="btn-drop-pick">Choose Video(s)...</button>
+                    <button type="button" class="ve-btn is-navy" id="btn-drop-demo">Load 10s Demo Clip</button>
+                  </div>
+                  <div class="ve-drop-hint" id="ui-drop-hint">Everything stays strictly inside your browser tab.</div>
+                </div>
+
+                <div class="ve-status-toast is-hidden" id="stage-status-toast" role="status" aria-live="polite"></div>
+              </div>
+
+              <!-- Transport Controls -->
+              <div class="ve-transport-bar">
+                <div class="ve-tr-group">
+                  <button type="button" class="ve-btn is-navy is-sm" id="btn-play" disabled>Play</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-tr-start" disabled>Start</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-back-5" disabled>-5s</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-back-1" disabled>-1s</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-fwd-1" disabled>+1s</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-fwd-5" disabled>+5s</button>
+                  <button type="button" class="ve-help-btn" data-help="h_transport" aria-expanded="false" aria-label="Help: Playback & Jumps">?</button>
+                </div>
+
+                <div class="ve-tr-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-frame-prev" disabled>&lt; Frame</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-frame-next" disabled>Frame &gt;</button>
+                  <button type="button" class="ve-help-btn" data-help="h_frame_step" aria-expanded="false" aria-label="Help: Frame Step">?</button>
+                  <span class="ve-timecode" id="timecode-readout">00:00.0 / 00:00.0</span>
+                </div>
+
+                <div class="ve-tr-group">
+                  <label for="sel-speed" id="lbl-speed">Speed</label>
+                  <select class="ve-select-compact" id="sel-speed">
+                    <option value="0.5">0.5x</option>
+                    <option value="1" selected>1.0x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2.0x</option>
+                  </select>
+                  <button type="button" class="ve-help-btn" data-help="h_speed" aria-expanded="false" aria-label="Help: Playback Speed">?</button>
+
+                  <button type="button" class="ve-btn is-xs" id="btn-mute" aria-pressed="false" disabled>Mute</button>
+                  <input type="range" class="ve-vol-range" id="range-volume" min="0" max="100" value="100" aria-label="Preview volume" disabled>
+                  <button type="button" class="ve-help-btn" data-help="h_volume" aria-expanded="false" aria-label="Help: Mute & Volume">?</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Precision Timeline & Cutting Bar -->
+          <div class="ve-timeline-card">
+            <div class="ve-cut-bar">
+              <div class="ve-cut-actions">
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-trim-start" disabled>Start Here [I]</button>
+                  <button type="button" class="ve-help-btn" data-help="h_trim_start" aria-expanded="false" aria-label="Help: Trim Start">?</button>
+                </span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-trim-end" disabled>End Here [O]</button>
+                  <button type="button" class="ve-help-btn" data-help="h_trim_end" aria-expanded="false" aria-label="Help: Trim End">?</button>
+                </span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm is-navy" id="btn-split" disabled>Split [S]</button>
+                  <button type="button" class="ve-help-btn" data-help="h_split" aria-expanded="false" aria-label="Help: Split Segment">?</button>
+                </span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm is-danger" id="btn-toggle-seg" disabled>Cut Section [Del]</button>
+                  <button type="button" class="ve-help-btn" data-help="h_toggle_seg" aria-expanded="false" aria-label="Help: Cut or Keep Section">?</button>
+                </span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-reset-cuts" disabled>Reset Cuts</button>
+                  <button type="button" class="ve-help-btn" data-help="h_reset_cuts" aria-expanded="false" aria-label="Help: Reset Cuts">?</button>
+                </span>
+              </div>
+
+              <div class="ve-timeline-opts">
+                <span class="ve-ctl-group">
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-skip-cuts" checked>
+                    <span id="lbl-skip-cuts">Skip cut sections</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_skip_cuts" aria-expanded="false" aria-label="Help: Skip cut sections">?</button>
+                </span>
+
+                <span class="ve-ctl-group">
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-snap" checked>
+                    <span id="lbl-snap">Magnetic snap</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_snap" aria-expanded="false" aria-label="Help: Magnetic snap">?</button>
+                </span>
+
+                <span class="ve-ctl-group">
+                  <span id="lbl-zoom">Zoom:</span>
+                  <button type="button" class="ve-btn is-xs" id="btn-zoom-out" disabled>-</button>
+                  <button type="button" class="ve-btn is-xs" id="btn-zoom-fit" disabled>Fit</button>
+                  <button type="button" class="ve-btn is-xs" id="btn-zoom-in" disabled>+</button>
+                  <span class="ve-zoom-readout" id="zoom-readout">1.0x</span>
+                  <button type="button" class="ve-help-btn" data-help="h_zoom" aria-expanded="false" aria-label="Help: Timeline Zoom">?</button>
+                </span>
+              </div>
+            </div>
+
+            <div class="ve-timeline-canvas-wrap">
+              <canvas id="timeline-canvas" aria-label="Timeline with video thumbnails, audio waveform, and cut dividers"></canvas>
+            </div>
+            <input type="range" class="ve-timeline-scroll is-hidden" id="timeline-scroll" min="0" max="10000" value="0" aria-label="Scroll zoomed timeline">
+          </div>
+
+          <!-- Enhance & Restoration Studio Panel -->
+          <section class="ve-drawer-panel is-hidden" id="panel-enhance" aria-label="Image, Framing and Audio Restoration Studio">
+            <div class="ve-drawer-head">
+              <h2 class="ve-drawer-title" id="ui-enh-title">Image, Framing &amp; Audio Restoration</h2>
+              <div class="ve-preset-right">
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm is-navy" id="btn-enh-test-clip" disabled>Export 5s Test Clip</button>
+                  <button type="button" class="ve-help-btn" data-help="h_test_clip" aria-expanded="false" aria-label="Help: 5s Test Clip">?</button>
+                </span>
+                <button type="button" class="ve-btn is-sm" id="btn-enh-reset">Reset All Filters</button>
+                <button type="button" class="ve-btn is-sm" id="btn-enh-close">Close Panel</button>
+              </div>
+            </div>
+
+            <div class="ve-preset-bar">
+              <div class="ve-preset-left">
+                <label for="sel-enh-preset" id="lbl-enh-preset">Quick Preset:</label>
+                <select class="ve-select" id="sel-enh-preset">
+                  <option value="original">Original (No Filters)</option>
+                  <option value="meeting">Brighten Webcam &amp; Voice</option>
+                  <option value="vhs_standard">VHS Standard Restoration</option>
+                  <option value="vhs_heavy">Heavy Tape Noise</option>
+                  <option value="handheld">Shaky Handheld Camera</option>
+                  <option value="low_light">Brighten Dark Room</option>
+                  <option value="documentary_bw">Clean Documentary B&amp;W</option>
+                  <option value="custom" disabled>Custom Settings</option>
+                </select>
+                <button type="button" class="ve-help-btn" data-help="h_preset" aria-expanded="false" aria-label="Help: Quick Preset">?</button>
+              </div>
+            </div>
+
+            <div class="ve-tabs" role="tablist" aria-label="Enhancement categories">
+              <button type="button" class="ve-tab-btn" role="tab" data-tab="image" aria-selected="true" id="tab-enh-image">Image &amp; VHS</button>
+              <button type="button" class="ve-tab-btn" role="tab" data-tab="color" aria-selected="false" id="tab-enh-color">Colour &amp; Framing</button>
+              <button type="button" class="ve-tab-btn" role="tab" data-tab="audio" aria-selected="false" id="tab-enh-audio">Audio Cleanup</button>
+            </div>
+
+            <!-- Tab 1: Image & VHS -->
+            <div class="ve-fields-grid" id="tab-pane-image">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-deinterlace">
+                    <span id="lbl-deinterlace">Deinterlacing</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_deinterlace" aria-expanded="false" aria-label="Help: Deinterlacing">?</button>
+                </div>
+                <select class="ve-select" id="sel-deinterlace">
+                  <option value="off">Off</option>
+                  <option value="standard">Standard (25p)</option>
+                  <option value="smooth">Smooth (50p blend)</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-denoise">
+                    <span id="lbl-denoise">Image Denoise</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_denoise" aria-expanded="false" aria-label="Help: Image Denoise">?</button>
+                </div>
+                <select class="ve-select" id="sel-denoise">
+                  <option value="off">Off</option>
+                  <option value="light">Light</option>
+                  <option value="medium">Medium</option>
+                  <option value="strong">Strong</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-sharpen">
+                    <span id="lbl-sharpen">Sharpen Detail</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_sharpen" aria-expanded="false" aria-label="Help: Sharpen">?</button>
+                </div>
+                <select class="ve-select" id="sel-sharpen">
+                  <option value="off">Off</option>
+                  <option value="light">Light</option>
+                  <option value="medium">Medium</option>
+                  <option value="strong">Strong</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-stabilize">
+                    <span id="lbl-stab">Stabilisation (Export)</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_stabilize" aria-expanded="false" aria-label="Help: Stabilisation">?</button>
+                </div>
+                <select class="ve-select" id="sel-stabilize">
+                  <option value="off">Off</option>
+                  <option value="light">Light</option>
+                  <option value="medium">Medium</option>
+                  <option value="strong">Strong</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-crop-group">Edge Crop (px)</span>
+                  <button type="button" class="ve-help-btn" data-help="h_crop" aria-expanded="false" aria-label="Help: Edge Crop">?</button>
+                </div>
+                <div class="ve-sub-inputs">
+                  <label class="ve-mini-field">
+                    <span id="lbl-crop-top">Crop Top (px)</span>
+                    <input type="number" class="ve-input-num" id="num-crop-top" min="0" max="240" step="2" value="0">
+                  </label>
+                  <label class="ve-mini-field">
+                    <span id="lbl-crop-bottom">Crop Bottom (px)</span>
+                    <input type="number" class="ve-input-num" id="num-crop-bottom" min="0" max="240" step="2" value="0">
+                  </label>
+                  <label class="ve-mini-field">
+                    <span id="lbl-crop-sides">Crop Sides (px)</span>
+                    <input type="number" class="ve-input-num" id="num-crop-sides" min="0" max="240" step="2" value="0">
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Colour & Framing -->
+            <div class="ve-fields-grid is-hidden" id="tab-pane-color">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-bcs-group">Brightness, Contrast &amp; Saturation</span>
+                  <button type="button" class="ve-help-btn" data-help="h_bcs" aria-expanded="false" aria-label="Help: Brightness Contrast Saturation">?</button>
+                </div>
+                <label class="ve-slider-row">
+                  <span id="lbl-brightness">Brightness</span>
+                  <input type="range" id="rng-brightness" min="-50" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-brightness">0</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-contrast">Contrast</span>
+                  <input type="range" id="rng-contrast" min="-50" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-contrast">0</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-saturation">Colour Saturation</span>
+                  <input type="range" id="rng-saturation" min="-100" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-saturation">0</span>
+                </label>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-color-bal-group">RGB Colour Cast Correction</span>
+                  <button type="button" class="ve-help-btn" data-help="h_color_bal" aria-expanded="false" aria-label="Help: RGB Colour Balance">?</button>
+                </div>
+                <label class="ve-slider-row">
+                  <span id="lbl-color-rc">Red / Cyan</span>
+                  <input type="range" id="rng-color-rc" min="-50" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-color-rc">0</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-color-gm">Green / Magenta</span>
+                  <input type="range" id="rng-color-gm" min="-50" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-color-gm">0</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-color-by">Blue / Yellow</span>
+                  <input type="range" id="rng-color-by" min="-50" max="50" step="1" value="0">
+                  <span class="ve-val-badge" id="val-color-by">0</span>
+                </label>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-rotate">
+                    <span id="lbl-rotate">Rotate</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_rotate_flip" aria-expanded="false" aria-label="Help: Rotate and Flip">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-rotate">
+                    <option value="0">0°</option>
+                    <option value="90">90°</option>
+                    <option value="180">180°</option>
+                    <option value="270">270°</option>
+                  </select>
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-flip-h">
+                    <span id="lbl-flip-h">Flip Horizontal</span>
+                  </label>
+                  <label class="ve-check">
+                    <input type="checkbox" id="chk-flip-v">
+                    <span id="lbl-flip-v">Flip Vertical</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-aspect-ratio">
+                    <span id="lbl-aspect">Aspect Ratio</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_aspect" aria-expanded="false" aria-label="Help: Aspect Ratio">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-aspect-ratio">
+                    <option value="original">Original</option>
+                    <option value="16:9">16:9</option>
+                    <option value="9:16">9:16</option>
+                    <option value="1:1">1:1</option>
+                    <option value="4:5">4:5</option>
+                  </select>
+                  <select class="ve-select" id="sel-aspect-mode" aria-label="Aspect fit mode">
+                    <option value="cover">Fill &amp; Crop</option>
+                    <option value="contain">Fit with Borders</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Audio Cleanup -->
+            <div class="ve-fields-grid is-hidden" id="tab-pane-audio">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-audio-denoise">
+                    <span id="lbl-audio-denoise">Clean Hiss &amp; Hum</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_clean" aria-expanded="false" aria-label="Help: Clean Audio Hiss and Hum">?</button>
+                </div>
+                <select class="ve-select" id="sel-audio-denoise">
+                  <option value="off">Off</option>
+                  <option value="light">Light</option>
+                  <option value="strong">Strong</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <span class="ve-field-title-wrap" id="lbl-audio-norm-group">Normalise Loudness &amp; Gain</span>
+                  <button type="button" class="ve-help-btn" data-help="h_audio_norm" aria-expanded="false" aria-label="Help: Loudness Normalisation">?</button>
+                </div>
+                <label class="ve-check">
+                  <input type="checkbox" id="chk-audio-norm">
+                  <span id="lbl-audio-norm">Normalise Loudness (Even Volume)</span>
+                </label>
+                <label class="ve-slider-row">
+                  <span id="lbl-audio-gain">Volume Boost (dB)</span>
+                  <input type="range" id="rng-audio-gain" min="-12" max="12" step="1" value="0">
+                  <span class="ve-val-badge" id="val-audio-gain">0 dB</span>
+                </label>
+                <label class="ve-check">
+                  <input type="checkbox" id="chk-audio-mute">
+                  <span id="lbl-audio-mute">Mute Output Audio</span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- Export Studio Panel -->
+          <section class="ve-drawer-panel is-hidden" id="panel-export" aria-label="Export and Deliverables">
+            <div class="ve-drawer-head">
+              <h2 class="ve-drawer-title" id="ui-exp-title">Export &amp; Instant Deliverables</h2>
+              <button type="button" class="ve-btn is-sm" id="btn-exp-close">Close</button>
+            </div>
+
+            <div class="ve-fields-grid">
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-exp-scope">
+                    <span id="lbl-exp-scope">Scope</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_export_scope" aria-expanded="false" aria-label="Help: Export Scope">?</button>
+                </div>
+                <select class="ve-select" id="sel-exp-scope">
+                  <option value="all">Combine all clips</option>
+                  <option value="current">Current clip only</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-exp-trans">
+                    <span id="lbl-exp-trans">Transition Between Clips</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_export_trans" aria-expanded="false" aria-label="Help: Transitions Between Clips">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-exp-trans">
+                    <option value="cut">Hard Cut (instant)</option>
+                    <option value="fade">Short Black Fade</option>
+                    <option value="crossfade">Smooth Crossfade</option>
+                  </select>
+                  <label class="ve-mini-field">
+                    <span id="lbl-exp-fade-dur">Fade Length (s)</span>
+                    <input type="number" class="ve-input-num" id="num-fade-dur" min="0.2" max="1.5" step="0.1" value="0.5">
+                  </label>
+                </div>
+                <label class="ve-check">
+                  <input type="checkbox" id="chk-intro-outro">
+                  <span id="lbl-exp-intro-outro">Add gentle fade-in &amp; fade-out at video start/end</span>
+                </label>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-exp-mode">
+                    <span id="lbl-exp-mode">Export Mode</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_export_mode" aria-expanded="false" aria-label="Help: Export Mode">?</button>
+                </div>
+                <select class="ve-select" id="sel-exp-mode">
+                  <option value="exact">Exact Re-Encode (MP4 H.264 / WebM) - frame-accurate, supports filters &amp; merges</option>
+                  <option value="lossless">Lossless Fast-Cut (MP4) - instant keyframe copy without re-encoding</option>
+                </select>
+              </div>
+
+              <div class="ve-field-box">
+                <div class="ve-field-head">
+                  <label class="ve-field-title-wrap" for="sel-exp-qual">
+                    <span id="lbl-exp-qual">Quality</span>
+                  </label>
+                  <button type="button" class="ve-help-btn" data-help="h_export_qual" aria-expanded="false" aria-label="Help: Quality and Max Height">?</button>
+                </div>
+                <div class="ve-row-wrap">
+                  <select class="ve-select" id="sel-exp-qual">
+                    <option value="high">High (archival quality, larger file)</option>
+                    <option value="standard" selected>Standard (recommended balance)</option>
+                    <option value="compact">Compact (small file for email &amp; Teams)</option>
+                  </select>
+                  <select class="ve-select" id="sel-exp-res" aria-label="Max output height">
+                    <option value="original">Keep Original Size</option>
+                    <option value="1080">1080p</option>
+                    <option value="720">720p</option>
+                    <option value="480">480p</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="ve-compat-banner is-hidden" id="exp-compat-banner" role="status"></div>
+
+            <div class="ve-export-actions">
+              <div class="ve-est-size">
+                <span id="lbl-exp-est">Estimated size:</span>
+                <span id="val-exp-est">-</span>
+              </div>
+
+              <div class="ve-row-wrap">
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm" id="btn-exp-wav">Export Audio Only (.wav)</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-exp-png">Frame PNG</button>
+                  <button type="button" class="ve-btn is-sm" id="btn-exp-jpg">Frame JPG</button>
+                  <button type="button" class="ve-help-btn" data-help="h_export_extra" aria-expanded="false" aria-label="Help: WAV and Still Frame Export">?</button>
+                </span>
+                <span class="ve-ctl-group">
+                  <button type="button" class="ve-btn is-sm is-navy" id="btn-exp-test">5s Preview Clip</button>
+                  <button type="button" class="ve-help-btn" data-help="h_test_clip" aria-expanded="false" aria-label="Help: 5s Preview Clip">?</button>
+                </span>
+                <button type="button" class="ve-btn is-primary" id="btn-exp-start">Start Video Export</button>
+              </div>
+            </div>
+
+            <div class="ve-progress-box is-hidden" id="exp-progress-box">
+              <div class="ve-progress-row">
+                <span id="exp-stage-label">Preparing local export engine...</span>
+                <span id="exp-pct-label">0%</span>
+                <button type="button" class="ve-btn is-xs is-danger" id="btn-exp-cancel">Cancel Export</button>
+              </div>
+              <div class="ve-progress-track">
+                <div class="ve-progress-fill" id="exp-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="ve-result-box is-hidden" id="exp-result-box">
+              <div class="ve-result-head" id="exp-result-msg">Ready! Compare duration &amp; size below and download your file.</div>
+              <video class="ve-result-video is-hidden" id="exp-result-video" controls playsinline></video>
+              <div class="ve-result-meta" id="exp-result-meta"></div>
+              <a class="ve-btn is-success" id="btn-exp-download" download="video-export.mp4">Download Exported File</a>
+            </div>
+          </section>
+
+          <!-- Collapsible Keyboard Shortcuts Reference -->
+          <section class="ve-drawer-panel is-hidden" id="panel-shortcuts" aria-label="Keyboard Shortcuts Reference">
+            <div class="ve-drawer-head">
+              <h2 class="ve-drawer-title" id="ui-shortcuts-title">Keyboard Shortcuts &amp; Precision Workflow</h2>
+              <button type="button" class="ve-btn is-sm" id="btn-shortcuts-close">Close</button>
+            </div>
+            <table class="ve-shortcut-table">
+              <tbody id="shortcuts-tbody"></tbody>
+            </table>
+          </section>
+        </section>
+
+        <!-- Shared Floating Help Popover -->
+        <div id="ve-help-popover" class="ve-help-popover is-hidden" role="dialog" aria-modal="false" aria-labelledby="help-pop-title">
+          <div class="ve-help-head">
+            <div>
+              <div class="ve-help-meta" id="help-pop-badge">Function Guide</div>
+              <h3 class="ve-help-title" id="help-pop-title">Help</h3>
+            </div>
+            <button type="button" class="ve-help-close" id="btn-help-close" aria-label="Close">x</button>
+          </div>
+          <p class="ve-help-what" id="help-pop-what"></p>
+          <div class="ve-help-sub">
+            <strong id="help-pop-when-lbl">When to use:</strong> <span id="help-pop-when"></span>
+          </div>
+          <div class="ve-help-sub is-tip">
+            <strong id="help-pop-tip-lbl">Tip / Shortcut:</strong> <span id="help-pop-tip"></span>
+          </div>
+        </div>
+
+        <!-- Editorial Trust Cards -->
+        <section class="trust-section" aria-labelledby="ui-trust-title">
+          <h2 id="ui-trust-title">Why Teams Trust This Browser Video Tool</h2>
+          <div class="trust-grid" id="trust-grid"></div>
+        </section>
+
+        <!-- Practical FAQ -->
+        <section class="trust-section" aria-labelledby="ui-faq-title">
+          <h2 id="ui-faq-title">Practical Questions</h2>
+          <div class="ve-faq-list" id="faq-list"></div>
+        </section>
+
+        <!-- Book & Community Backlink Card -->
+        <aside class="index-card" aria-labelledby="ui-thanks-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="ui-thanks-title">Powered by The Number on the Wall</h3>
+          <p id="ui-thanks-body">
+            Built as a free zero-cookie utility alongside Carlos Lucas’s business novel <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).
+          </p>
+          <div class="bl-row">
+            <code class="bl-code" id="bl-code-snippet">&lt;a href="https://carloslucas.de/scrum-tools/video-editor/"&gt;Free Local Browser Video Editor &amp; Restoration Studio&lt;/a&gt;</code>
+            <button type="button" class="ve-btn is-sm" id="btn-copy-bl">Copy HTML Backlink</button>
+            <span class="bl-status is-hidden" id="bl-copy-status">Copied!</span>
+          </div>
+          <p>
+            <a href="/" id="ui-thanks-book-btn">Explore the Book</a> &middot;
+            <a href="/scrum-tools/" id="ui-back-tools">All Free Tools</a>
+          </p>
+          <p id="ui-thanks-guide-note">
+            Want calmer weekly reviews without status theatre? Take a look at our free <a href="/scrum-news/15-minute-daily-without-status-theater/">15-Minute Daily Guide</a>.
+          </p>
+          <p class="ve-license-note" id="ui-license-note">
+            Open-source browser components (mp4-muxer, webm-muxer, mp4box.js) are documented under <a href="/imprint#licenses">Imprint &amp; Licenses</a>.
+          </p>
+          <div class="closing-buy-row">
+            <a href="/go/paperback?src=tool&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+            <a href="/go/kindle?src=tool&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+            <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
+          </div>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span id="footer-copy">&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/" id="footer-book-link">The Book</a>
+          <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
+          <a href="/scrum-news/" id="footer-news-link">News</a>
+          <a href="/scrum-plain-english/" id="footer-glossary-link">Scrum in Plain English</a>
+          <a href="/imprint" id="footer-imprint-link">Imprint</a>
+          <a href="/imprint#licenses" id="footer-licenses-link">Trademarks &amp; Licenses</a>
+          <a href="/privacy" id="footer-privacy-link">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-pill" data-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-pill" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-pill" data-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" class="lang-pill" data-lang="lt" aria-pressed="false">LT</button>
+        </div>
+        <span id="footer-note">100% local in your browser &middot; Zero cookies &middot; EN-GB / DE / ES-ES / PT-PT / LT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./vendor/mp4-muxer.min.js"></script>
+  <script src="./vendor/webm-muxer.min.js"></script>
+  <script src="./vendor/mp4box.all.min.js"></script>
+  <script src="./model.js"></script>
+  <script src="./filters.js"></script>
+  <script src="./timeline.js"></script>
+  <script src="./demo-generator.js"></script>
+  <script src="./exporter.js"></script>
+  <script src="./i18n.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
