@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Converta logótipos desfocados e fotos de quadro em vetores SVG limpos no navegador (sem carregamentos) | Carlos Lucas</title>
+  <meta name="description" content="Transforme ficheiros PNG, JPG e WebP de logótipos, ícones ou quadros Scrum fotografados em gráficos SVG editáveis 100 % no navegador via WebAssembly.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-15">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-news/converter-png-jpg-para-svg-local-navegador/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/convert-png-jpg-to-svg-locally-in-browser/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/png-jpg-zu-svg-vektorisieren-lokal-im-browser/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/convertir-png-jpg-a-svg-local-navegador/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/converter-png-jpg-para-svg-local-navegador/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/png-jpg-konvertavimas-i-svg-narsykleje-lokaliai/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/convert-png-jpg-to-svg-locally-in-browser/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-news/converter-png-jpg-para-svg-local-navegador/">
+  <meta property="og:title" content="Converta logótipos desfocados e fotos de quadro em vetores SVG limpos no navegador (sem carregamentos)">
+  <meta property="og:description" content="Transforme ficheiros PNG, JPG e WebP de logótipos, ícones ou quadros Scrum fotografados em gráficos SVG editáveis 100 % no navegador via WebAssembly.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum prático fora de TI por Carlos Lucas">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261214">
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Converta logótipos desfocados e fotos de quadro em vetores SVG limpos no navegador (sem carregamentos)",
+    "description": "Transforme ficheiros PNG, JPG e WebP de logótipos, ícones ou quadros Scrum fotografados em gráficos SVG editáveis 100 % no navegador via WebAssembly.",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "inLanguage": "pt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/pt/scrum-news/converter-png-jpg-para-svg-local-navegador/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Início",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Notícias",
+        "item": "https://carloslucas.de/pt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Converta logótipos desfocados e fotos de quadro em vetores SVG limpos no navegador (sem carregamentos)",
+        "item": "https://carloslucas.de/pt/scrum-news/converter-png-jpg-para-svg-local-navegador/"
+      }
+    ]
+  }
+]</script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/#lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-news/convert-png-jpg-to-svg-locally-in-browser/" lang="en">EN</a>
+          <a href="/de/scrum-news/png-jpg-zu-svg-vektorisieren-lokal-im-browser/" lang="de">DE</a>
+          <a href="/es/scrum-news/convertir-png-jpg-a-svg-local-navegador/" lang="es">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/png-jpg-konvertavimas-i-svg-narsykleje-lokaliai/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet">
+        <header class="article-header">
+          <span class="eyebrow">Guia de ferramenta &middot; Vetorização e Privacidade</span>
+          <h1>Converta logótipos desfocados e fotos de quadro em vetores SVG limpos no navegador (sem carregamentos)</h1>
+          <p class="article-lead">O Marketing precisa do logótipo nítido para um painel de feira, os RH querem um ícone limpo sem caixa cinzenta para apresentações ou uma equipa fotografou um quadro Scrum com o telemóvel, mas na pasta só existe um PNG ou JPG com pouca resolução. Carregar ativos internos para conversores online cheios de anúncios não faz sentido.</p>
+          <div class="article-meta">Por Carlos Lucas &middot; 15 de dezembro de 2026 &middot; 5 min de leitura</div>
+        </header>
+
+        <div class="article-prose">
+          <h2>Porque os ficheiros PNG e fotos de quadro perdem nitidez ao ampliar</h2><p>Imagens raster (PNG, JPG, WebP) guardam grelhas fixas de píxeis que ficam serrilhadas em cartazes ou ecrãs grandes. Um vetor SVG guarda curvas matemáticas nítidas em qualquer escala. O nosso <a href="/scrum-tools/svg-vectorizer/#lang=pt">Vetorizador Local de PNG/JPG para SVG</a> corre VTracer em WebAssembly diretamente no navegador, sem enviar ficheiros para fora.</p><h2>Quatro predefinições rápidas para trabalho real</h2><div class="table-wrap"><table class="editorial-table"><thead><tr><th>Predefinição rápida</th><th>Caso de uso e controlos principais</th></tr></thead><tbody><tr><td><strong>Logótipo e Gráfico</strong></td><td>Traçado multicolor suave (até 32 cores, 12 por defeito), remoção automática do fundo exterior e modos de camadas <em>Cutout</em> ou <em>Stacked</em>.</td></tr><tr><td><strong>Quadro / Esboço</strong></td><td>Modo <em>Esboço adaptativo</em> pensado para fotografias de quadros Scrum e flipcharts com luz irregular e sombras no papel.</td></tr><tr><td><strong>Ícone geométrico nítido</strong></td><td>Traçado a preto e branco preciso com opção <code>currentColor</code> para integrar ícones em apresentações ou páginas web.</td></tr><tr><td><strong>Detalhado / Foto</strong></td><td>Processamento até à resolução original com ajuste de <em>Simplificação de curvas</em> e filtro de ruído <em>Despeckle</em>.</td></tr></tbody></table></div><h2>Comparação lado a lado, WebAssembly local e exportação direta</h2><p>Carregue PNG, JPG, WebP, GIF ou BMP por clique, arrastar ou colar da área de transferência (<code>Ctrl+V</code>), ou experimente um dos <strong>três exemplos instantâneos</strong> (<em>Logótipo de marca</em>, <em>Esboço de quadro</em>, <em>Ícone minimalista</em>). Verifique cada detalhe no controlo deslizante <strong>Divisão</strong> com fundos em grelha, claro ou escuro e ampliação até <code>400 %</code>.</p><p>Descarregue em <strong>SVG</strong> ou <strong>PNG nítido (2&times;)</strong>, ou copie o código limpo num clique. Todas as licenças abertas estão documentadas em <a href="/imprint#trademarks">Marcas e Licenças</a>.</p><aside class="inline-try-note"><p>Quer recuperar um logótipo desfocado ou limpar o esboço de um workshop sem enviar ficheiros para a nuvem? <a href="/scrum-tools/svg-vectorizer/#lang=pt">Abrir Vetorizador SVG Local &rarr;</a></p></aside>
+        </div>
+
+        <aside class="tool-callout" aria-labelledby="try-tool-title">
+          <h3 id="try-tool-title">Testar em 60 segundos (100 % WebAssembly local, sem marcas de água)</h3>
+          <p>Abra uma imagem PNG ou JPG ou escolha um dos 3 exemplos integrados, ajuste cores ou esboço adaptativo, compare contornos a 200 % e descarregue o SVG limpo de imediato.</p>
+          <a href="/scrum-tools/svg-vectorizer/#lang=pt" class="tool-cta-btn">Abrir Vetorizador SVG Local</a>
+        </aside>
+
+        <aside class="index-card" aria-labelledby="book-bridge-title">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <h3 id="book-bridge-title">Complemento de The Number on the Wall</h3>
+          <p>Todas as ferramentas gratuitas e guias práticos partem de <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).</p>
+          <a href="/pt/#scrum-cheatsheet" class="tool-cta">Obter a folha resumo gratuita de Scrum</a>
+          <div class="closing-buy-row">
+            <a href="/go/paperback?src=article&amp;lang=pt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Capa mole na Amazon (EN)</a>
+            <a href="/go/kindle?src=article&amp;lang=pt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle e Kindle Unlimited</a>
+            <a href="/sample/" class="closing-buy-btn is-ghost">Ler Capítulo 1 grátis (EN)</a>
+          </div>
+        </aside>
+
+        <nav class="article-footer-nav" aria-label="Navegação do artigo">
+          <a href="/pt/scrum-news/">&larr; Todas as notícias e guias</a>
+          <a href="/scrum-tools/#lang=pt">Abrir as 11 ferramentas locais &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/#lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/scrum-claro/">Scrum sem jargão</a>
+          <a href="/imprint">Ficha legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/convert-png-jpg-to-svg-locally-in-browser/" lang="en">EN</a>
+          <a href="/de/scrum-news/png-jpg-zu-svg-vektorisieren-lokal-im-browser/" lang="de">DE</a>
+          <a href="/es/scrum-news/convertir-png-jpg-a-svg-local-navegador/" lang="es">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/png-jpg-konvertavimas-i-svg-narsykleje-lokaliai/" lang="lt">LT</a>
+        </div>
+        <span>Primeira edição em inglês ativa. Edições em português europeu, alemão, espanhol e lituano planeadas.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
