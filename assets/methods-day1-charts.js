@@ -677,25 +677,49 @@
     }
   }
 
-  document.querySelectorAll('.ms-copy-btn').forEach(function (btn) {
+  var shareTrigger = document.querySelector('.ms-share-trigger');
+  if (shareTrigger) {
+    var shareMenuId = shareTrigger.getAttribute('aria-controls');
+    var shareMenu = shareMenuId ? document.getElementById(shareMenuId) : null;
+    if (shareMenu) {
+      shareTrigger.addEventListener('click', function () {
+        var open = shareTrigger.getAttribute('aria-expanded') === 'true';
+        shareTrigger.setAttribute('aria-expanded', open ? 'false' : 'true');
+        shareMenu.hidden = open;
+      });
+      document.addEventListener('click', function (ev) {
+        if (!shareMenu.hidden && !ev.target.closest('.ms-share-bar')) {
+          shareMenu.hidden = true;
+          shareTrigger.setAttribute('aria-expanded', 'false');
+        }
+      });
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && !shareMenu.hidden) {
+          shareMenu.hidden = true;
+          shareTrigger.setAttribute('aria-expanded', 'false');
+          shareTrigger.focus();
+        }
+      });
+    }
+  }
+
+  document.querySelectorAll('.ms-share-copy-link').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var targetId = btn.getAttribute('data-copy');
-      var el = document.getElementById(targetId);
-      if (!el) return;
-      var txt = el.textContent || '';
+      var url = btn.getAttribute('data-url') || window.location.href;
+      var origLabel = btn.getAttribute('data-label') || 'Link';
       function markDone() {
-        btn.textContent = D.copiedLabel || 'Copied';
+        btn.textContent = D.copiedLabel || 'Copied \u2713';
         btn.classList.add('is-copied');
         window.setTimeout(function () {
-          btn.textContent = D.copyLabel || 'Copy';
+          btn.textContent = origLabel;
           btn.classList.remove('is-copied');
         }, 1800);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(markDone).catch(markDone);
+        navigator.clipboard.writeText(url).then(markDone).catch(markDone);
       } else {
         var ta = document.createElement('textarea');
-        ta.value = txt;
+        ta.value = url;
         document.body.appendChild(ta);
         ta.select();
         try { document.execCommand('copy'); } catch (_) {}

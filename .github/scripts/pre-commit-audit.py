@@ -4,7 +4,7 @@ Pre-Commit SEO, Crawl-Hygiene & Quality Gate for carloslucas.de
 Run before every `git commit`:
     python3 .github/scripts/pre-commit-audit.py
 
-Enforces Master-Dokumentation Sections 3.5, 3.6, 3.7, 8B.15, 8B.18, 8B.21, 8B.25, and 8B.27.
+Enforces Master-Dokumentation Sections 3.5, 3.6, 3.7, 3.9, 8B.15, 8B.18, 8B.21, 8B.25, and 8B.27.
 Exits 0 on clean pass, 1 if any blocking rule is violated.
 """
 import json
@@ -78,6 +78,45 @@ FORBIDDEN_META_LABELS_RE = re.compile(
     re.I,
 )
 
+_AI_CLICHE_SEP = r"(?:\s*(?:&ndash;|&mdash;|[–—\-;:,])\s*)"
+FORBIDDEN_AI_CLICHES_RE = re.compile(
+    rf"(?:"
+    rf"verschwindet\s+nicht{_AI_CLICHE_SEP}es\s+wird"
+    rf"|stirbt\s+nicht{_AI_CLICHE_SEP}es\s+(?:wird|wandelt|verändert)"
+    rf"|stirbt\s+zuerst"
+    rf"|tauchen\s+wir\s+ein"
+    rf"|in\s+einer\s+welt,\s+in\s+der"
+    rf"|es\s+ist\s+wichtig\s+zu\s+beachten"
+    rf"|zusammenfassend\s+lässt\s+sich\s+sagen"
+    rf"|am\s+ende\s+des\s+tages"
+    rf"|keine\s+verwalter\s+von\s+lehrbüchern"
+    rf"|is\s+not\s+vanishing{_AI_CLICHE_SEP}it\s+is"
+    rf"|is\s+not\s+disappearing{_AI_CLICHE_SEP}it\s+is"
+    rf"|isn['’]t\s+dying{_AI_CLICHE_SEP}it\s+is"
+    rf"|dies\s+first"
+    rf"|let['’]s\s+dive\s+in"
+    rf"|in\s+today['’]s\s+fast-paced\s+world"
+    rf"|it['’]s\s+important\s+to\s+note\s+that"
+    rf"|at\s+the\s+end\s+of\s+the\s+day"
+    rf"|no\s+desaparece{_AI_CLICHE_SEP}(?:se\s+convierte|pasa\s+de)"
+    rf"|muere\s+primero"
+    rf"|en\s+un\s+mundo\s+en\s+constante\s+cambio"
+    rf"|es\s+importante\s+señalar\s+que"
+    rf"|al\s+final\s+del\s+día"
+    rf"|não\s+está\s+a\s+desaparecer{_AI_CLICHE_SEP}está\s+a\s+tornar-se"
+    rf"|não\s+desaparece{_AI_CLICHE_SEP}(?:torna-se|passa\s+a)"
+    rf"|morre\s+primeiro"
+    rf"|num\s+cenário\s+em\s+constante\s+mudança"
+    rf"|é\s+importante\s+notar\s+que"
+    rf"|no\s+final\s+do\s+dia"
+    rf"|nedingsta{_AI_CLICHE_SEP}jis\s+virsta"
+    rf"|miršta\s+pirma"
+    rf"|nuolat\s+kintančiame\s+pasaulyje"
+    rf"|svarbu\s+pažymėti,\s+kad"
+    rf")",
+    re.I,
+)
+
 
 def rel_to_url(rel: str) -> str:
     if rel == "index.html":
@@ -138,8 +177,14 @@ def main() -> int:
             hit = m_meta.group(0)
             errors.append(f"OWNER_META_LABEL: {rel} contains forbidden internal/verification label '{hit}' (website copy must address readers, not the site owner).")
 
-        # 2d. Zero old /news/ or /tools/ links in HTML body or JSON-LD
+        # 2c3. Zero AI-style cliché phrases across all 5 languages (Sections 3.5 & 3.9)
         body_no_script = re.sub(r"<script.*?</script>", "", txt, flags=re.S | re.I)
+        m_cliche = FORBIDDEN_AI_CLICHES_RE.search(body_no_script)
+        if m_cliche:
+            hit = m_cliche.group(0)
+            errors.append(f"AI_PROSE_CLICHE: {rel} contains AI-style cliché '{hit}' (rewrite in natural human prose per Section 3.5 / 3.9).")
+
+        # 2d. Zero old /news/ or /tools/ links in HTML body or JSON-LD
         for m in re.finditer(r'href="([^"]+)"', body_no_script):
             h = m.group(1)
             path_part = h.split("carloslucas.de", 1)[1] if "carloslucas.de" in h else h
