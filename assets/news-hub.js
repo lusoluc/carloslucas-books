@@ -38,23 +38,60 @@
     return s.replace(/\u00df/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
   }
 
+  function normalizeHref(href) {
+    if (!href) return '';
+    try {
+      var u = new URL(href, window.location.origin);
+      return (u.pathname || '').replace(/\/+$/, '') || '/';
+    } catch (_) {
+      return String(href).split('#')[0].split('?')[0].replace(/\/+$/, '') || '/';
+    }
+  }
+
+  var anchorHrefs = Object.create(null);
+  document.querySelectorAll('.nh-anchors .nh-anchor-card h2 a[href]').forEach(function (link) {
+    var norm = normalizeHref(link.getAttribute('href'));
+    if (norm) anchorHrefs[norm] = true;
+  });
+
+  var leadTitleInit = document.getElementById('nh-lead-title-link');
+  var activeCoverHref = leadTitleInit ? normalizeHref(leadTitleInit.getAttribute('href')) : '';
+
   cards.forEach(function (card) {
     var extra = card.getAttribute('data-search') || '';
     card._nhHaystack = normalizeText((card.textContent || '') + ' ' + extra);
+    var seen = Object.create(null);
+    var hrefs = [];
+    card.querySelectorAll('a[href]').forEach(function (a) {
+      var norm = normalizeHref(a.getAttribute('href'));
+      if (norm && !seen[norm]) {
+        seen[norm] = true;
+        hrefs.push(norm);
+      }
+    });
+    card._nhHrefs = hrefs;
   });
+
+  function isDisplayedInHero(card) {
+    if (card.getAttribute('data-hero-dup') === 'true') return true;
+    var hrefs = card._nhHrefs || [];
+    for (var i = 0; i < hrefs.length; i++) {
+      if (anchorHrefs[hrefs[i]]) return true;
+      if (activeCoverHref && hrefs[i] === activeCoverHref) return true;
+    }
+    return false;
+  }
 
   function cardMatchesTab(card, tabId, hasQuery) {
     var groups = (card.getAttribute('data-groups') || '').trim().split(/\s+/);
-    var isHeroDup = card.getAttribute('data-hero-dup') === 'true';
 
     if (hasQuery) {
       if (tabId === 'all') return true;
       return groups.indexOf(tabId) !== -1;
     }
 
-    if (tabId === 'news') {
-      return groups.indexOf('news') !== -1 && !isHeroDup;
-    }
+    if (isDisplayedInHero(card)) return false;
+    if (tabId === 'all') return true;
     return groups.indexOf(tabId) !== -1;
   }
 
@@ -232,9 +269,6 @@
     });
   }
 
-  updateTabCounts();
-  render(currentPage, hasLegacyPageParam);
-
   function initCoverRotation() {
     var dataEl = document.getElementById('nh-covers-data');
     var leadCard = document.getElementById('nh-lead-card');
@@ -259,6 +293,7 @@
     var nextCoverBtn = document.getElementById('nh-cover-next');
     var dotBtns = Array.prototype.slice.call(document.querySelectorAll('#nh-cover-dots .nh-cover-dot'));
 
+    var switchTimer = null;
     var currentCover = 0;
     var coverParam = params.get('cover');
     if (coverParam !== null && /^\d+$/.test(coverParam)) {
@@ -286,6 +321,7 @@
     function paintCover(idx) {
       var item = covers[idx];
       if (!item) return;
+      activeCoverHref = normalizeHref(item.href);
       if (imgEl) {
         imgEl.setAttribute('src', item.img);
         imgEl.setAttribute('alt', item.alt || item.title);
@@ -307,19 +343,30 @@
       });
     }
 
-    function applyCover(idx, animate) {
+    function applyCover(idx, animate, syncGrid) {
+      var shouldSync = syncGrid !== false;
       currentCover = ((idx % covers.length) + covers.length) % covers.length;
       try {
         window.sessionStorage.setItem('nh_last_cover', String(currentCover));
       } catch (_) {}
       if (animate) {
+        if (switchTimer) window.clearTimeout(switchTimer);
         leadCard.classList.add('is-switching');
-        window.setTimeout(function () {
+        switchTimer = window.setTimeout(function () {
+          switchTimer = null;
           paintCover(currentCover);
           leadCard.classList.remove('is-switching');
+          if (shouldSync) {
+            updateTabCounts();
+            render(currentPage, false);
+          }
         }, 150);
       } else {
         paintCover(currentCover);
+        if (shouldSync) {
+          updateTabCounts();
+          render(currentPage, false);
+        }
       }
     }
 
@@ -342,9 +389,11 @@
       });
     });
 
-    applyCover(currentCover, false);
+    applyCover(currentCover, false, false);
   }
 
   initCoverRotation();
+  updateTabCounts();
+  render(currentPage, hasLegacyPageParam);
 })();
 
