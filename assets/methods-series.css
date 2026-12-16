@@ -65,6 +65,11 @@ a.ms-day-chip:hover {
   max-width: 72ch;
 }
 
+.ms-article .audio-briefing {
+  max-width: none;
+  margin: 1.15rem 0 1.45rem;
+}
+
 .ms-hook-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
