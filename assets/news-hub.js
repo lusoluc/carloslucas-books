@@ -21,6 +21,8 @@
   var nextLabel = app.getAttribute('data-next') || 'Next';
   var pageLabel = app.getAttribute('data-page-label') || 'Page';
   var countFmt = app.getAttribute('data-count-fmt') || '{n} items';
+  var countHeroFmt = app.getAttribute('data-count-hero-fmt') || '{g} below + {h} featured above ({t} total)';
+  var leadPartsEl = document.getElementById('nh-lead-parts');
 
   var activeTab = 'news';
   var tabBeforeSearch = null;
@@ -82,17 +84,16 @@
     return false;
   }
 
-  function cardMatchesTab(card, tabId, hasQuery) {
-    var groups = (card.getAttribute('data-groups') || '').trim().split(/\s+/);
-
-    if (hasQuery) {
-      if (tabId === 'all') return true;
-      return groups.indexOf(tabId) !== -1;
-    }
-
-    if (isDisplayedInHero(card)) return false;
+  function cardBelongsToTab(card, tabId) {
     if (tabId === 'all') return true;
+    var groups = (card.getAttribute('data-groups') || '').trim().split(/\s+/);
     return groups.indexOf(tabId) !== -1;
+  }
+
+  function cardMatchesTab(card, tabId, hasQuery) {
+    if (!cardBelongsToTab(card, tabId)) return false;
+    if (hasQuery) return true;
+    return !isDisplayedInHero(card);
   }
 
   function countArticles(list) {
@@ -105,11 +106,11 @@
   function updateTabCounts() {
     tabBtns.forEach(function (btn) {
       var id = btn.getAttribute('data-tab');
-      var matching = cards.filter(function (c) {
-        return cardMatchesTab(c, id, false);
+      var allInTab = cards.filter(function (c) {
+        return cardBelongsToTab(c, id);
       });
       var cntEl = btn.querySelector('.nh-tab-count');
-      if (cntEl) cntEl.textContent = '(' + countArticles(matching) + ')';
+      if (cntEl) cntEl.textContent = '(' + countArticles(allInTab) + ')';
       btn.setAttribute('aria-pressed', activeTab === id ? 'true' : 'false');
     });
   }
@@ -131,6 +132,11 @@
   function render(page, updateUrl) {
     var matches = getMatches();
     var totalArticles = countArticles(matches);
+    var hasQ = normalizeText(query).length > 0;
+    var heroArticles = hasQ ? 0 : countArticles(cards.filter(function (c) {
+      return cardBelongsToTab(c, activeTab) && isDisplayedInHero(c);
+    }));
+    var totalWithHero = totalArticles + heroArticles;
     var totalPages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
     currentPage = Math.min(totalPages, Math.max(1, page));
     var start = (currentPage - 1) * PER_PAGE;
@@ -153,8 +159,10 @@
     }
 
     if (pagInfo) {
-      var cntText = countFmt.replace('{n}', String(totalArticles));
-      pagInfo.textContent = matches.length
+      var cntText = heroArticles > 0
+        ? countHeroFmt.replace('{g}', String(totalArticles)).replace('{h}', String(heroArticles)).replace('{t}', String(totalWithHero))
+        : countFmt.replace('{n}', String(totalArticles));
+      pagInfo.textContent = (matches.length || heroArticles > 0)
         ? (pageLabel + ' ' + currentPage + ' / ' + totalPages + ' \u00B7 ' + cntText)
         : '0 / 0';
     }
@@ -333,6 +341,21 @@
         titleLinkEl.textContent = item.title || '';
       }
       if (descEl) descEl.textContent = item.desc || '';
+      if (leadPartsEl) {
+        leadPartsEl.innerHTML = '';
+        if (Array.isArray(item.parts) && item.parts.length) {
+          item.parts.forEach(function (pt) {
+            var chip = document.createElement('a');
+            chip.className = 'nh-part-chip';
+            chip.setAttribute('href', pt.href);
+            chip.textContent = pt.label;
+            leadPartsEl.appendChild(chip);
+          });
+          leadPartsEl.hidden = false;
+        } else {
+          leadPartsEl.hidden = true;
+        }
+      }
       if (ctaEl) {
         ctaEl.setAttribute('href', item.href);
         ctaEl.textContent = (item.cta || '') + ' \u2192';
