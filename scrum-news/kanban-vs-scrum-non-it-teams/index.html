@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban vs. Scrum: Does Your Non-IT Team Actually Need Sprints? | Carlos Lucas</title>
+  <meta name="description" content="Part 2 of the 7-part non-IT methods series: when Kanban WIP limits win, when fixed Scrum Sprints protect delivery, and how AI drafts clog both without a human gate.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-17">
+  <link rel="canonical" href="https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/kanban-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/kanban-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/kanban-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/">
+  <meta property="og:title" content="Kanban vs. Scrum: Does Your Non-IT Team Actually Need Sprints?">
+  <meta property="og:description" content="Why 61 % use Kanban, 47 % stall in partial adoption, and Little's Law cuts cycle time without unpaid overtime.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kanban vs. Scrum: Does Your Non-IT Team Actually Need Sprints?">
+  <meta name="twitter:description" content="Head-to-head comparison for Marketing, HR, Procurement &amp; Operations with an interactive Little's Law simulator and AI reality check.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/methods-series.css?v=20261217a">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Kanban vs. Scrum: Does Your Non-IT Team Actually Need Sprints?",
+    "description": "Part 2 of the 7-part non-IT methods series: when Kanban WIP limits win, when fixed Scrum Sprints protect delivery, and how AI drafts clog both without a human gate.",
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kanban vs. Scrum (Part 2/7)",
+        "item": "https://carloslucas.de/scrum-news/kanban-vs-scrum-non-it-teams/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/kanban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/kanban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <span>Methods Beyond IT (Part 2/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7-part series Methods Beyond IT">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="ms-day-chip">Part 1 &middot; Job Market &amp; Certs</a>
+          <span class="ms-day-chip is-active" aria-current="page">Part 2 &middot; Kanban</span>
+          <span class="ms-day-chip">Part 3 &middot; Scrumban</span>
+          <span class="ms-day-chip">Part 4 &middot; Shape Up</span>
+          <span class="ms-day-chip">Part 5 &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">Part 6 &middot; Scaling</span>
+          <span class="ms-day-chip">Part 7 &middot; Matrix</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>About this 7-part series:</strong> We compare popular ways of working objectively against Scrum &ndash; written for non-IT teams navigating the era of Artificial Intelligence. Following the labour-market benchmarks in <a href="/scrum-news/project-management-job-market-certifications-ai-2026/">Part 1</a>, today brings our first head-to-head duel: continuous Kanban flow against fixed Scrum Sprints.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Part 2 of 7 &middot; Head-to-Head Matchup</span>
+          <h1>Kanban vs. Scrum: Does Your Non-IT Team Actually Need Sprints?</h1>
+          <p class="article-lead">
+            Putting three columns on a wall takes ten minutes &ndash; yet without hard work-in-progress caps, a brand-new Kanban board quickly turns into a colourful queue of stalled tasks. When does continuous flow beat Sprints, and when does a fixed two-week cadence protect your people?
+          </p>
+          <p class="article-meta">By Carlos Lucas &middot; 17 December 2026 &middot; 6 min read &middot; 5 interactive charts</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT: Activated once the finished M4A episode from NotebookLM is available -->
+
+        <p class="ms-hook-intro">Four weeks after hanging up their first digital or physical Kanban board, Monday mornings in many business departments look remarkably similar:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Marketing</span>
+            <p>Nineteen cards sit stuck in "Doing" because every urgent director request drops straight into the active column and nothing ships.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">HR &amp; Recruiting</span>
+            <p>Candidates wait 18 days for feedback because HR keeps posting new roles while finalised shortlists pile up before busy hiring managers.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Operations &amp; Procurement</span>
+            <p>One urgent supplier disruption wrecks every rigid two-week commitment because incoming escalations cannot wait for the next Sprint.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 1 &middot; Adoption &amp; The Partial-Fix Trap</span>
+          <h2>Why Almost Everyone Uses a Board &ndash; and Nearly Half Stall Halfway</h2>
+          <p class="ms-lead-copy">Kanban and Scrum sit neck and neck in industry surveys, yet non-IT teams frequently adopt only the visible columns whilst quietly leaving the protective discipline behind.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Market Reality: Scrum &amp; Kanban Benchmarks</span>
+                <span class="ms-chart-source">State of Agile &amp; Kanban University</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c2_1a" aria-label="Bar chart: 63 percent Scrum, 61 percent Kanban, 77 percent Kanban boards, 87 percent rated more effective"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Why Partial Adoption Falters in Business Teams</span>
+                <span class="ms-chart-source">AgileSherpas 9th State of Agile Marketing (2026)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c2_1b" aria-label="Grouped comparison of Agile versus non-Agile planning confidence, monthly adjustments and leadership focus support"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Context:</strong> In <em>State of Agile</em> benchmarks, <strong>63 %</strong> of Agile teams use Scrum whilst <strong>61 %</strong> of organisations use Kanban (<strong>77 %</strong> maintain Kanban boards). Meanwhile, <em>Kanban University</em> found <strong>87 %</strong> consider Kanban more effective than their prior method. However, <em>AgileSherpas (2026, n=430)</em> shows <strong>47 %</strong> of current Agile marketers describe themselves as only "somewhat Agile" &ndash; and enforcing <strong>WIP limits</strong> remains the number-one operational barrier.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 2 &middot; Little's Law (Interactive Simulator)</span>
+          <h2>Starting Less at Once Cuts Wait Times by Two-Thirds</h2>
+          <p class="ms-lead-copy">The strongest lever against overloaded weeks requires zero new software &ndash; just one straightforward formula. Select an active limit for pending reviews:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Select Work in Progress limit">
+                <button type="button" class="ms-tab-btn" id="wip-18-btn" data-wip="18" aria-pressed="true">No Cap: WIP 18</button>
+                <button type="button" class="ms-tab-btn" id="wip-12-btn" data-wip="12" aria-pressed="false">First Step: WIP 12</button>
+                <button type="button" class="ms-tab-btn" id="wip-6-btn" data-wip="6" aria-pressed="false">Firm Cap: WIP 6</button>
+              </div>
+              <span class="ms-chart-source">Worked example (steady throughput: 6 approvals/week)</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c2_2" aria-label="Interactive Little's Law simulator: Cycle Time equals WIP divided by Throughput"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="ll-kpis">
+              <div class="ms-kpi-card is-red">
+                <span class="ms-kpi-label">Active Items (WIP)</span>
+                <div class="ms-kpi-val" id="ll-k1-val">18 open items</div>
+                <div class="ms-kpi-sub" id="ll-k1-sub">Everyone pulls new requests whilst almost nothing finishes.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Average Cycle Time</span>
+                <div class="ms-kpi-val" id="ll-k2-val">3.0 weeks</div>
+                <div class="ms-kpi-sub" id="ll-k2-sub">18 active approvals divided by 6 completions per week.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Office Impact</span>
+                <div class="ms-kpi-val" id="ll-k3-val">Status-Ping Overhead</div>
+                <div class="ms-kpi-sub" id="ll-k3-sub">Constant "any update?" messages steal remaining deep-work time.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Worked Example (Little's Law):</strong> As long as a department completes six approvals per week, cutting open work in progress from 18 down to 6 shrinks average wait time from <strong>3.0 weeks</strong> to <strong>1.0 week</strong> &ndash; <strong>67 % faster turnaround</strong> with no extra hours worked. One crucial boundary condition: if arrival rate exceeds weekly capacity for months, the queue ahead of the board grows anyway, and only saying "not yet" at intake helps.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>"A Kanban board without a work-in-progress cap is just a prettier to-do list on the wall. And a Scrum Sprint without a clear goal is just a two-week calendar block."</p>
+          <span>Key Takeaway &middot; Part 2 of 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 3 &middot; Workflow Architecture Head-to-Head</span>
+          <h2>Continuous Pull System vs. Protected Sprint Cadence</h2>
+          <p class="ms-lead-copy">Both methods fight overload, yet their mechanisms work quite differently: Kanban limits active columns on a rolling flow, while Scrum shields a fixed commitment from ad-hoc interruptions.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Workflow comparison mode">
+                <button type="button" class="ms-tab-btn" id="flow-kanban-btn" aria-pressed="true">Kanban: Continuous Flow (WIP 3)</button>
+                <button type="button" class="ms-tab-btn navy-active" id="flow-scrum-btn" aria-pressed="false">Scrum: 2-Week Sprint Shield</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="flow-pause-btn" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c2_3" aria-label="Animated workflow diagram comparing Kanban WIP pull columns against Scrum Sprint shield including AI touchpoint"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>Kanban (Flow)</th>
+                  <th>Scrum (Cadence)</th>
+                  <th>Stronger in Non-IT Practice For…</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Working Rhythm</td>
+                  <td>Continuous flow with no mandatory timeboxes</td>
+                  <td>Fixed 1- to 4-week Sprints around a shared goal</td>
+                  <td>Kanban for steady inflows; Scrum for milestone initiatives</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Roles &amp; Ownership</td>
+                  <td>Keeps existing team roles; adds explicit flow policies</td>
+                  <td>Clear accountability: Product Owner, Scrum Master, Team</td>
+                  <td>Kanban for low-friction starts; Scrum for priority clashes</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Urgent Requests</td>
+                  <td>Pulled immediately once the next column opens</td>
+                  <td>Parked in the Backlog until the next Sprint</td>
+                  <td>Kanban in Procurement, Service Desks &amp; Payroll</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Overload Protection</td>
+                  <td>Hard WIP cap per column (pull instead of push)</td>
+                  <td>Fixed Sprint commitment inside a shielded window</td>
+                  <td>Scrum when executives keep changing priorities mid-week</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Steering Metrics</td>
+                  <td>Cycle Time, WIP count, Throughput &amp; bottlenecks</td>
+                  <td>Sprint Goal delivery &amp; tangible Review increments</td>
+                  <td>Kanban for SLA promises; Scrum for cross-team launches</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Common Office Trap</td>
+                  <td>"To Do / Doing / Done" boards with zero WIP caps</td>
+                  <td>Calendar-heavy meetings with no usable increment</td>
+                  <td>Both fail without leadership saying no to extra noise</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">AI Draft Flood Risk</td>
+                  <td>Intake and review columns choke when limits slip</td>
+                  <td>Inflated Product Backlog stalls Sprint Planning</td>
+                  <td>Only a human triage gate preserves genuine speed</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>At a glance:</strong> Teams fielding unpredictable supplier queries, IT/office helpdesks, or daily hiring requests choke inside rigid Sprint locks. Conversely, cross-functional campaigns, event builds, and process redesigns lose momentum on a Kanban board unless everyone agrees on regular finish lines.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Non-IT Case Study</span>
+          <h2>A 120-Person Supplier: Where Kanban Wins and Where Scrum Stays Essential</h2>
+          <p class="ms-lead-copy">A mid-sized industrial supplier with 120 staff reorganises its People and Brand work. Instead of forcing one doctrine across every desk, the nature of incoming work sets the rule:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Kanban + WIP 3 &middot; Winner for Steady Flow</span>
+              <h3>HR Recruiting &amp; Onboarding</h3>
+              <p>Applications and contract approvals arrive unpredictably every week. A Kanban board capped at three candidate shortlists per hiring lead cut manager response delays below five working days.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">2-Week Scrum &middot; Winner for Joint Launches</span>
+              <h3>Careers Site &amp; Employer Brand Relaunch</h3>
+              <p>HR, Marketing and Legal collaborate on role profiles, photography and compliance copy. Fixed two-week Sprints with Friday Reviews halted endless mid-stream design tweaks.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Common Mismatch #1</span>
+              <h3>Forcing Sprints on Urgent Procurement Tickets</h3>
+              <p>When Procurement tried locking urgent supplier replacements into two-week Sprints, Tuesday emergencies broke every Sprint plan by noon and bred immediate cynicism.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Common Mismatch #2</span>
+              <h3>Uncapped Kanban for Strategic Campaigns</h3>
+              <p>Earlier, Marketing ran an open Kanban board with zero WIP caps and no Review rhythm: fourteen half-finished flyers and clips sat idle whilst zero campaigns launched on time.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 4 &middot; AI Reality Check</span>
+          <h2>How ChatGPT, Gemini, Claude &amp; Grok Stress-Test Kanban and Scrum</h2>
+          <p class="ms-lead-copy">Modern Artificial Intelligence makes generating campaign briefs, contract checklists and job ads nearly instantaneous. That speed shifts operational pressure straight onto human reviewers and approvers.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="AI workflow stress mode">
+                <button type="button" class="ms-tab-btn" id="ai-kanban-btn" aria-pressed="true">Kanban Without WIP Caps</button>
+                <button type="button" class="ms-tab-btn" id="ai-scrum-btn" aria-pressed="false">Scrum Without Backlog Filter</button>
+                <button type="button" class="ms-tab-btn navy-active" id="ai-gate-btn" aria-pressed="false">Human Gate + Cap Active</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="ai-pause-btn" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c2_4" aria-label="Animated comparison: AI draft overflow in uncapped Kanban and Scrum versus smooth output with a human WIP gate"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; What AI Removes</span>
+              <div class="ms-kpi-val">First Drafts &amp; Checklists</div>
+              <div class="ms-kpi-sub">Assistants such as Claude, ChatGPT, Gemini or Grok turn rough notes into structured briefs, policy checklists and templates within seconds.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; New Bottleneck</span>
+              <div class="ms-kpi-val">Review &amp; Backlog Congestion</div>
+              <div class="ms-kpi-sub">Without strict WIP caps, polished drafts clog Legal and Management review; in Scrum, effortless ticket creation bloats Sprint Planning.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Must Stay Human</span>
+              <div class="ms-kpi-val">Saying No &amp; Accountability</div>
+              <div class="ms-kpi-sub">Refusing low-value requests at intake, resolving cross-team trade-offs, signing compliance releases and owning external quality.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Practical rule for AI tools:</strong> According to <em>AgileSherpas 2026</em>, Agile marketing teams are three times likelier to integrate AI fully into ongoing work (<strong>39 % vs. 13 %</strong>), whilst reporting <strong>87 % higher productivity</strong> and <strong>77 % lower stress</strong> &ndash; precisely when strict WIP limits and regular reviews keep draft volume aligned with real team capacity.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Next in Part 3 of 7 &middot; The Hybrid Bridge</span>
+          <h3>Scrumban: What When One Business Team Needs Both at Once?</h3>
+          <p>Real non-IT departments rarely live in textbook isolation: on Monday morning your team owes both a quarterly launch and twelve unplanned urgent fixes. Why around <strong>9 %</strong> in <em>State of Agile</em> choose Scrumban &ndash; and how to combine Sprint focus with Kanban flow without doubling meeting bureaucracy &ndash; follows in Part 3.</p>
+        </aside>
+        <div class="hub-chip-row">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="hub-chip">Part 1: 2026 Job Market &amp; Certs</a>
+          <a href="/scrum-tools/kanban-board/" class="hub-chip">Free Kanban Board Tool</a>
+          <a href="/scrum-news/monday-morning-kanban-wip-limits/" class="hub-chip">Field Guide: Monday WIP Limits</a>
+          <a href="/scrum-tools/daily-timer/" class="hub-chip">15-Minute Daily Timer</a>
+          <a href="/scrum-plain-english/" class="hub-chip">Scrum in Plain English</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum beyond IT as a story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), a spare parts team in Hamburg discovers what changes when polite green progress reports drop away and honest numbers finally go up on the wall.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+                <a href="/go/kindle?src=article&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
+              </div>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Article navigation">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/">&larr; Part 1: Job Market &amp; Certs</a>
+          <a href="/scrum-news/">All News &amp; Field Blueprints &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licences</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/kanban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/kanban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>English First Edition live. German, Spanish, Portuguese, and Lithuanian editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day2-data">{
+    "pauseLabel": "Pause",
+    "startLabel": "Start",
+    "c2_1a": [
+      { "label": "Scrum at team level", "src": "17th State of Agile (Digital.ai)", "val": 63, "fmt": "63 %", "tone": "navy" },
+      { "label": "Kanban across organisations", "src": "15th State of Agile (Digital.ai)", "val": 61, "fmt": "61 %", "tone": "red" },
+      { "label": "Teams using Kanban boards", "src": "15th State of Agile (Digital.ai)", "val": 77, "fmt": "77 %", "tone": "navyLight" },
+      { "label": "Kanban rated more effective", "src": "State of Kanban (Kanban University)", "val": 87, "fmt": "87 %", "tone": "gold" }
+    ],
+    "c2_1b": {
+      "legAgile": "Agile marketing",
+      "legNon": "Non-Agile",
+      "rows": [
+        { "label": "Confidence plans prioritise top work", "agile": 82, "non": 59, "fAgile": "82 %", "fNon": "59 %" },
+        { "label": "Plans adjusted at least monthly", "agile": 89, "non": 66, "fAgile": "89 %", "fNon": "66 %" },
+        { "label": "Leadership support protecting focus", "agile": 93, "non": 65, "fAgile": "93 %", "fNon": "65 %" }
+      ],
+      "calloutTitle": "Half-built habits stall (47 % 'somewhat Agile')",
+      "calloutBody": "Work-in-progress caps remain operational barrier #1."
+    },
+    "c2_2": {
+      "formula": "Cycle Time = WIP / Throughput",
+      "throughputNote": "Throughput: 6 approvals / week",
+      "leftTitleFmt": "Active in parallel: {n} items",
+      "queueCaption": "Every extra card splits attention across your team.",
+      "rightTitle": "Average Wait Time by WIP Cap (Worked Example)",
+      "rows": [
+        { "wip": 18, "cycle": 3.0, "label": "No cap (WIP 18)", "fmt": "3.0 weeks", "tone": "red" },
+        { "wip": 12, "cycle": 2.0, "label": "First step (WIP 12)", "fmt": "2.0 weeks", "tone": "gold" },
+        { "wip": 6, "cycle": 1.0, "label": "Firm cap (WIP 6)", "fmt": "1.0 week", "tone": "navy" }
+      ]
+    },
+    "littlesLaw": {
+      "18": {
+        "kpis": [
+          ["18 open items", "Everyone pulls new tasks whilst almost nothing reaches done."],
+          ["3.0 weeks", "18 open items divided by 6 completions per week."],
+          ["Status-Ping Overhead", "Constant 'any update?' messages steal remaining deep-work time."]
+        ]
+      },
+      "12": {
+        "kpis": [
+          ["12 open items", "Early relief, though context-switching across tasks stays costly."],
+          ["2.0 weeks", "12 open items divided by 6 completions per week (-33 %)."],
+          ["Clearer Bottlenecks", "Queues in front of key reviewers surface faster on the board."]
+        ]
+      },
+      "6": {
+        "kpis": [
+          ["6 open items", "Finishing comes before starting (true pull discipline)."],
+          ["1.0 week", "6 open items divided by 6 completions per week (-67 % wait time)."],
+          ["Reliable Calm", "Promises hold on time without asking anyone to work late."]
+        ]
+      }
+    },
+    "c2_3": {
+      "kanban": {
+        "cols": ["Intake", "In Work", "Review", "Done"],
+        "limits": ["", "WIP 3", "WIP 2", ""],
+        "card1": "Hiring file",
+        "aiCard": "AI draft",
+        "card2": "Contract",
+        "card3": "Expo spec",
+        "urgentTag": "Urgent",
+        "card4": "Sign-off",
+        "card5": "Final QA",
+        "done1": "Shipped ✓",
+        "done2": "Shipped ✓",
+        "aiBadge": "AI",
+        "footNote": "Pull system: work enters the next step only when a WIP slot opens."
+      },
+      "scrum": {
+        "col1Title": "Backlog",
+        "col1Sub": "Ranked & parked",
+        "aiItem": "AI draft",
+        "backlogItem": "Next goal",
+        "shieldTag": "PROTECTED CADENCE",
+        "shieldTitle": "2-Week Sprint With Fixed Goal",
+        "shieldSub": "Commitment holds until Review; deep focus stays intact.",
+        "sprintCard": "Slice",
+        "blockerLabel": "Ad-hoc noise deflected",
+        "blockerRule": "Surprise requests wait in Backlog rather than breaking the Sprint.",
+        "col3Title": "Review",
+        "col3Sub": "Working outcome",
+        "outLabel": "Ready ✓",
+        "footNote": "Sprint shield: guards cross-team goals from daily mid-week interrupts."
+      }
+    },
+    "c2_4": {
+      "srcTag": "1. INPUT SOURCE",
+      "srcTitle": "Team + AI Tool",
+      "srcFlood1": "ChatGPT / Gemini / Claude",
+      "srcFlood2": "Drafts in 10 sec.",
+      "srcGate1": "Drafts on demand",
+      "srcGate2": "Human verified",
+      "kbMidTag": "2. UNCAPPED KANBAN",
+      "kbMidTitle": "Review Column Chokes",
+      "kbMid1": "Polished drafts pile up",
+      "kbMid2": "Legal & leads jammed",
+      "kbOutTitle": "Sluggish Flow",
+      "kbOut1": "Lots started, little live",
+      "kbOut2": "Long approval delays",
+      "scMidTag": "2. UNFILTERED SCRUM",
+      "scMidTitle": "Backlog Inflation",
+      "scMid1": "200 shiny tickets",
+      "scMid2": "Planning drags out",
+      "scOutTitle": "Diluted Focus",
+      "scOut1": "More sorting than value",
+      "scOut2": "Blurred Sprint goals",
+      "gateTag": "2. HUMAN GATE + WIP",
+      "gateTitle": "Clear 'No' & Cap",
+      "gate1": "WIP cap protects reviewers",
+      "gate2": "Extras go to parking lot",
+      "gateOutTitle": "Steady Delivery",
+      "gateOut1": "Compliant & done",
+      "gateOut2": "Measurably less stress",
+      "outTag": "3. OUTCOME",
+      "footKanban": "Without strict WIP caps, Artificial Intelligence drafts flood every review column.",
+      "footScrum": "Without rigorous Product triage, AI bloats the Scrum Backlog tenfold.",
+      "footGate": "Only a human gate turns faster drafting into reliable delivery."
+    }
+  }</script>
+  <script src="/assets/methods-day2-charts.js?v=20261217a" defer></script>
+  <script src="/assets/article-share.js?v=20261216a" defer></script>
+</body>
+</html>
