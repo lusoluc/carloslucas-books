@@ -39,7 +39,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #164E30;
+  color: var(--green-ink-hover);
   background: #EAF6EE;
   border: 1px solid #B7DFC5;
   padding: 0.22rem 0.6rem;
@@ -89,7 +89,7 @@
   font-family: var(--font-sans);
   font-size: 0.8rem;
   font-weight: 700;
-  color: #FFFFFF;
+  color: var(--white);
   background: var(--accent-red);
   border: 1px solid var(--accent-red);
   border-radius: 3px;
@@ -117,7 +117,7 @@
   font-family: var(--font-sans);
   font-size: 0.8rem;
   font-weight: 700;
-  color: #164E30;
+  color: var(--green-ink-hover);
   min-height: 1.2em;
 }
 
@@ -228,7 +228,7 @@
 
 .mcp-tool-table th {
   background: var(--brand-navy);
-  color: #FFFFFF;
+  color: var(--white);
   font-weight: 700;
   font-size: 0.8rem;
   text-transform: uppercase;
@@ -261,14 +261,14 @@
 }
 
 .mcp-badge.is-local {
-  background: #FDF2F2;
+  background: var(--red-tint);
   color: var(--accent-red);
   border: 1px solid #E9BDBD;
 }
 
 .mcp-privacy-box {
   background: #FDF7F7;
-  border: 1px solid #E9CACA;
+  border: 1px solid var(--red-border);
   border-left: 4px solid var(--accent-red);
   border-radius: 3px;
   padding: 1rem 1.15rem;

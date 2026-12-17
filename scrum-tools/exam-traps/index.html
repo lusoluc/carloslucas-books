@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
 
   <script type="application/ld+json">
   {
@@ -249,6 +249,7 @@
           <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
           <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
           <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/scrum-certifications/" id="nav-certs">Certifications</a>
           <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
         </nav>
         <div class="header-lang" role="group" aria-label="Language switcher">
@@ -355,6 +356,7 @@
           <a href="/" id="footer-book-link">The Book</a>
           <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
           <a href="/scrum-news/">News</a>
+          <a href="/scrum-certifications/" id="footer-certs-link">Scrum Certifications</a>
           <a href="/imprint">Imprint</a>
           <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
           <a href="/privacy">Privacy</a>
@@ -1393,6 +1395,17 @@
         document.getElementById('nav-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('nav-sheet').textContent = t.navSheet;
         document.getElementById('nav-sheet').setAttribute('href', t.sheetHref);
+        var certsMap = {
+          en: ['/scrum-certifications/', 'Certifications', 'Scrum Certifications'],
+          de: ['/de/scrum-zertifikate/', 'Zertifikate', 'Scrum-Zertifikate'],
+          es: ['/es/certificaciones-scrum/', 'Certificaciones', 'Certificaciones Scrum'],
+          pt: ['/pt/certificacoes-scrum/', 'Certificações', 'Certificações Scrum'],
+          lt: ['/lt/scrum-sertifikatai/', 'Sertifikatai', 'Scrum sertifikatai']
+        };
+        var nCerts = document.getElementById('nav-certs');
+        if (nCerts && certsMap[state.lang]) { nCerts.setAttribute('href', certsMap[state.lang][0]); nCerts.textContent = certsMap[state.lang][1]; }
+        var fCerts = document.getElementById('footer-certs-link');
+        if (fCerts && certsMap[state.lang]) { fCerts.setAttribute('href', certsMap[state.lang][0]); fCerts.textContent = certsMap[state.lang][2]; }
 
         Object.keys(t.decks).forEach(function (k) {
           var el = document.getElementById('deck-' + k);

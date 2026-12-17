@@ -5,9 +5,9 @@
    ========================================================================== */
 
 .ms-article {
-  --ms-gold: #9A6B16;
-  --ms-red-soft: #FBECEE;
-  --ms-navy-light: #495C82;
+  --ms-gold: var(--gold-ink);
+  --ms-red-soft: var(--red-soft);
+  --ms-navy-light: var(--navy-light);
 }
 
 .ms-series-bar {
@@ -40,7 +40,7 @@ a.ms-day-chip:hover {
 .ms-day-chip.is-active {
   background: var(--accent-red);
   border-color: var(--accent-red);
-  color: #FFFFFF;
+  color: var(--white);
 }
 
 .ms-series-note {
@@ -263,7 +263,7 @@ a.ms-day-chip:hover {
 
 .ms-table th {
   background: var(--brand-navy);
-  color: #FFFFFF;
+  color: var(--white);
   text-align: left;
   padding: 0.62rem 0.74rem;
   font-family: var(--font-sans);
@@ -324,13 +324,13 @@ a.ms-day-chip:hover {
 .ms-tab-btn[aria-pressed="true"] {
   background: var(--accent-red);
   border-color: var(--accent-red);
-  color: #FFFFFF;
+  color: var(--white);
 }
 
 .ms-tab-btn.navy-active[aria-pressed="true"] {
   background: var(--brand-navy);
   border-color: var(--brand-navy);
-  color: #FFFFFF;
+  color: var(--white);
 }
 
 .ms-kpi-3 {
@@ -413,7 +413,7 @@ a.ms-day-chip:hover {
 .ms-role-card.is-agile .ms-role-badge {
   color: var(--accent-red);
   border-color: #E7C9C9;
-  background: #FDF2F2;
+  background: var(--red-tint);
 }
 
 .ms-role-card h3 {
@@ -465,7 +465,7 @@ a.ms-day-chip:hover {
 .ms-cliffhanger {
   margin-top: 2rem;
   background: var(--brand-navy);
-  color: #FFFFFF;
+  color: var(--white);
   border-radius: 5px;
   padding: 1.2rem 1.38rem;
 }
@@ -485,7 +485,7 @@ a.ms-day-chip:hover {
   font-family: var(--font-serif);
   font-size: 1.18rem;
   margin: 0 0 0.35rem;
-  color: #FFFFFF;
+  color: var(--white);
 }
 
 .ms-cliffhanger p {
@@ -503,7 +503,7 @@ a.ms-day-chip:hover {
 }
 
 .ms-cliffhanger a:hover {
-  color: #FFFFFF;
+  color: var(--white);
 }
 
 @media (max-width: 740px) {

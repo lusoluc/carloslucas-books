@@ -189,6 +189,9 @@ UI = {
         "home_href": "/",
         "tools_href": "/scrum-tools/",
         "news_href": "/scrum-news/",
+        "certs_href": "/scrum-certifications/",
+        "nav_certs_short": "Certifications",
+        "nav_certs": "Scrum Certifications",
         "cta_href": "/#scrum-cheatsheet",
         "lang_label": "Language switcher",
         "crumb_last": "Scrum Conferences 2027",
@@ -298,6 +301,9 @@ UI = {
         "home_href": "/de/",
         "tools_href": "/scrum-tools/#lang=de",
         "news_href": "/de/scrum-news/",
+        "certs_href": "/de/scrum-zertifikate/",
+        "nav_certs_short": "Zertifikate",
+        "nav_certs": "Scrum-Zertifikate",
         "cta_href": "/de/#scrum-cheatsheet",
         "lang_label": "Sprachauswahl",
         "crumb_last": "Scrum-Konferenzen 2027",
@@ -407,6 +413,9 @@ UI = {
         "home_href": "/es/",
         "tools_href": "/scrum-tools/#lang=es",
         "news_href": "/es/scrum-news/",
+        "certs_href": "/es/certificaciones-scrum/",
+        "nav_certs_short": "Certificaciones",
+        "nav_certs": "Certificaciones Scrum",
         "cta_href": "/es/#scrum-cheatsheet",
         "lang_label": "Selector de idioma",
         "crumb_last": "Conferencias Scrum 2027",
@@ -516,6 +525,9 @@ UI = {
         "home_href": "/pt/",
         "tools_href": "/scrum-tools/#lang=pt",
         "news_href": "/pt/scrum-news/",
+        "certs_href": "/pt/certificacoes-scrum/",
+        "nav_certs_short": "Certificações",
+        "nav_certs": "Certificações Scrum",
         "cta_href": "/pt/#scrum-cheatsheet",
         "lang_label": "Seletor de idioma",
         "crumb_last": "Conferências Scrum 2027",
@@ -625,6 +637,9 @@ UI = {
         "home_href": "/lt/",
         "tools_href": "/scrum-tools/#lang=lt",
         "news_href": "/lt/scrum-news/",
+        "certs_href": "/lt/scrum-sertifikatai/",
+        "nav_certs_short": "Sertifikatai",
+        "nav_certs": "Scrum sertifikatai",
         "cta_href": "/lt/#scrum-cheatsheet",
         "lang_label": "Kalbos pasirinkimas",
         "crumb_last": "Scrum konferencijos 2027",
@@ -2291,7 +2306,8 @@ def build_lang_page(lang: str) -> str:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/conferences-2027.min.css?v=20261217b">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -2308,6 +2324,7 @@ def build_lang_page(lang: str) -> str:
           <a href="{t['home_href']}" title="{escape(t['nav_book_title'])}">{escape(t['nav_book'])}</a>
           <a href="{t['tools_href']}" title="{escape(t['nav_tools_title'])}">{escape(t['nav_tools'])}</a>
           <a href="{t['news_href']}" aria-current="page" title="{escape(t['nav_news_title'])}">{escape(t['nav_news'])}</a>
+          <a href="{t['certs_href']}">{escape(t['nav_certs_short'])}</a>
           <a href="{t['cta_href']}" class="nav-cta" title="{escape(t['nav_cta_title'])}">{escape(t['nav_cta'])}</a>
         </nav>
         <div class="header-lang" role="navigation" aria-label="{escape(t['lang_label'])}">
@@ -2458,6 +2475,7 @@ def build_lang_page(lang: str) -> str:
           <a href="{t['home_href']}">{escape(t['nav_book'])}</a>
           <a href="{t['tools_href']}">{escape(t['nav_tools'])}</a>
           <a href="{t['news_href']}">{escape(t['nav_news'])}</a>
+          <a href="{t['certs_href']}">{escape(t['nav_certs'])}</a>
           <a href="{t['footer_plain_href']}">{escape(t['footer_plain'])}</a>
           <a href="/imprint">{escape(t['footer_imprint'])}</a>
           <a href="/imprint#trademarks">{t['footer_tm']}</a>
@@ -2660,7 +2678,7 @@ def build_lang_page(lang: str) -> str:
       applyFilters();
     }})();
   </script>
-  <script src="/assets/article-share.js?v=20261216a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
 </body>
 </html>
 """

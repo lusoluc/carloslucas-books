@@ -18,63 +18,26 @@
   var canvas = document.getElementById('cd-cost-canvas');
   if (!canvas || !Array.isArray(D.tracks) || !D.tracks.length) return;
 
-  var C = {
-    paper: '#FAF6F0',
-    paperDeep: '#F3ECE0',
-    card: '#FFFFFF',
-    navy: '#1B2A4A',
-    navyLight: '#495C82',
-    red: '#9B1B20',
-    gold: '#9A6B16',
-    green: '#1E5F3E',
-    ink: '#2B2B2B',
-    muted: '#5A5A5A',
-    border: '#E5DDD0',
-    serif: '"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif',
-    sans: '"Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif'
-  };
-
-  function toneColor(tone) {
-    if (tone === 'red') return C.red;
-    if (tone === 'gold') return C.gold;
-    if (tone === 'green') return C.green;
-    if (tone === 'navyLight') return C.navyLight;
-    return C.navy;
-  }
-
-  function rRect(ctx, x, y, w, h, r) {
-    var rad = Math.min(r, w / 2, h / 2);
-    ctx.beginPath();
-    ctx.moveTo(x + rad, y);
-    ctx.arcTo(x + w, y, x + w, y + h, rad);
-    ctx.arcTo(x + w, y + h, x, y + h, rad);
-    ctx.arcTo(x, y + h, x, y, rad);
-    ctx.arcTo(x, y, x + w, y, rad);
-    ctx.closePath();
-  }
+  var CL = window.CLCanvas;
+  if (!CL) return;
+  var C = CL.C;
+  var toneColor = CL.toneColor;
+  var setupCanvas = CL.setupCanvas;
+  var rRect = CL.rRect;
 
   var maxVal = D.maxVal || 2000;
   var progress = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 0;
   var rafId = null;
 
   function draw(p) {
-    var parentW = canvas.parentElement ? canvas.parentElement.clientWidth : 640;
-    var w = Math.max(260, parentW || 640);
-    var rowH = w < 480 ? 74 : 68;
+    var rowH = (canvas.parentElement && canvas.parentElement.clientWidth || 640) < 480 ? 74 : 68;
     var topPad = 42;
     var bottomPad = 24;
     var h = topPad + D.tracks.length * rowH + bottomPad;
-    var dpr = Math.min(2, window.devicePixelRatio || 1);
-
-    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
-      canvas.width = Math.round(w * dpr);
-      canvas.height = Math.round(h * dpr);
-    }
-
-    var ctx = canvas.getContext('2d');
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.fillStyle = C.card;
-    ctx.fillRect(0, 0, w, h);
+    var s = setupCanvas(canvas, 260, h, { setStyleSize: false });
+    if (!s) return;
+    var ctx = s.ctx, w = s.w;
+    rowH = w < 480 ? 74 : 68;
 
     var pad = w < 420 ? 12 : 18;
     ctx.textAlign = 'left';

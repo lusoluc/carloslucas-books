@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
 
   <script type="application/ld+json">
   {
@@ -307,6 +307,7 @@
           <a href="/" id="nav-book" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
           <a href="/scrum-tools/" id="nav-tools" aria-current="page" title="Free Scrum tools for non-IT teams">Tools</a>
           <a href="/scrum-news/" id="nav-news" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/scrum-certifications/" id="nav-certs">Certifications</a>
           <a href="/#scrum-cheatsheet" id="nav-sheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
         </nav>
         <div class="header-lang" role="group" aria-label="Language switcher">
@@ -1210,14 +1211,16 @@
         var fTools = document.getElementById('footer-tools-link');
         if (fTools) { fTools.textContent = c.navTools; }
         var certsMap = {
-          en: ['/scrum-certifications/', 'Scrum Certifications'],
-          de: ['/de/scrum-zertifikate/', 'Scrum-Zertifikate'],
-          es: ['/es/certificaciones-scrum/', 'Certificaciones Scrum'],
-          pt: ['/pt/certificacoes-scrum/', 'Certificações Scrum'],
-          lt: ['/lt/scrum-sertifikatai/', 'Scrum sertifikatai']
+          en: ['/scrum-certifications/', 'Certifications', 'Scrum Certifications'],
+          de: ['/de/scrum-zertifikate/', 'Zertifikate', 'Scrum-Zertifikate'],
+          es: ['/es/certificaciones-scrum/', 'Certificaciones', 'Certificaciones Scrum'],
+          pt: ['/pt/certificacoes-scrum/', 'Certificações', 'Certificações Scrum'],
+          lt: ['/lt/scrum-sertifikatai/', 'Sertifikatai', 'Scrum sertifikatai']
         };
+        var nCerts = document.getElementById('nav-certs');
+        if (nCerts && certsMap[lang]) { nCerts.setAttribute('href', certsMap[lang][0]); nCerts.textContent = certsMap[lang][1]; }
         var fCerts = document.getElementById('footer-certs-link');
-        if (fCerts && certsMap[lang]) { fCerts.setAttribute('href', certsMap[lang][0]); fCerts.textContent = certsMap[lang][1]; }
+        if (fCerts && certsMap[lang]) { fCerts.setAttribute('href', certsMap[lang][0]); fCerts.textContent = certsMap[lang][2]; }
 
         document.getElementById('t1-meta').textContent = c.t1Meta;
         document.getElementById('t1-title').textContent = c.t1Title;

@@ -14,8 +14,13 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from minify_css import check_all as check_css_min_drifts  # type: ignore
+from sync_chrome import check_page as check_chrome_page  # type: ignore
+
 ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://carloslucas.de"
+CORE_CSS_BUDGET_BYTES = 55 * 1024
 
 VALID_ROUTE_PREFIXES = (
     "/assets/",
@@ -253,6 +258,35 @@ def main() -> int:
                 if url not in hls.values():
                     errors.append(f"HREFLANG_NO_SELF: {rel} missing self-referencing hreflang for '{url}'.")
 
+        # 2h. Zero inline <style> or style="..." outside scrum-tools/ (Regel 3.10)
+        if not rel.startswith("scrum-tools/") and rel != "404.html":
+            m_inl = re.search(r"<style\b|\sstyle\s*=", txt, re.I)
+            if m_inl:
+                errors.append(
+                    f"INLINE_STYLE_VIOLATION: {rel} contains inline style marker '{m_inl.group(0).strip()}' "
+                    "(extract to assets/*.css per Section 3.10)."
+                )
+
+        # 2i. Mandatory ?v= cache-buster on /assets/*.{css,js,json} (excl. /assets/vendor/) & .min.css enforcement
+        for m_asset in re.finditer(
+            r'(?:href|src|data-src|data-json)=["\'](/assets/(?!vendor/)([^"\'>]+?\.(?:css|js|json))(?:\?([^"\'>]*))?)["\']',
+            txt,
+        ):
+            full_ref, asset_rel, query = m_asset.group(1), m_asset.group(2), m_asset.group(3) or ""
+            if "v=" not in query:
+                errors.append(f"UNVERSIONED_ASSET: {rel} references '{full_ref}' without ?v= cache-buster.")
+            if asset_rel.endswith(".css") and not asset_rel.endswith(".min.css"):
+                min_candidate = ROOT / "assets" / (asset_rel[:-4] + ".min.css")
+                if min_candidate.is_file():
+                    errors.append(f"UNMINIFIED_CSS_REF: {rel} loads '{full_ref}' instead of minified '.min.css'.")
+
+        # 2j. Unified 5-link Top-Nav & Footer chrome parity (Regel 3.10)
+        nav_err, ftr_err = check_chrome_page(rel, txt)
+        if nav_err:
+            errors.append(nav_err)
+        if ftr_err:
+            errors.append(ftr_err)
+
     # 3. Verify 100% reciprocal hreflang across all multilingual pages
     for url, hls in hreflang_map.items():
         for lang, target in hls.items():
@@ -298,6 +332,19 @@ def main() -> int:
         m_llms_meta = FORBIDDEN_META_LABELS_RE.search(lt)
         if m_llms_meta:
             errors.append(f"OWNER_META_LABEL: llms.txt contains forbidden internal/verification label '{m_llms_meta.group(0)}'.")
+
+    # 6. CSS minification parity & core style.min.css byte budget (Regel 3.10)
+    errors.extend(check_css_min_drifts(ROOT / "assets"))
+    core_min = ROOT / "assets" / "style.min.css"
+    if not core_min.is_file():
+        errors.append("MISSING_CORE_MIN_CSS: assets/style.min.css does not exist.")
+    else:
+        core_bytes = core_min.stat().st_size
+        if core_bytes > CORE_CSS_BUDGET_BYTES:
+            errors.append(
+                f"CSS_CORE_BUDGET_EXCEEDED: assets/style.min.css is {core_bytes} B "
+                f"(exceeds {CORE_CSS_BUDGET_BYTES} B / 55 KB budget)."
+            )
 
     # Report
     print(f"Pre-Commit Audit: {len(html_files)} HTML files | {len(indexable_urls)} indexable URLs | {len(errors)} errors | {len(warnings)} warnings")

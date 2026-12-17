@@ -368,8 +368,8 @@ def build_article(lang: str) -> Path:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
-  <link rel="stylesheet" href="/assets/methods-series.css?v=20261217a">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -485,8 +485,9 @@ def build_article(lang: str) -> Path:
   </footer>
 
   <script type="application/json" id="cd-article-chart-data">{json.dumps(a['chart'], ensure_ascii=False)}</script>
-  <script src="/assets/cert-article-chart.js?v=20261217a" defer></script>
-  <script src="/assets/article-share.js?v=20261216a" defer></script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/cert-article-chart.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
 </body>
 </html>"""
 

@@ -11,6 +11,7 @@
     en: {
       bookHref: '/',
       newsHref: '/scrum-news/',
+      certsHref: '/scrum-certifications/',
       sheetHref: '/#scrum-cheatsheet',
       toolsHref: '/scrum-tools/',
       backTools: 'All Free Tools',
@@ -26,6 +27,7 @@
     de: {
       bookHref: '/de/',
       newsHref: '/de/scrum-news/',
+      certsHref: '/de/scrum-zertifikate/',
       sheetHref: '/de/#scrum-cheatsheet',
       toolsHref: '/scrum-tools/#lang=de',
       backTools: 'Alle kostenlosen Tools',
@@ -41,6 +43,7 @@
     es: {
       bookHref: '/es/',
       newsHref: '/es/scrum-news/',
+      certsHref: '/es/certificaciones-scrum/',
       sheetHref: '/es/#scrum-cheatsheet',
       toolsHref: '/scrum-tools/#lang=es',
       backTools: 'Todas las herramientas gratuitas',
@@ -56,6 +59,7 @@
     pt: {
       bookHref: '/pt/',
       newsHref: '/pt/scrum-news/',
+      certsHref: '/pt/certificacoes-scrum/',
       sheetHref: '/pt/#scrum-cheatsheet',
       toolsHref: '/scrum-tools/#lang=pt',
       backTools: 'Todas as ferramentas gratuitas',
@@ -71,6 +75,7 @@
     lt: {
       bookHref: '/lt/',
       newsHref: '/lt/scrum-news/',
+      certsHref: '/lt/scrum-sertifikatai/',
       sheetHref: '/lt/#scrum-cheatsheet',
       toolsHref: '/scrum-tools/#lang=lt',
       backTools: 'Visi nemokami įrankiai',
@@ -2131,6 +2136,7 @@
     $('nav-tools').setAttribute('href', x.toolsHref);
     $('nav-news').textContent = d.navNews;
     $('nav-news').setAttribute('href', x.newsHref);
+    if ($('nav-certs')) { $('nav-certs').textContent = d.navCerts; $('nav-certs').setAttribute('href', x.certsHref); }
     $('nav-sheet').textContent = d.navSheet;
     $('nav-sheet').setAttribute('href', x.sheetHref);
 
@@ -2456,6 +2462,7 @@
     $('footer-tools-link').setAttribute('href', x.toolsHref);
     $('footer-news-link').textContent = d.footerNews;
     $('footer-news-link').setAttribute('href', x.newsHref);
+    if ($('footer-certs-link')) { $('footer-certs-link').textContent = d.footerCerts; $('footer-certs-link').setAttribute('href', x.certsHref); }
     $('footer-glossary-link').textContent = d.footerGlossary;
     $('footer-glossary-link').setAttribute('href', d.footerGlossaryUrl);
     $('footer-imprint-link').textContent = d.footerImprint;

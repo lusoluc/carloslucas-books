@@ -35,92 +35,9 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
-
-  <style>
-    .page-article .container { max-width: 1040px; }
-    .page-article main { padding: 3rem 0 4.5rem; }
-    .article-sheet { padding: 3.1rem 3.5rem; }
-    .article-header { padding-bottom: 1.75rem; margin-bottom: 2.25rem; border-bottom: 1px solid var(--border-subtle); }
-    .article-sheet h1 { font-size: clamp(1.95rem, 3.6vw, 2.7rem); line-height: 1.14; margin-bottom: 1.1rem; max-width: 32ch; }
-    .article-lead { font-size: 1.16rem; line-height: 1.66; color: var(--brand-navy); max-width: 74ch; margin-bottom: 1.25rem; }
-    .article-meta { font-family: var(--font-sans); font-size: 0.84rem; color: var(--text-muted); letter-spacing: 0.02em; }
-    .article-prose h2 { font-size: clamp(1.4rem, 2.5vw, 1.75rem); line-height: 1.24; margin-top: 2.75rem; margin-bottom: 0.95rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
-    .article-prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-    .article-prose h3 { font-size: 1.12rem; line-height: 1.38; margin-top: 1.75rem; margin-bottom: 0.55rem; color: var(--brand-navy); }
-    .article-prose p, .article-prose ul, .article-prose ol { max-width: 76ch; }
-    .article-prose ol { padding-left: 1.45rem; margin-bottom: 1.25rem; }
-    .article-prose li { margin-bottom: 0.55rem; }
-
-    .table-wrap { width: 100%; overflow-x: auto; margin: 1.65rem 0 2rem; border-top: 2px solid var(--brand-navy); border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.9rem; line-height: 1.55; color: var(--text-main); background-color: var(--bg-card); }
-    .editorial-table th, .editorial-table td { text-align: left; vertical-align: top; padding: 0.85rem 0.95rem; border-bottom: 1px solid var(--border-subtle); }
-    .editorial-table th { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--brand-navy); background-color: var(--bg-paper); }
-    .editorial-table tr:last-child td { border-bottom: 0; }
-    .editorial-table strong { color: var(--brand-navy); }
-
-    .diagram-figure { margin: 2rem 0 2.15rem; padding: 1.35rem 1.4rem 1.25rem; background-color: var(--bg-paper); border: 1px solid var(--border-subtle); border-top: 2px solid var(--brand-navy); }
-    .diagram-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem 1rem; margin-bottom: 1rem; }
-    .diagram-label { font-family: var(--font-sans); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: var(--text-muted); }
-    .toggle-group { display: inline-flex; flex-wrap: wrap; gap: 0.45rem; }
-    .pill-btn { font-family: var(--font-sans); font-size: 0.8rem; font-weight: 600; line-height: 1.25; color: var(--brand-navy); background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0.42rem 0.9rem; cursor: pointer; transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease; }
-    .pill-btn:hover { border-color: var(--brand-navy); }
-    .pill-btn[aria-pressed="true"] { background-color: var(--brand-navy); border-color: var(--brand-navy); color: #FFFFFF; }
-    .pill-btn[aria-pressed="true"].pill-accent { background-color: var(--accent-red); border-color: var(--accent-red); color: #FFFFFF; }
-    .diagram-stage { background-color: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.65rem; }
-    .diagram-svg { display: block; width: 100%; height: auto; font-family: var(--font-sans); }
-    .diagram-caption { margin-top: 0.9rem; font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.58; color: var(--text-main); }
-    .diagram-caption strong { color: var(--brand-navy); }
-    .diagram-hint { display: block; margin-top: 0.35rem; font-family: var(--font-sans); font-size: 0.78rem; color: var(--text-muted); }
-
-    .view-layer { transition: opacity 0.28s ease; }
-    .view-regions { opacity: 0; pointer-events: none; }
-    #diagram-scrum-2026.mode-regions .view-regions { opacity: 1; pointer-events: auto; }
-    #diagram-scrum-2026.mode-regions .view-split { opacity: 0; pointer-events: none; }
-
-    .region-node { cursor: pointer; }
-    .region-node:focus { outline: none; }
-    .region-node .node-frame { transition: stroke 0.2s ease, stroke-width 0.2s ease; }
-    .region-node.is-selected .node-frame, .region-node:focus-visible .node-frame { stroke: var(--accent-red); stroke-width: 2.5; }
-
-    .sources-list { font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.62; color: var(--text-main); padding-left: 1.25rem; max-width: 76ch; }
-    .sources-list li { margin-bottom: 0.45rem; }
-
-    .article-faq { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
-    .article-faq h2 { margin-top: 0; padding-top: 0; border-top: 0; }
-    .article-faq .faq-entries { margin-top: 1rem; }
-    .article-faq .faq-entry { padding: 1.25rem 0; }
-    .article-faq .faq-entry h3 { margin-top: 0; font-size: 1.08rem; }
-
-    .checklist-section { margin-top: 2.75rem; }
-    .checklist-card { padding: 3.15rem 3rem 2.65rem; }
-    .checklist-card .eyebrow { margin-top: 0.45rem; margin-bottom: 0.5rem; color: var(--accent-red); }
-    .checklist-card h2 { margin-top: 0; padding-top: 0; border-top: 0; margin-bottom: 1.2rem; font-size: clamp(1.35rem, 2.3vw, 1.65rem); }
-    .checklist-steps { list-style: none; padding-left: 0; margin-bottom: 0; counter-reset: checklist-step; }
-    .checklist-steps li { position: relative; padding-left: 2.35rem; margin-bottom: 0.9rem; line-height: 1.62; }
-    .checklist-steps li:last-child { margin-bottom: 0; }
-    .checklist-steps li::before { counter-increment: checklist-step; content: counter(checklist-step); position: absolute; left: 0; top: 0.12rem; width: 1.55rem; height: 1.55rem; border: 1px solid var(--accent-red); border-radius: 2px; font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; color: var(--accent-red); display: flex; align-items: center; justify-content: center; background-color: var(--bg-paper); }
-
-    .author-bridge { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--border-subtle); }
-    .author-bridge p { font-style: italic; color: var(--text-muted); font-size: 0.98rem; line-height: 1.7; max-width: 74ch; margin-bottom: 1.25rem; }
-    .author-bridge strong { color: var(--brand-navy); font-style: normal; }
-
-    @media (max-width: 760px) {
-      .article-sheet { padding: 2.15rem 1.5rem; }
-      .diagram-figure { padding: 1rem 0.9rem; }
-      .checklist-card { padding: 2.8rem 1.45rem 2.1rem; }
-    }
-    @media (max-width: 480px) {
-      .page-article main { padding: 2rem 0 3.25rem; }
-      .article-sheet { padding: 1.65rem 1.15rem; }
-      .pill-btn { font-size: 0.76rem; padding: 0.38rem 0.72rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .view-layer, .region-node .node-frame { transition: none; }
-    }
-  </style>
-
-  <!-- Structured Data: Article + FAQPage -->
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/legacy-articles.min.css?v=20261217b">
+<!-- Structured Data: Article + FAQPage -->
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -209,6 +126,7 @@
           <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
           <a href="/scrum-tools/" title="Free Scrum tools for non-IT teams">Tools</a>
           <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/scrum-certifications/">Certifications</a>
           <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
         </nav>
         <div class="header-lang" role="navigation" aria-label="Language switcher">
@@ -342,7 +260,7 @@
             </div>
             <figcaption class="diagram-caption">
               <div id="review-mode-note"><strong>Inside IT vs. Beyond IT:</strong> Mature software teams are stripping Scrum down to continuous flow, while non-IT operations are adopting Scrum's core habits to make hidden work visible for the first time.</div>
-              <div id="review-region-note" style="margin-top: 0.45rem; display: none;"><strong>North America:</strong> The loudest "Scrum is dead" debate comes from US software teams using AI coding agents. Meanwhile, healthcare, finance, and government teams continue adopting simplified Scrum to align cross-functional work.</div>
+              <div class="leg-mt-sm leg-is-hidden" id="review-region-note"><strong>North America:</strong> The loudest "Scrum is dead" debate comes from US software teams using AI coding agents. Meanwhile, healthcare, finance, and government teams continue adopting simplified Scrum to align cross-functional work.</div>
               <span class="diagram-hint">Tip: Switch between "Inside IT vs. Beyond IT" and "4 Regions Compared" above to inspect the regional differences.</span>
             </figcaption>
           </figure>
@@ -377,10 +295,10 @@
             <table class="editorial-table">
               <thead>
                 <tr>
-                  <th style="width: 18%;">Region</th>
-                  <th style="width: 28%;">Dominant 2026 Debate</th>
-                  <th style="width: 27%;">Non-IT &amp; Operations Signal</th>
-                  <th style="width: 27%;">Main Friction Point</th>
+                  <th class="leg-w-18">Region</th>
+                  <th class="leg-w-28">Dominant 2026 Debate</th>
+                  <th class="leg-w-27">Non-IT &amp; Operations Signal</th>
+                  <th class="leg-w-27">Main Friction Point</th>
                 </tr>
               </thead>
               <tbody>
@@ -500,6 +418,7 @@
           <a href="/">The Book</a>
           <a href="/scrum-tools/">Tools</a>
           <a href="/scrum-news/">News</a>
+          <a href="/scrum-certifications/">Scrum Certifications</a>
           <a href="/imprint">Imprint</a>
           <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
           <a href="/privacy">Privacy</a>
@@ -551,7 +470,7 @@
           });
           svg.classList.toggle('mode-regions', mode === 'regions');
           modeNote.innerHTML = modeCopy[mode];
-          regionNote.style.display = mode === 'regions' ? 'block' : 'none';
+          regionNote.classList.toggle('leg-is-hidden', mode !== 'regions');
         });
       });
 
@@ -573,6 +492,6 @@
       });
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261216a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
 </body>
 </html>

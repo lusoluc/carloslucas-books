@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://carloslucas.de"
 DATA_PATH = ROOT / "data" / "cert-providers.json"
-CSS_VER = "20261217a"
+CSS_VER = "20261217b"
 PUBLISH_DATE = "2026-12-17"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -195,8 +195,8 @@ def render_head(
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
-  <link rel="stylesheet" href="/assets/cert-directory.css?v={CSS_VER}">
+  <link rel="stylesheet" href="/assets/style.min.css?v={CSS_VER}">
+  <link rel="stylesheet" href="/assets/cert-directory.min.css?v={CSS_VER}">
 
   <script type="application/ld+json">
 {json.dumps(jsonld_obj, ensure_ascii=False, indent=2)}
@@ -304,7 +304,7 @@ def render_dock_and_modal(lang: str) -> str:
 
   <script type="application/json" id="cd-ui-config">{cfg_json}</script>
   <script src="/assets/cert-directory.js?v={CSS_VER}" defer></script>
-  <script src="/assets/article-share.js?v=20261216a" defer></script>
+  <script src="/assets/article-share.js?v={CSS_VER}" defer></script>
 </body>
 </html>"""
 
@@ -1100,7 +1100,7 @@ def build_flagship_profile_page(lang: str, p: dict, all_providers: list[dict]) -
   </main>
 
 {footer}
-  <script src="/assets/article-share.js?v=20261216a" defer></script>
+  <script src="/assets/article-share.js?v={CSS_VER}" defer></script>
 </body>
 </html>"""
 
