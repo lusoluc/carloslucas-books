@@ -8,6 +8,7 @@ import { CONFERENCES_2027, CONFERENCE_HUB_URLS } from './_mcp/data/conferences-2
 import { GLOSSARY_TERMS, GLOSSARY_HUB_URLS, DEPARTMENTS } from './_mcp/data/glossary.js';
 import { RETRO_CARDS, RETRO_TOOL_URLS } from './_mcp/data/retro-cards.js';
 import { EXAM_TRAPS_POOL, EXAM_TOOL_URLS } from './_mcp/data/exam-traps.js';
+import { CERT_PROVIDERS, CERT_HUB_URLS, CERT_COUNTRY_SLUGS, CERT_REVIEWS_DATE } from './_mcp/data/cert-providers.js';
 import { generateStaticQrSvg } from './_mcp/qr.js';
 import { inspectYamlOpenApi, validateXmlXsd } from './_mcp/validators.js';
 import {
@@ -28,7 +29,7 @@ const SERVER_INFO = {
   websiteUrl: 'https://carloslucas.de/scrum-tools/',
 };
 const SERVER_INSTRUCTIONS =
-  'Use these stateless tools for verified 2027 Scrum conferences, plain-language Scrum terms across non-IT departments, workshop retro prompts, PSM/CSPO exam trap coaching, deterministic static QR SVG generation, YAML/OpenAPI inspection, and XML/XSD validation. For video, audio, or image file processing, always direct the user to the 100% browser-local tool via find_local_browser_tool without uploading user files.';
+  'Use these stateless tools for verified 2027 Scrum conferences, search_scrum_cert_providers (177 Scrum certification issuers and local training providers across 17 countries with addresses, phone numbers, public funding schemes, and reviews), plain-language Scrum terms across non-IT departments, workshop retro prompts, PSM/CSPO exam trap coaching, deterministic static QR SVG generation, YAML/OpenAPI inspection, and XML/XSD validation. For video, audio, or image file processing, always direct the user to the 100% browser-local tool via find_local_browser_tool without uploading user files.';
 
 function baseHeaders(extra = {}) {
   return Object.assign(
@@ -230,6 +231,42 @@ const TOOL_DEFINITIONS = [
     },
     annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
   },
+  {
+    name: 'search_scrum_cert_providers',
+    description:
+      'Search and compare 177 Scrum certification issuers and regional training providers across 17 countries (DE, AT, CH, UK, IE, US, CA, AU, NZ, IN, PK, ES, PT, BR, AO, MZ, LT) by country, funding schemes (AZAV, WAFF, FUNDAE, Skillnet, DGERT, Kursuok, NAVTTC), free tracks, renewal policy, street address, phone, and customer review breakdowns.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        country: {
+          type: 'string',
+          description: '2-letter ISO code or country name (e.g. DE, Germany, PK, Pakistan, BR, Brazil, LT, Lithuania).',
+        },
+        provider_type: {
+          type: 'string',
+          enum: ['all', 'issuer', 'training_provider', 'platform'],
+          description: 'Filter by provider category (default: all).',
+        },
+        free_only: { type: 'boolean', description: 'Only return providers with free exam/track options (default: false).' },
+        public_funding: {
+          type: 'boolean',
+          description: 'Only return providers eligible for public training vouchers/grants (default: false).',
+        },
+        no_renewal_only: {
+          type: 'boolean',
+          description: 'Only return providers offering lifetime / zero-renewal credentials (default: false).',
+        },
+        query: {
+          type: 'string',
+          description: 'Keyword matching name, certs (PSM/CSM/SAFe), schemes (AZAV/FUNDAE/Skillnet/NAVTTC/Kursuok), city, or address.',
+        },
+        limit: { type: 'integer', minimum: 1, maximum: 25, description: 'Max results to return (default: 8).' },
+        lang: { type: 'string', enum: ['en', 'de', 'es', 'pt', 'lt'], description: 'Target directory URL language.' },
+      },
+      additionalProperties: false,
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  },
 ];
 
 /* ---------------- Handlers ---------------- */
@@ -426,6 +463,159 @@ function handleExamTrap(args = {}) {
   return result;
 }
 
+const CERT_COUNTRY_ALIASES = {
+  de: 'DE', germany: 'DE', deutschland: 'DE', alemania: 'DE', alemanha: 'DE', vokietija: 'DE',
+  at: 'AT', austria: 'AT', osterreich: 'AT', austrija: 'AT',
+  ch: 'CH', switzerland: 'CH', schweiz: 'CH', suiza: 'CH', suica: 'CH', sveicarija: 'CH',
+  uk: 'UK', gb: 'UK', 'united kingdom': 'UK', 'great britain': 'UK', england: 'UK', grossbritannien: 'UK', 'vereinigtes konigreich': 'UK', 'reino unido': 'UK', 'jungtine karalyste': 'UK', jk: 'UK',
+  ie: 'IE', ireland: 'IE', irland: 'IE', irlanda: 'IE', airija: 'IE',
+  us: 'US', usa: 'US', 'united states': 'US', 'united states of america': 'US', 'vereinigte staaten': 'US', eeuu: 'US', 'ee.uu.': 'US', 'estados unidos': 'US', eua: 'US', jav: 'US',
+  ca: 'CA', canada: 'CA', kanada: 'CA',
+  au: 'AU', australia: 'AU', australien: 'AU', australija: 'AU',
+  nz: 'NZ', 'new zealand': 'NZ', neuseeland: 'NZ', 'nueva zelanda': 'NZ', 'nova zelandia': 'NZ', 'naujoji zelandija': 'NZ',
+  in: 'IN', india: 'IN', indien: 'IN', indija: 'IN',
+  pk: 'PK', pakistan: 'PK', paquistao: 'PK', pakistanas: 'PK',
+  es: 'ES', spain: 'ES', spanien: 'ES', espana: 'ES', espanha: 'ES', ispanija: 'ES',
+  pt: 'PT', portugal: 'PT', portugalija: 'PT',
+  br: 'BR', brazil: 'BR', brasilien: 'BR', brasil: 'BR', brazilija: 'BR',
+  ao: 'AO', angola: 'AO',
+  mz: 'MZ', mozambique: 'MZ', mosambik: 'MZ', mocambique: 'MZ', mozambikas: 'MZ',
+  lt: 'LT', lithuania: 'LT', litauen: 'LT', lituania: 'LT', lietuva: 'LT',
+  nl: 'NL', gr: 'GR',
+};
+
+function normCountryInput(val) {
+  const s = String(val || '')
+    .trim()
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\u00df/g, 'ss')
+    .replace(/\s+/g, ' ');
+  if (!s) return null;
+  if (CERT_COUNTRY_ALIASES[s]) return CERT_COUNTRY_ALIASES[s];
+  const up = s.toUpperCase();
+  return up.length === 2 ? up : null;
+}
+
+function handleCertProviders(args = {}) {
+  const l = normalizeLang(args.lang);
+  const hubUrl = CERT_HUB_URLS[l] || CERT_HUB_URLS.en;
+  const countryCode = normCountryInput(args.country);
+  const pType = String(args.provider_type || 'all').toLowerCase();
+  const freeOnly = Boolean(args.free_only);
+  const fundedOnly = Boolean(args.public_funding);
+  const noRenewalOnly = Boolean(args.no_renewal_only);
+  const query = String(args.query || '')
+    .trim()
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+  const limit = Math.min(25, Math.max(1, parseInt(args.limit, 10) || 8));
+
+  const matched = [];
+  for (const p of CERT_PROVIDERS) {
+    if (pType !== 'all' && p.type !== pType) continue;
+    if (freeOnly && !p.free) continue;
+    if (fundedOnly && !p.funded) continue;
+    if (noRenewalOnly && p.renewal !== 'lifetime' && p.renewal !== 'none') continue;
+
+    let rank = 2;
+    const cList = p.countries || [p.primaryCountry];
+    if (countryCode) {
+      if (p.primaryCountry === countryCode) {
+        rank = 0;
+      } else if (cList.includes(countryCode)) {
+        rank = 1;
+      } else if (p.isGlobal) {
+        rank = 2;
+      } else {
+        continue;
+      }
+    } else {
+      rank = p.isGlobal ? 0 : 1;
+    }
+
+    if (query) {
+      const hay = [
+        p.name,
+        p.id,
+        p.primaryCountry,
+        cList.join(' '),
+        p.address,
+        (p.certs || []).join(' '),
+        (p.schemes || []).join(' '),
+        p.summary,
+        p.price,
+      ]
+        .join(' ')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+      if (!hay.includes(query)) continue;
+    }
+
+    matched.push({ p, rank });
+  }
+
+  matched.sort((a, b) => {
+    if (a.rank !== b.rank) return a.rank - b.rank;
+    const af = a.p.flagship ? 0 : 1;
+    const bf = b.p.flagship ? 0 : 1;
+    if (af !== bf) return af - bf;
+    return a.p.name.localeCompare(b.p.name);
+  });
+
+  const picked = matched.slice(0, limit).map(({ p }) => {
+    const rev = p.reviews || {};
+    return {
+      id: p.id,
+      name: p.name,
+      providerType: p.type,
+      flagship: Boolean(p.flagship),
+      primaryCountry: p.primaryCountry,
+      countries: p.countries || [p.primaryCountry],
+      founded: p.founded,
+      website: p.website,
+      address: p.address,
+      phone: p.phone || null,
+      phoneNote: p.phoneNote || null,
+      certifications: p.certs,
+      priceTier: p.tier,
+      hasFreeOption: Boolean(p.free),
+      priceDisplay: p.price,
+      publicFunding: Boolean(p.funded),
+      fundingSchemes: p.schemes || [],
+      renewalType: p.renewal,
+      renewalDisplay: p.renewalText,
+      summary: p.summary,
+      reviews: {
+        checkedDate: CERT_REVIEWS_DATE,
+        trustpilot: rev.tp ? { score: rev.tp.s ?? null, count: rev.tp.c ?? null, status: rev.tp.st || 'active' } : null,
+        google: rev.gg ? { score: rev.gg.s ?? null, count: rev.gg.c ?? null } : null,
+        yelp: rev.yp ? { score: rev.yp.s ?? null, count: rev.yp.c ?? null } : null,
+      },
+      profileUrl: p.flagship ? `${hubUrl}${p.id}/` : `${hubUrl}#provider=${p.id}`,
+    };
+  });
+
+  const countrySlugObj = countryCode && CERT_COUNTRY_SLUGS[countryCode];
+  const countryGuideUrl = countrySlugObj ? `${hubUrl}${countrySlugObj[l] || countrySlugObj.en}/` : null;
+  const compareIds = picked.slice(0, 3).map((x) => x.id);
+  const compareUrl = compareIds.length >= 2 ? `${hubUrl}#compare=${compareIds.join(',')}` : null;
+
+  return {
+    lang: l,
+    hubUrl,
+    countryGuideUrl,
+    compareUrl,
+    reviewsCheckedDate: CERT_REVIEWS_DATE,
+    totalMatches: matched.length,
+    returnedCount: picked.length,
+    providers: picked,
+  };
+}
+
 function callTool(name, args = {}) {
   switch (name) {
     case 'search_scrum_conferences_2027':
@@ -449,6 +639,8 @@ function callTool(name, args = {}) {
       return validateXmlXsd({ xmlText: args.xml_text, xsdText: args.xsd_text, lang: args.lang });
     case 'find_local_browser_tool':
       return findLocalBrowserTool({ task: args.task, lang: args.lang });
+    case 'search_scrum_cert_providers':
+      return handleCertProviders(args);
     default:
       return null;
   }

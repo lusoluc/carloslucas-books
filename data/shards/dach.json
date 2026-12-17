@@ -1,0 +1,4262 @@
+[
+  {
+    "id": "wbs-training",
+    "name": "WBS TRAINING SE",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE",
+      "AT"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1979,
+    "foundedLabel": "1979",
+    "website": "https://www.wbstraining.de",
+    "address": "Lorenzweg 5, 12099 Berlin, Germany",
+    "phone": "+49 30 695450400",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "Scrum.org PAL I",
+      "Scrum.org PSK I",
+      "Agile Coach (WBS)"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with Bildungsgutschein, QCG, BFD, DRV Reha, or KOMPASS; employer and bespoke quotes on request",
+      "de": "0 EUR mit Bildungsgutschein, QCG, BFD, DRV Reha oder KOMPASS; Unternehmens- und Einzelpreise auf Anfrage",
+      "es": "0 EUR con Bildungsgutschein, QCG, BFD, DRV Reha o KOMPASS; presupuestos para empresas bajo solicitud",
+      "pt": "0 EUR com Bildungsgutschein, QCG, BFD, DRV Reha ou KOMPASS; orçamentos para empresas sob consulta",
+      "lt": "0 EUR su Bildungsgutschein, QCG, BFD, DRV Reha arba KOMPASS; kainos įmonėms pagal užklausą"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG",
+      "KOMPASS",
+      "Aufstiegs-BAföG",
+      "BFD",
+      "DRV Reha"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials earned through prep tracks remain valid for life with no renewal fees",
+      "de": "Die vorbereiteten Scrum.org-Zertifikate gelten lebenslang ohne Verlängerungsgebühren",
+      "es": "Las certificaciones de Scrum.org obtenidas tras la preparación no caducan ni cobran renovación",
+      "pt": "As certificações da Scrum.org preparadas nos cursos são vitalícias e não têm taxas de renovação",
+      "lt": "Per kursus paruošti Scrum.org sertifikatai galioja visą gyvenimą be pratęsimo mokesčių"
+    },
+    "summary": {
+      "en": "Major German AZAV-certified training network running live online Scrum.org prep modules across Germany and Austria. Jobseekers and career changers routinely attend full-time or part-time agile tracks at zero cost using public vouchers.",
+      "de": "Großer AZAV-zertifizierter Bildungsträger mit Live-Online-Modulen zu Scrum.org und Agile Coaching in Deutschland und Österreich. Über Bildungsgutschein oder QCG lernst du Vollzeit oder Teilzeit im virtuellen Klassenraum ohne Eigenkosten.",
+      "es": "Gran red alemana de formación con certificación AZAV que imparte módulos en directo hacia Scrum.org en Alemania y Austria. Quienes acceden mediante vales públicos como Bildungsgutschein o QCG cursan itinerarios completos a coste cero.",
+      "pt": "Grande rede alemã de formação com certificação AZAV que dinamiza módulos online em direto para Scrum.org na Alemanha e Áustria. Com vale Bildungsgutschein ou QCG, frequentas percursos completos a custo zero.",
+      "lt": "Didelis Vokietijos AZAV sertifikuotas mokymo tinklas, vykdantis tiesioginius nuotolinius Scrum.org modulius Vokietijoje ir Austrijoje. Su viešaisiais finansavimo kuponais galima mokytis nemokamai."
+    },
+    "highlights": {
+      "en": [
+        "Full Scrum.org portfolio covering PSM I/II, PSPO I, PAL I, and PSK I",
+        "100% public funding coverage via Bildungsgutschein and QCG for eligible learners",
+        "Live instructor-led cohorts across hundreds of local centres and WBS LearnSpace 3D"
+      ],
+      "de": [
+        "Breites Scrum.org-Portfolio von PSM I/II und PSPO I bis PAL I und PSK I",
+        "Bis zu 100 % Förderung über Bildungsgutschein, QCG, BFD oder KOMPASS",
+        "Live-Unterricht mit Trainer:innen an vielen Standorten und im WBS LearnSpace 3D"
+      ],
+      "es": [
+        "Catálogo amplio de Scrum.org con preparación para PSM I/II, PSPO I, PAL I y PSK I",
+        "Financiación pública del 100 % mediante Bildungsgutschein, QCG, BFD y KOMPASS",
+        "Clases en directo con formadores en cientos de sedes y en WBS LearnSpace 3D"
+      ],
+      "pt": [
+        "Portefólio vasto de Scrum.org, incluindo PSM I/II, PSPO I, PAL I e PSK I",
+        "Financiamento público até 100 % através de Bildungsgutschein, QCG, BFD e KOMPASS",
+        "Formação síncrona com formadores em várias delegações e no WBS LearnSpace 3D"
+      ],
+      "lt": [
+        "Platus Scrum.org pasirinkimas: nuo PSM I/II ir PSPO I iki PAL I bei PSK I",
+        "Iki 100 % valstybės finansavimo per Bildungsgutschein, QCG, BFD ir KOMPASS",
+        "Tiesioginės pamokos su dėstytojais miestų centruose ir WBS LearnSpace 3D"
+      ]
+    },
+    "bestFor": {
+      "en": "Jobseekers in Germany qualifying for an AZAV Bildungsgutschein who want structured multi-week Scrum and Agile Coaching prep.",
+      "de": "Arbeitssuchende und Beschäftigte mit Bildungsgutschein oder QCG, die eine begleitete mehrwöchige Scrum-Qualifizierung suchen.",
+      "es": "Personas en búsqueda de empleo en Alemania con derecho a Bildungsgutschein que buscan preparación guiada de varias semanas.",
+      "pt": "Pessoas em transição profissional na Alemanha elegíveis para Bildungsgutschein que procuram preparação acompanhada.",
+      "lt": "Ieškantiems darbo Vokietijoje su Bildungsgutschein kuponu ir norintiems kelių savaičių nuoseklaus pasirengimo."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/wbstraining.de",
+        "score": 4.3,
+        "count": "1,220",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=WBS+TRAINING+SE+Berlin+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google ratings are split across over 200 regional branch listings; Trustpilot aggregates national feedback.",
+          "de": "Google-Bewertungen verteilen sich auf über 200 Einzelstandorte; Trustpilot bündelt bundesweites Feedback.",
+          "es": "Las reseñas de Google se reparten entre más de 200 sedes; Trustpilot agrupa la valoración nacional.",
+          "pt": "As avaliações Google dividem-se por mais de 200 polos; o Trustpilot agrega as opiniões nacionais.",
+          "lt": "Google įvertinimai išskaidyti po daugiau nei 200 filialų; Trustpilot sujungia visos šalies atsiliepimus."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Clear onboarding support with Agentur für Arbeit paperwork and vouchers",
+          "Patient instructors and structured daily live-online schedules"
+        ],
+        "de": [
+          "Hilfsbereite Beratung bei Bildungsgutschein und Förderanträgen",
+          "Geduldige Trainer:innen und klar getakteter Live-Online-Unterricht"
+        ],
+        "es": [
+          "Apoyo cercano en la tramitación de vales ante la agencia de empleo",
+          "Docentes pacientes y horarios bien estructurados en directo"
+        ],
+        "pt": [
+          "Apoio prestável na burocracia junto dos serviços de emprego",
+          "Formadores pacientes e horários claros nas sessões em direto"
+        ],
+        "lt": [
+          "Sklandi pagalba tvarkant darbo biržos dokumentus ir kuponus",
+          "Kantrūs dėstytojai ir aiškus kasdienis tiesioginių mokymų tvarkaraštis"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Some modules feel theory-heavy compared with boutique practitioner workshops",
+          "Self-pay pricing is opaque online because delivery prioritises funded cohorts"
+        ],
+        "de": [
+          "Einzelne Module wirken theorielastiger als kleine Boutique-Workshops",
+          "Ohne Förderung bleiben Selbstzahlerpreise online oft intransparent"
+        ],
+        "es": [
+          "Algunos módulos resultan más teóricos que en talleres boutique reducidos",
+          "Las tarifas privadas sin subvención apenas se detallan en abierto"
+        ],
+        "pt": [
+          "Alguns módulos parecem mais teóricos do que em oficinas de pequena dimensão",
+          "Os preços para particulares sem apoio público raramente são públicos"
+        ],
+        "lt": [
+          "Kai kurie moduliai labiau teoriniai nei mažų konsultacinių grupių dirbtuvės",
+          "Kainos mokantiems patiems be kupono internete nėra viešai pateikiamos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gfn",
+    "name": "GFN GmbH",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1997,
+    "foundedLabel": "1997",
+    "website": "https://www.gfn.de",
+    "address": "Am Taubenfeld 10, 69123 Heidelberg, Germany",
+    "phone": "+49 6221 8322-0",
+    "certifications": [
+      "EXIN Agile Scrum Master",
+      "EXIN Agile Scrum Product Owner",
+      "EXIN Kanban Foundation",
+      "PRINCE2",
+      "ITIL"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, QCG, or BFD; corporate quotes on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS, QCG oder BFD; Firmenpreise auf Anfrage",
+      "es": "0 EUR con Bildungsgutschein AZAV, AVGS, QCG o BFD; tarifas corporativas bajo consulta",
+      "pt": "0 EUR com Bildungsgutschein AZAV, AVGS, QCG ou BFD; preços empresariais sob consulta",
+      "lt": "0 EUR su AZAV Bildungsgutschein, AVGS, QCG arba BFD; įmonių kainos pagal užklausą"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG",
+      "Weiterbildungsgeld",
+      "Weiterbildungsprämie",
+      "BFD"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "EXIN Agile Scrum certificates have no recurring renewal fee",
+      "de": "EXIN Agile Scrum-Zertifikate laufen ohne wiederkehrende Verlängerungsgebühr",
+      "es": "Los certificados EXIN Agile Scrum no exigen cuota periódica de renovación",
+      "pt": "Os certificados EXIN Agile Scrum não têm taxa periódica de renovação",
+      "lt": "EXIN Agile Scrum sertifikatams netaikomas periodinis atnaujinimo mokestis"
+    },
+    "summary": {
+      "en": "Heidelberg-headquartered IT and project management academy (an EXIN Diamond Partner) offering state-funded combined EXIN Agile Scrum Master and Product Owner tracks online and at nationwide German sites.",
+      "de": "Bundesweiter IT-Weiterbildungsträger aus Heidelberg und EXIN Diamond Partner. Du kombinierst in geförderten Kursen meist EXIN Agile Scrum Master und Product Owner inklusive Prüfungsvorbereitung auf Miro-Boards.",
+      "es": "Centro de formación TI con sede en Heidelberg y categoría EXIN Diamond Partner. Imparte itinerarios subvencionados que combinan EXIN Agile Scrum Master y Product Owner en modalidad online o presencial en Alemania.",
+      "pt": "Centro de formação TI sediado em Heidelberg e parceiro EXIN Diamond. Dinamiza percursos financiados que combinam EXIN Agile Scrum Master e Product Owner em formato online ou presencial na Alemanha.",
+      "lt": "Heidelberge įsikūrusi IT akademija (EXIN Diamond Partner), vykdanti valstybės finansuojamus jungtinius EXIN Agile Scrum Master ir Product Owner mokymus internetu ir centruose visoje Vokietijoje."
+    },
+    "highlights": {
+      "en": [
+        "Dual EXIN Agile Scrum Master and Product Owner qualification in one funded track",
+        "Accredited EXIN Diamond Partner publishing high participant exam pass rates",
+        "Eligible for 100% funding via Bildungsgutschein, QCG, and federal bonus grants"
+      ],
+      "de": [
+        "Doppelqualifikation EXIN Agile Scrum Master und Product Owner in einem Kurs",
+        "EXIN Diamond Partner mit hoher Bestehensquote laut eigener Kursstatistik",
+        "Voll förderfähig über Bildungsgutschein, QCG und Weiterbildungsprämie"
+      ],
+      "es": [
+        "Doble certificación EXIN Agile Scrum Master y Product Owner en un solo curso",
+        "Centro acreditado EXIN Diamond Partner con altas tasas de aprobado publicadas",
+        "Financiación al 100 % mediante Bildungsgutschein, QCG y primas de formación"
+      ],
+      "pt": [
+        "Dupla certificação EXIN Agile Scrum Master e Product Owner num único percurso",
+        "Parceiro acreditado EXIN Diamond com elevada taxa de aprovação publicada",
+        "Elegível para financiamento a 100 % via Bildungsgutschein, QCG e prémios de formação"
+      ],
+      "lt": [
+        "Dviguba EXIN Agile Scrum Master ir Product Owner kvalifikacija viename kurse",
+        "Akredituotas EXIN Diamond Partner su aukštais išlaikymo rodikliais",
+        "100 % finansavimas su Bildungsgutschein, QCG ir papildomomis išmokomis"
+      ]
+    },
+    "bestFor": {
+      "en": "Funded learners in Germany targeting internationally recognised EXIN Scrum and Kanban credentials alongside broader IT skills.",
+      "de": "Geförderte Teilnehmende in Deutschland, die EXIN-Zertifikate für Scrum und Kanban zusammen mit IT-Praxis verbinden wollen.",
+      "es": "Alumnado subvencionado en Alemania que busca credenciales EXIN de Scrum y Kanban junto con competencias TI.",
+      "pt": "Formandos financiados na Alemanha que pretendam credenciais EXIN de Scrum e Kanban ligadas a competências TI.",
+      "lt": "Finansuojamiems dalyviams Vokietijoje, siekiantiems EXIN Scrum ir Kanban sertifikatų kartu su IT įgūdžiais."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/gfn.de",
+        "score": 3.4,
+        "count": "55",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=GFN+GmbH+Heidelberg+Weiterbildung+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google reviews are dispersed across local branches; national feedback is visible on Trustpilot.",
+          "de": "Google-Rezensionen verteilen sich auf viele Standorte; bundesweites Feedback zeigt Trustpilot.",
+          "es": "Las reseñas de Google están repartidas entre delegaciones locales; Trustpilot recoge la opinión global.",
+          "pt": "As avaliações Google espalham-se pelas delegações locais; o Trustpilot reflete a visão nacional.",
+          "lt": "Google atsiliepimai išskaidyti tarp filialų; bendrą vaizdą pateikia Trustpilot."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Structured exam preparation with interactive Miro exercises and EXIN mock drills",
+          "Combines two complementary Scrum role certificates in a single programme"
+        ],
+        "de": [
+          "Strukturierte Prüfungsvorbereitung mit Miro-Boards und Übungstests",
+          "Kombiniert Scrum Master und Product Owner kompakt in einer Maßnahme"
+        ],
+        "es": [
+          "Preparación estructurada con tableros Miro y simulacros oficiales EXIN",
+          "Integra los dos certificados clave de Scrum en un único itinerario"
+        ],
+        "pt": [
+          "Preparação estruturada com quadros Miro e simulacros oficiais EXIN",
+          "Junta os dois certificados principais de Scrum num único percurso"
+        ],
+        "lt": [
+          "Nuoseklus pasirengimas egzaminams naudojant Miro lentas ir bandomuosius testus",
+          "Vienoje programoje apima tiek Scrum Master, tiek Product Owner sertifikatus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Trustpilot scores reflect occasional scheduling friction and trainer turnover across cohorts",
+          "Uses EXIN certifications rather than Scrum.org PSM assessments"
+        ],
+        "de": [
+          "Trustpilot-Kritik nennt teils schwankende Dozentenqualität und organisatorische Reibung",
+          "Prüfungsabschluss über EXIN statt über Scrum.org (PSM I)"
+        ],
+        "es": [
+          "Las reseñas en Trustpilot mencionan altibajos organizativos y rotación docente según grupo",
+          "Evalúa mediante EXIN en lugar de Scrum.org (PSM)"
+        ],
+        "pt": [
+          "Opiniões no Trustpilot apontam falhas pontuais de organização e rotatividade de formadores",
+          "Certificação via EXIN em vez de Scrum.org (PSM)"
+        ],
+        "lt": [
+          "Trustpilot atsiliepimuose minima nevienoda dėstytojų patirtis ir organizaciniai nesklandumai",
+          "Sertifikavimas vyksta per EXIN, o ne Scrum.org sistemą"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tuv-rheinland-akademie",
+    "name": "TÜV Rheinland Akademie GmbH",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1990,
+    "foundedLabel": "1990 (HRB 33259 B, Berlin)",
+    "website": "https://akademie.tuv.com",
+    "address": "Alboinstraße 56, 12103 Berlin, Germany",
+    "phone": "+49 800 135 355 77",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "PersCert TÜV",
+      "PRINCE2 Agile"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "SCRUM Master & Product Owner Kompakt EUR 1,625 net; PRINCE2 Agile from EUR 3,333 net; EUR 0 on AZAV tracks",
+      "de": "SCRUM Master & Product Owner Kompakt ab 1.625 EUR netto; PRINCE2 Agile ab 3.333 EUR netto; 0 EUR mit AZAV-Förderung",
+      "es": "SCRUM Master & Product Owner Kompakt desde 1.625 EUR netos; PRINCE2 Agile desde 3.333 EUR netos; 0 EUR en cursos AZAV",
+      "pt": "SCRUM Master & Product Owner Kompakt desde 1.625 EUR líquidos; PRINCE2 Agile desde 3.333 EUR; 0 EUR com apoio AZAV",
+      "lt": "SCRUM Master & Product Owner Kompakt nuo 1 625 EUR be PVM; PRINCE2 Agile nuo 3 333 EUR; 0 EUR su AZAV kuponu"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG",
+      "BFD",
+      "KOMPASS"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and PSPO I never expire; PersCert TÜV and PRINCE2 Agile credentials carry time-limited validity",
+      "de": "Scrum.org PSM I/PSPO I gelten unbefristet; PersCert TÜV und PRINCE2 Agile unterliegen Befristungen",
+      "es": "Scrum.org PSM I y PSPO I no caducan; PersCert TÜV y PRINCE2 Agile tienen validez temporal limitada",
+      "pt": "Scrum.org PSM I e PSPO I não caducam; PersCert TÜV e PRINCE2 Agile têm validade temporal",
+      "lt": "Scrum.org PSM I ir PSPO I galioja neribotai; PersCert TÜV ir PRINCE2 Agile reikalauja pratęsimo"
+    },
+    "summary": {
+      "en": "National German training arm of TÜV Rheinland offering both open-enrolment commercial agile seminars (PSM I/PSPO I, PRINCE2 Agile, PersCert TÜV) and AZAV-subsidised programmes across Germany.",
+      "de": "Die Weiterbildungsgesellschaft von TÜV Rheinland deckt sowohl offene Fachseminare zu PSM I/PSPO I, PRINCE2 Agile und PersCert TÜV als auch AZAV-geförderte Maßnahmen bundesweit ab.",
+      "es": "División de formación de TÜV Rheinland en Alemania con seminarios abiertos (PSM I/PSPO I, PRINCE2 Agile, PersCert TÜV) y programas subvencionados bajo sello AZAV en todo el país.",
+      "pt": "Braço formativo da TÜV Rheinland na Alemanha, combinando seminários abertos (PSM I/PSPO I, PRINCE2 Agile, PersCert TÜV) e percursos elegíveis para apoio público AZAV.",
+      "lt": "Nacionalinis TÜV Rheinland mokymo padalinys Vokietijoje, siūlantis tiek komercinius PSM I/PSPO I, PRINCE2 Agile bei PersCert TÜV seminarus, tiek AZAV finansuojamas programas."
+    },
+    "highlights": {
+      "en": [
+        "Dual model covering commercial short seminars and AZAV voucher programmes",
+        "Transparent pricing for compact Scrum.org prep and PRINCE2 Agile tracks",
+        "Independent PersCert TÜV personnel certification option alongside Scrum.org"
+      ],
+      "de": [
+        "Kombiniert kurze offene Firmenseminare mit AZAV-geförderten Weiterbildungen",
+        "Klare Preise für kompakte Scrum.org-Trainings und PRINCE2 Agile",
+        "Unabhängige Personenzertifizierung über PersCert TÜV neben Scrum.org"
+      ],
+      "es": [
+        "Doble vía entre seminarios cortos para empresas e itinerarios subvencionados AZAV",
+        "Precios publicados para preparación compacta Scrum.org y PRINCE2 Agile",
+        "Opción de certificación de personas PersCert TÜV junto con Scrum.org"
+      ],
+      "pt": [
+        "Dupla oferta entre seminários curtos comerciais e percursos financiados AZAV",
+        "Preços transparentes para preparação compacta Scrum.org e PRINCE2 Agile",
+        "Opção de certificação independente PersCert TÜV além da Scrum.org"
+      ],
+      "lt": [
+        "Sujungia trumpus komercinius seminarus ir AZAV finansuojamas programas",
+        "Aiškios kainos Scrum.org intensyviems kursams bei PRINCE2 Agile",
+        "Nepriklausoma PersCert TÜV personalo sertifikacija greta Scrum.org"
+      ]
+    },
+    "bestFor": {
+      "en": "Corporate teams wanting a recognised German audit brand and jobseekers using an AZAV voucher via kurse.tuv.com.",
+      "de": "Unternehmen, die einen etablierten TÜV-Träger suchen, sowie Geförderte mit Bildungsgutschein über kurse.tuv.com.",
+      "es": "Equipos corporativos que valoran el sello TÜV y personas con vale AZAV a través de kurse.tuv.com.",
+      "pt": "Equipas empresariais que valorizam o selo TÜV e candidatos com vale AZAV através de kurse.tuv.com.",
+      "lt": "Įmonėms, vertinančioms žinomą TÜV vardą, ir besimokantiems su AZAV kuponais per kurse.tuv.com."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/tuv.com",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "tuv.com mixes vehicle inspections, product testing, and training; no standalone academy Trustpilot score exists.",
+          "de": "tuv.com vermischt Kfz-Prüfungen, Produktprüfungen und Akademie; kein eigener Akademie-Score.",
+          "es": "tuv.com mezcla inspecciones técnicas de vehículos, ensayos y academia; sin nota aislada para formación.",
+          "pt": "tuv.com mistura inspeções automóveis, ensaios e academia; não existe pontuação isolada de formação.",
+          "lt": "tuv.com sujungia techninę apžiūrą, gaminių testavimą ir akademiją; atskiro mokymų reitingo nėra."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=T%C3%9CV+Rheinland+Akademie+GmbH+Berlin+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Regional academy centres carry separate Google Business profiles across Germany.",
+          "de": "Die regionalen Bildungszentren führen in Deutschland jeweils eigene Google-Profile.",
+          "es": "Cada centro regional de formación mantiene su propia ficha en Google en Alemania.",
+          "pt": "Os polos regionais de formação têm fichas Google separadas em toda a Alemanha.",
+          "lt": "Regioniniai mokymo centrai Vokietijoje turi atskirus Google profilius."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Recognised compliance and audit reputation valued by German industrial employers",
+          "Separate clear tracks for short corporate courses versus full AZAV retraining"
+        ],
+        "de": [
+          "Hohes Vertrauen bei Industriekunden und Personalabteilungen durch den Markennamen",
+          "Klare Trennung zwischen kompakten Firmenseminaren und geförderten Lehrgängen"
+        ],
+        "es": [
+          "Fuerte reconocimiento entre departamentos de RR. HH. e industria alemana",
+          "Separación nítida entre cursos cortos corporativos e itinerarios AZAV"
+        ],
+        "pt": [
+          "Forte prestígio junto de departamentos de RH e indústria alemã",
+          "Separação clara entre seminários curtos empresariais e percursos AZAV"
+        ],
+        "lt": [
+          "Stipri reputacija tarp Vokietijos pramonės darbdavių ir personalo skyrių",
+          "Aiškus atskyrimas tarp trumpų verslo kursų ir ilgalaikių AZAV programų"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Commercial list prices sit near the top of the market",
+          "Separate portals (akademie.tuv.com vs kurse.tuv.com) can confuse first-time applicants"
+        ],
+        "de": [
+          "Offene Seminarpreise liegen im oberen Marktsegment",
+          "Getrennte Portale (akademie.tuv.com vs. kurse.tuv.com) erfordern genaue Orientierung"
+        ],
+        "es": [
+          "Las tarifas comerciales abiertas se sitúan en la franja alta del mercado",
+          "La convivencia de dos portales (akademie.tuv.com y kurse.tuv.com) puede confundir"
+        ],
+        "pt": [
+          "Os preços comerciais abertos situam-se no segmento superior do mercado",
+          "Os dois portais separados (akademie.tuv.com vs. kurse.tuv.com) podem confundir no início"
+        ],
+        "lt": [
+          "Komercinių seminarų kainos priklauso aukštesniam rinkos segmentui",
+          "Du atskiri portalai (akademie.tuv.com ir kurse.tuv.com) gali painioti naujus lankytojus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "haufe-akademie",
+    "name": "Haufe Akademie GmbH & Co. KG",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE",
+      "AT",
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 1978,
+    "foundedLabel": "1978",
+    "website": "https://www.haufe-akademie.de",
+    "address": "Munzinger Straße 9, 79111 Freiburg, Germany",
+    "phone": "+49 761 595339-00",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "Scrum.org PSPO II",
+      "SAFe 6.0 POPM",
+      "SAFe 6.0 SSM",
+      "Agile Transformation Manager"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PSM I (3d) EUR 1,890 net incl. exam; Fernkurs EUR 1,390 net; PSPO I EUR 1,690 net; PSM II/PSPO II EUR 1,740 net",
+      "de": "PSM I (3 Tage) 1.890 EUR netto inkl. Prüfung; Fernkurs 1.390 EUR netto; PSPO I 1.690 EUR netto; PSM II/PSPO II 1.740 EUR netto",
+      "es": "PSM I (3 días) 1.890 EUR netos con examen; a distancia 1.390 EUR; PSPO I 1.690 EUR; PSM II/PSPO II 1.740 EUR",
+      "pt": "PSM I (3 dias) 1.890 EUR líquidos c/ exame; à distância 1.390 EUR; PSPO I 1.690 EUR; PSM II/PSPO II 1.740 EUR",
+      "lt": "PSM I (3 d.) 1 890 EUR be PVM su egzaminu; nuotolinis 1 390 EUR; PSPO I 1 690 EUR; PSM II/PSPO II 1 740 EUR"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Bildungsurlaub",
+      "KOMPASS",
+      "Bildungsscheck NRW",
+      "Weiterbildungsbonus Hamburg",
+      "Weiterbildungsbonus Schleswig-Holstein"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org certifications are lifetime; SAFe 6.0 credentials require annual Scaled Agile renewal",
+      "de": "Scrum.org-Abschlüsse gelten unbefristet; SAFe-6.0-Zertifikate müssen jährlich verlängert werden",
+      "es": "Los títulos de Scrum.org son vitalicios; SAFe 6.0 exige renovación anual con Scaled Agile",
+      "pt": "As certificações Scrum.org são vitalícias; SAFe 6.0 exige renovação anual junto da Scaled Agile",
+      "lt": "Scrum.org sertifikatai galioja visą gyvenimą; SAFe 6.0 reikalauja kasmetinio atnaujinimo"
+    },
+    "summary": {
+      "en": "Market-leading German corporate training provider offering classroom, live-online, and self-paced distance tracks for Scrum.org (PSM I/II, PSPO I/II), SAFe 6.0, and Agile Transformation across DACH.",
+      "de": "Deutschlands führender Anbieter für betriebliche Weiterbildung bietet Scrum.org-Trainings (PSM I/II, PSPO I/II), SAFe 6.0 und den Agile Transformation Manager in Präsenz, live online und als Fernkurs.",
+      "es": "Proveedor líder en formación corporativa de Alemania con cursos presenciales, en directo y a distancia para Scrum.org, SAFe 6.0 y Agile Transformation en toda la región DACH.",
+      "pt": "Líder alemão em formação empresarial com sessões presenciais, online em direto e ensino à distância para Scrum.org, SAFe 6.0 e Agile Transformation em toda a região DACH.",
+      "lt": "Vokietijos verslo mokymų lyderis, rengiantis kontaktinius, tiesioginius nuotolinius ir distancinius Scrum.org, SAFe 6.0 bei Agile Transformation kursus visame DACH regione."
+    },
+    "highlights": {
+      "en": [
+        "PSM I exam fee included in classroom and live-online seminar pricing",
+        "Wide schedule of regional German, Austrian, and Swiss dates plus distance learning",
+        "Course-level eligibility for Bildungsurlaub and state grants (not AZAV vouchers)"
+      ],
+      "de": [
+        "Prüfungsgebühr bei den PSM-I-Seminaren bereits im Preis inbegriffen",
+        "Große Terminauswahl in DACH sowie flexibler Fernkurs und Live-Online-Format",
+        "Bildungsurlaub, KOMPASS und Landesboni je nach Kurs (kein AZAV-Bildungsgutschein)"
+      ],
+      "es": [
+        "Tasa de examen oficial incluida en la matrícula de los seminarios PSM I",
+        "Amplia oferta de convocatorias presenciales en DACH junto con formación a distancia",
+        "Compatible con Bildungsurlaub y ayudas regionales según curso (sin vales AZAV)"
+      ],
+      "pt": [
+        "Taxa de exame oficial incluída no preço dos seminários presenciais e online PSM I",
+        "Calendário alargado pela região DACH complementado por curso à distância",
+        "Elegível para Bildungsurlaub e apoios regionais consoante o curso (sem AZAV)"
+      ],
+      "lt": [
+        "Scrum.org egzamino mokestis jau įtrauktas į PSM I seminaro kainą",
+        "Platus datų tinklas DACH šalyse bei lankstūs nuotoliniai kursai",
+        "Galimas Bildungsurlaub ir žemių parama tam tikriems kursams (be AZAV)"
+      ]
+    },
+    "bestFor": {
+      "en": "Employed professionals and HR/L&D buyers seeking guaranteed seminar dates, high review volume, and flexible learning formats.",
+      "de": "Berufstätige und Personalabteilungen, die verlässliche Termine, große Themenbreite und flexible Formate suchen.",
+      "es": "Profesionales en activo y equipos de L&D que buscan fechas garantizadas, variedad de formatos y solvencia corporativa.",
+      "pt": "Profissionais no ativo e equipas de formação empresarial que privilegiam datas garantidas e formatos flexíveis.",
+      "lt": "Dirbantiems specialistams ir personalo skyriams, ieškantiems garantuotų datų ir lanksčių mokymosi formų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.haufe.de",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "haufe.de Trustpilot mainly reflects Lexware software and publishing subscriptions rather than Haufe Akademie.",
+          "de": "Auf haufe.de mischen sich Lexware-Software und Fachverlag mit Akademie-Themen.",
+          "es": "En Trustpilot, haufe.de mezcla software Lexware y editorial con la academia.",
+          "pt": "No Trustpilot, haufe.de mistura software Lexware e editora com a academia.",
+          "lt": "Trustpilot profilis haufe.de maišo Lexware programinę įrangą, leidyklą ir akademiją."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Haufe+Akademie+Freiburg+Bewertungen",
+        "score": 4.9,
+        "count": "898",
+        "note": {
+          "en": "Freiburg headquarters Google Business rating (4.9 across 898 reviews); course-level Scrum Master page also shows 4.6 across 1,693 reviews.",
+          "de": "Google-Profil am Hauptsitz Freiburg (4,9 aus 898 Rezensionen); das Scrum-Master-Seminar selbst weist 4,6 aus 1.693 Bewertungen aus.",
+          "es": "Valoración Google de la sede de Friburgo (4,9 en 898 reseñas); la ficha del curso Scrum Master marca 4,6 en 1.693 opiniones.",
+          "pt": "Avaliação Google da sede em Friburgo (4,9 em 898 opiniões); a página do curso Scrum Master regista 4,6 em 1.693 avaliações.",
+          "lt": "Freiburgo būstinės Google įvertinimas (4,9 iš 898 atsiliepimų); pats Scrum Master kursas turi 4,6 iš 1 693 įvertinimų."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High organisation standards, modern seminar venues, and responsive participant portal",
+          "Nearly 1,700 verified participant reviews on the Scrum Master course itself"
+        ],
+        "de": [
+          "Sehr professionelle Seminarorganisation, gute Tagungshotels und Lernportal",
+          "Fast 1.700 Teilnehmerbewertungen direkt auf der Scrum-Master-Kursseite"
+        ],
+        "es": [
+          "Organización muy cuidada, sedes bien equipadas y plataforma digital clara",
+          "Casi 1.700 valoraciones de asistentes en la propia ficha del curso Scrum Master"
+        ],
+        "pt": [
+          "Organização rigorosa, espaços bem equipados e plataforma de aprendizagem funcional",
+          "Quase 1.700 avaliações de participantes diretamente na página do curso Scrum Master"
+        ],
+        "lt": [
+          "Aukštas organizavimo lygis, patogios seminarų salės ir dalyvių portalas",
+          "Beveik 1 700 dalyvių įvertinimų tiesiogiai Scrum Master kurso puslapyje"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Higher commercial fees than specialised agile boutiques and regional chambers",
+          "No AZAV Bildungsgutschein eligibility for unemployed jobseekers"
+        ],
+        "de": [
+          "Deutlich teurer als regionale Kammern und manche agile Fachboutiquen",
+          "Kein AZAV-Bildungsgutschein möglich; Förderung nur über Programme wie Bildungsurlaub"
+        ],
+        "es": [
+          "Tarifas más elevadas que en cámaras regionales y algunas consultoras ágiles",
+          "No admite Bildungsgutschein AZAV para personas desempleadas"
+        ],
+        "pt": [
+          "Preços mais elevados do que câmaras regionais e algumas consultoras ágeis",
+          "Não elegível para Bildungsgutschein AZAV destinado a desempregados"
+        ],
+        "lt": [
+          "Kainos aukštesnės nei regioninių rūmų ar mažesnių Agile konsultantų",
+          "Netinka bedarbiams skirtam AZAV Bildungsgutschein kuponui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "borisgloger",
+    "name": "borisgloger consulting GmbH",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE",
+      "AT",
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2010,
+    "foundedLabel": "2010",
+    "website": "https://www.borisgloger.com",
+    "address": "Georg-Baumgarten-Straße 3, 60549 Frankfurt am Main, Germany",
+    "phone": null,
+    "phoneNote": {
+      "en": "Frankfurt headquarters imprint lists impressum@borisgloger.com without a public phone; Austrian affiliate (Moosbrunn) lists +43 664 216 30 21.",
+      "de": "Das Impressum am Hauptsitz Frankfurt nennt impressum@borisgloger.com ohne öffentliche Telefonnummer; Österreich-Standort Moosbrunn: +43 664 216 30 21.",
+      "es": "El aviso legal de Fráncfort facilita impressum@borisgloger.com sin teléfono público; la filial austríaca en Moosbrunn indica +43 664 216 30 21.",
+      "pt": "O aviso legal em Frankfurt indica impressum@borisgloger.com sem telefone público; a filial austríaca em Moosbrunn indica +43 664 216 30 21.",
+      "lt": "Frankfurto būstinės rekvizituose nurodytas el. paštas impressum@borisgloger.com be viešo telefono; Austrijos padalinys Moosbrunn nurodo +43 664 216 30 21."
+    },
+    "certifications": [
+      "certified by borisgloger (ScrumMaster)",
+      "certified by borisgloger (Product Owner)",
+      "certified by borisgloger (Agile Coach)",
+      "Scrum.org / Scrum Alliance prep option"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "On request (corporate and open-cohort pricing quoted directly; 2-day role courses, 3-day combo, multi-module Agile Coach)",
+      "de": "Auf Anfrage (Preise für offene Trainings und Inhouse-Programme direkt auf Anfrage; 2–3 Tage bzw. modulare Ausbildung)",
+      "es": "Bajo consulta (tarifas de convocatorias abiertas y formación in-house enviadas tras solicitud)",
+      "pt": "Sob consulta (preços para turmas abertas e formação empresarial apresentados mediante pedido)",
+      "lt": "Pagal užklausą (atvirų ir įmonių grupių kainos pateikiamos tiesiogiai užklausus)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "In-house borisgloger certificates carry no renewal fees; optional external Scrum.org or Scrum Alliance exams follow their respective rules",
+      "de": "Eigene borisgloger-Zertifikate gelten unbefristet; optionale Drittprüfungen folgen den Regeln von Scrum.org bzw. Scrum Alliance",
+      "es": "Los diplomas propios de borisgloger no caducan; los exámenes externos opcionales siguen las reglas de cada entidad",
+      "pt": "Os certificados próprios da borisgloger não caducam; exames externos opcionais seguem as regras de cada entidade",
+      "lt": "Nuosavi borisgloger sertifikatai neturi galiojimo pabaigos; pasirinkti išoriniai egzaminai priklauso nuo jų organizacijos"
+    },
+    "summary": {
+      "en": "One of the earliest agile consultancies in the German-speaking market (now part of Cassini Consulting AG), operating across Frankfurt, Vienna, and Zurich with practitioner-led ScrumMaster, Product Owner, and Agile Coach tracks.",
+      "de": "Eine der prägenden Agilitäts-Beratungen im DACH-Raum (seit 2025 Teil von Cassini Consulting) mit Fokus auf praxisnahe ScrumMaster-, Product-Owner- und Agile-Coach-Ausbildungen in Deutschland, Österreich und der Schweiz.",
+      "es": "Una de las consultoras ágiles pioneras en la región DACH (integrada en Cassini Consulting desde 2025), con programas prácticos de ScrumMaster, Product Owner y Agile Coach en Alemania, Austria y Suiza.",
+      "pt": "Uma das consultoras ágeis pioneiras no espaço DACH (parte da Cassini Consulting desde 2025), com formações práticas de ScrumMaster, Product Owner e Agile Coach na Alemanha, Áustria e Suíça.",
+      "lt": "Viena pirmųjų Agile konsultacijų bendrovių DACH regione (nuo 2025 m. Cassini Consulting dalis), vedanti praktinius ScrumMaster, Product Owner ir Agile Coach mokymus Vokietijoje, Austrijoje ir Šveicarijoje."
+    },
+    "highlights": {
+      "en": [
+        "Deep DACH heritage founded around Scrum pioneer Boris Gloger with Vienna and Zurich presence",
+        "Combines 2-day role trainings and 3-day combo classes with multi-module Agile Coach certification",
+        "Optional preparation for external Scrum Alliance or Scrum.org examinations"
+      ],
+      "de": [
+        "Hohe Bekanntheit im DACH-Raum durch Scrum-Pionier Boris Gloger in DE, AT und CH",
+        "2-Tage-Rollentrainings, 3-Tage-Kombi und mehrstufige Agile-Coach-Ausbildung",
+        "Auf Wunsch gezielte Vorbereitung auf externe Prüfungen bei Scrum.org oder Scrum Alliance"
+      ],
+      "es": [
+        "Fuerte arraigo en DACH en torno al pionero de Scrum Boris Gloger, con actividad en DE, AT y CH",
+        "Cursos de rol de 2 días, formato combinado de 3 días y certificación modular de Agile Coach",
+        "Preparación opcional para pruebas externas de Scrum.org o Scrum Alliance"
+      ],
+      "pt": [
+        "Forte historial na região DACH ligado ao pioneiro Boris Gloger, com atuação em DE, AT e CH",
+        "Cursos de papel de 2 dias, combinado de 3 dias e percurso modular de Agile Coach",
+        "Preparação opcional para exames externos da Scrum.org ou Scrum Alliance"
+      ],
+      "lt": [
+        "Gili DACH regiono patirtis, siejama su Scrum pradininku Borisu Glogeriu, veikiant DE, AT ir CH",
+        "2 dienų rolių mokymai, 3 dienų jungtinis kursas ir modulinė Agile Coach programa",
+        "Galimybė papildomai pasiruošti išoriniams Scrum.org arba Scrum Alliance egzaminams"
+      ]
+    },
+    "bestFor": {
+      "en": "Enterprise teams and coaches prioritising real transformation case experience over low-cost voucher courses.",
+      "de": "Unternehmensteams und angehende Coaches, die praxiserfahrene Berater:innen statt geförderter Massentrainings suchen.",
+      "es": "Equipos corporativos y futuros coaches que priorizan experiencia real de transformación frente a cursos subvencionados.",
+      "pt": "Equipas empresariais e futuros coaches que valorizam experiência prática de transformação acima de cursos financiados.",
+      "lt": "Įmonių komandoms ir būsimiems koučeriams, kuriems svarbiausia reali transformacijų patirtis."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=borisgloger+consulting+Frankfurt+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No active public Trustpilot profile or aggregated Google Academy score verified.",
+          "de": "Kein aktives Trustpilot-Profil und keine gebündelte Google-Kursbewertung vorhanden.",
+          "es": "Sin perfil público activo en Trustpilot ni puntuación agregada de Google para cursos.",
+          "pt": "Sem perfil público ativo no Trustpilot nem classificação agregada no Google para cursos.",
+          "lt": "Aktyvaus Trustpilot profilio ar bendro Google įvertinimo mokymams nerasta."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Coaches active directly in German and Austrian enterprise agile transformations",
+          "Strong emphasis on empirical Scrum values and coaching practice rather than slide decks"
+        ],
+        "de": [
+          "Trainer:innen mit direkter Erfahrung aus großen Transformationen in Deutschland und Österreich",
+          "Hoher Übungsanteil zu empirischem Scrum und Coaching statt reiner Folienschlacht"
+        ],
+        "es": [
+          "Docentes con experiencia directa en transformaciones corporativas en Alemania y Austria",
+          "Fuerte orientación práctica al coaching y al empirismo más allá de diapositivas"
+        ],
+        "pt": [
+          "Formadores com experiência direta em transformações empresariais na Alemanha e Áustria",
+          "Foco forte em prática real de coaching e empirismo em vez de apresentações teóricas"
+        ],
+        "lt": [
+          "Dėstytojai, tiesiogiai dirbantys stambiose Vokietijos ir Austrijos transformacijose",
+          "Daug praktinių koučingo užduočių ir empirinio Scrum taikymo vietoj sausų skaidrių"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Transparent public fees and AZAV funding are unavailable",
+          "Primary role certificate carries the consultancy's own brand rather than Scrum.org by default"
+        ],
+        "de": [
+          "Keine offenen Listenpreise und laut FAQ keine Förderung über die Arbeitsagentur",
+          "Eigenes Hauszertifikat im Standardkurs; externes Zertifikat erfordert Zusatzprüfung"
+        ],
+        "es": [
+          "No publica tarifas cerradas en la web ni admite subvenciones públicas alemanas",
+          "El certificado base es propio de la consultora y la credencial externa exige prueba aparte"
+        ],
+        "pt": [
+          "Preços não divulgados em aberto e sem acesso a apoios públicos alemães",
+          "O diploma base é próprio da consultora; credenciais externas exigem exame à parte"
+        ],
+        "lt": [
+          "Kainos viešai neskelbiamos, o valstybinis finansavimas netaikomas",
+          "Pagrindinis sertifikatas yra pačios konsultacinės įmonės, išoriniam reikia papildomo egzamino"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wifi-oesterreich",
+    "name": "WIFI Österreich (WKÖ)",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1946,
+    "foundedLabel": "1946",
+    "website": "https://www.wifi.at",
+    "address": "Wiedner Hauptstraße 63, 1045 Wien, Austria",
+    "phone": "+43 5 90900 0",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "Certified Agile Project Manager:in (EN ISO/IEC 17024)",
+      "Certified Agile Coach (EN ISO/IEC 17024)"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "WIFI Wien PSM I / PSPO I EUR 1,650 incl. exam; ISO 17024 Agile Coach EUR 3,600–3,700; regional Scrum courses EUR 495–775",
+      "de": "WIFI Wien PSM I / PSPO I 1.650 EUR inkl. Prüfung; ISO-17024-Agile-Coach 3.600–3.700 EUR; regionale Scrum-Kurse 495–775 EUR",
+      "es": "WIFI Viena PSM I / PSPO I 1.650 EUR con examen; Agile Coach ISO 17024 3.600–3.700 EUR; cursos regionales 495–775 EUR",
+      "pt": "WIFI Viena PSM I / PSPO I 1.650 EUR c/ exame; Agile Coach ISO 17024 3.600–3.700 EUR; cursos regionais 495–775 EUR",
+      "lt": "WIFI Viena PSM I / PSPO I 1 650 EUR su egzaminu; ISO 17024 Agile Coach 3 600–3 700 EUR; regioniniai kursai 495–775 EUR"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "WAFF",
+      "Digi-Winner",
+      "AK-Bildungsgutschein",
+      "AMS",
+      "Landes-Bildungskonto"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I/PSPO I are lifetime; WIFI EN ISO/IEC 17024 agile certifications require renewal every 3 years via a refreshing seminar",
+      "de": "Scrum.org PSM I/PSPO I gelten lebenslang; WIFI-Personenzertifikate nach EN ISO/IEC 17024 erfordern alle 3 Jahre ein Refresher-Seminar",
+      "es": "Scrum.org es vitalicio; los certificados personales WIFI EN ISO/IEC 17024 exigen actualización cada 3 años",
+      "pt": "Scrum.org é vitalício; os certificados pessoais WIFI EN ISO/IEC 17024 exigem renovação a cada 3 anos com seminário",
+      "lt": "Scrum.org galioja visą gyvenimą; WIFI EN ISO/IEC 17024 sertifikatus būtina atnaujinti kas 3 metus per seminarą"
+    },
+    "summary": {
+      "en": "Austria's largest vocational training institution under the Economic Chambers (WKÖ), operating across all nine federal states with Scrum.org exam prep (delivered with partners such as next level consulting in Vienna) and ISO/IEC 17024 agile qualifications.",
+      "de": "Österreichs größtes Institut für berufliche Weiterbildung der Wirtschaftskammern bietet in allen Bundesländern Scrum.org-Vorbereitung (u. a. in Wien mit next level consulting) sowie ISO/IEC-17024-Abschlüsse für Agiles PM und Agile Coaching.",
+      "es": "La mayor institución austríaca de formación continua, ligada a las cámaras económicas WKÖ, con presencia en los nueve estados federados y oferta de Scrum.org y certificaciones personales ISO/IEC 17024.",
+      "pt": "A maior instituição austríaca de formação contínua, ligada às câmaras económicas WKÖ, presente nos nove estados federais com cursos Scrum.org e qualificações pessoais ISO/IEC 17024.",
+      "lt": "Didžiausia Austrijos profesinio mokymo institucija prie Ūkio rūmų (WKÖ), veikianti visose devyniose žemėse ir rengianti Scrum.org bei ISO/IEC 17024 Agile sertifikacijas."
+    },
+    "highlights": {
+      "en": [
+        "Physical institutes across all nine Austrian federal states plus live-online classes",
+        "Wide Austrian funding eligibility including WAFF, AK-Bildungsgutschein, AMS, and regional grants",
+        "Combines international Scrum.org exams with accredited Austrian ISO/IEC 17024 diplomas"
+      ],
+      "de": [
+        "Standorte in allen neun österreichischen Bundesländern plus Live-Online-Seminare",
+        "Stark förderfähig über WAFF, AK-Bildungsgutschein, AMS und Landes-Bildungskonten",
+        "Verbindet internationale Scrum.org-Prüfungen mit ISO/IEC-17024-Zertifizierungen"
+      ],
+      "es": [
+        "Sedes en los nueve estados federados de Austria y modalidad online en directo",
+        "Amplia cobertura de ayudas públicas (WAFF, AK-Bildungsgutschein, AMS y fondos regionales)",
+        "Combina exámenes Scrum.org con diplomas personales acreditados EN ISO/IEC 17024"
+      ],
+      "pt": [
+        "Presença nos nove estados federais da Áustria complementada por ensino online",
+        "Elevada elegibilidade para apoios públicos como WAFF, AK-Bildungsgutschein e AMS",
+        "Combina exames Scrum.org com certificações austríacas acreditadas EN ISO/IEC 17024"
+      ],
+      "lt": [
+        "Skyriai visose devyniose Austrijos žemėse ir tiesioginiai nuotoliniai mokymai",
+        "Platus Austrijos paramos prieinamumas per WAFF, AK-Bildungsgutschein ir AMS",
+        "Derina tarptautinius Scrum.org egzaminus su EN ISO/IEC 17024 kvalifikacijomis"
+      ]
+    },
+    "bestFor": {
+      "en": "Professionals and employers in Austria who want local campus delivery and access to WAFF, AK, or provincial training subsidies.",
+      "de": "Berufstätige in Österreich, die Präsenzkurse vor Ort mit WAFF-, AK- oder Landesförderungen kombinieren möchten.",
+      "es": "Profesionales y empresas en Austria que desean formación presencial cercana y acceso a subvenciones WAFF o AK.",
+      "pt": "Profissionais e empresas na Áustria que pretendem aulas presenciais locais com acesso a apoios WAFF ou AK.",
+      "lt": "Austrijos specialistams ir įmonėms, siekiantiems kontaktinių mokymų bei WAFF ar AK finansavimo."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=WIFI+Wien+%C3%96sterreich+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Reviews are split across nine autonomous provincial WIFI institutes rather than a single national Trustpilot profile.",
+          "de": "Bewertungen verteilen sich auf die neun eigenständigen Landes-WIFIs; kein Trustpilot-Profil.",
+          "es": "Las valoraciones se reparten entre los nueve institutos WIFI regionales; no hay perfil en Trustpilot.",
+          "pt": "As opiniões distribuem-se pelos nove institutos regionais WIFI; não existe perfil no Trustpilot.",
+          "lt": "Atsiliepimai išskaidyti tarp devynių savarankiškų regioninių WIFI institutų; Trustpilot profilio nėra."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Broad regional accessibility and smooth acceptance of Austrian state funding vouchers",
+          "Strong local employer recognition for WIFI Certification Body ISO diplomas"
+        ],
+        "de": [
+          "Sehr gute regionale Erreichbarkeit und eingespielte Abwicklung österreichischer Förderungen",
+          "Hohe Bekanntheit von WIFI-Zertifikaten bei österreichischen Arbeitgebern"
+        ],
+        "es": [
+          "Gran cercanía geográfica y tramitación ágil de ayudas públicas austríacas",
+          "Alto reconocimiento de los diplomas WIFI entre empresas de Austria"
+        ],
+        "pt": [
+          "Forte presença regional e tramitação simples dos apoios públicos austríacos",
+          "Elevado reconhecimento dos diplomas WIFI junto dos empregadores na Áustria"
+        ],
+        "lt": [
+          "Patogus pasiekiamumas regionuose ir sklandus Austrijos subsidijų administravimas",
+          "Didelis WIFI sertifikatų pripažinimas tarp Austrijos darbdavių"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Pricing, syllabus, and exam bundling vary notably between WIFI Wien and smaller regional branches",
+          "ISO 17024 personal certificates require periodic refresher attendance"
+        ],
+        "de": [
+          "Preise, Dauer und Prüfungsinklusion unterscheiden sich stark zwischen den Landes-WIFIs",
+          "ISO-17024-Zertifikate verlangen alle drei Jahre ein kostenpflichtiges Refresher-Seminar"
+        ],
+        "es": [
+          "Precios y contenidos varían bastante entre WIFI Viena y sedes de otros estados",
+          "Las credenciales ISO 17024 exigen seminario de actualización cada tres años"
+        ],
+        "pt": [
+          "Preços e programas variam bastante entre o WIFI Viena e delegações mais pequenas",
+          "Os certificados ISO 17024 exigem seminário de reciclagem a cada três anos"
+        ],
+        "lt": [
+          "Kainos ir programos stipriai skiriasi tarp WIFI Viena ir mažesnių žemių padalinių",
+          "ISO 17024 sertifikatus kas trejus metus reikia atnaujinti mokamu seminaru"
+        ]
+      }
+    }
+  },
+  {
+    "id": "digicomp-academy",
+    "name": "Digicomp Academy AG",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "fr",
+      "en"
+    ],
+    "foundedYear": 1978,
+    "foundedLabel": "1978",
+    "website": "https://www.digicomp.ch",
+    "address": "Limmatstrasse 50, 8005 Zürich, Switzerland",
+    "phone": "+41 44 447 21 21",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "Scrum.org PSPO II",
+      "Scrum + AI",
+      "SAFe 6.0 Leading SAFe",
+      "SAFe 6.0 POPM"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Scrum.org PSM I CHF 2,500 excl. 8.1% VAT (incl. exam); SAFe 6.0 courses around CHF 2,000 excl. VAT",
+      "de": "Scrum.org PSM I CHF 2'500 exkl. 8,1 % MWST (inkl. Prüfung); SAFe-6.0-Kurse ab ca. CHF 2'000 exkl. MWST",
+      "es": "Scrum.org PSM I CHF 2.500 sin IVA (8,1 %, examen incluido); cursos SAFe 6.0 desde aprox. CHF 2.000 sin IVA",
+      "pt": "Scrum.org PSM I CHF 2.500 s/ IVA de 8,1 % (exame incluído); cursos SAFe 6.0 desde cerca de CHF 2.000",
+      "lt": "Scrum.org PSM I 2 500 CHF be 8,1 % PVM (su egzaminu); SAFe 6.0 kursai nuo maždaug 2 000 CHF be PVM"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials are lifetime; SAFe 6.0 credentials require annual Scaled Agile membership renewal",
+      "de": "Scrum.org-Zertifikate gelten lebenslang; SAFe-6.0-Zertifikate müssen jährlich verlängert werden",
+      "es": "Scrum.org no caduca; SAFe 6.0 requiere renovación anual ante Scaled Agile",
+      "pt": "Scrum.org é vitalício; SAFe 6.0 requer renovação anual junto da Scaled Agile",
+      "lt": "Scrum.org sertifikatai galioja visą gyvenimą; SAFe 6.0 reikia atnaujinti kasmet"
+    },
+    "summary": {
+      "en": "Switzerland's largest private IT and business skills academy, teaching Scrum.org (PSM I/II, PSPO I/II, Scrum + AI) and SAFe 6.0 in German, French, and English across Zurich, Bern, Basel, and Romandy.",
+      "de": "Größte private ICT- und Projektmanagement-Akademie der Schweiz. Du lernst Scrum.org (PSM I/II, PSPO I/II, Scrum + AI) und SAFe 6.0 auf Deutsch, Französisch oder Englisch in Zürich, Bern, Basel und online.",
+      "es": "La mayor academia privada de TI y gestión de proyectos de Suiza, con formación en alemán, francés e inglés para Scrum.org y SAFe 6.0 en Zúrich, Berna, Basilea y en remoto.",
+      "pt": "A maior academia privada de TI e gestão de projetos da Suíça, com formação em alemão, francês e inglês para Scrum.org e SAFe 6.0 em Zurique, Berna, Basileia e online.",
+      "lt": "Didžiausia privati Šveicarijos IT ir projektų valdymo akademija, rengianti Scrum.org ir SAFe 6.0 mokymus vokiečių, prancūzų bei anglų kalbomis Ciuriche, Berne, Bazelyje ir nuotoliu."
+    },
+    "highlights": {
+      "en": [
+        "Nationwide Swiss delivery in German, French, and English across major cities and online",
+        "Includes Scrum.org exam voucher inside 2-day PSM I / PSPO I seminar fees",
+        "Offers SAFe 6.0 alongside partner trainers such as AgileMinds / Ahead Technology"
+      ],
+      "de": [
+        "Schweizweites Kursnetz in Deutsch, Französisch und Englisch vor Ort und virtuell",
+        "Prüfungsgebühr bei den zweitägigen PSM-I- und PSPO-I-Seminaren inklusive",
+        "SAFe-6.0-Kurse direkt sowie mit Partnern wie AgileMinds / Ahead Technology"
+      ],
+      "es": [
+        "Cobertura en toda Suiza en alemán, francés e inglés, presencial y virtual",
+        "Tasa oficial de examen incluida en los cursos de 2 días PSM I y PSPO I",
+        "Imparte SAFe 6.0 en colaboración con socios expertos como AgileMinds / Ahead Technology"
+      ],
+      "pt": [
+        "Rede nacional na Suíça em alemão, francês e inglês, presencial e virtual",
+        "Taxa de exame incluída nos cursos presenciais e online de 2 dias PSM I e PSPO I",
+        "Cursos SAFe 6.0 com parceiros especializados como a AgileMinds / Ahead Technology"
+      ],
+      "lt": [
+        "Mokymai visoje Šveicarijoje vokiečių, prancūzų ir anglų kalbomis gyvai ir internetu",
+        "Scrum.org egzamino kuponas įskaičiuotas į 2 dienų PSM I ir PSPO I kursų kainą",
+        "Siūlo SAFe 6.0 kartu su partneriais, tokiais kaip AgileMinds / Ahead Technology"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss corporate IT, banking, and pharma teams requiring multi-lingual Scrum.org or SAFe training in Zurich, Basel, Bern, or Geneva/Lausanne.",
+      "de": "Schweizer IT-, Bank- und Pharma-Teams, die Scrum.org- oder SAFe-Kurse in DE/FR/EN mit starkem Standortnetz suchen.",
+      "es": "Equipos suizos de TI, banca y sector farmacéutico que necesitan formación multilingüe en Scrum.org o SAFe.",
+      "pt": "Equipas suíças de TI, banca e farmacêutica que necessitam de formação multilingue em Scrum.org ou SAFe.",
+      "lt": "Šveicarijos IT, bankų ir farmacijos komandoms, ieškančioms daugiakalbių Scrum.org ar SAFe kursų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Digicomp+Academy+AG+Z%C3%BCrich+Bewertungen",
+        "score": 4.6,
+        "count": "90",
+        "note": {
+          "en": "Google Business rating for Zurich headquarters (Limmatstrasse 50); no Trustpilot profile.",
+          "de": "Google-Bewertung für den Hauptsitz Zürich (Limmatstrasse 50); kein Trustpilot-Profil.",
+          "es": "Valoración Google de la sede de Zúrich (Limmatstrasse 50); sin perfil en Trustpilot.",
+          "pt": "Avaliação Google da sede em Zurique (Limmatstrasse 50); sem perfil no Trustpilot.",
+          "lt": "Ciuricho būstinės (Limmatstrasse 50) Google įvertinimas; Trustpilot profilio nėra."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Frequent guaranteed course dates and modern Zurich Limmatstrasse classrooms",
+          "High workplace applicability reported by Swiss enterprise attendees"
+        ],
+        "de": [
+          "Viele garantierte Kurstermine und moderne Schulungsräume an der Limmatstrasse",
+          "Hohe Praxistauglichkeit im Schweizer Unternehmensalltag"
+        ],
+        "es": [
+          "Alta frecuencia de fechas garantizadas y aulas modernas en Limmatstrasse",
+          "Fuerte aplicabilidad laboral destacada por profesionales en Suiza"
+        ],
+        "pt": [
+          "Elevada frequência de datas garantidas e salas modernas na Limmatstrasse",
+          "Boa aplicabilidade prática referida por profissionais na Suíça"
+        ],
+        "lt": [
+          "Dažnos garantuotos kursų datos ir modernios klasės Limmatstrasse g.",
+          "Aukštas praktinis pritaikomumas pagal Šveicarijos dalyvių atsiliepimus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Swiss CHF pricing is steep for self-paying individuals without employer sponsorship",
+          "Federal 50% subsidies apply only to federal diploma tracks, not 2-day Scrum seminars"
+        ],
+        "de": [
+          "Hohes Schweizer Preisniveau für Selbstzahler ohne Firmenbudget",
+          "Die 50-%-Bundessubvention gilt nur für eidgenössische Prüfungen, nicht für 2-Tage-Scrum-Kurse"
+        ],
+        "es": [
+          "Tarifas en CHF elevadas para particulares que pagan sin apoyo de su empresa",
+          "La subvención federal del 50 % solo cubre exámenes federales, no cursos Scrum de 2 días"
+        ],
+        "pt": [
+          "Preços em CHF elevados para formandos particulares sem patrocínio empresarial",
+          "O subsídio federal de 50 % aplica-se apenas a exames federais, não a cursos Scrum de 2 dias"
+        ],
+        "lt": [
+          "Aukštos kainos Šveicarijos frankais mokantiems be darbdavio paramos",
+          "50 % federalinė kompensacija skirta tik federaliniams egzaminams, o ne 2 dienų Scrum kursams"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tuv-sud-akademie",
+    "name": "TÜV SÜD Akademie GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1986,
+    "foundedLabel": "1986",
+    "website": "https://www.tuvsud.com/de-de/store/akademie",
+    "address": "Westendstraße 160, 80339 München, Germany",
+    "phone": "+49 89 5791-2388",
+    "certifications": [
+      "Scrum Master (TÜV SÜD Zertifikat)",
+      "Scrum Master Advanced (TÜV SÜD)",
+      "Scrum Product Owner (TÜV SÜD)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Scrum Master with TÜV SÜD exam EUR 2,489 net (EUR 2,961.91 gross); Advanced EUR 1,534 net; standalone exam EUR 225 net",
+      "de": "Scrum Master mit TÜV-SÜD-Zertifikat 2.489 EUR netto (2.961,91 EUR brutto); Advanced 1.534 EUR netto; Einzelprüfung 225 EUR netto"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Personal TÜV SÜD certificates follow periodic recertification guidelines",
+      "de": "TÜV-SÜD-Personenzertifikate unterliegen einer befristeten Rezertifizierung"
+    },
+    "summary": {
+      "en": "Munich-based training subsidiary of TÜV SÜD issuing its own German-language Scrum Master, Product Owner, and Scrum Advanced personal certificates in classroom and live-online formats.",
+      "de": "Münchner Weiterbildungstochter von TÜV SÜD mit eigenen deutschsprachigen Personenzertifikaten für Scrum Master, Product Owner und Scrum Master Advanced in Präsenz und online."
+    },
+    "highlights": {
+      "en": [
+        "Backed by TÜV SÜD personnel certification body with transparent net/gross pricing",
+        "Clear curriculum minimum hours (22 UE for Scrum Master, exam fee itemised)",
+        "Strong reputation among Bavarian and southern German industrial enterprises"
+      ],
+      "de": [
+        "Eigene TÜV-SÜD-Personenzertifizierungsstelle mit transparenten Netto-/Bruttopreisen",
+        "Klar normierter Lehrplan (mindestens 22 UE im Scrum-Master-Seminar)",
+        "Starke Verankerung bei Industrieunternehmen in Süddeutschland"
+      ]
+    },
+    "bestFor": {
+      "en": "Quality and industrial project managers in southern Germany who prefer a TÜV SÜD certificate over US frameworks.",
+      "de": "Qualitäts- und Projektverantwortliche in Süddeutschland, die gezielt ein TÜV-SÜD-Zertifikat wünschen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/tuvsud.com",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "tuvsud.com and tuev-sued.de on Trustpilot mix vehicle inspection stations with academy reviews.",
+          "de": "Trustpilot mischt auf tuvsud.com und tuev-sued.de Kfz-Prüfstellen mit der Akademie."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=T%C3%9CV+S%C3%9CD+Akademie+Westendstra%C3%9Fe+160+M%C3%BCnchen+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "National academy Google reviews are distributed across multiple city training centres.",
+          "de": "Google-Rezensionen verteilen sich bundesweit auf mehrere regionale Trainingszentren."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Recognised German technical-inspection brand name on CVs",
+          "Structured exam syllabus in German with clearly published test parameters"
+        ],
+        "de": [
+          "Bekannter deutscher Prüf- und Qualitätsname im Lebenslauf",
+          "Deutschsprachige Prüfung mit klar definierten Lehrplanvorgaben"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "High price compared with Scrum.org PSM I prep courses",
+          "TÜV-branded Scrum credentials carry less international recognition outside DACH"
+        ],
+        "de": [
+          "Deutlich höherer Preis als viele Scrum.org-Vorbereitungskurse",
+          "Außerhalb des DACH-Raums weniger bekannt als Scrum.org oder Scrum Alliance"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tuv-nord-akademie",
+    "name": "TÜV NORD Akademie GmbH & Co. KG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1985,
+    "foundedLabel": "1985",
+    "website": "https://www.tuev-nord.de/de/akademie/",
+    "address": "Große Bahnstraße 31, 22525 Hamburg, Germany",
+    "phone": "+49 40 8557-2339",
+    "certifications": [
+      "Agile Arbeitsmethoden (TÜV NORD)",
+      "Scrum E-Learning Zertifikat"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Scrum e-learning modules from EUR 60.69 gross; Agile Arbeitsmethoden (2d) EUR 1,290 net (EUR 1,535.10 gross)",
+      "de": "Scrum-E-Learning ab 60,69 EUR brutto; Agile Arbeitsmethoden (2 Tage) 1.290 EUR netto (1.535,10 EUR brutto)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Participation and e-learning certificates do not require paid renewal",
+      "de": "Teilnahme- und E-Learning-Zertifikate gelten unbefristet ohne Verlängerungskosten"
+    },
+    "summary": {
+      "en": "Northern German training arm of TÜV NORD offering accessible self-paced Scrum e-learning modules alongside live-online and Hamburg/regional workshops on agile working methods.",
+      "de": "Die Weiterbildungsakademie von TÜV NORD bietet günstige Scrum-E-Learnings für den Einstieg sowie Live- und Präsenzseminare zu agilen Arbeitsmethoden."
+    },
+    "highlights": {
+      "en": [
+        "Very low-threshold Scrum e-learning options starting around EUR 61 gross",
+        "Clear FAQ transparency confirming open academy seminars are not AZAV-funded",
+        "Strong footprint across Hamburg, Lower Saxony, and North Rhine-Westphalia"
+      ],
+      "de": [
+        "Niedrigschwellige Scrum-E-Learnings schon ab rund 61 EUR brutto",
+        "Klare FAQ-Angabe, dass offene Akademieseminare nicht AZAV-gefördert sind",
+        "Starkes Standortnetz im Norden und Westen Deutschlands"
+      ]
+    },
+    "bestFor": {
+      "en": "Employees seeking an introductory Scrum refresher via affordable e-learning or compact 2-day agile basics.",
+      "de": "Beschäftigte, die einen günstigen Scrum-Einstieg per E-Learning oder ein zweitägiges Basisseminar suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www2.tuev-nord.de",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "TÜV NORD Trustpilot reviews predominantly reflect vehicle inspections and MPU medical checks.",
+          "de": "Trustpilot betrifft bei TÜV NORD fast ausschließlich Kfz-Prüfungen und MPU-Stellen."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=T%C3%9CV+NORD+Akademie+Hamburg+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Academy reviews sit inside wider TÜV NORD regional profiles.",
+          "de": "Akademie-Rezensionen verteilen sich über regionale TÜV-NORD-Standorte."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible entry pricing for short e-learning introductions",
+          "Transparent cancellation and funding policies on the official FAQ"
+        ],
+        "de": [
+          "Sehr günstiger Einstieg für kompakte E-Learning-Grundlagen",
+          "Klare Angaben zu Konditionen und fehlender AZAV-Förderung in den FAQs"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Not AZAV-certified for Agentur für Arbeit Bildungsgutschein funding",
+          "Focuses on agile foundations rather than accredited Scrum.org or Scrum Alliance tracks"
+        ],
+        "de": [
+          "Keine AZAV-Zertifizierung für Bildungsgutscheine im offenen Seminarprogramm",
+          "Eher Grundlagen- statt akkreditierter Scrum.org- oder Scrum-Alliance-Prüfungsvorbereitung"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dekra-akademie",
+    "name": "DEKRA Akademie GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1974,
+    "foundedLabel": "1974",
+    "website": "https://www.dekra-akademie.de",
+    "address": "Handwerkstraße 15, 70565 Stuttgart, Germany",
+    "phone": "+49 711 7861-0",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Agile Methoden Scrum & Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Agile Methoden Scrum & Kanban EUR 1,450 net (EUR 1,725.50 gross); EUR 0 on AZAV Bildungsgutschein tracks",
+      "de": "Agile Methoden Scrum & Kanban 1.450 EUR netto (1.725,50 EUR brutto); 0 EUR in AZAV-geförderten Kursen"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and DEKRA participation certificates do not require renewal fees",
+      "de": "Scrum.org PSM I sowie Teilnahmezertifikate gelten ohne laufende Verlängerungsgebühr"
+    },
+    "summary": {
+      "en": "Nationwide Stuttgart-based training provider of the DEKRA Group running commercial Scrum & Kanban workshops alongside AZAV-funded PSM I preparation across Germany.",
+      "de": "Bundesweiter Bildungsträger der DEKRA-Gruppe mit Sitz in Stuttgart. Das Programm umfasst offene Scrum-&-Kanban-Seminare sowie AZAV-geförderte Vorbereitungen auf den PSM I."
+    },
+    "highlights": {
+      "en": [
+        "Combines corporate seminar tracks with AZAV Bildungsgutschein and AVGS eligibility",
+        "Explicit net/gross commercial pricing for open Scrum & Kanban workshops",
+        "Nationwide German branch infrastructure backed by over 50 years of training history"
+      ],
+      "de": [
+        "Verbindet Firmenseminare mit AZAV-Bildungsgutschein und AVGS-Förderung",
+        "Transparente Preise beim offenen Seminar zu Scrum & Kanban",
+        "Über 50 Jahre Bildungserfahrung mit bundesweitem Standortnetz"
+      ]
+    },
+    "bestFor": {
+      "en": "Learners wanting either AZAV-subsidised local classroom support or straightforward Scrum & Kanban corporate basics.",
+      "de": "Teilnehmende, die eine bekannte Großstruktur für AZAV-Kurse oder solide Scrum-&-Kanban-Basics suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/dekra.de",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "dekra.de on Trustpilot aggregates automotive inspections alongside training; no standalone academy score.",
+          "de": "dekra.de auf Trustpilot bündelt Hauptuntersuchungen und Akademie ohne getrennte Bewertung."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=DEKRA+Akademie+Stuttgart+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google ratings are spread across dozens of regional DEKRA Akademie locations.",
+          "de": "Google-Bewertungen verteilen sich auf zahlreiche regionale DEKRA-Akademie-Standorte."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Broad geographical availability across Germany for both online and blended cohorts",
+          "Clear administrative handling of employment-agency vouchers"
+        ],
+        "de": [
+          "Starke Flächenabdeckung in Deutschland für Präsenz- und Hybridformate",
+          "Routinierte Abwicklung bei Bildungsgutschein und AVGS"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller agile portfolio compared with specialised Scrum consultancies",
+          "Review quality varies noticeably by local branch location"
+        ],
+        "de": [
+          "Kleineres Agilitäts-Portfolio als spezialisierte Agile-Trainingshäuser",
+          "Zufriedenheit hängt stark vom jeweiligen Regionalstandort ab"
+        ]
+      }
+    }
+  },
+  {
+    "id": "comcave-college",
+    "name": "COMCAVE.COLLEGE GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2001,
+    "foundedLabel": "2001",
+    "website": "https://www.comcave.de",
+    "address": "Hauert 1, 44227 Dortmund, Germany",
+    "phone": "+49 231 72526-0",
+    "certifications": [
+      "Scrum Master",
+      "Scrum Product Owner"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, or QCG; self-pay fees quoted on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS oder QCG; Selbstzahlerpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Depends on the selected external exam body paired with the funded Scrum track",
+      "de": "Abhängig vom im jeweiligen Modul gewählten externen Prüfungsanbieter"
+    },
+    "summary": {
+      "en": "Dortmund-headquartered AZAV training college delivering telelearning and classroom Scrum Master and Product Owner continuing-education modules across Germany.",
+      "de": "Überregionales Weiterbildungscollege mit Hauptsitz in Dortmund, das Scrum-Master- und Product-Owner-Module per Telelearning und vor Ort gefördert anbietet."
+    },
+    "highlights": {
+      "en": [
+        "Live interactive telelearning cohorts accessible from home or local COMCAVE campuses",
+        "100% covered via Bildungsgutschein, AVGS, and QCG for eligible participants",
+        "Integrates Scrum into broader IT, digital marketing, and project-management pathways"
+      ],
+      "de": [
+        "Live-Telelearning flexibel von zu Hause oder an einem COMCAVE-Standort",
+        "Zu 100 % über Bildungsgutschein, AVGS oder QCG förderfähig",
+        "Gut kombinierbar mit längeren IT- und Projektmanagement-Modulen"
+      ]
+    },
+    "bestFor": {
+      "en": "Jobseekers combining a Scrum Master or Product Owner module into a longer funded qualification plan.",
+      "de": "Arbeitssuchende, die Scrum als Baustein in einer mehrwöchigen geförderten Weiterbildung belegen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.comcave.de",
+        "score": 4.1,
+        "count": "393",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=COMCAVE.COLLEGE+Dortmund+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google ratings are spread across regional locations; Trustpilot shows nationwide feedback.",
+          "de": "Google-Profile sind auf einzelne Städte verteilt; Trustpilot zeigt den Gesamteindruck."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Fast admission process and hardware/remote setup for telelearning participants",
+          "Solid 4.1 Trustpilot score across nearly 400 reviews"
+        ],
+        "de": [
+          "Unkomplizierte Anmeldung und gute Ausstattung für das Telelearning",
+          "Solide 4,1 Sterne auf Trustpilot aus fast 400 Bewertungen"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Large cohort sizes and rigid attendance controls typical of AZAV telelearning providers",
+          "Less suitable for short 2-day executive sprint workshops"
+        ],
+        "de": [
+          "Typische AZAV-Präsenzkontrollen und teils größere Online-Klassen",
+          "Nicht auf kurze zweitägige Management-Workshops ausgerichtet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "alfatraining",
+    "name": "alfatraining Bildungszentrum GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://www.alfatraining.de",
+    "address": "Kriegsstraße 100, 76133 Karlsruhe, Germany",
+    "phone": "+49 721 35450-300",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, or QCG; self-pay fees on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS oder QCG; Selbstzahlerpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and PSPO I credentials remain valid for life",
+      "de": "Scrum.org-Zertifikate (PSM I / PSPO I) sind lebenslang gültig"
+    },
+    "summary": {
+      "en": "Karlsruhe-headquartered German AZAV education provider operating its alfaview video-conferencing classroom for full-time and part-time Scrum.org PSM I and PSPO I prep.",
+      "de": "Karlsruher Weiterbildungsanbieter mit eigener Videoplattform alfaview. Du bereitest dich dort in geförderten Voll- oder Teilzeitkursen gezielt auf PSM I und PSPO I vor."
+    },
+    "highlights": {
+      "en": [
+        "Targeted Scrum.org PSM I and PSPO I exam prep on dedicated alfaview platform",
+        "100% public voucher coverage via Bildungsgutschein, AVGS, and QCG",
+        "Frequent monthly start dates accessible nationwide from home"
+      ],
+      "de": [
+        "Gezielte Prüfungsvorbereitung auf PSM I und PSPO I über die Plattform alfaview",
+        "100 % Förderung mit Bildungsgutschein, AVGS oder QCG möglich",
+        "Regelmäßige Starttermine monatlich im gesamten Bundesgebiet"
+      ]
+    },
+    "bestFor": {
+      "en": "Voucher-funded learners seeking standardised Scrum.org exam preparation in virtual groups.",
+      "de": "Geförderte Teilnehmende, die eine strukturierte Scrum.org-Vorbereitung im virtuellen Klassenzimmer suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/alfatraining.de",
+        "score": 2.9,
+        "count": "115",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=alfatraining+Karlsruhe+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google ratings are spread across many municipal offices; Trustpilot reflects 115 reviews.",
+          "de": "Google-Einträge verteilen sich auf viele Standorte; Trustpilot zeigt 115 Rezensionen."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Frequent monthly start dates and reliable video-classroom stability",
+          "Recognised Scrum.org exam pathway rather than only an internal certificate"
+        ],
+        "de": [
+          "Regelmäßige Starttermine und stabile Videoplattform alfaview",
+          "Fokus auf anerkannte Scrum.org-Prüfungen statt bloßer Teilnahmebescheinigung"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lower Trustpilot score (2.9) cites strict daily attendance rules and varying instructor engagement",
+          "Fast-paced 4-week modular rhythm can feel intense without prior IT exposure"
+        ],
+        "de": [
+          "Trustpilot-Kritik (2,9) nennt strenge Anwesenheitskontrollen und schwankende Dozentenbindung",
+          "Eng getakteter Modulrhythmus für Quereinsteigende ohne Projekterfahrung"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ibb",
+    "name": "IBB Institut für Berufliche Bildung GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1985,
+    "foundedLabel": "1985",
+    "website": "https://www.ibb.com",
+    "address": "Bebelstraße 40, 21614 Buxtehude, Germany",
+    "phone": "+49 4161 5165-0",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "OKR / Agiles Projektmanagement"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, or QCG; employer rates on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS oder QCG; Unternehmenspreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org certifications do not expire or require renewal fees",
+      "de": "Scrum.org-Abschlüsse bleiben dauerhaft ohne Verlängerungsgebühr gültig"
+    },
+    "summary": {
+      "en": "Long-standing Buxtehude-based AZAV training network offering virtual-classroom Scrum.org (PSM I, PSPO I) and OKR agile management modules across Germany.",
+      "de": "Traditionsreicher Bildungsträger aus Buxtehude mit bundesweiten Online- und Standortkursen zu Scrum.org (PSM I, PSPO I) und agiler Führung mit OKR."
+    },
+    "highlights": {
+      "en": [
+        "Over four decades in German vocational education with agile Scrum.org & OKR tracks",
+        "100% funded with Bildungsgutschein, AVGS, or QCG",
+        "Flexible virtual learning via IBB Viona plus regional physical hubs"
+      ],
+      "de": [
+        "Über 40 Jahre Erfahrung in der beruflichen Bildung inklusive Scrum.org und OKR",
+        "Vollständig über Bildungsgutschein, AVGS und QCG förderbar",
+        "Virtueller Unterricht über die Viona-Plattform und viele Regionalbüros"
+      ]
+    },
+    "bestFor": {
+      "en": "AZAV-funded learners pairing Scrum Master or Product Owner prep with OKR or classic project management.",
+      "de": "Geförderte Teilnehmende, die Scrum-Zertifikate mit OKR oder klassischem Projektmanagement kombinieren möchten."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/ibb.com",
+        "score": 3.8,
+        "count": "174",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=IBB+Institut+f%C3%BCr+Berufliche+Bildung+Buxtehude+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Google reviews are split across numerous IBB offices; Trustpilot captures nationwide sentiment.",
+          "de": "Google-Rezensionen verteilen sich über lokale Standorte; Trustpilot bündelt bundesweit."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Friendly participant advisers and clear module pairing with OKR",
+          "Consistent weekly schedule suited to structured re-entry learners"
+        ],
+        "de": [
+          "Freundliche Bildungsberatung und sinnvolle Verknüpfung von Scrum mit OKR",
+          "Planbare Kurszeiten für strukturierte Wiedereinstiege"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Some learners note shared virtual-classroom setups across different module levels",
+          "Course pace is tailored to public retraining rather than senior agile practitioners"
+        ],
+        "de": [
+          "Teilnehmende kritisieren teils gemischte Kursgruppen in der virtuellen Lernumgebung",
+          "Tempo eher auf Umschulung als auf erfahrene Agile-Praktiker zugeschnitten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cimdata",
+    "name": "cimdata Bildungsakademie GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1983,
+    "foundedLabel": "1983",
+    "website": "https://www.cimdata.de",
+    "address": "Wilmersdorfer Straße 50, 10627 Berlin, Germany",
+    "phone": "+49 30 327991-31",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Agiles Projektmanagement mit Scrum"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, or QCG; self-pay fees on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS oder QCG; Selbstzahlerpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I certification remains valid for life",
+      "de": "Das Scrum.org-PSM-I-Zertifikat gilt unbefristet"
+    },
+    "summary": {
+      "en": "Berlin-based AZAV academy founded in 1983 that delivers live-online agile project management with Scrum (PSM I) and ranks among the highest-rated funded German providers on Trustpilot.",
+      "de": "Berliner Weiterbildungsakademie seit 1983 mit Live-Online-Kursen zu agilem Projektmanagement mit Scrum (PSM I) und überdurchschnittlichen Trustpilot-Bewertungen."
+    },
+    "highlights": {
+      "en": [
+        "Strong 4.7/5 Trustpilot score across 124 learner reviews",
+        "Small-group live-online instruction (cimlive) rather than pre-recorded videos",
+        "Full AZAV Bildungsgutschein, AVGS, and QCG funding support"
+      ],
+      "de": [
+        "Starke 4,7 Sterne auf Trustpilot bei 124 Bewertungen",
+        "Live-Online-Unterricht in überschaubaren Gruppen statt reiner Selbstlernvideos",
+        "Voll förderfähig über Bildungsgutschein, AVGS und QCG"
+      ]
+    },
+    "bestFor": {
+      "en": "Berlin and nationwide AZAV-funded learners looking for higher-rated live-online instruction.",
+      "de": "Geförderte Teilnehmende in Berlin und bundesweit, die großen Wert auf gut bewertete Live-Dozierende legen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/cimdata.de",
+        "score": 4.7,
+        "count": "124",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=cimdata+Bildungsakademie+Berlin+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Trustpilot serves as the primary public benchmark across Berlin and remote cohorts.",
+          "de": "Trustpilot dient als zentrale öffentliche Referenz für Berlin und Online-Kurse."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Consistently high marks for approachable trainers and personal tutoring",
+          "Practical project simulations in live virtual cohorts"
+        ],
+        "de": [
+          "Sehr hohes Lob für engagierte Dozent:innen und persönliche Betreuung",
+          "Praxisnahe Projektübungen im direkten Austausch via Video"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller agile-specific track selection than pure Scrum houses",
+          "Commercial short-workshop options without vouchers are limited"
+        ],
+        "de": [
+          "Kleineres Agilitäts-Sortiment als spezialisierte Scrum-Trainingshäuser",
+          "Kaum kurze 2-Tages-Offenkurse für Firmen-Selbstzahler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cbw",
+    "name": "CBW College Berufliche Weiterbildung GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://www.cbw-weiterbildung.de",
+    "address": "Wendenstraße 21, 20097 Hamburg, Germany",
+    "phone": "+49 40 238 583 78-0",
+    "certifications": [
+      "Scrum.org PSM I"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, AVGS, QCG, BFD, or DRV; private rates on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, AVGS, QCG, BFD oder DRV; Privatpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "AVGS",
+      "QCG",
+      "BFD",
+      "DRV"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I requires no periodic recertification",
+      "de": "Der Abschluss Scrum.org PSM I gilt lebenslang ohne Rezertifizierung"
+    },
+    "summary": {
+      "en": "Hamburg-based AZAV training college offering Scrum.org PSM I preparation in classroom and online formats with broad eligibility across employment agencies, armed forces (BFD), and pension insurance (DRV).",
+      "de": "Hamburger Weiterbildungscollege mit Fokus auf praxisnahe PSM-I-Vorbereitung sowie breiter Förderakzeptanz von Bildungsgutschein und QCG bis BFD und DRV."
+    },
+    "highlights": {
+      "en": [
+        "Strong Hamburg physical campus combined with live-online delivery",
+        "Accepts Bildungsgutschein, AVGS, QCG, Bundeswehr BFD, and DRV funding",
+        "Focuses specifically on Scrum.org PSM I exam readiness"
+      ],
+      "de": [
+        "Eigener Standort in Hamburg-Hammerbrook plus Live-Online-Unterricht",
+        "Akzeptiert neben Bildungsgutschein und QCG auch BFD und DRV",
+        "Klare Ausrichtung auf die Prüfungsvorbereitung zum Scrum.org PSM I"
+      ]
+    },
+    "bestFor": {
+      "en": "Funded learners in Hamburg or northern Germany seeking hands-on PSM I prep backed by BFD, DRV, or Agentur für Arbeit.",
+      "de": "Geförderte Teilnehmende in Hamburg oder Norddeutschland (auch über BFD/DRV) mit Ziel PSM I."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.cbw-weiterbildung.de",
+        "score": null,
+        "count": "1",
+        "status": "warning",
+        "note": {
+          "en": "Only 1 Trustpilot review exists; refer to Google/ausgezeichnet.org feedback (4.5 across 46 reviews).",
+          "de": "Nur eine Trustpilot-Bewertung vorhanden; aussagekräftiger sind die 46 Google-Rezensionen (4,5)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=CBW+College+Berufliche+Weiterbildung+Hamburg+Bewertungen",
+        "score": 4.5,
+        "count": "46",
+        "note": {
+          "en": "Hamburg Google Business rating cited across local review aggregators.",
+          "de": "Google-Bewertung des Hamburger Standorts."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Direct personal guidance from local Hamburg training coordinators",
+          "Solid Google score of 4.5/5 from classroom and online attendees"
+        ],
+        "de": [
+          "Persönliche Beratung vor Ort in Hamburg und direkte Begleitung durch Dozent:innen",
+          "Gute Google-Bewertung von 4,5 Sternen aus Präsenz- und Onlinekursen"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Narrower agile course catalogue outside PSM I and classic IT certifications",
+          "Regional footprint centres primarily on Hamburg for in-person attendance"
+        ],
+        "de": [
+          "Schmaleres agiles Kursangebot abseits von PSM I und IT-Basismodulen",
+          "Präsenzunterricht schwerpunktmäßig auf Hamburg beschränkt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "karriere-tutor",
+    "name": "Karriere Tutor GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2015,
+    "foundedLabel": "2015",
+    "website": "https://www.karrieretutor.de",
+    "address": "Steinerstraße 15, 81369 München, Germany",
+    "phone": "+49 6174 951 30 17",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "PRINCE2 Agile"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with Bildungsgutschein, QCG, BFD, DRV, or Bildungsscheck; commercial fees on request",
+      "de": "0 EUR mit Bildungsgutschein, QCG, BFD, DRV oder Bildungsscheck; Selbstzahlerpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "QCG",
+      "BFD",
+      "DRV",
+      "Bildungsscheck"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org certificates never expire; PRINCE2 Agile certificates require renewal cycles",
+      "de": "Scrum.org-Zertifikate gelten lebenslang; PRINCE2 Agile erfordert reguläre Rezertifizierungen"
+    },
+    "summary": {
+      "en": "Digital-first Munich-registered AZAV academy (4.6/5 across 1,615 Trustpilot reviews) known for flexible self-paced plus mentored online prep for PSM I/II, PSPO I, and PRINCE2 Agile.",
+      "de": "Digital aufgestellter AZAV-Anbieter mit Sitz in München (4,6 Sterne bei 1.615 Trustpilot-Bewertungen). Du kombinierst flexibles E-Learning mit Tutor:innen-Support zu PSM I/II, PSPO I und PRINCE2 Agile."
+    },
+    "highlights": {
+      "en": [
+        "Very large verified Trustpilot sample (4.6/5 across 1,615 reviews)",
+        "Covers PSM I, PSM II, PSPO I, and PRINCE2 Agile via flexible digital learning",
+        "Wide acceptance of Bildungsgutschein, QCG, BFD, DRV, and regional Bildungsschecks"
+      ],
+      "de": [
+        "Sehr große Bewertungsbasis auf Trustpilot (4,6 Sterne aus 1.615 Rezensionen)",
+        "Umfasst PSM I, PSM II, PSPO I und PRINCE2 Agile in flexiblen Online-Modulen",
+        "Breite Förderung von Bildungsgutschein und QCG bis BFD, DRV und Bildungsscheck"
+      ]
+    },
+    "bestFor": {
+      "en": "Self-motivated funded learners who want maximum scheduling flexibility without sitting through all-day live video lectures.",
+      "de": "Eigenständige geförderte Lernende, die maximale Zeitsouveränität statt starrer Ganztages-Videocalls bevorzugen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/karrieretutor.de",
+        "score": 4.6,
+        "count": "1,615",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Karriere+Tutor+GmbH+M%C3%BCnchen+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Trustpilot holds the primary national review volume (1,615 entries).",
+          "de": "Trustpilot bildet mit 1.615 Einträgen die zentrale Bewertungsbasis."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Fast voucher approval assistance and genuinely flexible daily study timing",
+          "Responsive one-to-one mentor calls when preparing for exams"
+        ],
+        "de": [
+          "Schnelle Hilfe beim Förderantrag und hohe zeitliche Flexibilität im Alltag",
+          "Erreichbare Tutor:innen für individuelle Fragen vor der Prüfung"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Relies heavily on asynchronous video/e-learning rather than live group Scrum sprints",
+          "Requires disciplined self-study compared with classroom cohorts"
+        ],
+        "de": [
+          "Starker Fokus auf Selbstlern-Videos statt gemeinsamer Live-Scrum-Simulationen im Team",
+          "Erfordert Eigenmotivation im Vergleich zu festen Präsenzklassen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bbq",
+    "name": "BBQ – Baumann Bildung und Qualifizierung GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1998,
+    "foundedLabel": "1998",
+    "website": "https://www.bbq.de",
+    "address": "Teltower Damm 13, 14169 Berlin, Germany",
+    "phone": "+49 30 23 63 40 90",
+    "certifications": [
+      "Scrum.org PSM I",
+      "IHK Agile Führung"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "EUR 0 with AZAV Bildungsgutschein, QCG, AVGS, BFD, or DRV; bespoke fees on request",
+      "de": "0 EUR mit AZAV-Bildungsgutschein, QCG, AVGS, BFD oder DRV; Einzelpreise auf Anfrage"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "AZAV Bildungsgutschein",
+      "QCG",
+      "AVGS",
+      "BFD",
+      "DRV"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and IHK certificate programmes require no periodic renewal",
+      "de": "Scrum.org PSM I und IHK-Zertifikate gelten ohne wiederkehrende Gebühren"
+    },
+    "summary": {
+      "en": "Established Berlin-headquartered AZAV training provider operating campuses in Berlin, NRW, and northern Germany, pairing Scrum.org PSM I preparation with IHK Agile Leadership modules.",
+      "de": "Berliner Weiterbildungsträger (seit 1998) mit Standorten in Berlin, NRW und Norddeutschland. Verknüpft Scrum.org PSM I auf Wunsch direkt mit dem Zertifikat IHK Agile Führung."
+    },
+    "highlights": {
+      "en": [
+        "Distinctive combination of Scrum.org PSM I with IHK Agile Leadership recognition",
+        "100% funded across Bildungsgutschein, QCG, AVGS, BFD, and DRV",
+        "Strong instructor support across major German metropolitan hubs and online"
+      ],
+      "de": [
+        "Verbindet Scrum.org PSM I auf Wunsch mit dem Abschluss IHK Agile Führung",
+        "Voll förderfähig über Bildungsgutschein, QCG, AVGS, BFD und DRV",
+        "Gute persönliche Begleitung an Standorten in Berlin, NRW und online"
+      ]
+    },
+    "bestFor": {
+      "en": "German jobseekers seeking both a Scrum.org badge and an IHK-recognised leadership credential.",
+      "de": "Geförderte Teilnehmende in Deutschland, die PSM I und einen IHK-Nachweis verbinden möchten."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=BBQ+Baumann+Bildung+und+Qualifizierung+Berlin+Bewertungen",
+        "score": 4.8,
+        "count": null,
+        "note": {
+          "en": "4.8 Google rating highlighted on bbq.de (Düsseldorf branch snippet); individual campus scores vary.",
+          "de": "4,8 Google-Sterne (u. a. Standort Düsseldorf auf bbq.de ausgewiesen); Einzelstandorte variieren."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Small-group atmosphere and practical pairing of Scrum with IHK leadership basics",
+          "Dedicated coaching support for career re-entry"
+        ],
+        "de": [
+          "Persönliche Gruppenatmosphäre und gelungene Verbindung von Scrum mit IHK-Führung",
+          "Engagierte Job- und Lernbegleitung beim Wiedereinstieg"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Not a specialist agile consultancy for advanced scaling frameworks (SAFe/LeSS)",
+          "Availability of in-person classes depends on regional German hubs"
+        ],
+        "de": [
+          "Kein Spezialanbieter für Skalierungs-Frameworks wie SAFe oder LeSS",
+          "Präsenzkurse konzentrieren sich auf ausgewählte Großstädte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "it-agile",
+    "name": "it-agile GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://www.it-agile.de",
+    "address": "Willy-Brandt-Straße 1, 20457 Hamburg, Germany",
+    "phone": "+49 40 41 358 48-0",
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance A-CSM",
+      "Scrum Alliance CSP-SM",
+      "Scrum Alliance CSPO",
+      "Scrum Alliance A-CSPO",
+      "Scrum Alliance CSP-PO",
+      "SfaO QSM-I",
+      "Kanban University KMP I"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSPO (3d) from EUR 2,115 net; KMP I (2d) from EUR 1,215 net; 3-day CSM & 2-day QSM-I quoted in live schedule (exam fees incl.)",
+      "de": "CSPO (3 Tage) ab 2.115 EUR netto; KMP I (2 Tage) ab 1.215 EUR netto; CSM (3 Tage) & QSM-I (2 Tage) im Terminplan inkl. Prüfung"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance CSM/CSPO renew every 2 years (paid SEU/fee); SfaO QSM-I renews every 2 years free of charge with EU/GDPR hosting",
+      "de": "Scrum Alliance (CSM/CSPO) verlängert alle 2 Jahre kostenpflichtig; SfaO QSM-I verlängert alle 2 Jahre kostenlos mit EU-Datenhaltung"
+    },
+    "summary": {
+      "en": "Leading Hamburg-based agile consultancy (rated 4.9/5 across 240 Google reviews) offering full Scrum Alliance pathways (CSM, A-CSM, CSP-SM, CSPO) alongside European DSGVO-compliant SfaO QSM-I certification.",
+      "de": "Renommierte Hamburger Agile-Beratung (4,9 Sterne aus 240 Google-Rezensionen) mit kompletter Scrum-Alliance-Ausbildung (CSM, A-CSM, CSP-SM, CSPO) sowie der DSGVO-konformen Alternative QSM-I der SfaO."
+    },
+    "highlights": {
+      "en": [
+        "Unique choice between US-based Scrum Alliance CSM (3d) and GDPR-compliant SfaO QSM-I (2d)",
+        "Senior practitioner CST trainers such as Markus Gärtner, Stefan Zumbrägel, and Urs Reupke",
+        "Includes Scrum book, healthy/vegan catering in person, and 10% early-bird / team discounts"
+      ],
+      "de": [
+        "Einzigartige Wahl zwischen Scrum Alliance CSM (3 Tage) und DSGVO-konformem SfaO QSM-I (2 Tage)",
+        "Erfahrene CST-Trainer:innen und aktive Autor:innen aus der deutschen Agile-Community",
+        "Inklusive Fachbuch, Verpflegung vor Ort sowie 10 % Frühbucher- bzw. Kolleg:innenrabatt"
+      ]
+    },
+    "bestFor": {
+      "en": "Product teams and Scrum Masters wanting high-interaction German CST workshops or European GDPR-friendly QSM-I certification.",
+      "de": "Scrum Master und Product Owner, die Top-Praxisworkshops auf Deutsch mit CSM- oder DSGVO-freundlichem QSM-I-Abschluss suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=it-agile+GmbH+Hamburg+Bewertungen",
+        "score": 4.9,
+        "count": "240",
+        "note": {
+          "en": "Verified 4.9/5 across 240 Google reviews displayed directly on it-agile course pages.",
+          "de": "4,9 Sterne aus 240 Google-Rezensionen (direkt auf den Kursseiten ausgewiesen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Deep real-world consulting stories and zero Death-by-PowerPoint sessions",
+          "Transparent data-privacy contrast between US Scrum Alliance and Munich-based SfaO"
+        ],
+        "de": [
+          "Sehr interaktive Workshops ohne PowerPoint-Monologe mit viel Praxistransfer",
+          "Transparente Erklärung zu Datenschutz (Scrum Alliance USA vs. SfaO in München)"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Premium pricing plus VAT and no AZAV public-voucher options",
+          "Public open classes run mainly in German (English available on in-house request)"
+        ],
+        "de": [
+          "Gehobene Preise zzgl. MwSt. ohne öffentliche Förderung über AZAV",
+          "Öffentliche Termine finden fast ausschließlich auf Deutsch statt (Englisch nur inhouse)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "improuv",
+    "name": "improuv GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2011,
+    "foundedLabel": "2011",
+    "website": "https://www.improuv.com",
+    "address": "Brienner Straße 45 a-d, 80333 München, Germany",
+    "phone": "+49 89 500 352 10",
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance A-CSM",
+      "Scrum Alliance CSPO",
+      "Scrum Alliance A-CSPO"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM from EUR 1,400 net excl. VAT; A-CSM, CSPO, and A-CSPO priced per cohort",
+      "de": "CSM ab 1.400 EUR netto zzgl. MwSt.; A-CSM, CSPO und A-CSPO je nach Terminformat"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require periodic renewal with SEUs every 2 years",
+      "de": "Scrum-Alliance-Zertifikate müssen alle 2 Jahre über SEUs verlängert werden"
+    },
+    "summary": {
+      "en": "Munich agile consulting and training boutique (5.0/5 across 46 Google reviews) delivering Scrum Alliance CSM, A-CSM, CSPO, and A-CSPO courses in German and English.",
+      "de": "Münchner Agile-Beratung (5,0 Sterne aus 46 Google-Bewertungen) mit praxisnahen Scrum-Alliance-Trainings für CSM, A-CSM, CSPO und A-CSPO in Deutsch und Englisch."
+    },
+    "highlights": {
+      "en": [
+        "Competitive CSM entry pricing starting from EUR 1,400 net in Munich and live online",
+        "Full Scrum Alliance ladder from CSM/CSPO through A-CSM and A-CSPO",
+        "Perfect 5.0 Google rating backed by boutique group sizes"
+      ],
+      "de": [
+        "Attraktiver Einstiegspreis für den CSM ab 1.400 EUR netto in München und online",
+        "Durchgängiger Scrum-Alliance-Pfad von CSM/CSPO bis A-CSM und A-CSPO",
+        "Top-Bewertung von 5,0 Sternen auf Google bei überschaubaren Gruppengrößen"
+      ]
+    },
+    "bestFor": {
+      "en": "Teams in Munich or remote learners wanting an affordable, top-rated Scrum Alliance CST course.",
+      "de": "Teams in München oder Online-Teilnehmende, die ein preislich faires, top bewertetes CSM-Training suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=improuv+GmbH+M%C3%BCnchen+Bewertungen",
+        "score": 5.0,
+        "count": "46",
+        "note": {
+          "en": "Verified Munich Google Business profile rating (5.0 across 46 reviews).",
+          "de": "Verifizierte Google-Bewertung am Standort München (5,0 aus 46 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High energy facilitation and practical conflict-resolution exercises",
+          "Competitive CSM fee relative to larger German corporate academies"
+        ],
+        "de": [
+          "Praxisnahe Moderation mit echten Fallbeispielen und sehr guter Energie",
+          "Fairer Preis für einen echten CST-CSM-Kurs im Vergleich zu Großakademien"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller open-date calendar than mass-market nationwide academies",
+          "No Scrum.org PSM track or public AZAV voucher funding"
+        ],
+        "de": [
+          "Weniger offene Termine pro Monat als bei großen Seminarveranstaltern",
+          "Kein Scrum.org-Track und keine Förderung per Bildungsgutschein"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kegon",
+    "name": "KEGON AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2002,
+    "foundedLabel": "2002",
+    "website": "https://www.kegon.de",
+    "address": "Kirchgasse 6, 65185 Wiesbaden, Germany",
+    "phone": "+49 611 20 50 80",
+    "certifications": [
+      "SAFe 6.0 Leading SAFe",
+      "SAFe 6.0 SSM",
+      "SAFe 6.0 POPM",
+      "SAFe 6.0 RTE",
+      "SAFe 6.0 SPC",
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "SAFe 6.0 open classes EUR 1,349–2,949 net; PSM I & PSPO I combo EUR 2,240 net",
+      "de": "SAFe-6.0-Seminare 1.349–2.949 EUR netto; Kombi-Training PSM I & PSPO I 2.240 EUR netto"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org certifications are lifetime; SAFe 6.0 roles require annual renewal",
+      "de": "Scrum.org-Zertifikate gelten dauerhaft; SAFe-6.0-Rollen werden jährlich verlängert"
+    },
+    "summary": {
+      "en": "Wiesbaden-based Scaled Agile Platinum Transformation Partner offering one of Germany's deepest enterprise SAFe 6.0 curricula alongside combined Scrum.org PSM I and PSPO I workshops.",
+      "de": "Wiesbadener Scaled-Agile-Platinum-Partner mit einem der breitesten SAFe-6.0-Angebote Deutschlands sowie einem Kombitraining zu Scrum.org PSM I und PSPO I."
+    },
+    "highlights": {
+      "en": [
+        "Scaled Agile Platinum Transformation Partner with certified SAFe Practice Consultants (SPCTs)",
+        "Full scaling catalogue from SAFe SSM/POPM up to RTE and Implementing SAFe (SPC)",
+        "Offers combined Scrum.org PSM I & PSPO I workshop at EUR 2,240"
+      ],
+      "de": [
+        "Scaled Agile Platinum Partner mit eigenen SPCT-Trainer:innen im Haus",
+        "Komplettes SAFe-Programm von SSM/POPM bis RTE und Implementing SAFe (SPC)",
+        "Kombikurs für Scrum.org PSM I und PSPO I für 2.240 EUR netto"
+      ]
+    },
+    "bestFor": {
+      "en": "Large DAX and mid-market engineering organisations scaling Scrum teams with SAFe 6.0.",
+      "de": "Größere IT- und Entwicklungsabteilungen, die Scrum im Konzernumfeld mit SAFe 6.0 skalieren."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=KEGON+AG+Wiesbaden+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "B2B enterprise training boutique without a Trustpilot consumer profile.",
+          "de": "Reiner B2B-Beratungs- und Trainingsanbieter ohne Trustpilot-Profil."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "First-hand enterprise scaling war stories from experienced SPCT instructors",
+          "High depth on SAFe 6.0 LPM, RTE, and architecture tracks"
+        ],
+        "de": [
+          "Hohe Praxistiefe durch SPCT-Trainer:innen mit Konzern-Rollout-Erfahrung",
+          "Starkes Portfolio bis hin zu RTE, LPM und Implementing SAFe"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "SAFe-centric focus makes it less relevant for small standalone Scrum teams",
+          "Premium enterprise pricing and no German public-funding options"
+        ],
+        "de": [
+          "Starker Fokus auf SAFe-Skalierung, weniger auf kleine Einzel-Teams ausgerichtet",
+          "Gehobene B2B-Preise ohne staatliche Fördergutscheine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "oose",
+    "name": "oose eG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1998,
+    "foundedLabel": "1998 (eG since 2014)",
+    "website": "https://www.oose.de",
+    "address": "Schomburgstraße 50, 22767 Hamburg, Germany",
+    "phone": "+49 40 414250-0",
+    "certifications": [
+      "Scrum.org PSPO I",
+      "Product Owner Training (oose)",
+      "Software Architecture & Systems Engineering"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Product Owner Training (3d, incl. PSPO I prep) EUR 2,250; 25% discount for private self-payers",
+      "de": "Product Owner Training (3 Tage, inkl. PSPO-I-Vorbereitung) 2.250 EUR; 25 % Rabatt für Selbstzahlende"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Bildungsurlaub",
+      "Weiterbildungsbonus Hamburg"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSPO I never expires and requires no renewal fee",
+      "de": "Scrum.org PSPO I gilt lebenslang ohne Verlängerungsgebühr"
+    },
+    "summary": {
+      "en": "Employee-owned Hamburg training cooperative (founded 1998, cooperative eG since 2014) bridging Product Owner / PSPO I training with technical software engineering, requirements, and systems architecture.",
+      "de": "Mitarbeitereigene Hamburger Trainingsgenossenschaft (seit 1998), die Product-Owner-Kurse (PSPO I) eng mit Softwarearchitektur, Requirements und Systems Engineering verbindet."
+    },
+    "highlights": {
+      "en": [
+        "Strong engineering-grounded Product Owner 3-day class preparing for PSPO I",
+        "Offers 25% discount for self-payers plus Bildungsurlaub and Hamburg funding options",
+        "Cooperative governance structure focused on long-term trainer quality"
+      ],
+      "de": [
+        "Dreitägiges Product-Owner-Training mit starkem IT- und Anforderungsbezug (PSPO I)",
+        "25 % Selbstzahlerrabatt sowie Bildungsurlaub und Weiterbildungsbonus Hamburg möglich",
+        "Genossenschaftliche Struktur mit langjährigen festen Trainer:innen"
+      ]
+    },
+    "bestFor": {
+      "en": "Technical Product Owners, business analysts, and systems engineers working alongside development teams.",
+      "de": "Technische Product Owner, Business Analyst:innen und Engineering-Teams mit Architekturbezug."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=oose+eG+Hamburg+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Trustpilot or aggregated Google Academy rating published.",
+          "de": "Kein Trustpilot-Profil und keine gebündelte Google-Kursbewertung hinterlegt."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Rare engineering depth connecting backlog management with requirements and systems architecture",
+          "Generous 25% discount for private self-paying individuals"
+        ],
+        "de": [
+          "Tiefe Verbindung zwischen Product Ownership, Requirements Engineering und Architektur",
+          "Faire 25 % Ermäßigung für private Selbstzahlende"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller standalone Scrum catalogue compared with dedicated Scrum Master academies",
+          "In-person delivery concentrated in Hamburg"
+        ],
+        "de": [
+          "Kleineres reines Scrum-Master-Kursangebot als bei breiteren Anbietern",
+          "Präsenzstandort schwerpunktmäßig in Hamburg"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-academy",
+    "name": "Agile Academy (Scrum Academy GmbH)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2010,
+    "foundedLabel": "2010",
+    "website": "https://www.agile-academy.com",
+    "address": "Oststraße 11-13, 50996 Köln, Germany",
+    "phone": "+49 151 610 59 938",
+    "certifications": [
+      "Agile Fundamentals (Free)",
+      "Scrum Foundations (Free)",
+      "Kanban Essentials (Free)",
+      "Scrum Master Level 1 (Agile Academy)",
+      "Product Owner Level 1"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Free starter courses (Agile Fundamentals, Scrum Foundations, Kanban Essentials); Scrum Master Level 1 EUR 1,899–1,999; Campus EUR 499/yr",
+      "de": "Kostenlose Einstiegskurse (Agile/Scrum/Kanban); Scrum Master Level 1 1.899–1.999 EUR; Campus 499 EUR/Jahr"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Agile Academy certifications remain valid permanently; Campus membership renews annually",
+      "de": "Zertifikate der Agile Academy gelten dauerhaft; das Campus-Abo läuft jährlich"
+    },
+    "summary": {
+      "en": "Cologne-based agile learning company (Scrum Academy GmbH) rated 5.0/5 across 83 Google reviews, known for genuinely free foundation courses alongside paid live role trainings and an annual Campus platform.",
+      "de": "Kölner Trainingsanbieter (Scrum Academy GmbH) mit 5,0 Sternen aus 83 Google-Bewertungen. Bietet echte kostenlose Einstiegskurse neben zweitägigen Live-Seminaren und dem Lern-Campus."
+    },
+    "highlights": {
+      "en": [
+        "Truly free starter video courses in Agile Fundamentals, Scrum Foundations, and Kanban",
+        "Blends live 2-day Scrum Master trainings with self-paced EUR 499/yr Campus access",
+        "Perfect 5.0 Google rating across 83 participant reviews"
+      ],
+      "de": [
+        "Echte kostenlose Einstiegskurse zu Agile, Scrum und Kanban zum Ausprobieren",
+        "Kombiniert zweitägige Live-Workshops mit der Campus-Mitgliedschaft (499 EUR/Jahr)",
+        "5,0 Sterne auf Google aus 83 Teilnehmerbewertungen"
+      ]
+    },
+    "bestFor": {
+      "en": "Beginners testing Scrum for free first and mid-career learners who like blending live cohorts with an ongoing Campus community.",
+      "de": "Einsteiger:innen, die erst kostenlos testen wollen, sowie Teams mit Wunsch nach Begleitung über den Online-Campus."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://at.trustpilot.com/review/www.scrum-academy.de",
+        "score": null,
+        "count": null,
+        "status": "warning",
+        "note": {
+          "en": "Legacy domain profile on Trustpilot shows no active review aggregate; Google holds 83 active reviews.",
+          "de": "Älteres Trustpilot-Profil ohne aktive Gesamtnote; maßgeblich sind 83 Google-Bewertungen."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Academy+Scrum+Academy+K%C3%B6ln+Bewertungen",
+        "score": 5.0,
+        "count": "83",
+        "note": {
+          "en": "Google rating (5.0 across 83 reviews) for Cologne headquarters.",
+          "de": "Google-Bewertung am Kölner Standort (5,0 aus 83 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Clear, engaging micro-videos and risk-free free entry courses",
+          "Hands-on coaching community inside the Campus membership"
+        ],
+        "de": [
+          "Klare, kurzweilige Lernvideos und risikofreier kostenloser Einstieg",
+          "Aktive Community und Praxis-Austausch im Campus-Modell"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Level 1 live fee sits near Scrum.org/Scrum Alliance levels while awarding an in-house certificate",
+          "No public AZAV Bildungsgutschein support"
+        ],
+        "de": [
+          "Preis für das 2-Tage-Live-Training liegt trotz Eigenzertifikat auf hohem Marktniveau",
+          "Keine AZAV-Bildungsgutschein-Förderung möglich"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bitkom-akademie",
+    "name": "Bitkom Akademie",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://bitkom-akademie.de",
+    "address": "Albrechtstraße 10, 10117 Berlin, Germany",
+    "phone": "+49 30 27576-277",
+    "certifications": [
+      "Scrum Master (Bitkom Zertifikat)",
+      "Product Owner Intensivtraining"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Online-Workshop Scrum Master EUR 1,100 regular / EUR 900 for Bitkom members",
+      "de": "Online-Workshop Scrum Master 1.100 EUR regulär / 900 EUR für Bitkom-Mitglieder"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "KOMPASS",
+      "Bildungsscheck 2.0 NRW",
+      "QualiScheck RLP",
+      "Weiterbildungsbonus SH",
+      "Digitalbonus Bayern"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Bitkom Akademie workshop certificates carry no expiration date",
+      "de": "Zertifikate der Bitkom Akademie gelten ohne Ablaufdatum"
+    },
+    "summary": {
+      "en": "Training arm of Germany's digital industry association Bitkom in Berlin, offering practical Scrum Master and Product Owner workshops with member discounts and regional SME funding compatibility.",
+      "de": "Die Weiterbildungsakademie des Digitalverbands Bitkom in Berlin bietet kompakte Scrum-Master- und Product-Owner-Workshops mit Mitgliederrabatt und breiter Förderfähigkeit für KMU und Solo-Selbstständige."
+    },
+    "highlights": {
+      "en": [
+        "Transparent pricing (EUR 1,100 regular, EUR 900 for Bitkom member firms)",
+        "Supports KOMPASS plus NRW, RLP, Schleswig-Holstein, and Bavarian grants",
+        "Strong cross-topic integration with AI governance, EU data rules, and digital leadership"
+      ],
+      "de": [
+        "Klare Preise ab 1.100 EUR regulär bzw. 900 EUR für Bitkom-Mitgliedsunternehmen",
+        "Förderfähig u. a. über KOMPASS, Bildungsscheck 2.0 NRW und Digitalbonus Bayern",
+        "Starker Praxisbezug zu Digitalwirtschaft, KI und IT-Regulierung"
+      ]
+    },
+    "bestFor": {
+      "en": "Managers at Bitkom member companies and solo freelancers leveraging KOMPASS or state SME training grants.",
+      "de": "Fachkräfte aus Bitkom-Mitgliedsunternehmen sowie Solo-Selbstständige mit KOMPASS- oder Landesförderung."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Bitkom+Akademie+Berlin+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile or public Google Business rating sample published.",
+          "de": "Kein Trustpilot-Profil und keine öffentliche Google-Bewertungsstatistik vorhanden."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Lower workshop fees than traditional corporate academies, especially for members",
+          "Practical practitioner speakers drawn directly from German tech companies"
+        ],
+        "de": [
+          "Günstigere Konditionen als bei vielen Großakademien, besonders für Mitglieder",
+          "Praxisnahe Referent:innen direkt aus der deutschen Digitalwirtschaft"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Awards Bitkom's own attendance/workshop certificates rather than Scrum.org or Scrum Alliance",
+          "Focused agile schedule compared with pure agile providers"
+        ],
+        "de": [
+          "Verleiht eigene Bitkom-Zertifikate statt Scrum.org oder Scrum Alliance",
+          "Überschaubare Anzahl reiner Scrum-Seminare pro Halbjahr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "serview",
+    "name": "SERVIEW GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 2002,
+    "foundedLabel": "2002",
+    "website": "https://www.serview.de",
+    "address": "Gartenstraße 23, 61352 Bad Homburg, Germany",
+    "phone": "+49 6172 17744-60",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "Scrum Essentials",
+      "PRINCE2 Agile"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Scrum Essentials EUR 295; PSM & PSPO Kompakt EUR 995–1,195 plus EUR 265 Learner Package",
+      "de": "Scrum Essentials 295 EUR; PSM & PSPO Kompakt 995–1.195 EUR zzgl. 265 EUR Learner-Package"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials are lifetime; PRINCE2 Agile certificates follow PeopleCert renewal cycles",
+      "de": "Scrum.org-Abschlüsse gelten unbefristet; PRINCE2 Agile folgt dem PeopleCert-Erneuerungszyklus"
+    },
+    "summary": {
+      "en": "Bad Homburg IT service and project management trainer (4.8/5 across 457 Google reviews) delivering high-energy Workbook Principle trainings for PSM I, PSPO I, Scrum Essentials, and PRINCE2 Agile.",
+      "de": "Trainingshaus aus Bad Homburg (4,8 Sterne aus 457 Google-Rezensionen) mit eigener SERVIEW-Workbook-Didaktik für PSM I, PSPO I, Scrum Essentials und PRINCE2 Agile."
+    },
+    "highlights": {
+      "en": [
+        "Very high volume of verified learner feedback (4.8/5 across 457 Google reviews)",
+        "Distinctive Workbook Principle teaching method with low-entry EUR 295 Scrum Essentials",
+        "Strong bridge between ITIL/ITSM service organisations and Scrum/PRINCE2 Agile"
+      ],
+      "de": [
+        "Sehr hohe Bewertungszahl (4,8 Sterne bei 457 Google-Rezensionen)",
+        "Eigenes SERVIEW-Workbook-Prinzip und günstiger Einstieg (295 EUR Scrum Essentials)",
+        "Ideale Brücke zwischen ITSM/ITIL-Abteilungen und Scrum bzw. PRINCE2 Agile"
+      ]
+    },
+    "bestFor": {
+      "en": "IT service management teams transitioning from ITIL or PRINCE2 into Scrum and PRINCE2 Agile.",
+      "de": "IT-Service- und Projektorganisationen, die ITIL oder PRINCE2 mit Scrum und PRINCE2 Agile verbinden."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=SERVIEW+GmbH+Bad+Homburg+Bewertungen",
+        "score": 4.8,
+        "count": "457",
+        "note": {
+          "en": "Verified Google Business rating (4.8 across 457 reviews) for Bad Homburg headquarters.",
+          "de": "Verifizierte Google-Bewertung am Stammsitz Bad Homburg (4,8 aus 457 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Entertaining, visual Workbook Principle that keeps intense exam bootcamps engaging",
+          "Consistent quality across online, classroom, and hybrid formats"
+        ],
+        "de": [
+          "Lebendige, visuelle Workbook-Didaktik statt trockener Theorievorträge",
+          "Gleichbleibend hohe Qualität in Präsenz, online und hybrid"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mandatory Learner Package (EUR 265) sits on top of headline seminar rates",
+          "Exam vouchers for Scrum.org or PeopleCert add separately depending on package"
+        ],
+        "de": [
+          "Zusätzliches Learner-Package (265 EUR) kommt zum Seminarpreis hinzu",
+          "Keine AZAV-Förderprogramme für privat Arbeitssuchende"
+        ]
+      }
+    }
+  },
+  {
+    "id": "maxpert",
+    "name": "Maxpert GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "1995",
+    "website": "https://www.maxpert.de",
+    "address": "Lurgiallee 14, 60439 Frankfurt am Main, Germany",
+    "phone": "+49 69 500 65-111",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "Scrum.org PSM-AI / PSPO-AI",
+      "SAFe 6.0 SSM"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Agile & Scrum tracks EUR 1,050–2,070 net excl. VAT across virtual and regional German locations",
+      "de": "Agile-&-Scrum-Seminare von 1.050 bis 2.070 EUR netto zzgl. MwSt. virtuell und vor Ort"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org tracks are lifetime; SAFe 6.0 credentials renew annually",
+      "de": "Scrum.org-Zertifikate gelten unbefristet; SAFe 6.0 wird jährlich erneuert"
+    },
+    "summary": {
+      "en": "Frankfurt IT management training specialist (4.7/5 on Google across 77 reviews) offering Scrum.org PSM I/II, PSPO I, newer AI-enabled Scrum modules, and SAFe SSM nationwide.",
+      "de": "Frankfurter Weiterbildungshaus für IT- und Projektmanagement (4,7 Sterne auf Google aus 77 Bewertungen) mit Scrum.org PSM I/II, PSPO I, KI-Erweiterungen und SAFe SSM."
+    },
+    "highlights": {
+      "en": [
+        "Early DACH adopter of Scrum.org AI tracks (PSM-AI / PSPO-AI) alongside core PSM I/PSPO I",
+        "Clear EUR 1,050–2,070 net pricing and multiple German cities plus virtual classrooms",
+        "Consistent 4.7/5 Google score backed by three decades in IT best-practice training"
+      ],
+      "de": [
+        "Bietet neben PSM I/PSPO I auch aktuelle KI-Module wie PSM-AI und PSPO-AI an",
+        "Transparente Preise (1.050–2.070 EUR netto) an mehreren deutschen Standorten und online",
+        "4,7 Sterne auf Google bei über 30 Jahren Erfahrung im IT-Management-Training"
+      ]
+    },
+    "bestFor": {
+      "en": "IT project leads and Scrum Masters combining classic Scrum.org certs with AI-assisted delivery or ITIL/PRINCE2.",
+      "de": "IT-Projektleitende und Scrum Master, die Scrum.org mit KI-Praxis oder ITIL/PRINCE2 verbinden."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://at.trustpilot.com/review/maxpert.de",
+        "score": 3.9,
+        "count": "3",
+        "status": "warning",
+        "note": {
+          "en": "Very small Trustpilot sample (3 reviews); Google holds 77 reviews (4.7/5).",
+          "de": "Sehr kleine Trustpilot-Stichprobe (3 Bewertungen); aussagekräftiger sind 77 Google-Rezensionen (4,7)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Maxpert+GmbH+Frankfurt+am+Main+Bewertungen",
+        "score": 4.7,
+        "count": "77",
+        "note": {
+          "en": "Frankfurt headquarters Google rating (4.7 across 77 reviews).",
+          "de": "Google-Bewertung für den Hauptsitz Frankfurt am Main (4,7 aus 77 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Well-structured multi-framework exam coaching and responsive admin team",
+          "Modern inclusion of AI-focused Scrum Product Owner and Master tracks"
+        ],
+        "de": [
+          "Strukturierte Prüfungsvorbereitung über mehrere Frameworks hinweg und schneller Support",
+          "Aktuelle Kurserweiterung um KI-gestütztes Scrum (PSM-AI / PSPO-AI)"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No AZAV public-voucher programme for jobseekers",
+          "Some exam vouchers are billed separately depending on chosen bundle"
+        ],
+        "de": [
+          "Kein Angebot für Bildungsgutscheine über die Arbeitsagentur",
+          "Prüfungsgebühren je nach Kurspaket teilweise separat ausgewiesen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiba",
+    "name": "Tiba Transformation Group GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "DE",
+    "countries": [
+      "DE"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 1989,
+    "foundedLabel": "1989 (group heritage)",
+    "website": "https://www.tiba.de",
+    "address": "Perchtinger Straße 10, 81379 München, Germany",
+    "phone": "+49 89 18945390",
+    "certifications": [
+      "Scrum",
+      "TÜV Rheinland Projektmanagement",
+      "PMI PMP",
+      "IPMA / GPM",
+      "PRINCE2"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Custom in-house & corporate quotes on request (no open individual ticket prices listed)",
+      "de": "Individuelle Firmen- und Inhouse-Preise auf Anfrage (keine offenen Einzelseminarpreise)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Certification validity follows the chosen target standard (TÜV Rheinland, PMI, IPMA/GPM, PRINCE2, or Scrum)",
+      "de": "Die Gültigkeit richtet sich nach dem jeweils gewählten Abschluss (TÜV Rheinland, PMI, IPMA/GPM, PRINCE2 oder Scrum)"
+    },
+    "summary": {
+      "en": "Munich project- and transformation-management boutique continuing the 1989-founded Tiba methodology after the 2025 reorganisation of Tiba Managementberatung GmbH, delivering bespoke in-house Scrum and multi-standard certification programmes.",
+      "de": "Münchner Boutique-Beratung für Projekt- und Transformationsmanagement, die seit der Nachfolge der Tiba Managementberatung (Ursprung 1989) im Jahr 2025 maßgeschneiderte Inhouse-Scrum- und Zertifizierungsprogramme liefert."
+    },
+    "highlights": {
+      "en": [
+        "Over 37 years of DACH project-management training heritage tailored to real company projects",
+        "Managed Training Services covering Scrum alongside PMI, IPMA/GPM, PRINCE2, and TÜV Rheinland",
+        "Transparent corporate transition into Tiba Transformation Group GmbH"
+      ],
+      "de": [
+        "Über 37 Jahre Erfahrung in der DACH-Projektqualifizierung direkt an Kundenprojekten",
+        "Managed Training Service mit Scrum sowie PMI, IPMA/GPM, PRINCE2 und TÜV Rheinland",
+        "Fokussiertes Boutique-Setup unter der Tiba Transformation Group GmbH"
+      ]
+    },
+    "bestFor": {
+      "en": "Medium and large enterprises commissioning bespoke in-house Scrum, hybrid, or PMO academies rather than single open seats.",
+      "de": "Unternehmen, die maßgeschneiderte Inhouse-Trainings und ganze PMO-/Scrum-Lernreisen statt Einzelseminaren suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Tiba+Transformation+Group+M%C3%BCnchen+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "B2B consultancy focusing on in-house corporate programmes without a Trustpilot consumer score.",
+          "de": "Reiner B2B-Inhouse-Partner ohne öffentliches Trustpilot-Profil."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Bespoke in-house tailoring anchored to clients' live project portfolios",
+          "Breadth across hybrid, classic (IPMA/PMI), and agile (Scrum) governance"
+        ],
+        "de": [
+          "Konsequente Ausrichtung der Inhouse-Workshops auf laufende Kundenprojekte",
+          "Kombination von klassischem PM (IPMA/PMI/PRINCE2) und agilen Scrum-Ansätzen"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No open public individual registration or published fixed fees on the website",
+          "Predecessor company Tiba Managementberatung entered insolvency in 2025 prior to boutique continuity"
+        ],
+        "de": [
+          "Keine offenen Einzelseminare mit festen Preisen für Privatbucher",
+          "Vorgängergesellschaft Tiba Managementberatung durchlief 2025 eine Insolvenz vor der Neuaufstellung"
+        ]
+      }
+    }
+  },
+  {
+    "id": "etc-austria",
+    "name": "ETC – Enterprise Training Center GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 1999,
+    "foundedLabel": "1999",
+    "website": "https://www.etc.at",
+    "address": "Modecenterstraße 22, Office 4, 5. Stock, 1030 Wien, Austria",
+    "phone": "+43 1 533 1 777-0",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "Scrum Master Advanced",
+      "Scrum Alliance CSPO",
+      "SAFe 6.0 Leading SAFe",
+      "PRINCE2 Agile"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Scrum Foundation (PSM I/PSPO I, 2d) EUR 1,670 net / EUR 2,070 incl. exam; Leading SAFe 6 EUR 1,725; PRINCE2 Foundation+Practitioner EUR 3,575",
+      "de": "Scrum Foundation (PSM I/PSPO I, 2 Tage) 1.670 EUR netto / 2.070 EUR inkl. Zertifizierung; Leading SAFe 6 1.725 EUR netto"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "WAFF",
+      "AMS",
+      "SWF"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and PSPO I never expire; Scrum Alliance CSPO and SAFe 6.0 require periodic renewal",
+      "de": "Scrum.org PSM I/PSPO I sind unbefristet gültig; CSPO und SAFe 6.0 erfordern periodische Verlängerung"
+    },
+    "summary": {
+      "en": "Austria's major commercial IT training centre in Vienna (4.8/5 across 184 Google reviews), also active in Graz and Attnang-Puchheim, offering guaranteed Scrum.org, Scrum Alliance CSPO, and SAFe courses backed by a 12-month free retake warranty.",
+      "de": "Eines der größten privaten IT-Trainingszentren Österreichs in Wien (4,8 Sterne aus 184 Google-Rezensionen) mit Niederlassungen in Graz und Westösterreich. Bietet Scrum.org, CSPO und Leading SAFe 6 inklusive 12-monatiger Wissensgarantie."
+    },
+    "highlights": {
+      "en": [
+        "12-month Wissensgarantie allows free repeat attendance of the seminar",
+        "Provides official cost estimates for WAFF, AMS, and SWF funding applications",
+        "Dual coverage of Scrum.org (PSM I/PSPO I), Scrum Alliance (CSPO), and SAFe 6"
+      ],
+      "de": [
+        "12 Monate Wissensgarantie ermöglicht kostenlose Wiederholung des besuchten Seminars",
+        "Stellt direkt Kostenvoranschläge für Förderstellen wie WAFF, AMS oder SWF bereit",
+        "Deckt Scrum.org (PSM I/PSPO I), Scrum Alliance (CSPO) und Leading SAFe 6 ab"
+      ]
+    },
+    "bestFor": {
+      "en": "IT specialists and project teams in Vienna/Austria seeking reliable open dates, exam bundles, and WAFF/AMS documentation.",
+      "de": "IT-Fachkräfte in Wien und Österreich, die fixe Kurstermine, Kombi-Preise inkl. Prüfung und WAFF-/AMS-Unterlagen suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ETC+Enterprise+Training+Center+Wien+Bewertungen",
+        "score": 4.8,
+        "count": "184",
+        "note": {
+          "en": "4.8/5 across 184 Google reviews featured on etc.at; Scrum course page also displays 5.0 across 22 participant reviews.",
+          "de": "4,8 Sterne aus 184 Google-Rezensionen laut etc.at-Footer; die Scrum-Kursseite zeigt zudem 5,0 aus 22 Stimmen."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Well-equipped Modecenterstraße labs, warm catering, and helpful trainer examples",
+          "12-month free seminar repeat guarantee gives high schedule peace of mind"
+        ],
+        "de": [
+          "Sehr gut ausgestattete Räume in Wien, Verpflegung und engagierte Trainer:innen",
+          "12 Monate Wissensgarantie zur kostenlosen Wiederholung bei Bedarf"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Occasional participant notes that 2-day hybrid runs lean heavily toward exam prep",
+          "Higher VAT-exclusive list prices than public adult-education institutes"
+        ],
+        "de": [
+          "Einzelne Rückmeldungen wünschen sich im Hybridformat noch mehr Praxisübungen neben der Prüfung",
+          "Höhere Listenpreise exkl. MwSt. als öffentlich subventionierte Bildungsträger"
+        ]
+      }
+    }
+  },
+  {
+    "id": "next-level-consulting",
+    "name": "next level consulting",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT",
+      "DE",
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2000,
+    "foundedLabel": "2000",
+    "website": "https://www.nextlevelconsulting.com",
+    "address": "Floridsdorfer Hauptstraße 1, 1210 Wien, Austria",
+    "phone": "+43 1 478 0660-0",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "Scrum Advanced",
+      "Agile Project Management"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Corporate & open training quotes on request; also delivered via WIFI Wien partner schedule (approx. EUR 1,650)",
+      "de": "Preise für Firmentrainings und offene Kurse auf Anfrage; Partnerdurchführung auch über WIFI Wien (ca. 1.650 EUR)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and PSPO I certifications are permanently valid without renewal fees",
+      "de": "Scrum.org-Zertifikate (PSM I / PSPO I) bleiben lebenslang gültig"
+    },
+    "summary": {
+      "en": "Vienna-headquartered project and agile transformation specialist active across Austria, Germany, and Switzerland, delivering Scrum.org PSM I, PSPO I, and Scrum Advanced both directly and as WIFI Wien's training partner.",
+      "de": "Wiener Spezialberatung für Projekt- und Transformationsmanagement mit Aktivitäten in AT, DE und CH. Bietet PSM I, PSPO I und Scrum Advanced direkt sowie als Trainingspartner des WIFI Wien an."
+    },
+    "highlights": {
+      "en": [
+        "Experienced DACH project-management house partnering directly with WIFI Wien on Scrum.org tracks",
+        "Bridges classic IPMA/PMI corporate governance with empirical Scrum delivery",
+        "Bespoke corporate academies across Vienna, Munich, and Zurich"
+      ],
+      "de": [
+        "Renommierter PM-Spezialist und offizieller Scrum-Partner beim WIFI Wien",
+        "Verbindet klassische Projektkultur (IPMA/PMI) praxisnah mit Scrum.org",
+        "Maßgeschneiderte Firmenakademien in Österreich, Deutschland und der Schweiz"
+      ]
+    },
+    "bestFor": {
+      "en": "Austrian and DACH organisations shifting from waterfall PMOs toward hybrid or Scrum delivery.",
+      "de": "Unternehmen in Österreich und der DACH-Region im Übergang von klassischen PMOs zu agilen oder hybriden Modellen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=next+level+consulting+Wien+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Enterprise consultancy without a standalone Trustpilot or public course-aggregator score.",
+          "de": "Unternehmensberatung ohne Trustpilot-Profil oder aggregierten Google-Kurs-Score."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Practical Austrian corporate PM experience trusted by WIFI Wien cohorts",
+          "Realistic handling of hybrid classical-agile enterprise constraints"
+        ],
+        "de": [
+          "Langjährige Konzern- und PM-Praxis in Österreich, bewährt auch in WIFI-Kursen",
+          "Realistischer Umgang mit hybriden Rahmenbedingungen in Unternehmen"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Direct website focuses on B2B quotes rather than instant open-seat cart checkout",
+          "Smaller public self-pay calendar than consumer academies"
+        ],
+        "de": [
+          "Direktbuchung auf der Website läuft meist über individuelle Anfrage statt Warenkorb",
+          "Weniger öffentliche Einzeltermine direkt abseits von Partnerplattformen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tuv-austria-akademie",
+    "name": "TÜV AUSTRIA AKADEMIE GMBH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1989,
+    "foundedLabel": "1989",
+    "website": "https://www.tuv-akademie.at",
+    "address": "TÜV AUSTRIA-Platz 1, 2345 Brunn am Gebirge, Austria",
+    "phone": "+43 5 0454-8000",
+    "certifications": [
+      "Professional Scrum Master & Product Owner (ISO/IEC 17024)",
+      "Agile Coach / Digital Excellence Practitioner (TÜV AUSTRIA)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Seminar & certification fees published per track in EUR excl. VAT on tuv-akademie.at",
+      "de": "Seminar- und Prüfungsgebühren je Lehrgang exkl. USt. auf tuv-akademie.at ausgeschrieben"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "TÜV AUSTRIA ISO/IEC 17024 person certificates require periodic renewal every 3 years",
+      "de": "Personenzertifikate der TÜV AUSTRIA nach ISO/IEC 17024 erfordern alle 3 Jahre eine Rezertifizierung"
+    },
+    "summary": {
+      "en": "Austrian technical-academy arm in Brunn am Gebirge near Vienna issuing accredited EN ISO/IEC 17024 certificates for Professional Scrum Master & Product Owner and Agile Coach roles.",
+      "de": "Bildungsinstitut der TÜV AUSTRIA-Gruppe südlich von Wien (Brunn am Gebirge) mit akkreditierten EN-ISO/IEC-17024-Personenzertifikaten für Professional Scrum Master & Product Owner sowie Agile Coaching."
+    },
+    "highlights": {
+      "en": [
+        "Accredited EN ISO/IEC 17024 certification body headquartered just south of Vienna",
+        "Combines Scrum Master & Product Owner principles with Austrian quality/compliance standards",
+        "Broad B2B training portfolio spanning leadership, digital excellence, and engineering"
+      ],
+      "de": [
+        "Akkreditierte Personenzertifizierungsstelle nach EN ISO/IEC 17024 bei Wien",
+        "Verbindet Scrum Master & Product Owner mit österreichischen Qualitätsstandards",
+        "Breites Weiterbildungsangebot von Agilität bis Qualitäts- und Technikmanagement"
+      ]
+    },
+    "bestFor": {
+      "en": "Austrian industrial, engineering, and regulated firms valuing an ISO/IEC 17024 TÜV AUSTRIA credential.",
+      "de": "Industrie-, Technik- und Qualitätsunternehmen in Österreich, die ein ISO/IEC-17024-Zertifikat der TÜV AUSTRIA suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=T%C3%9CV+AUSTRIA+Akademie+Brunn+am+Gebirge+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Campus Google listings sit within the wider TÜV AUSTRIA campus; no Trustpilot profile.",
+          "de": "Google-Einträge beziehen sich meist auf den gesamten TÜV-AUSTRIA-Campus; kein Trustpilot-Profil."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High institutional credibility with Austrian industrial HR and quality managers",
+          "Rigorous ISO/IEC 17024 examination procedure"
+        ],
+        "de": [
+          "Hohe Seriosität bei österreichischen Industrie- und Qualitätsabteilungen",
+          "Klare, akkreditierte Prüfungsabwicklung nach ISO/IEC 17024"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Three-year ISO recertification cycle adds ongoing renewal cost and effort",
+          "Less internationally portable in tech startups than Scrum.org PSM I or Scrum Alliance CSM"
+        ],
+        "de": [
+          "Dreijährige Rezertifizierungspflicht bringt laufenden Zeit- und Kostenaufwand",
+          "In der internationalen Tech-Szene weniger verbreitet als Scrum.org oder Scrum Alliance"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tectrain",
+    "name": "tecTrain GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2015,
+    "foundedLabel": "2015",
+    "website": "https://www.tectrain.at",
+    "address": "Rinnböckstraße 3, Stiege I, 1030 Wien, Austria",
+    "phone": "+43 50 4510-0",
+    "certifications": [
+      "EXIN Agile Scrum Foundation",
+      "EXIN Agile Scrum Master",
+      "EXIN Agile Scrum Product Owner"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "EXIN Agile Scrum Foundation EUR 1,190 net; Scrum Master / Product Owner EUR 1,305–1,450 net (+ EUR 360 exam); Bundles EUR 2,190 net",
+      "de": "EXIN Agile Scrum Foundation 1.190 EUR netto; Scrum Master / Product Owner 1.305–1.450 EUR netto (+ 360 EUR Prüfung); Kombi-Bundle 2.190 EUR netto"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "FFG Skills Schecks 2026",
+      "Ö-Cert",
+      "CertNÖ"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "EXIN Agile Scrum certifications never expire and charge no renewal fee",
+      "de": "EXIN Agile Scrum-Zertifikate gelten lebenslang ohne Verlängerungsgebühr"
+    },
+    "summary": {
+      "en": "Austrian IT and project management specialist (4.8/5 across 39 Google reviews) operating training centres and authorised Pearson VUE/PSI/Kryterion/Certiport test labs in Vienna, Graz, and Linz for EXIN Agile Scrum tracks.",
+      "de": "Österreichischer IT- und Management-Anbieter (4,8 Sterne aus 39 Google-Rezensionen) mit Standorten sowie eigenen Testzentren in Wien, Graz und Linz für alle EXIN-Agile-Scrum-Zertifizierungen."
+    },
+    "highlights": {
+      "en": [
+        "Transparent pricing for EXIN Foundation, Master, Product Owner, and EUR 2,190 bundles",
+        "Ö-Cert & CertNÖ accredited, supporting 50% FFG Skills Schecks co-funding for companies",
+        "Authorised on-site exam test centres in Vienna and Graz plus Wissensgarantie"
+      ],
+      "de": [
+        "Klare Preise für EXIN Foundation, Master, Product Owner und Kombi-Bundles (2.190 EUR)",
+        "Ö-Cert- und CertNÖ-zertifiziert inkl. Beratung zu 50-%-FFG-Skills-Schecks",
+        "Eigene Testzentren vor Ort in Wien und Graz sowie Wissensgarantie"
+      ]
+    },
+    "bestFor": {
+      "en": "Austrian SMEs and IT teams using Skills Schecks or wanting one-stop EXIN Scrum training plus on-site testing.",
+      "de": "Österreichische KMU und IT-Teams, die Skills Schecks nutzen oder Training plus Prüfung vor Ort wünschen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=tecTrain+GmbH+Wien+Bewertungen",
+        "score": 4.8,
+        "count": "39",
+        "note": {
+          "en": "Google Business rating (4.8 across 39 reviews) for Vienna headquarters.",
+          "de": "Google-Bewertung am Wiener Standort (4,8 aus 39 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Fast grant advisory support and smooth exam administration in in-house test centres",
+          "Guaranteed course dates across Vienna, Graz, Linz, and live virtual classrooms"
+        ],
+        "de": [
+          "Hilfsbereite Förderberatung und reibungsloser Prüfungsablauf im eigenen Testcenter",
+          "Garantierte Durchführungstermine in Wien, Graz, Linz und virtuell"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "EXIN exam fees (EUR 360) sit outside headline single-course net prices",
+          "Uses EXIN Scrum tracks rather than Scrum.org PSM assessments"
+        ],
+        "de": [
+          "Die EXIN-Prüfungsgebühr (360 EUR) kommt bei Einzelbuchungen zum Nettopreis hinzu",
+          "Fokus liegt auf EXIN-Zertifikaten statt Scrum.org"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mpirics",
+    "name": "MPIRICS (Product Leaders Consulting GmbH)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT",
+      "DE",
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2006,
+    "foundedLabel": "2006",
+    "website": "https://www.mpirics.com",
+    "address": "Landstraße 66, 4020 Linz, Austria",
+    "phone": "+43 720 720880",
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance A-CSM",
+      "Scrum Alliance CSPO",
+      "Scrum Alliance A-CSPO",
+      "Scrum Alliance CSD",
+      "Scrum Alliance CAL-1"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM EUR 1,450 net; CSPO EUR 1,300–1,450 net; A-CSM & A-CSPO EUR 1,950 net; CAL-1 EUR 1,450–2,150 net",
+      "de": "CSM 1.450 EUR netto; CSPO 1.300–1.450 EUR netto; A-CSM & A-CSPO 1.950 EUR netto; CAL-1 1.450–2.150 EUR netto"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require renewal every 2 years with SEUs and fee",
+      "de": "Scrum-Alliance-Zertifikate werden alle 2 Jahre mit SEUs verlängert"
+    },
+    "summary": {
+      "en": "Linz-headquartered Scrum Alliance specialist (Product Leaders Consulting GmbH, founded 2006) delivering the full official CST path across CSM, A-CSM, CSPO, A-CSPO, CSD, and CAL-1 at competitive Austrian rates.",
+      "de": "Linzer Scrum-Alliance-Spezialist (Product Leaders Consulting GmbH, seit 2006) mit durchgängigem CST-Angebot für CSM, A-CSM, CSPO, A-CSPO, CSD und CAL-1 zu sehr wettbewerbsfähigen Nettopreisen."
+    },
+    "highlights": {
+      "en": [
+        "One of Austria's most complete official Scrum Alliance ladders including CSD and CAL-1",
+        "Transparent net pricing starting from EUR 1,300–1,450 for CSPO and CSM",
+        "Serves Linz, Vienna, and German-speaking DACH online cohorts in German and English"
+      ],
+      "de": [
+        "Eines der vollständigsten Scrum-Alliance-Programme Österreichs bis zu CSD und CAL-1",
+        "Transparente Nettopreise bereits ab 1.300–1.450 EUR für CSPO bzw. CSM",
+        "Kurse in Linz, Wien und online auf Deutsch und Englisch"
+      ]
+    },
+    "bestFor": {
+      "en": "Scrum Masters, Product Owners, Developers, and Agile Leaders pursuing official Scrum Alliance CST certifications.",
+      "de": "Scrum Master, Product Owner und Führungskräfte mit Ziel offizielle Scrum-Alliance-Zertifizierung."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=MPIRICS+Product+Leaders+Consulting+Linz+Bewertungen",
+        "score": 5.0,
+        "count": "7",
+        "note": {
+          "en": "Google rating (5.0 across 7 reviews) on Product Leaders Consulting GmbH Linz profile.",
+          "de": "Google-Bewertung (5,0 aus 7 Rezensionen) auf dem Profil der Product Leaders Consulting GmbH in Linz."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Rare availability of Certified Scrum Developer (CSD) and CAL-1 in Austria",
+          "Sharp CSM/CSPO value compared with bigger German Scrum Alliance boutiques"
+        ],
+        "de": [
+          "Seltene Kurse wie Certified Scrum Developer (CSD) und CAL-1 direkt in Österreich",
+          "Sehr gutes Preis-Leistungs-Verhältnis für offizielle CST-Kurse"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Small public Google review sample (7 ratings) compared with mass academies",
+          "No Scrum.org PSM track or public AZAV/WAFF subsidy integration"
+        ],
+        "de": [
+          "Kleine öffentliche Google-Bewertungszahl (7 Rezensionen)",
+          "Kein Scrum.org-Angebot und keine Einbindung öffentlicher Gutscheine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-experts",
+    "name": "Agile Experts e.U.",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2013,
+    "foundedLabel": "2013",
+    "website": "https://agileexperts.at",
+    "address": "Joseph-Lister-Gasse 31C/9, 1130 Wien, Austria",
+    "phone": "+43 1 305 50 15",
+    "certifications": [
+      "Scrum Alliance CSM / CSPO / A-CSM",
+      "Kanban University KSD / KSI (KMP)",
+      "Management 3.0",
+      "Flight Levels"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Kanban KSD/KSI & Management 3.0 EUR 1,050; Agility in Leadership EUR 1,500; Scrum classes on corporate/upcoming request",
+      "de": "Kanban KSD/KSI & Management 3.0 ab 1.050 EUR; Agility in Leadership 1.500 EUR; Scrum-Klassen auf Anfrage bzw. inhouse"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; Kanban University KMP tracks have no annual fee",
+      "de": "Scrum Alliance verlängert alle 2 Jahre; Kanban-University-Zertifikate laufen ohne Jahresgebühr"
+    },
+    "summary": {
+      "en": "Vienna boutique consultancy led by accredited Kanban and Flight Levels trainer Mike Leber (registered 2013), offering live-online and on-site Kanban University, Management 3.0, and Scrum Alliance courses.",
+      "de": "Wiener Boutique-Akademie um Kanban- und Flight-Levels-Trainer Mike Leber (seit 2013) mit Kursen zu Kanban University (KMP), Management 3.0 und Scrum Alliance."
+    },
+    "highlights": {
+      "en": [
+        "Led by early Austrian Kanban University AKT trainer integrating Flight Levels",
+        "Combines Scrum Alliance classes with KSD/KSI, Management 3.0, and Training from the BACK of the Room",
+        "Offers live online, self-study, and in-house delivery from Vienna"
+      ],
+      "de": [
+        "Geführt von Kanban-Trainer der ersten Stunde (AKT) mit Flight-Levels-Integration",
+        "Verbindet Scrum Alliance mit Kanban KSD/KSI, Management 3.0 und moderner Didaktik",
+        "Live online, als Selbststudium oder firmenintern aus Wien buchbar"
+      ]
+    },
+    "bestFor": {
+      "en": "Agile coaches and team leads in Austria expanding beyond textbook Scrum into Kanban Flight Levels and Management 3.0.",
+      "de": "Agile Coaches und Teamleads in Österreich, die Scrum mit Kanban, Flight Levels und Management 3.0 vertiefen wollen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Experts+Wien+Joseph-Lister-Gasse+Bewertungen",
+        "score": 1.0,
+        "count": "1",
+        "note": {
+          "en": "Google Maps reflects a single uncontextualised rating (1 review); no Trustpilot profile exists.",
+          "de": "Auf Google Maps liegt derzeit nur genau eine unkommentierte Einzelbewertung vor; kein Trustpilot-Profil."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High trainer credibility in Kanban, Flight Levels, and interactive brain-friendly training design",
+          "Bilingual German and English facilitation for international teams in Vienna"
+        ],
+        "de": [
+          "Hohe Trainer-Expertise zu Kanban, Flight Levels und interaktiver Didaktik",
+          "Durchführung flexibel auf Deutsch oder Englisch für internationale Teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Scrum Alliance open dates run less regularly than Kanban and Management 3.0 courses",
+          "Public review volume on Google Maps is negligible (1 rating)"
+        ],
+        "de": [
+          "Offene Scrum-Alliance-Termine erscheinen seltener als Kanban- und Management-3.0-Kurse",
+          "Auf Google ist bisher nur eine einzelne Bewertung vorhanden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "x-sieben",
+    "name": "X SIEBEN Wirtschaftstraining GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AT",
+    "countries": [
+      "AT"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": null,
+    "foundedLabel": "2003 (brand) / 2014 (EdTech launch)",
+    "website": "https://x-sieben.at",
+    "address": "Rochusgasse 6, 1030 Wien, Austria",
+    "phone": "+43 800 700 170",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I",
+      "Scrum Advanced",
+      "Agile Coach (ISO 17024 TÜV)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PSM I / PSPO I Lehrgang EUR 3,314.17; Scrum Advanced EUR 998; Agile Coach ISO 17024 EUR 3,331",
+      "de": "PSM I / PSPO I Lehrgang 3.314,17 EUR; Scrum Advanced 998 EUR; Agile Coach (ISO 17024) 3.331 EUR"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "WAFF",
+      "AMS",
+      "Ö-Cert"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials are lifetime; ISO 17024 Agile Coach requires periodic recertification",
+      "de": "Scrum.org-Abschlüsse gelten unbefristet; ISO-17024-Agile-Coach erfordert regelmäßige Rezertifizierung"
+    },
+    "summary": {
+      "en": "Austrian adult-education institute with headquarters in Lichtenwörth and Vienna seminar centre, offering modular Scrum.org PSM I/PSPO I programmes and ISO 17024 Agile Coach diplomas with WAFF and AMS eligibility.",
+      "de": "Österreichisches Weiterbildungsinstitut (Sitz Lichtenwörth, Seminarstandort Wien-Landstraße) mit modularen Lehrgängen zu Scrum.org PSM I/PSPO I und Agile Coach (ISO 17024) inkl. WAFF- und AMS-Anerkennung."
+    },
+    "highlights": {
+      "en": [
+        "First four hours free-trial participation commitment option before binding enrolment",
+        "Ö-Cert recognised for Austrian AMS and Vienna WAFF training subsidies",
+        "Modular scheduling spanning PSM I/PSPO I, Scrum Advanced, and IPMA/Agile combinations"
+      ],
+      "de": [
+        "Unverbindliches Kennenlernen in den ersten vier Kursstunden vor verbindlicher Teilnahme",
+        "Ö-Cert-zertifiziert für Förderungen wie WAFF und AMS",
+        "Modular kombinierbar von PSM I/PSPO I bis Scrum Advanced und IPMA"
+      ]
+    },
+    "bestFor": {
+      "en": "Austrian jobseekers and career switchers using WAFF or AMS vouchers on longer modular Scrum or Agile Coach programmes.",
+      "de": "Teilnehmende in Wien und Niederösterreich, die WAFF- oder AMS-Förderungen für modulare Lehrgänge nutzen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=X+SIEBEN+Wirtschaftstraining+Wien+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Public feedback primarily sits on ProvenExpert and Austrian training directories; no Trustpilot profile.",
+          "de": "Öffentliche Rückmeldungen finden sich vor allem auf ProvenExpert und Kursportalen; kein Trustpilot."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Flexible module timing and low-risk 4-hour trial window before final commitment",
+          "Personal guidance from founder Dr. Johannes Gasberger's team on WAFF/AMS steps"
+        ],
+        "de": [
+          "Flexible Modulplanung und unverbindliche erste vier Kursstunden",
+          "Persönliche Beratung bei Förderanträgen für WAFF und AMS"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Multi-module PSM I/PSPO I Lehrgang list price (EUR 3,314) is much higher than 2-day bootcamps for unsubsidised buyers",
+          "Corporate/founder history mixes 2003 consulting roots and later EdTech entity dates"
+        ],
+        "de": [
+          "Lehrgangspreis (3.314 EUR) ist ohne Förderung deutlich teurer als kompakte 2-Tages-Seminare",
+          "Webauftritt mischt historische Beratungsdaten seit 2003 mit jüngeren Lehrgangsangeboten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "xebia-switzerland",
+    "name": "Xebia Switzerland AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2006,
+    "foundedLabel": "2006 (as SwissQ)",
+    "website": "https://academy.xebia.com/ch/",
+    "address": "Talstrasse 41, 8001 Zürich, Switzerland",
+    "phone": "+41 43 288 88 55",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "Scrum.org PSPO I",
+      "Scrum.org PSPO-A",
+      "Scrum.org PAL-E",
+      "SAFe 6.0 (SA, POPM, SSM, RTE, LPM)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Swiss public & corporate training fees quoted in live course calendar / on request (first exam attempt included on SAFe)",
+      "de": "Schweizer Kurspreise für öffentliche und Firmentrainings im Buchungskalender bzw. auf Anfrage"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials are lifetime; SAFe 6.0 credentials require annual renewal",
+      "de": "Scrum.org-Zertifikate gelten lebenslang; SAFe 6.0 erfordert eine jährliche Verlängerung"
+    },
+    "summary": {
+      "en": "Zurich agile engineering and quality consultancy formerly known as SwissQ Consulting AG (4.6/5 across 15 Google reviews), running public and in-company Scrum.org, SAFe 6.0, and ICAgile coaching tracks.",
+      "de": "Zürcher Agile- und Qualitätsberatung (ehemals SwissQ Consulting AG, 4,6 Sterne aus 15 Google-Bewertungen) mit breitem Angebot an Scrum.org-, SAFe-6.0- und ICAgile-Zertifizierungen."
+    },
+    "highlights": {
+      "en": [
+        "Deep Swiss heritage since 2006 (SwissQ) integrated into global Xebia Academy network",
+        "Covers advanced Scrum.org tracks (PSM II, PSPO-A, PAL-E) and full SAFe 6.0 portfolio",
+        "Strong integration with software testing, DevOps, and technical engineering practices"
+      ],
+      "de": [
+        "Seit 2006 in der Schweiz verankert (ehemals SwissQ), heute Teil der Xebia Academy",
+        "Umfasst fortgeschrittene Scrum.org-Kurse (PSM II, PSPO-A, PAL-E) und SAFe 6.0",
+        "Enge Verzahnung mit DevOps, Agile Testing (ISTQB) und Engineering-Praxis"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss software and IT organisations combining Scrum.org/SAFe certifications with modern engineering culture.",
+      "de": "Schweizer Software- und IT-Organisationen, die Scrum.org oder SAFe mit moderner Engineering-Praxis verbinden."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Xebia+Switzerland+Z%C3%BCrich+Talstrasse+Bewertungen",
+        "score": 4.6,
+        "count": "15",
+        "note": {
+          "en": "Zurich office Google Business rating (4.6 across 15 reviews).",
+          "de": "Google-Bewertung des Zürcher Standorts (4,6 aus 15 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Practitioner instructors actively coaching Swiss banks, insurers, and tech firms",
+          "Advanced Scrum.org and ICAgile coaching offerings beyond entry level"
+        ],
+        "de": [
+          "Trainer:innen mit aktiver Beratungserfahrung bei Schweizer Banken und Tech-Firmen",
+          "Starkes Angebot auch jenseits der Grundlagen (PSM II, PAL-E, ICP-ACC)"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Transparent CHF prices require selecting individual scheduled dates or inquiry",
+          "Many SAFe tracks are oriented toward company in-house bookings"
+        ],
+        "de": [
+          "Konkrete CHF-Preise werden teils erst bei Terminauswahl bzw. auf Anfrage sichtbar",
+          "Viele SAFe-Kurse sind primär auf Firmen-Inhouse-Formate ausgerichtet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wiss",
+    "name": "WISS Schulen für Wirtschaft Informatik Immobilien AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1982,
+    "foundedLabel": "1982",
+    "website": "https://www.wiss.ch",
+    "address": "Hohlstrasse 535, 8048 Zürich, Switzerland",
+    "phone": "+41 58 404 42 00",
+    "certifications": [
+      "Dipl. Head of Agile Projectmanagement NDS HF"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "NDS HF Agile Projectmanagement diploma CHF 10,500 tuition + CHF 2,400 diploma exam fee",
+      "de": "Lehrgang Dipl. Head of Agile Projectmanagement NDS HF CHF 10'500 + Prüfungsgebühr CHF 2'400"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Swiss Higher Vocational Diploma (NDS HF) is a permanent federal-recognised academic/vocational title",
+      "de": "Das Nachdiplomstudium (NDS HF) verleiht einen lebenslang gültigen geschützten Titel"
+    },
+    "summary": {
+      "en": "Swiss higher-education specialist founded in 1982 (Zurich, Bern, St. Gallen) delivering a multi-semester federal-recognised Postgraduate Diploma (NDS HF) in Agile Project Management.",
+      "de": "Schweizer Fachschule für Wirtschaft und Informatik (seit 1982) mit dem anerkannten Nachdiplomstudium Dipl. Head of Agile Projectmanagement NDS HF in Zürich, Bern und St. Gallen."
+    },
+    "highlights": {
+      "en": [
+        "Formal multi-semester Swiss NDS HF postgraduate qualification rather than a 2-day workshop",
+        "Combines agile frameworks, Scrum governance, change leadership, and portfolio work",
+        "Campuses in Zurich, Bern, and St. Gallen suited to working professionals"
+      ],
+      "de": [
+        "Anerkanntes Schweizer Nachdiplomstudium NDS HF statt reiner Kurzzertifizierung",
+        "Verbindet agile Frameworks, Change Leadership und Projektsteuerung berufsbegleitend",
+        "Präsenzstandorte in Zürich, Bern und St. Gallen"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss project leaders wanting a multi-month recognised NDS HF diploma rather than a short multiple-choice exam.",
+      "de": "Schweizer Projektleitende, die einen formal anerkannten NDS-HF-Titel einem Kurztest vorziehen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=WISS+Schulen+Z%C3%BCrich+Hohlstrasse+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Reviews span multiple campuses and apprentice programmes; no Trustpilot score exists.",
+          "de": "Bewertungen verteilen sich auf verschiedene Schulstandorte und Berufslehrgänge; kein Trustpilot."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Recognised Swiss NDS HF diploma respected by Swiss employers and HR departments",
+          "Structured multi-semester learning alongside a regular job"
+        ],
+        "de": [
+          "Stark anerkannter Schweizer NDS-HF-Abschluss auf dem heimischen Arbeitsmarkt",
+          "Berufsbegleitend studierbare Struktur über mehrere Monate"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "High commitment in time and cost (CHF 12,900 total) compared with 2-day Scrum.org classes",
+          "NDS HF titles carry less recognition outside Switzerland than international badges"
+        ],
+        "de": [
+          "Hoher Zeit- und Kostenaufwand (CHF 12'900 gesamt) gegenüber zweitägigen Scrum-Kursen",
+          "Außerhalb der Schweiz weniger bekannt als internationale Zertifikate wie PSM"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sgo-business-school",
+    "name": "SGO Business School AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1967,
+    "foundedLabel": "1967",
+    "website": "https://www.sgo.ch",
+    "address": "Flughofstrasse 50, 8152 Glattbrugg, Switzerland",
+    "phone": "+41 44 809 11 44",
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM II",
+      "SAFe 6.0 Leading SAFe",
+      "eduQua certified"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PSM I CHF 2,250–2,500 (incl. exam); PSM II CHF 2,600; Leading SAFe 6 CHF 1,800",
+      "de": "PSM I CHF 2'250–2'500 (inkl. Prüfung); PSM II CHF 2'600; Leading SAFe 6 CHF 1'800"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I/II remain valid permanently; SAFe 6.0 requires annual Scaled Agile renewal",
+      "de": "Scrum.org PSM I/II gelten unbefristet; SAFe 6.0 muss jährlich verlängert werden"
+    },
+    "summary": {
+      "en": "Swiss organisational and project-management specialist near Zurich Airport (4.6/5 across 56 Google reviews, eduQua-certified), delivering Scrum.org PSM I/II (with Digicomp) and Leading SAFe 6.",
+      "de": "Traditionsreiche Schweizer Business School für Organisation und Projektmanagement bei Zürich (4,6 Sterne aus 56 Google-Bewertungen, eduQua-zertifiziert) mit PSM I/II und Leading SAFe 6."
+    },
+    "highlights": {
+      "en": [
+        "Swiss eduQua-certified business school with roots dating back to 1967",
+        "Includes official Scrum.org exam attempt in PSM I/II and Leading SAFe pricing",
+        "Convenient Glattbrugg/Zurich Airport location plus member discounts"
+      ],
+      "de": [
+        "eduQua-zertifizierte Schweizer Fachschule mit Tradition seit 1967",
+        "Offizielle Prüfungsgebühr bei PSM I/II und Leading SAFe bereits inklusive",
+        "Gute Erreichbarkeit am Flughafen Zürich in Glattbrugg"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss project and organisation professionals embedding Scrum or SAFe into broader corporate governance.",
+      "de": "Projekt- und Organisationsspezialist:innen in der Schweiz mit Fokus auf fundierte Methodik."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=SGO+Business+School+Glattbrugg+Bewertungen",
+        "score": 4.6,
+        "count": "56",
+        "note": {
+          "en": "Google Business rating (4.6 across 56 reviews) for Glattbrugg campus.",
+          "de": "Google-Bewertung am Standort Glattbrugg (4,6 aus 56 Rezensionen)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Clear organisational design and change perspective beyond textbook Scrum events",
+          "Solid 4.6/5 Google satisfaction backed by eduQua quality audits"
+        ],
+        "de": [
+          "Fundierte Einordnung in Unternehmens- und Projektorganisation",
+          "Gute Google-Zufriedenheit (4,6) und eduQua-Qualitätssiegel"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Course prices follow high Swiss market norms (CHF 1,800–2,600)",
+          "Courses are delivered in German only"
+        ],
+        "de": [
+          "Typisch hohes Schweizer Preisniveau (CHF 1'800 bis 2'600)",
+          "Unterrichtssprache ausschließlich Deutsch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bwi",
+    "name": "Beratungs- und Weiterbildungsinstitut BWI AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1929,
+    "foundedLabel": "1929 (ETH BWI origins; AG 2014)",
+    "website": "https://www.bwi.ch",
+    "address": "Helenastrasse 3, 8008 Zürich, Switzerland",
+    "phone": "+41 44 360 57 57",
+    "certifications": [
+      "Agile Project Management with Scrum",
+      "CAS Projektmanagement – Change und Transformation (partner)",
+      "eduQua certified"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Agile Project Management with Scrum (2d) CHF 1,900; partner CAS Projektmanagement (incl. Scrum Master & IPMA D) CHF 9,500",
+      "de": "Agiles Projektmanagement mit Scrum (2 Tage) CHF 1'900; Partner-CAS Projektmanagement (inkl. Scrum Master & IPMA D) CHF 9'500"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Workshop certificates are permanent; optional Scrum Master / IPMA D exams follow each issuing body",
+      "de": "Seminarbestätigungen laufen unbefristet; optionale Drittzertifikate folgen dem jeweiligen Verband"
+    },
+    "summary": {
+      "en": "Zurich management institute tracing back to ETH Zurich's 1929 industrial-engineering institute, offering 2-day Scrum workshops (CHF 1,900) alongside a CAS programme with FH Graubünden including Scrum Master certification.",
+      "de": "Zürcher Management-Institut mit Wurzeln am BWI der ETH Zürich (1929), bekannt für kompakte 2-Tage-Scrum-Seminare (CHF 1'900) sowie den Partner-CAS mit der FH Graubünden inkl. Scrum-Master-Abschluss."
+    },
+    "highlights": {
+      "en": [
+        "Swiss eduQua-certified institute rooted in ETH Zurich management history since 1929",
+        "Clear CHF 1,900 2-day workshop bridging classic and agile project practices",
+        "Academic CAS pathway with FH Graubünden bundling Scrum Master and IPMA Level D"
+      ],
+      "de": [
+        "eduQua-zertifiziertes Institut mit langer Schweizer Tradition seit 1929",
+        "Kompaktes Zweitages-Seminar zu CHF 1'900 für praxisorientierte Projektleitung",
+        "Hochschul-CAS gemeinsam mit der FH Graubünden inkl. Scrum Master und IPMA Level D"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss managers transitioning between classic IPMA project leadership and agile/hybrid Scrum methods.",
+      "de": "Schweizer Führungskräfte und Projektleitende zwischen klassischem IPMA-PM und agilem Scrum."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=BWI+Z%C3%BCrich+Helenastrasse+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "B2B Swiss institute without an active Trustpilot profile or public Google rating cluster.",
+          "de": "Schweizer Fachinstitut ohne Trustpilot-Profil oder größere Google-Bewertungszahl."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Mature management pedagogy focused on Swiss corporate realities and change work",
+          "Bridge to accredited university CAS credits via FH Graubünden"
+        ],
+        "de": [
+          "Praxisnahe Management-Didaktik mit Blick auf Führung und Veränderung",
+          "Direkter Anschluss an einen Hochschul-CAS der FH Graubünden"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Short CHF 1,900 seminar focuses on agile application rather than Scrum.org PSM testing",
+          "Smaller agile-only catalogue than dedicated agile consultancies"
+        ],
+        "de": [
+          "Im 2-Tage-Seminar steht die Anwendung statt einer externen Scrum.org-Prüfung im Fokus",
+          "Kleineres Agilitäts-Portfolio als reine Agile-Spezialisten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kegon-schweiz",
+    "name": "KEGON Schweiz GmbH",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2017,
+    "foundedLabel": "2017",
+    "website": "https://www.kegon.ch",
+    "address": "Buchmattweg 5, 8057 Zürich, Switzerland",
+    "phone": "+41 43 543 22 60",
+    "certifications": [
+      "SAFe 6.0 Leading SAFe",
+      "SAFe 6.0 SSM",
+      "SAFe 6.0 RTE",
+      "SAFe 6.0 SPC",
+      "Scrum.org PSPO-AI"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Leading SAFe / SAFe SSM CHF 1,350–1,450; PSPO-AI CHF 2,490; Implementing SAFe (SPC) CHF 2,845–2,995",
+      "de": "Leading SAFe / SAFe SSM CHF 1'350–1'450; PSPO-AI CHF 2'490; Implementing SAFe (SPC) CHF 2'845–2'995"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials are permanent; SAFe 6.0 requires annual renewal with Scaled Agile",
+      "de": "Scrum.org-Zertifikate gelten dauerhaft; SAFe 6.0 erfordert eine jährliche Verlängerung"
+    },
+    "summary": {
+      "en": "Zurich-based Swiss subsidiary of the DACH SAFe Platinum SPCT consultancy KEGON, delivering open CHF-priced SAFe 6.0 Scrum Master, SPC, and AI-enabled Scrum.org Product Owner courses.",
+      "de": "Zürcher Tochtergesellschaft des SAFe-Platinum-Partners KEGON mit offenen Schweizer Terminen für SAFe Scrum Master, SPC und das KI-Training Scrum.org PSPO-AI."
+    },
+    "highlights": {
+      "en": [
+        "Swiss local entity pricing SAFe SSM & Leading SAFe competitively at CHF 1,350–1,450",
+        "Includes advanced Implementing SAFe (SPC) and Scrum.org PSPO-AI tracks",
+        "Backed by cross-border DACH SPCT trainer capacity"
+      ],
+      "de": [
+        "Wettbewerbsfähige Schweizer Preise für SAFe SSM & Leading SAFe ab CHF 1'350",
+        "Umfasst auch SPC-Ausbildungen und das neue Scrum.org-Modul PSPO-AI",
+        "Direkter Zugriff auf DACH-weiten SPCT-Trainerpool"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss enterprise agile release trains and Product Owners looking for local SAFe 6.0 or AI Scrum training.",
+      "de": "Schweizer Unternehmensteams und Product Owner mit Bedarf an SAFe 6.0 oder KI-gestütztem Product Ownership."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=KEGON+Schweiz+Z%C3%BCrich+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile or Google public review sample available for KEGON Schweiz.",
+          "de": "Kein Trustpilot-Profil und keine ausreichende Google-Bewertungszahl für den Schweizer Standort."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Lower open CHF rates on 2-day SAFe courses than several Zurich generalists",
+          "High depth across multi-team SAFe ART orchestration"
+        ],
+        "de": [
+          "Günstigere CHF-Preise für zweitägige SAFe-Kurse als manche großen Generalisten",
+          "Hohe Spezialisierung auf unternehmensweite SAFe-Skalierung"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Limited beginner non-scaled Scrum courses compared with Digicomp",
+          "No public Swiss funding schemes applicable to short courses"
+        ],
+        "de": [
+          "Weniger Basiskurse für klassisches Einzelteam-Scrum als bei breiten Akademien",
+          "Keine öffentlichen Schweizer Kurssubventionen anwendbar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "zhaw-sml",
+    "name": "ZHAW School of Management and Law",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de"
+    ],
+    "foundedYear": 1968,
+    "foundedLabel": "1968 (HWV Winterthur)",
+    "website": "https://www.zhaw.ch/de/sml",
+    "address": "Theaterstrasse 15b, 8401 Winterthur, Switzerland",
+    "phone": "+41 58 934 79 79",
+    "certifications": [
+      "CAS Agiles IT-Projektmanagement (12 ECTS)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CAS Agiles IT-Projektmanagement (12 ECTS) CHF 8,340 total tuition",
+      "de": "CAS Agiles IT-Projektmanagement (12 ECTS) CHF 8'340 Studiengebühr"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "University Certificate of Advanced Studies (12 ECTS) carries permanent academic credit",
+      "de": "Der Hochschulabschluss CAS (12 ECTS) gilt dauerhaft ohne Verlängerung"
+    },
+    "summary": {
+      "en": "Public Swiss university of applied sciences in Winterthur offering an academic 12-ECTS Certificate of Advanced Studies (CAS) in Agile IT Project Management covering Scrum, scaling, and hybrid governance.",
+      "de": "Staatliche Zürcher Fachhochschule in Winterthur mit dem akademischen Weiterbildungslehrgang CAS Agiles IT-Projektmanagement (12 ECTS) zu Scrum, Skalierung und hybrider Führung."
+    },
+    "highlights": {
+      "en": [
+        "12 ECTS university credits transferable toward Swiss MAS/EMBA master degrees",
+        "Blends Scrum, scaling frameworks, agile contracting, and organisational design",
+        "Rigorous public-university faculty plus seasoned Swiss agile practitioners"
+      ],
+      "de": [
+        "12 ECTS-Hochschulpunkte, anrechenbar auf weiterführende MAS-Programme",
+        "Verbindet Scrum und Skalierung mit Vertragsrecht, Führung und Organisationsdesign",
+        "Kombination aus Hochschuldozierenden und Schweizer Praxisexpert:innen"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss graduates and IT project managers seeking formal 12-ECTS university continuing education rather than quick test prep.",
+      "de": "Projektleitende und Hochschulabsolvent:innen in der Schweiz, die ein anerkanntes 12-ECTS-CAS-Zertifikat suchen."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ZHAW+School+of+Management+and+Law+Winterthur+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Public university department; ratings reflect campus life overall rather than specific CAS cohorts.",
+          "de": "Öffentliche Fachhochschule ohne separates Kurs-Bewertungsprofil für den CAS."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Academic rigour and transferability into Swiss MAS postgraduate degrees",
+          "Covers legal, procurement, and organisational topics often skipped in 2-day courses"
+        ],
+        "de": [
+          "Akademisches Niveau und direkte Anrechenbarkeit in einen MAS",
+          "Behandelt auch agiles Vertragsrecht und Governance jenseits von 2-Tage-Kursen"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Multi-month semester schedule and CHF 8,340 fee exceed short Scrum certificate timelines",
+          "Requires higher-education admission or practitioner dossier check"
+        ],
+        "de": [
+          "Mehrmonatige Studiendauer und CHF 8'340 Kosten deutlich über kurzen Scrum-Workshops",
+          "Erfordert Hochschulabschluss oder Aufnahme sur Dossier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "flow-sphere",
+    "name": "Flow Sphere AG",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CH",
+    "countries": [
+      "CH"
+    ],
+    "languages": [
+      "de",
+      "en"
+    ],
+    "foundedYear": 2017,
+    "foundedLabel": "2017",
+    "website": "https://www.flowsphere.ch",
+    "address": "Parkweg 1, 5443 Niederrohrdorf, Switzerland",
+    "phone": "+41 56 496 15 15",
+    "certifications": [
+      "SAFe 6.0 SSM",
+      "SAFe 6.0 POPM",
+      "SAFe 6.0 RTE",
+      "SAFe 6.0 SPC",
+      "Scrum & Kanban Flight Levels"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "SAFe Scrum Master / POPM CHF 1,450 excl. VAT; Release Train Engineer CHF 2,695; Implementing SAFe (SPC) CHF 2,995",
+      "de": "SAFe Scrum Master / POPM CHF 1'450 exkl. MWST; RTE CHF 2'695; Implementing SAFe (SPC) CHF 2'995"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "SAFe 6.0 certifications renew annually via Scaled Agile after the first included year",
+      "de": "SAFe-6.0-Zertifizierungen werden nach dem ersten Jahr jährlich bei Scaled Agile verlängert"
+    },
+    "summary": {
+      "en": "Swiss SAFe Platinum SPCT consultancy based in Aargau (founded by Switzerland's first SPCT, Sacha Czudek), delivering public Zurich and remote SAFe Scrum Master, POPM, RTE, SPC, and Flight Levels courses.",
+      "de": "Aargauer Business-Agility-Beratung und SAFe Platinum SPCT Partner (gegründet vom ersten Schweizer SPCT Sacha Czudek) mit Kursen zu SAFe Scrum Master, POPM, RTE, SPC und Flight Levels."
+    },
+    "highlights": {
+      "en": [
+        "Led by Switzerland's first SAFe Practice Consultant Trainer (SPCT) with 870+ classes taught",
+        "Clear CHF 1,450 pricing for SAFe Scrum Master and POPM in Zurich and remote",
+        "Blends Scrum, SAFe scaling, and Kanban Flight Levels across portfolio and team layers"
+      ],
+      "de": [
+        "Geführt vom ersten Schweizer SPCT mit über 870 durchgeführten Trainingsklassen",
+        "Transparente Preise ab CHF 1'450 für SAFe Scrum Master und POPM",
+        "Kombiniert Scrum, SAFe und Kanban Flight Levels vom Team bis zum Portfolio"
+      ]
+    },
+    "bestFor": {
+      "en": "Swiss engineering and transformation teams needing senior SPCT-led SAFe Scrum Master or RTE certification.",
+      "de": "Schweizer Entwicklungs- und Transformationsteams mit Bedarf an SPCT-geführter SAFe- oder RTE-Zertifizierung."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Flow+Sphere+AG+Niederrohrdorf+Bewertungen",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Publishes aggregate Scaled Agile class metrics across 16,000+ attendees; minimal public directory ratings.",
+          "de": "Veröffentlicht interne SAFe-Klassenstatistiken aus über 16'000 Teilnehmenden; kaum öffentliche Portale."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Direct teaching by senior SPCT consultants with real Swiss industry rollout depth",
+          "Sharp CHF pricing for SAFe 6.0 tracks compared with large Zurich academies"
+        ],
+        "de": [
+          "Direkter Unterricht durch erfahrene SPCTs aus Schweizer Großprojekten",
+          "Sehr faire CHF-Preise für offizielle SAFe-6.0-Kurse"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Focuses heavily on SAFe and Flight Levels rather than standalone Scrum.org PSM I exams",
+          "Minimal independent Trustpilot/Google review volume"
+        ],
+        "de": [
+          "Fokus liegt stark auf SAFe und Flight Levels statt auf einzelnen Scrum.org-PSM-Prüfungen",
+          "Kaum unabhängige Bewertungen auf Google oder Trustpilot"
+        ]
+      }
+    }
+  }
+]

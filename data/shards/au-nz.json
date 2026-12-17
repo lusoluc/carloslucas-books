@@ -1,0 +1,1591 @@
+[
+  {
+    "id": "lumify-work",
+    "name": "Lumify Work",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "NZ",
+      "PH"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1992,
+    "foundedLabel": "1992 (DDLS Australia); 1988 (Auldhouse NZ, acquired 2021)",
+    "website": "https://www.lumifywork.com/en-au/",
+    "address": "Level 24, 477 Pitt Street, Sydney NSW 2000, Australia",
+    "phone": "+61 1800 853 276",
+    "phoneNote": {
+      "en": "Australian freephone 1800 853 276; New Zealand enquiries via +64 800 835 835 or Wellington +64 4 439 1772.",
+      "de": "Gebührenfreie australische Rufnummer 1800 853 276; neuseeländische Anfragen unter +64 800 835 835 oder Wellington +64 4 439 1772.",
+      "es": "Teléfono gratuito en Australia 1800 853 276; consultas para Nueva Zelanda en el +64 800 835 835 o Wellington +64 4 439 1772.",
+      "pt": "Linha gratuita na Austrália 1800 853 276; contactos na Nova Zelândia através do +64 800 835 835 ou Wellington +64 4 439 1772.",
+      "lt": "Nemokamas telefono numeris Australijoje 1800 853 276; Naujojoje Zelandijoje galima kreiptis numeriu +64 800 835 835 arba Velingtone +64 4 439 1772."
+    },
+    "certifications": [
+      "AgilePM Foundation",
+      "AgilePM Practitioner",
+      "AgileBA Foundation",
+      "AgileBA Practitioner",
+      "AgilePgM Foundation",
+      "PRINCE2 Agile Foundation",
+      "PRINCE2 Agile Practitioner",
+      "Leading SAFe",
+      "SAFe Scrum Master",
+      "SAFe POPM",
+      "SAFe RTE",
+      "SAFe for Teams",
+      "SAFe DevOps",
+      "SAFe LPM",
+      "SAFe for Architects",
+      "SMC",
+      "SPOC",
+      "ASM",
+      "ASPO"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Australia list prices include 10% GST, with 2-day Scrum Master Certified (SMC) at AUD 1,683 and 3-day AgilePM Foundation at AUD 2,651 (promotional discounts occasionally apply). New Zealand fees exclude 15% GST, spanning NZD 1,460 (Leading SAFe) to NZD 4,250 (PRINCE2 Agile Combined), including exam vouchers.",
+      "de": "Die australischen Listenpreise enthalten 10 % GST, darunter 2 Tage Scrum Master Certified (SMC) für 1.683 AUD und 3 Tage AgilePM Foundation für 2.651 AUD (gelegentliche Sonderaktionen möglich). Neuseeländische Preise verstehen sich zzgl. 15 % GST und reichen von 1.460 NZD (Leading SAFe) bis 4.250 NZD (PRINCE2 Agile Combined) inklusive Prüfungsgebühren.",
+      "es": "Las tarifas en Australia incluyen el 10 % de GST, con Scrum Master Certified (SMC, 2 días) a 1.683 AUD y AgilePM Foundation (3 días) a 2.651 AUD, con promociones puntuales. En Nueva Zelanda los precios no incluyen el 15 % de GST y van de 1.460 NZD (Leading SAFe) a 4.250 NZD (PRINCE2 Agile combinado), con derechos de examen incluidos.",
+      "pt": "Os preços de tabela na Austrália incluem 10% de GST, com o curso Scrum Master Certified (SMC) de 2 dias a 1.683 AUD e AgilePM Foundation de 3 dias a 2.651 AUD, existindo campanhas promocionais pontuais. Na Nova Zelândia os valores excluem 15% de GST e situam-se entre 1.460 NZD (Leading SAFe) e 4.250 NZD (PRINCE2 Agile combinado), incluindo taxas de exame.",
+      "lt": "Kainos Australijoje nurodomos su 10 proc. GST: dviejų dienų SMC kursai kainuoja 1 683 AUD, o trijų dienų „AgilePM Foundation“ – 2 651 AUD (taikomos laikinos nuolaidos). Naujojoje Zelandijoje kainos be 15 proc. GST svyruoja nuo 1 460 NZD („Leading SAFe“) iki 4 250 NZD („PRINCE2 Agile Combined“) su įskaičiuotais egzaminų kuponais."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Skilling Australia's Defence Industry Grants Program (eligible Defence SMEs)",
+      "Australian and New Zealand public-sector agency training contracts"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "SAFe credentials require annual renewal; PeopleCert PRINCE2 Agile and APMG Practitioner awards renew every 3 to 5 years via CPD or re-sitting exams; SCRUMstudy badges follow SCRUMstudy recertification cycles.",
+      "de": "SAFe-Zertifikate müssen jährlich verlängert werden; PeopleCert PRINCE2 Agile und APMG Practitioner erfordern alle 3 bis 5 Jahre eine Erneuerung per CPD oder Prüfung; SCRUMstudy-Abschlüsse unterliegen eigenen Rezertifizierungszyklen.",
+      "es": "Las credenciales de SAFe se renuevan anualmente; las certificaciones de PeopleCert PRINCE2 Agile y APMG Practitioner exigen renovación cada 3 a 5 años mediante CPD o reexamen; SCRUMstudy aplica sus propios ciclos de recertificación.",
+      "pt": "As certificações SAFe exigem renovação anual; os títulos PeopleCert PRINCE2 Agile e APMG Practitioner renovam-se a cada 3 a 5 anos por formação contínua (CPD) ou novo exame; as credenciais SCRUMstudy seguem os ciclos próprios de recertificação.",
+      "lt": "SAFe sertifikatai atnaujinami kasmet; „PeopleCert PRINCE2 Agile“ ir APMG „Practitioner“ kvalifikacijos atnaujinamos kas 3–5 metus pagal tęstinio mokymosi (CPD) arba pakartotinio egzamino tvarką; „SCRUMstudy“ taiko savus atnaujinimo terminus."
+    },
+    "summary": {
+      "en": "Lumify Work (formerly DDLS in Australia and Auldhouse in New Zealand) is Australasia's largest corporate IT and process training group, operating campuses in Sydney, Melbourne, Brisbane, Perth, Canberra, Adelaide, Auckland, Wellington, Christchurch, and Manila. Its agile catalogue spans APMG AgilePM/AgileBA/AgilePgM, PeopleCert PRINCE2 Agile, Scaled Agile (SAFe), and SCRUMstudy credentials delivered in person, virtually via Lumify Anywhere, or in custom private cohorts for government and enterprise teams.",
+      "de": "Lumify Work (ehemals DDLS in Australien und Auldhouse in Neuseeland) ist Australasiens größter gewerblicher Anbieter für IT- und Prozessschulungen mit Standorten in Sydney, Melbourne, Brisbane, Perth, Canberra, Adelaide, Auckland, Wellington, Christchurch und Manila. Das agile Portfolio umfasst APMG AgilePM/AgileBA/AgilePgM, PeopleCert PRINCE2 Agile, SAFe sowie SCRUMstudy im Präsenzunterricht, virtuell über Lumify Anywhere oder in firmeninternen Kursen.",
+      "es": "Lumify Work (antes DDLS en Australia y Auldhouse en Nueva Zelanda) es el mayor grupo de formación corporativa en TI y procesos de Australasia, con sedes en Sídney, Melbourne, Brisbane, Perth, Canberra, Adelaida, Auckland, Wellington, Christchurch y Manila. Su catálogo ágil cubre APMG AgilePM/AgileBA/AgilePgM, PeopleCert PRINCE2 Agile, SAFe y SCRUMstudy en modalidad presencial, virtual mediante Lumify Anywhere o en grupos privados.",
+      "pt": "A Lumify Work (anteriormente DDLS na Austrália e Auldhouse na Nova Zelândia) é o maior grupo de formação empresarial em TI e processos da Australásia, com centros em Sydney, Melbourne, Brisbane, Perth, Camberra, Adelaide, Auckland, Wellington, Christchurch e Manila. A sua oferta ágil abrange APMG AgilePM/AgileBA/AgilePgM, PeopleCert PRINCE2 Agile, SAFe e SCRUMstudy em formato presencial, remoto em direto através do Lumify Anywhere ou em turmas fechadas para empresas e organismos públicos.",
+      "lt": "„Lumify Work“ (buvusi DDLS Australijoje ir „Auldhouse“ Naujojoje Zelandijoje) yra didžiausia Australazijos įmonių IT ir procesų mokymo grupė, turinti mokymo centrus Sidnėjuje, Melburne, Brisbene, Perte, Kanberoje, Adelaidėje, Oklande, Velingtone, Kraistčerče bei Maniloje. Jos judriųjų metodų programos apima APMG „AgilePM“, „AgileBA“, „AgilePgM“, „PeopleCert PRINCE2 Agile“, SAFe ir „SCRUMstudy“ sertifikatus, dėstomus klasėse, per „Lumify Anywhere“ nuotoliu arba privačiose grupėse."
+    },
+    "highlights": {
+      "en": [
+        "Ten physical training centres across Australia, New Zealand, and the Philippines plus hybrid Lumify Anywhere classrooms",
+        "Official accreditation across APMG (AgilePM, AgileBA, AgilePgM), PeopleCert (PRINCE2 Agile), Scaled Agile, and SCRUMstudy",
+        "Exam vouchers included in advertised course prices across AU and NZ schedules",
+        "Long-standing federal, state, and defence delivery through Lumify Group's public-sector practice and Defence Industry grants"
+      ],
+      "de": [
+        "Zehn Schulungszentren in Australien, Neuseeland und den Philippinen sowie hybride Kurse über Lumify Anywhere",
+        "Offizielle Akkreditierungen für APMG (AgilePM, AgileBA, AgilePgM), PeopleCert (PRINCE2 Agile), Scaled Agile und SCRUMstudy",
+        "Prüfungsgebühren bzw. Exam-Voucher in den veröffentlichten Kurspreisen für Australien und Neuseeland enthalten",
+        "Langjährige Zusammenarbeit mit Behörden und dem Verteidigungssektor inklusive Förderprogrammen für Verteidigungs-KMU"
+      ],
+      "es": [
+        "Diez centros físicos en Australia, Nueva Zelanda y Filipinas junto con aulas híbridas Lumify Anywhere",
+        "Acreditación oficial en APMG (AgilePM, AgileBA, AgilePgM), PeopleCert (PRINCE2 Agile), Scaled Agile y SCRUMstudy",
+        "Tasas y vales de examen incluidos en las tarifas publicadas en Australia y Nueva Zelanda",
+        "Amplia trayectoria en contratos con administraciones públicas y pymes del sector de defensa"
+      ],
+      "pt": [
+        "Dez centros de formação físicos na Austrália, Nova Zelândia e Filipinas, aliados às aulas híbridas Lumify Anywhere",
+        "Acreditação oficial em APMG (AgilePM, AgileBA, AgilePgM), PeopleCert (PRINCE2 Agile), Scaled Agile e SCRUMstudy",
+        "Vouchers de exame incluídos nos preços anunciados nos calendários da Austrália e Nova Zelândia",
+        "Experiência consolidada em contratos públicos na Austrália e Nova Zelândia, bem como apoio a PME elegíveis do setor da defesa"
+      ],
+      "lt": [
+        "Dešimt fizinių mokymo centrų Australijoje, Naujojoje Zelandijoje ir Filipinuose bei hibridinės „Lumify Anywhere“ auditorijos",
+        "Oficialios APMG („AgilePM“, „AgileBA“, „AgilePgM“), „PeopleCert“ („PRINCE2 Agile“), „Scaled Agile“ ir „SCRUMstudy“ akreditacijos",
+        "Egzaminų kuponai įtraukti į nurodytas Australijos ir Naujosios Zelandijos kursų kainas",
+        "Ilgalaikė patirtis dirbant su Australijos ir Naujosios Zelandijos viešuoju sektoriumi bei gynybos pramonės MVĮ dotacijomis"
+      ]
+    },
+    "bestFor": {
+      "en": "Enterprise and public-sector teams needing multi-city physical classrooms, PeopleCert/APMG/SAFe pathways, and consolidated IT-and-agile procurement across Australia and New Zealand.",
+      "de": "Unternehmen und Behörden, die Präsenzkurse in mehreren Städten, PeopleCert-/APMG-/SAFe-Abschlüsse sowie gebündelte IT- und Agil-Schulungsverträge in Australien und Neuseeland suchen.",
+      "es": "Equipos corporativos y organismos públicos que precisan aulas presenciales en varias ciudades, itinerarios PeopleCert/APMG/SAFe y contratación unificada de formación tecnológica y ágil en Australia y Nueva Zelanda.",
+      "pt": "Equipas empresariais e organismos públicos que procuram salas presenciais em várias cidades, percursos PeopleCert, APMG ou SAFe e contratação integrada de formação em TI e metodologias ágeis na Austrália e Nova Zelândia.",
+      "lt": "Didelėms įmonėms ir viešojo sektoriaus komandoms, kurioms reikalingos auditorijos keliuose miestuose, „PeopleCert“, APMG ar SAFe sertifikavimas ir vieningas IT bei judriųjų mokymų pirkimas."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/lumifywork.com",
+        "score": 3.7,
+        "count": "1",
+        "status": "active",
+        "note": {
+          "en": "Trustpilot lists only 1 review (3.7 Bayesian score), too small a sample to interpret.",
+          "de": "Auf Trustpilot liegt nur 1 Bewertung (3,7 Bayesian-Wert) vor, was für eine aussagekräftige Einschätzung zu klein ist.",
+          "es": "Trustpilot solo registra 1 reseña (puntuación bayesiana de 3,7), una muestra demasiado pequeña para extraer conclusiones.",
+          "pt": "A Trustpilot apresenta apenas 1 avaliação (pontuação bayesiana de 3,7), uma amostra demasiado reduzida para ser representativa.",
+          "lt": "„Trustpilot“ platformoje yra tik 1 atsiliepimas (3,7 Bajeso balas), todėl imtis per maža išvadoms daryti."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Lumify+Work+Sydney+reviews",
+        "score": 4.2,
+        "count": 16,
+        "note": {
+          "en": "Sydney campus holds 4.2 from 16 Google reviews; Perth campus holds 4.5 from 8 Google reviews.",
+          "de": "Der Standort Sydney erreicht 4,2 Sterne aus 16 Google-Bewertungen; Perth erreicht 4,5 Sterne aus 8 Bewertungen.",
+          "es": "La sede de Sídney suma 4,2 sobre 5 en 16 reseñas de Google; Perth alcanza 4,5 en 8 reseñas.",
+          "pt": "O centro de Sydney regista 4,2 em 16 avaliações no Google; o centro de Perth regista 4,5 em 8 avaliações.",
+          "lt": "Sidnėjaus mokymo centras „Google“ turi 4,2 balo iš 16 atsiliepimų, o Perto centras – 4,5 balo iš 8 atsiliepimų."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Consistent campus facilities and reliable hybrid classroom audio/video setup across CBD locations",
+          "Experienced vendor-certified trainers with practical enterprise case examples",
+          "Broad multi-framework calendar combining Agile, SAFe, cloud, security, and ITSM in one supplier account"
+        ],
+        "de": [
+          "Hochwertige Schulungsräume in Innenstadtlagen sowie verlässliche hybride Live-Online-Technik",
+          "Erfahrene, herstellerzertifizierte Trainer mit praxisnahen Beispielen aus Großunternehmen",
+          "Breites Kursprogramm, das Agilität, SAFe, Cloud, Sicherheit und ITSM bei einem Anbieter bündelt"
+        ],
+        "es": [
+          "Aulas bien equipadas en ubicaciones céntricas y conexión híbrida estable",
+          "Instructores acreditados con experiencia práctica en entornos corporativos",
+          "Calendario amplio que agrupa metodologías ágiles, SAFe, nube, ciberseguridad e ITSM bajo un mismo proveedor"
+        ],
+        "pt": [
+          "Instalações centrais bem equipadas e transmissão híbrida estável nas aulas em direto",
+          "Formadores certificados com experiência prática em contextos empresariais de grande dimensão",
+          "Catálogo abrangente que reúne metodologias ágeis, SAFe, nuvem, cibersegurança e gestão de serviços num único fornecedor"
+        ],
+        "lt": [
+          "Patogios mokymo patalpos miestų centruose ir patikima hibridinio nuotolinio mokymo įranga",
+          "Patyrę akredituoti dėstytojai, pateikiantys praktinių pavyzdžių iš įmonių projektų",
+          "Platus tvarkaraštis, apjungiantis judriuosius metodus, SAFe, debesijos, saugumo ir ITSM mokymus vienoje vietoje"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "List prices sit in the premium bracket prior to seasonal sales or corporate volume agreements",
+          "Very thin Trustpilot presence (only 1 review) leaves independent feedback mainly on local Google campus listings",
+          "Large multi-vendor IT catalogue lacks the specialist agile-coaching focus of boutique Scrum academies"
+        ],
+        "de": [
+          "Reguläre Listenpreise liegen ohne Sonderaktionen oder Rahmenverträge im oberen Preissegment",
+          "Kaum Präsenz auf Trustpilot (nur 1 Bewertung), sodass externes Feedback fast nur über einzelne Google-Standortprofile vorliegt",
+          "Als breiter IT-Vollsortimenter weniger auf tiefgehendes Team-Coaching spezialisiert als reine Agil-Boutiquen"
+        ],
+        "es": [
+          "Las tarifas oficiales se sitúan en la franja alta antes de aplicar campañas promocionales o acuerdos corporativos",
+          "Presencia casi nula en Trustpilot (solo 1 reseña), por lo que las opiniones públicas se reparten en fichas locales de Google",
+          "Al ser un proveedor generalista de TI, tiene menor enfoque en acompañamiento ágil a medida que las consultoras especializadas"
+        ],
+        "pt": [
+          "Os preços de tabela situam-se no segmento elevado quando não se aplicam promoções ou acordos empresariais",
+          "Presença residual na Trustpilot (apenas 1 avaliação), ficando as opiniões dispersas por perfis locais do Google",
+          "Como grande operador generalista de formação em TI, oferece menos foco em acompanhamento ágil dedicado do que consultoras especializadas"
+        ],
+        "lt": [
+          "Standartinės kainos be akcijų ar įmonių sutarčių patenka į brangesnį kainų segmentą",
+          "Beveik nėra nepriklausomų atsiliepimų „Trustpilot“ platformoje (tik 1 įvertinimas), todėl vertinimai išsiskaidę po atskirus „Google“ filialų profilius",
+          "Kaip platus IT mokymų tinklas, mažiau orientuojasi į specializuotą komandų koučingą nei nišinės „Agile“ akademijos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "alc-training",
+    "name": "ALC Training",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "NZ",
+      "SG",
+      "MY"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1994,
+    "foundedLabel": "1994 (division of Tesserent Academy Pty Ltd; Thales Australia group)",
+    "website": "https://alctraining.com.au/",
+    "address": "Suite 10.13, Level 10, 320 Adelaide St, Brisbane QLD 4000, Australia",
+    "phone": "+61 1300 767 592",
+    "phoneNote": {
+      "en": "Australia 1300 767 592 / +61 7 3870 9318; New Zealand +64 4 333 2765.",
+      "de": "Australien 1300 767 592 / +61 7 3870 9318; Neuseeland +64 4 333 2765.",
+      "es": "Australia 1300 767 592 / +61 7 3870 9318; Nueva Zelanda +64 4 333 2765.",
+      "pt": "Austrália 1300 767 592 / +61 7 3870 9318; Nova Zelândia +64 4 333 2765.",
+      "lt": "Australijoje 1300 767 592 / +61 7 3870 9318; Naujojoje Zelandijoje +64 4 333 2765."
+    },
+    "certifications": [
+      "PSM I",
+      "PSM-A",
+      "PSPO I",
+      "PAL-E",
+      "PSK",
+      "SMC",
+      "AgilePM Foundation",
+      "AgilePM Practitioner",
+      "PRINCE2 Agile Foundation",
+      "PRINCE2 Agile Practitioner",
+      "AgileBA Foundation",
+      "AgileBA Practitioner",
+      "DevOps Foundation",
+      "DevSecOps Foundation"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Australia virtual 2-day Scrum.org classes (PSM I, PSM-A, PSPO I, PAL-E) start at AUD 1,450 + GST (AUD 1,760 + GST face-to-face), including exam voucher and second Scrum.org attempt; AgilePM F&P starts at AUD 2,705 + GST virtual (AUD 3,285 + GST classroom); PRINCE2 Agile F&P from AUD 3,060 + GST virtual. New Zealand Scrum.org courses start at NZD 1,605 + GST.",
+      "de": "Virtuelle zweitägige Scrum.org-Kurse in Australien (PSM I, PSM-A, PSPO I, PAL-E) beginnen bei 1.450 AUD zzgl. GST (1.760 AUD zzgl. GST in Präsenz) inklusive Prüfung und Zweitversuch; AgilePM F&P startet bei 2.705 AUD zzgl. GST virtuell (3.285 AUD in Präsenz); PRINCE2 Agile F&P ab 3.060 AUD zzgl. GST virtuell. In Neuseeland kosten Scrum.org-Kurse ab 1.605 NZD zzgl. GST.",
+      "es": "Los cursos virtuales de 2 días de Scrum.org en Australia (PSM I, PSM-A, PSPO I, PAL-E) parten de 1.450 AUD más GST (1.760 AUD más GST presenciales), con examen y segundo intento incluidos; AgilePM F&P desde 2.705 AUD más GST virtual (3.285 AUD presencial); PRINCE2 Agile F&P desde 3.060 AUD más GST virtual. En Nueva Zelanda parten de 1.605 NZD más GST.",
+      "pt": "Na Austrália, os cursos remotos em direto de 2 dias da Scrum.org (PSM I, PSM-A, PSPO I, PAL-E) começam nos 1.450 AUD mais GST (1.760 AUD mais GST presenciais), com exame e segunda tentativa incluídos; AgilePM F&P começa nos 2.705 AUD mais GST em direto online (3.285 AUD presencial); PRINCE2 Agile F&P desde 3.060 AUD mais GST em direto online. Na Nova Zelândia começam nos 1.605 NZD mais GST.",
+      "lt": "Australijoje dviejų dienų nuotoliniai „Scrum.org“ kursai (PSM I, PSM-A, PSPO I, PAL-E) kainuoja nuo 1 450 AUD plius GST (1 760 AUD plius GST auditorijoje), įskaitant egzaminą ir antrąjį bandymą; „AgilePM F&P“ nuotoliu nuo 2 705 AUD plius GST (3 285 AUD klasėje); „PRINCE2 Agile F&P“ nuo 3 060 AUD plius GST. Naujojoje Zelandijoje „Scrum.org“ kursai prasideda nuo 1 605 NZD plius GST."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "NSW Government buy.nsw Registered Supplier (ID 146994)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials (PSM I, PSM-A, PSPO I, PAL-E, PSK) are lifetime certifications with no renewal fee; APMG Practitioner and PeopleCert PRINCE2 Agile credentials require renewal every 3 to 5 years.",
+      "de": "Scrum.org-Zertifikate (PSM I, PSM-A, PSPO I, PAL-E, PSK) gelten lebenslang ohne Verlängerungsgebühr; APMG Practitioner und PeopleCert PRINCE2 Agile müssen alle 3 bis 5 Jahre erneuert werden.",
+      "es": "Las credenciales de Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK) son vitalicias sin cuota de renovación; APMG Practitioner y PeopleCert PRINCE2 Agile requieren renovación cada 3 a 5 años.",
+      "pt": "As certificações da Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK) são vitalícias e sem taxa de renovação; as credenciais APMG Practitioner e PeopleCert PRINCE2 Agile exigem renovação a cada 3 a 5 anos.",
+      "lt": "„Scrum.org“ sertifikatai (PSM I, PSM-A, PSPO I, PAL-E, PSK) galioja visą gyvenimą be atnaujinimo mokesčio; APMG „Practitioner“ ir „PeopleCert PRINCE2 Agile“ reikia atnaujinti kas 3–5 metus."
+    },
+    "summary": {
+      "en": "Founded in 1994 and now part of Tesserent Academy within Thales Australia, ALC Training runs public virtual, classroom, and in-house agile certification courses across Brisbane, Sydney, Melbourne, Canberra, Wellington, Auckland, Christchurch, Singapore, and Malaysia. It combines accredited Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK), APMG (AgilePM v3, AgileBA), PeopleCert (PRINCE2 Agile, DevOps), and SCRUMstudy offerings with competitive virtual pricing and second-attempt exam support.",
+      "de": "ALC Training wurde 1994 gegründet, gehört heute zu Tesserent Academy innerhalb von Thales Australia und führt öffentliche Präsenz-, Live-Online- und Inhouse-Kurse in Brisbane, Sydney, Melbourne, Canberra, Wellington, Auckland, Christchurch, Singapur und Malaysia durch. Das Angebot deckt Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK), APMG (AgilePM v3, AgileBA), PeopleCert (PRINCE2 Agile, DevOps) sowie SCRUMstudy inklusive Zweitversuch bei Scrum.org-Prüfungen ab.",
+      "es": "Fundada en 1994 e integrada en Tesserent Academy dentro de Thales Australia, ALC Training imparte formación certificada presencial, virtual y corporativa en Brisbane, Sídney, Melbourne, Canberra, Wellington, Auckland, Christchurch, Singapur y Malasia. Reúne itinerarios acreditados de Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK), APMG (AgilePM v3, AgileBA), PeopleCert (PRINCE2 Agile, DevOps) y SCRUMstudy con precios competitivos en línea y segundo intento de examen en Scrum.org.",
+      "pt": "Fundada em 1994 e integrada na Tesserent Academy do grupo Thales Australia, a ALC Training realiza cursos certificados presenciais, remotos em direto e empresariais em Brisbane, Sydney, Melbourne, Camberra, Wellington, Auckland, Christchurch, Singapura e Malásia. Reúne acreditações Scrum.org (PSM I, PSM-A, PSPO I, PAL-E, PSK), APMG (AgilePM v3, AgileBA), PeopleCert (PRINCE2 Agile, DevOps) e SCRUMstudy, com tarifas competitivas no formato remoto e segunda tentativa de exame incluída nos cursos Scrum.org.",
+      "lt": "1994 m. įkurta „ALC Training“, šiuo metu priklausanti „Tesserent Academy“ („Thales Australia“ grupei), rengia viešus nuotolinius, auditorinius ir įmonių vidinius mokymus Brisbene, Sidnėjuje, Melburne, Kanberoje, Velingtone, Oklande, Kraistčerče, Singapūre ir Malaizijoje. Centras sujungia akredituotas „Scrum.org“ (PSM I, PSM-A, PSPO I, PAL-E, PSK), APMG („AgilePM v3“, „AgileBA“), „PeopleCert“ („PRINCE2 Agile“, „DevOps“) ir „SCRUMstudy“ programas su konkurencingomis nuotolinėmis kainomis."
+    },
+    "highlights": {
+      "en": [
+        "Active public schedules across both Australia and New Zealand in virtual and CBD classroom formats",
+        "Scrum.org classes include the official exam voucher plus a second assessment attempt if required within Scrum.org's window",
+        "Covers Scrum.org, APMG AgilePM v3 / AgileBA, PeopleCert PRINCE2 Agile, and DevOps under one ANZ provider",
+        "Self-paced eLearning options available for PRINCE2 Agile alongside live instructor-led cohorts"
+      ],
+      "de": [
+        "Regelmäßige öffentliche Termine in Australien und Neuseeland als Präsenz- sowie Live-Online-Format",
+        "Scrum.org-Trainings enthalten den Prüfungs-Voucher sowie einen kostenlosen Zweitversuch gemäß Scrum.org-Regeln",
+        "Deckt Scrum.org, APMG AgilePM v3 / AgileBA, PeopleCert PRINCE2 Agile und DevOps über einen Anbieter ab",
+        "Selbstlern-Optionen für PRINCE2 Agile ergänzen die von Trainern geleiteten Live-Kurse"
+      ],
+      "es": [
+        "Calendario público activo tanto en Australia como en Nueva Zelanda en formato virtual y presencial",
+        "Los cursos de Scrum.org incluyen el vale de examen y un segundo intento conforme a las condiciones de Scrum.org",
+        "Abarca Scrum.org, APMG AgilePM v3 / AgileBA, PeopleCert PRINCE2 Agile y DevOps bajo un único proveedor regional",
+        "Modalidad eLearning autodidacta para PRINCE2 Agile además de convocatorias en directo con instructor"
+      ],
+      "pt": [
+        "Calendário público regular na Austrália e na Nova Zelândia, em sala presencial e em direto à distância",
+        "Os cursos Scrum.org incluem o voucher de exame e uma segunda tentativa dentro das regras da Scrum.org",
+        "Reúne Scrum.org, APMG AgilePM v3 / AgileBA, PeopleCert PRINCE2 Agile e DevOps num só operador da região ANZ",
+        "Inclui opção de eLearning ao ritmo próprio para PRINCE2 Agile em complemento das turmas com formador"
+      ],
+      "lt": [
+        "Nuolatiniai vieši tvarkaraščiai Australijoje ir Naujojoje Zelandijoje tiek auditorijoje, tiek nuotoliniu būdu",
+        "Į „Scrum.org“ kursus įeina egzamino kuponas ir antrasis bandymas pagal „Scrum.org“ taisykles",
+        "Vienas regioninis tiekėjas apima „Scrum.org“, APMG „AgilePM v3“ / „AgileBA“, „PeopleCert PRINCE2 Agile“ ir „DevOps“",
+        "Greta gyvų kursų siūlomas ir savarankiškas „PRINCE2 Agile“ e. mokymasis"
+      ]
+    },
+    "bestFor": {
+      "en": "Individual learners and public-sector teams across Australia and New Zealand seeking Scrum.org or APMG/PRINCE2 Agile certifications with transparent virtual and in-person pricing.",
+      "de": "Einzelpersonen und Teams des öffentlichen Sektors in Australien und Neuseeland, die Scrum.org-, AgilePM- oder PRINCE2-Agile-Zertifikate mit klaren Preisen für Präsenz und Online suchen.",
+      "es": "Profesionales y equipos públicos en Australia y Nueva Zelanda que buscan certificaciones Scrum.org, AgilePM o PRINCE2 Agile con tarifas transparentes en línea y presenciales.",
+      "pt": "Profissionais e equipas do setor público na Austrália e Nova Zelândia que procuram certificações Scrum.org, AgilePM ou PRINCE2 Agile com preços claros em regime remoto ou presencial.",
+      "lt": "Individualiems specialistams ir viešojo sektoriaus komandoms Australijoje bei Naujojoje Zelandijoje, ieškantiems „Scrum.org“, „AgilePM“ ar „PRINCE2 Agile“ sertifikatų su aiškiomis kainomis."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://au.trustpilot.com/review/alctraining.com.au",
+        "score": 4.0,
+        "count": "3",
+        "status": "active",
+        "note": {
+          "en": "Small Trustpilot sample of 3 reviews (profile claimed December 2020; no recent automated review invitations).",
+          "de": "Kleine Trustpilot-Basis von 3 Bewertungen (Profil seit Dezember 2020 beansprucht, keine aktuellen Einladungskampagnen).",
+          "es": "Muestra reducida en Trustpilot de 3 reseñas (perfil verificado desde diciembre de 2020 sin invitaciones recientes).",
+          "pt": "Amostra reduzida na Trustpilot com 3 avaliações (perfil reclamado em dezembro de 2020, sem convites recentes).",
+          "lt": "Maža „Trustpilot“ imtis – tik 3 atsiliepimai (profilis patvirtintas 2020 m. gruodį, naujų kvietimų nesiunčiama)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ALC+Training+Brisbane+Sydney+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Individual city offices do not publish a single consolidated Google rating across ANZ campuses.",
+          "de": "Einzelne Stadtbüros weisen keine einheitlich aggregierte Google-Gesamtbewertung aus.",
+          "es": "Las distintas sedes locales no agrupan una valoración pública única en Google.",
+          "pt": "Os vários escritórios regionais não reúnem uma classificação pública única no Google.",
+          "lt": "Atskiri miestų padaliniai „Google“ neturi vieno bendro suvestinio įvertinimo."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging, knowledgeable instructors who clarify awkward exam question phrasing and keep online cohorts active",
+          "Shipped physical study packs and manuals that support virtual attendees alongside live instruction",
+          "Responsive administration and smooth pre-course logistics praised across student testimonials"
+        ],
+        "de": [
+          "Engagierte und sachkundige Trainer, die unklar formulierte Prüfungsfragen verständlich einordnen und Online-Kurse lebendig gestalten",
+          "Zusendung gedruckter Lernunterlagen auch bei virtueller Teilnahme",
+          "Zuverlässige Kursorganisation und reibungslose Betreuung im Vorfeld"
+        ],
+        "es": [
+          "Instructores cercanos y expertos que aclaran preguntas de examen complejas y mantienen activas las sesiones en línea",
+          "Envío de manuales físicos para participantes virtuales como refuerzo al material digital",
+          "Gestión logística y atención al alumno valoradas por su puntualidad y claridad"
+        ],
+        "pt": [
+          "Formadores experientes e participativos que esclarecem formulações complexas de exame e mantêm as turmas remotas envolvidas",
+          "Envio de manuais físicos aos participantes de cursos remotos em direto",
+          "Organização logística célere e acompanhamento administrativo elogiado pelos formandos"
+        ],
+        "lt": [
+          "Įtraukiantys ir kompetentingi dėstytojai, aiškiai išskaidantys sudėtingas egzaminų formuluotes net ir nuotolinėse grupėse",
+          "Popierinės mokymo medžiagos siuntimas nuotolinių kursų dalyviams",
+          "Sklandus administravimas ir operatyvi organizacinė pagalba prieš mokymus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Very small third-party review footprint (only 3 Trustpilot reviews and no unified Google score)",
+          "Published fees exclude 10% Australian GST or 15% New Zealand GST at checkout",
+          "Face-to-face classroom courses add roughly AUD 310 to AUD 830 + GST over equivalent virtual sessions"
+        ],
+        "de": [
+          "Sehr geringe unabhängige Bewertungsbasis (nur 3 Trustpilot-Einträge und kein einheitlicher Google-Schnitt)",
+          "Alle angegebenen Preise verstehen sich zuzüglich 10 % GST (AU) bzw. 15 % GST (NZ)",
+          "Präsenzkurse liegen je nach Zertifikat rund 310 bis 830 AUD zzgl. GST über dem Online-Tarif"
+        ],
+        "es": [
+          "Escaso volumen de reseñas en plataformas externas (apenas 3 opiniones en Trustpilot y sin media unificada en Google)",
+          "Las tarifas mostradas excluyen el 10 % de GST en Australia o el 15 % en Nueva Zelanda",
+          "La asistencia presencial encarece entre 310 y 830 AUD más GST respecto al mismo curso virtual"
+        ],
+        "pt": [
+          "Volume reduzido de avaliações em portais independentes (apenas 3 opiniões na Trustpilot e sem média agregada no Google)",
+          "Os preços apresentados excluem 10% de GST na Austrália ou 15% de GST na Nova Zelândia",
+          "As turmas presenciais custam cerca de 310 a 830 AUD mais GST acima do mesmo curso em formato remoto"
+        ],
+        "lt": [
+          "Labai mažas nepriklausomų atsiliepimų skaičius (tik 3 įvertinimai „Trustpilot“ ir nėra bendro „Google“ balo)",
+          "Skelbiamos kainos nurodomos be 10 proc. GST Australijoje arba 15 proc. GST Naujojoje Zelandijoje",
+          "Auditoriniai kursai kainuoja maždaug 310–830 AUD (be GST) brangiau nei tie patys nuotoliniai mokymai"
+        ]
+      }
+    }
+  },
+  {
+    "id": "softed",
+    "name": "SoftEd (Skills Development Group in ANZ)",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ",
+      "AU",
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1990,
+    "foundedLabel": "1990 (Wellington MBO of Datacom Education; ANZ arm rebranded Skills Development Group in 2021; US/CA relaunch 2025)",
+    "website": "https://www.softed.com/",
+    "address": "Millennium Centre, Building C, Level 2, 600 Great South Road, Ellerslie, Auckland 1051, New Zealand",
+    "phone": "+64 4 920 2353",
+    "phoneNote": {
+      "en": "Skills Development Group NZ (formerly SoftEd) Wellington line +64 4 920 2353; Skills Group Auckland +64 9 525 2590; SoftEd North America 1-800-373-7028.",
+      "de": "Skills Development Group NZ (ehemals SoftEd) in Wellington +64 4 920 2353; Skills Group Auckland +64 9 525 2590; SoftEd Nordamerika 1-800-373-7028.",
+      "es": "Skills Development Group NZ (antes SoftEd) en Wellington +64 4 920 2353; Skills Group Auckland +64 9 525 2590; SoftEd Norteamérica 1-800-373-7028.",
+      "pt": "Skills Development Group NZ (anteriormente SoftEd) em Wellington +64 4 920 2353; Skills Group Auckland +64 9 525 2590; SoftEd América do Norte 1-800-373-7028.",
+      "lt": "„Skills Development Group NZ“ (buvusi „SoftEd“) Velingtone +64 4 920 2353; „Skills Group“ Oklande +64 9 525 2590; „SoftEd“ Šiaurės Amerikoje 1-800-373-7028."
+    },
+    "certifications": [
+      "ICP",
+      "ICP-ATF",
+      "ICP-ACC",
+      "ICP-APO",
+      "ICP-PDM",
+      "ICP-APM",
+      "ICP-ASD",
+      "ICP-TST",
+      "ICP-ATA",
+      "ICP-BAF",
+      "ICP-AHR",
+      "ICP-CAT",
+      "ICP-DAS",
+      "ICP-ENT",
+      "ICP-LPM",
+      "CSM",
+      "A-CSM",
+      "CSPO",
+      "A-CSPO",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "SoftEd public live-online courses list prices in USD: 4.5-hour sessions and self-paced ICAgile Foundations at USD 495, self-paced Agile Product Owner at USD 499, and multi-session ICAgile practitioner tracks at USD 1,250 to USD 1,350 (with guaranteed-to-run and money-back promises). ANZ courses delivered via Skills Development Group (skillsdg.com) quote locally and offer 10% individual / 20% group discounts via NZ partner associations.",
+      "de": "SoftEd weist öffentliche Live-Online-Preise in USD aus: 4,5-Stunden-Kurse und selbstgesteuerte ICAgile Foundations kosten 495 USD, der selbstgesteuerte Agile Product Owner 499 USD und mehrteilige ICAgile-Praxistracks 1.250 bis 1.350 USD (mit Durchführungsgarantie und Geld-zurück-Zusage). In Australien und Neuseeland werden Kurse über Skills Development Group (skillsdg.com) lokal kalkuliert und über Partnerverbände mit 10 % Einzel- bzw. 20 % Gruppenrabatt angeboten.",
+      "es": "SoftEd publica precios en línea en USD: cursos de 4,5 horas e ICAgile Foundations autodidacta por 495 USD, Agile Product Owner autodidacta por 499 USD y programas ICAgile de varias sesiones entre 1.250 y 1.350 USD (con garantía de celebración y reembolso). En Australia y Nueva Zelanda opera bajo Skills Development Group (skillsdg.com) con presupuestos locales y descuentos del 10 % individual o 20 % para grupos mediante asociaciones asociadas.",
+      "pt": "A SoftEd publica preços em USD para turmas remotas em direto: módulos de 4,5 horas e ICAgile Foundations ao ritmo próprio por 495 USD, Agile Product Owner ao ritmo próprio por 499 USD e percursos ICAgile em várias sessões entre 1.250 e 1.350 USD (com garantia de realização e devolução). Na Austrália e Nova Zelândia, a operação local decorre através do Skills Development Group (skillsdg.com) sob orçamento e com descontos de 10% individual e 20% de grupo por parcerias associativas.",
+      "lt": "„SoftEd“ svetainėje viešų nuotolinių kursų kainos nurodomos JAV doleriais: 4,5 val. moduliai ir savarankiški „ICAgile Foundations“ kainuoja 495 USD, savarankiškas „Agile Product Owner“ – 499 USD, o kelių sesijų „ICAgile“ praktiniai kursai – 1 250–1 350 USD (su garantuotu vykimu ir pinigų grąžinimo pažadu). Australijoje ir Naujojoje Zelandijoje mokymus vykdo „Skills Development Group“ (skillsdg.com), taikanti vietines kainas bei 10–20 proc. partnerių nuolaidas."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "NSW Government buy.nsw Registered Supplier (SkillsDG ABN 47 112 307 632, ID 37244)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "ICAgile certifications carry lifetime validity with no renewal fees; Scrum Alliance CSM, A-CSM, CSPO, and A-CSPO credentials renew every 2 years; PMI PMP renews every 3 years with 60 PDUs.",
+      "de": "ICAgile-Zertifizierungen gelten lebenslang ohne Verlängerungsgebühr; Scrum-Alliance-Zertifikate (CSM, A-CSM, CSPO, A-CSPO) müssen alle 2 Jahre erneuert werden; PMI PMP erfordert 60 PDUs alle 3 Jahre.",
+      "es": "Las certificaciones ICAgile son vitalicias sin cuota de renovación; las credenciales de Scrum Alliance (CSM, A-CSM, CSPO, A-CSPO) se renuevan cada 2 años; PMI PMP exige 60 PDU cada 3 años.",
+      "pt": "As certificações ICAgile são vitalícias e sem taxa de renovação; as credenciais da Scrum Alliance (CSM, A-CSM, CSPO, A-CSPO) renovam-se a cada 2 anos; o PMP da PMI exige 60 PDU a cada 3 anos.",
+      "lt": "„ICAgile“ sertifikatai galioja visą gyvenimą be atnaujinimo mokesčių; „Scrum Alliance“ (CSM, A-CSM, CSPO, A-CSPO) atnaujinami kas 2 metus; PMI PMP reikia atnaujinti kas 3 metus sukaupus 60 PDU."
+    },
+    "summary": {
+      "en": "Founded in Wellington in 1990 through a management buy-out of Datacom Education by Martyn Jones, SoftEd helped introduce agile engineering and ICAgile certification across New Zealand and Australia. After joining charitable group Skills Consulting Group in 2021, its ANZ operations rebranded as Skills Development Group (skillsdg.com, with offices in Auckland, Wellington, and Australia), while softed.com relaunched in 2025 for North America yet continues sharing veteran ANZ facilitators such as Shane Hastie and Craig Smith alongside a deep ICAgile, Scrum Alliance, and AI delivery catalogue.",
+      "de": "1990 von Martyn Jones durch ein Management-Buy-out von Datacom Education in Wellington gegründet, prägte SoftEd die Einführung agiler Softwareentwicklung und von ICAgile in Neuseeland und Australien. Nach dem Zusammenschluss mit der gemeinnützigen Skills Consulting Group im Jahr 2021 firmierte das ANZ-Geschäft als Skills Development Group (skillsdg.com mit Standorten in Auckland, Wellington und Australien), während softed.com 2025 für Nordamerika neu startete, aber weiterhin auf erfahrene ANZ-Trainer wie Shane Hastie und Craig Smith setzt.",
+      "es": "Fundada en Wellington en 1990 tras una compra por parte de la dirección de Datacom Education liderada por Martyn Jones, SoftEd impulsó la agilidad y la certificación ICAgile en Nueva Zelanda y Australia. Tras integrarse en Skills Consulting Group en 2021, su actividad en Oceanía pasó a denominarse Skills Development Group (skillsdg.com, con presencia en Auckland, Wellington y Australia), mientras softed.com se relanzó en 2025 para Norteamérica compartiendo formadores veteranos de la región como Shane Hastie y Craig Smith.",
+      "pt": "Fundada em Wellington em 1990 por Martyn Jones na sequência de uma aquisição da Datacom Education pela equipa de gestão, a SoftEd esteve na origem da formação ágil e do percurso ICAgile na Nova Zelândia e na Austrália. Após integrar o Skills Consulting Group em 2021, a atividade na região ANZ adotou a marca Skills Development Group (skillsdg.com, em Auckland, Wellington e Austrália), enquanto softed.com relançou em 2025 para a América do Norte mantendo formadores experientes da região como Shane Hastie e Craig Smith.",
+      "lt": "1990 m. Velingtone Martyno Joneso įkurta „SoftEd“ (atsiskyrusi nuo „Datacom Education“) buvo viena pirmųjų judriojo programavimo ir „ICAgile“ sertifikavimo pradininkių Naujojoje Zelandijoje bei Australijoje. 2021 m. prisijungus prie „Skills Consulting Group“, ANZ veikla pervadinta į „Skills Development Group“ (skillsdg.com Oklande, Velingtone ir Australijoje), o softed.com 2025 m. atsinaujino Šiaurės Amerikoje, tačiau toliau dalijasi patyrusiais regiono dėstytojais, tokiais kaip Shane'as Hastie ir Craigas Smithas."
+    },
+    "highlights": {
+      "en": [
+        "36-year Wellington heritage and global ICAgile curriculum pioneer with active ANZ presence via Skills Development Group",
+        "One of the broadest ICAgile catalogues globally, spanning foundations, coaching, facilitation, product, agile HR, and enterprise transformation",
+        "Includes experienced practitioner trainers such as Shane Hastie and Craig Smith alongside AI-for-agile workshops",
+        "SoftEd guarantees public classes to run and backs bookings with free transfers and a money-back guarantee"
+      ],
+      "de": [
+        "Über 35 Jahre Tradition seit der Gründung in Wellington und Vorreiterrolle im weltweiten ICAgile-Netzwerk (in ANZ heute über Skills Development Group)",
+        "Eines der umfangreichsten ICAgile-Curricula weltweit von Grundlagen über Facilitation und Coaching bis zu Produktmanagement und Agile HR",
+        "Erfahrene Trainer wie Shane Hastie und Craig Smith sowie praxisnahe KI-Kurse für agile Rollen",
+        "SoftEd gewährt Durchführungsgarantie, kostenlose Umbuchungen und eine Geld-zurück-Garantie auf öffentliche Termine"
+      ],
+      "es": [
+        "Más de tres décadas de historia desde su origen en Wellington y papel pionero en ICAgile, activo en Oceanía mediante Skills Development Group",
+        "Uno de los catálogos ICAgile más extensos, abarcando fundamentos, facilitación, coaching, producto, Agile HR y transformación",
+        "Cuenta con formadores de referencia como Shane Hastie y Craig Smith junto con cursos aplicados de IA para agilidad",
+        "SoftEd garantiza la celebración de sus clases abiertas y ofrece cambios de fecha gratuitos y garantía de reembolso"
+      ],
+      "pt": [
+        "Mais de três décadas de história desde a fundação em Wellington e papel pioneiro na rede ICAgile, com presença local através do Skills Development Group",
+        "Um dos catálogos ICAgile mais completos, cobrindo fundamentos, facilitação, coaching, gestão de produto, Agile HR e transformação empresarial",
+        "Integra formadores reconhecidos como Shane Hastie e Craig Smith, além de módulos práticos de IA para equipas ágeis",
+        "A SoftEd garante a realização das turmas abertas e oferece transferências gratuitas e garantia de reembolso"
+      ],
+      "lt": [
+        "Daugiau nei tris dešimtmečius skaičiuojanti patirtis nuo įkūrimo Velingtone ir „ICAgile“ programų kūrimo, ANZ regione tęsiama per „Skills Development Group“",
+        "Viena plačiausių „ICAgile“ programų nuo pagrindų ir fasilitavimo iki koučingo, produktų valdymo ir „Agile HR“",
+        "Dėsto žinomi regiono praktikai Shane'as Hastie ir Craigas Smithas, siūlomi ir DI kursai judriosioms komandoms",
+        "„SoftEd“ garantuoja viešų grupių vykdymą, nemokamą perkėlimą į kitas datas ir pinigų grąžinimo garantiją"
+      ]
+    },
+    "bestFor": {
+      "en": "Product managers, coaches, and enterprise teams seeking deep ICAgile practitioner tracks in ANZ (via SkillsDG) or guaranteed-to-run live-online cohorts across ANZ and North American time zones.",
+      "de": "Product Manager, Coaches und Unternehmensteams, die tiefgehende ICAgile-Praxiszertifikate in Australien/Neuseeland (über SkillsDG) oder garantiert stattfindende Live-Online-Kurse suchen.",
+      "es": "Product Managers, coaches y equipos corporativos que buscan itinerarios ICAgile avanzados en Oceanía (mediante SkillsDG) o cursos en línea con celebración garantizada.",
+      "pt": "Gestores de produto, coaches e equipas empresariais que procuram percursos avançados ICAgile na Austrália e Nova Zelândia (via SkillsDG) ou turmas em direto com realização garantida.",
+      "lt": "Produktų vadovams, koučeriams ir įmonių komandoms, ieškantiems gilių „ICAgile“ praktinių programų ANZ regione (per „SkillsDG“) arba garantuotų nuotolinių kursų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=SoftEd+Skills+Development+Group+New+Zealand+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile exists for softed.com; Google reviews are fragmented across legacy SoftEd, parent Skills Consulting Group, and Skills Development Group.",
+          "de": "Für softed.com existiert kein Trustpilot-Profil; Google-Bewertungen verteilen sich auf die frühere Marke SoftEd, die Muttergesellschaft Skills Consulting Group und Skills Development Group.",
+          "es": "No existe perfil de Trustpilot para softed.com; las reseñas de Google se dividen entre la marca histórica SoftEd, Skills Consulting Group y Skills Development Group.",
+          "pt": "Não existe perfil na Trustpilot para softed.com; as avaliações no Google encontram-se fragmentadas entre a antiga SoftEd, o Skills Consulting Group e o Skills Development Group.",
+          "lt": "„Trustpilot“ profilio svetainei softed.com nėra; „Google“ atsiliepimai išsiskaidę tarp buvusio „SoftEd“ prekės ženklo, „Skills Consulting Group“ ir „Skills Development Group“."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Minimum-lecture, exercise-driven class design built by long-standing Australasian agile practitioners",
+          "Strong ICAgile specialisation across product ownership, business analysis, facilitation, and enterprise coaching",
+          "Free transfers, PDU/CDU eligibility, and guaranteed-to-run scheduling on SoftEd public sessions"
+        ],
+        "de": [
+          "Übungsintensiver Unterricht mit geringem Vortragsanteil durch erfahrene australasische Agil-Praktiker",
+          "Starke ICAgile-Spezialisierung in Product Ownership, Business Analysis, Facilitation und Enterprise Coaching",
+          "Kostenlose Umbuchungen, PDU-/CDU-Anrechnung und Durchführungsgarantie bei öffentlichen SoftEd-Terminen"
+        ],
+        "es": [
+          "Formato muy práctico con poca teoría expositiva, diseñado por especialistas consolidados de Australasia",
+          "Sólida especialización en ICAgile para Product Ownership, análisis de negocio, facilitación y coaching empresarial",
+          "Cambios de convocatoria gratuitos, créditos PDU/CDU y clases abiertas garantizadas en SoftEd"
+        ],
+        "pt": [
+          "Aulas centradas em exercícios práticos e reduzida exposição teórica, concebidas por especialistas da Australásia",
+          "Forte especialização em ICAgile nas áreas de gestão de produto, análise de negócio, facilitação e coaching organizacional",
+          "Transferências gratuitas, atribuição de créditos PDU/CDU e realização garantida nas turmas abertas da SoftEd"
+        ],
+        "lt": [
+          "Mažai teorinių paskaitų ir daug praktinių užduočių turinti metodika, parengta ilgamečių Australazijos praktikų",
+          "Stipri „ICAgile“ specializacija produktų valdymo, verslo analizės, fasilitavimo ir organizacinio koučingo srityse",
+          "Nemokamas datų keitimas, PDU/CDU kreditai ir garantuotas viešų „SoftEd“ kursų vykdymas"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Corporate split between Skills Development Group (skillsdg.com) in ANZ and the 2025 North American softed.com entity creates brand confusion",
+          "softed.com prices public sessions in USD while ANZ public course pages on skillsdg.com require JS rendering or quote/partner codes",
+          "Lack of unified, independent Trustpilot or Google review scores for the current SkillsDG brand"
+        ],
+        "de": [
+          "Die Aufteilung zwischen Skills Development Group (skillsdg.com) in ANZ und dem 2025 gestarteten US-Ableger softed.com sorgt für Verwirrung",
+          "softed.com weist öffentliche Preise in USD aus, während ANZ-Kurse auf skillsdg.com stark auf individuelle Angebote oder Verbandsrabatte setzen",
+          "Keine gebündelten unabhängigen Bewertungsscores auf Trustpilot oder Google für die aktuelle Marke SkillsDG"
+        ],
+        "es": [
+          "La separación entre Skills Development Group (skillsdg.com) en ANZ y la entidad norteamericana softed.com de 2025 genera confusión de marca",
+          "softed.com muestra precios en USD, mientras que skillsdg.com depende en gran medida de cotizaciones locales o códigos de socios",
+          "Ausencia de una puntuación agregada e independiente en Trustpilot o Google para la marca actual SkillsDG"
+        ],
+        "pt": [
+          "A divisão entre o Skills Development Group (skillsdg.com) na região ANZ e a entidade norte-americana softed.com de 2025 gera confusão de marca",
+          "softed.com apresenta preços públicos em USD, enquanto skillsdg.com recorre sobretudo a orçamentos locais ou códigos de desconto de associações",
+          "Inexistência de classificações independentes agregadas na Trustpilot ou no Google para a marca atual SkillsDG"
+        ],
+        "lt": [
+          "Prekės ženklo padalijimas tarp „Skills Development Group“ (skillsdg.com) ANZ regione ir 2025 m. Šiaurės Amerikoje atnaujintos softed.com klaidina lankytojus",
+          "softed.com nurodo kainas USD valiuta, o skillsdg.com daugiau remiasi individualiomis užklausomis ir partnerių nuolaidų kodais",
+          "Trūksta vieningo nepriklausomo „Trustpilot“ ar „Google“ įvertinimo dabartiniam „SkillsDG“ prekės ženklui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pm-partners",
+    "name": "PM-Partners",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "SG"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1996,
+    "foundedLabel": "1996",
+    "website": "https://www.pm-partners.com.au/",
+    "address": "Level 5, 45 Clarence Street, Sydney NSW 2000, Australia",
+    "phone": "+61 1300 701 314",
+    "phoneNote": {
+      "en": "Australia 1300 70 13 14; Singapore office +65 6818 5771."
+    },
+    "certifications": [
+      "SMC",
+      "SPOC",
+      "AgilePM Foundation",
+      "AgilePM Practitioner",
+      "AgilePgM Foundation",
+      "AgileBA",
+      "PRINCE2 Agile Foundation",
+      "PRINCE2 Agile Practitioner",
+      "ICP-ACC",
+      "ICP-PDM",
+      "Leading SAFe",
+      "Implementing SAFe",
+      "SAFe for Teams",
+      "SAFe LPM",
+      "SAFe for Architects",
+      "PMI-ACP",
+      "CAL 1"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "2-day Scrum Master Certified (SMC) AUD 1,495 excl. GST (exam included); AgilePM v3 Foundation (3 days) AUD 2,395 excl. GST, Practitioner (1 day) AUD 1,895 excl. GST, or bundled Foundation & Practitioner AUD 2,595 excl. GST."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "NSW Government buy.nsw Prequalification Schemes (SCM0005 Performance & Management Services, SCM0020 ICT Services; ID 7078)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Renewal depends on awarding body: APMG Practitioner and PeopleCert credentials renew every 3 to 5 years, SAFe certifications renew annually, and PMI-ACP renews every 3 years with PDUs."
+    },
+    "summary": {
+      "en": "Founded in Sydney in 1996, PM-Partners is a major Australian PMO advisory and accredited training firm with CBD classrooms in Sydney, Melbourne, Brisbane, and Perth plus an office in Canberra and Singapore. It holds premier/gold partner status across PMI, APMG (AgilePM v3, AgilePgM, AgileBA), PeopleCert (PRINCE2 Agile), Scaled Agile, IIBA, ICAgile, and SCRUMstudy."
+    },
+    "highlights": {
+      "en": [
+        "Hybrid classroom model across Sydney, Melbourne, Brisbane, Perth, and virtual sessions",
+        "Substantial bundle discount on AgilePM v3 Foundation & Practitioner (AUD 2,595 vs AUD 4,290 separate excl. GST)",
+        "Simultaneous accreditation with PMI Premier ATP, APMG ATO, PeopleCert Gold, Scaled Agile Gold, ICAgile, and SCRUMstudy",
+        "NSW Government buy.nsw prequalified supplier across SCM0005 and SCM0020 schemes"
+      ]
+    },
+    "bestFor": {
+      "en": "Project managers, PMO leads, and NSW/Australian public-sector teams seeking AgilePM, PRINCE2 Agile, or multi-methodology governance certifications."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=PM-Partners+Sydney+Melbourne+reviews",
+        "score": 3.8,
+        "count": 16,
+        "note": {
+          "en": "Sydney HQ holds 3.8 from 16 Google reviews; Melbourne office holds 3.4 from 7 Google reviews across combined advisory, contracting, and training feedback."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Conversational virtual and classroom facilitation that keeps multi-day certification classes practical",
+          "Strong administrative and exam preparation support for PMI, APMG, and SCRUMstudy candidates",
+          "Flexible invoicing and credit-card checkout suited to corporate and government buyers"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Modest Google ratings (3.8 in Sydney, 3.4 in Melbourne) across mixed training and contracting listings",
+          "Advertised prices exclude 10% GST and standalone AgilePM modules are costly unless bundled",
+          "No Trustpilot profile for independent student review comparison"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pretty-agile",
+    "name": "Pretty Agile",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2014,
+    "foundedLabel": "2014 (founded by Em Campbell-Pretty)",
+    "website": "https://prettyagile.com.au/",
+    "address": "44 Mary Street, Richmond VIC 3121, Australia",
+    "phone": "+61 1300 723 369",
+    "phoneNote": {
+      "en": "Australia 1300 723 369; international callers +61 3 8592 1994."
+    },
+    "certifications": [
+      "Leading SAFe",
+      "Implementing SAFe (SPC)",
+      "SAFe Scrum Master",
+      "SAFe Advanced Scrum Master",
+      "SAFe POPM",
+      "SAFe for Teams",
+      "SAFe Release Train Engineer",
+      "SAFe Lean Portfolio Management",
+      "SAFe for Architects",
+      "SAFe DevOps",
+      "SAFe Agile Software Engineering",
+      "Agile HR Explorer",
+      "Agile HR Practitioner",
+      "AI-Native Foundations",
+      "AI-Native Value Architect"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "2-day AI-Empowered Leading SAFe, SSM, and POPM live-online classes are AUD 1,495 + GST standard (AUD 1,295 + GST early bird), including 2 exam attempts, SAFe Studio access, and a shipped physical book pack; RTE and LPM are AUD 2,995 + GST; Implementing SAFe (SPC) and ASPC are AUD 4,395 + GST."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scaled Agile (SAFe) credentials require annual renewal (with 8 Continuing Education Units additionally required for renewal from October 2027)."
+    },
+    "summary": {
+      "en": "Melbourne-based specialist consultancy founded in 2014 by SAFe Fellow Em Campbell-Pretty, Pretty Agile has trained over 15,000 practitioners across Australia and New Zealand. Holding both Scaled Agile Platinum SPCT Partner and ANZ AI-Native Charter Partner designations, it focuses on enterprise SAFe certification, AI-empowered ART execution, and Agile HR."
+    },
+    "highlights": {
+      "en": [
+        "Australia's most senior SAFe specialist team led by two SAFe Fellows and SPCTs",
+        "Holds both Scaled Agile Platinum SPCT Partner and ANZ AI-Native Charter Partner status",
+        "Over 90% public course run rate with two exam attempts and a physical welcome pack delivered by post",
+        "Clear early-bird pricing across core 2-day, advanced 3-day, and 4-day SPC/ASPC courses"
+      ]
+    },
+    "bestFor": {
+      "en": "Release Train Engineers, enterprise change agents, SAFe Scrum Masters, and leaders running or launching Scaled Agile transformations in Australia and New Zealand."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Pretty+Agile+Richmond+Melbourne+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile or public Google rating aggregated; detailed named client testimonials from ANZ Bank, HSBC, Raytheon, and Westpac appear on course pages."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Lived enterprise SAFe implementation stories shared directly by SAFe Fellows rather than purely theoretical slides",
+          "Strong virtual collaboration structure and shipped copy of Tribal Unity ahead of class",
+          "High public course completion reliability with over 90% run rate"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public schedule runs virtually with in-person delivery reserved for private organisational bookings",
+          "Specialises in SAFe, AI-Native SAFe, and Agile HR rather than Scrum.org or Scrum Alliance pathways",
+          "Prices exclude 10% GST and independent review platforms carry no aggregated score"
+        ]
+      }
+    }
+  },
+  {
+    "id": "elabor8",
+    "name": "Elabor8 (a Cprime Company)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "NZ",
+      "SG"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2009,
+    "foundedLabel": "2009 (acquired by Cprime in 2023)",
+    "website": "https://www.elabor8.com.au/",
+    "address": "Level 5, 440 Collins Street, Melbourne VIC 3000, Australia",
+    "phone": "+61 1300 352 278",
+    "phoneNote": null,
+    "certifications": [
+      "PSM I",
+      "PSM II",
+      "PSPO I",
+      "ICP",
+      "ICP-ATF",
+      "ICP-ACC",
+      "ICP-APO",
+      "ICP-PDM",
+      "ICP-APM",
+      "ICP-DAS",
+      "ICP-LPM",
+      "ICP-TST",
+      "ICP-FAI",
+      "Leading SAFe",
+      "SAFe Scrum Master",
+      "SAFe POPM",
+      "SAFe Agile Product Management",
+      "SAFe SPC"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Public live-online academy classes are competitively priced: ICAgile Agile Fundamentals, Product Ownership, Product Management, Agile Project Management, and Professional Scrum Master at AUD 1,060 + GST; PSM II at AUD 1,300 + GST; Agile Coaching at AUD 1,450 + GST."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org and ICAgile certifications do not expire or require renewal fees; Scaled Agile (SAFe) certifications renew annually."
+    },
+    "summary": {
+      "en": "Founded in Melbourne in 2009 and acquired by global agile consultancy Cprime in 2023, Elabor8 operates offices in Melbourne, Sydney, Brisbane, Singapore, and Auckland. Through the Elabor8 Agile Training Academy, it delivers Scrum.org Professional Scrum, extensive ICAgile practitioner tracks, and SAFe training at lower online public rates than most large Australian consultancies."
+    },
+    "highlights": {
+      "en": [
+        "Sharp online public pricing from AUD 1,060 + GST for ICAgile and Professional Scrum courses",
+        "Official Scrum.org Professional Training Network (PTN), ICAgile, Scaled Agile Gold SPCT, and Atlassian Platinum partner",
+        "Convenient 4-hour daily blocks across AEDT and global time zones for working teams",
+        "Trans-Tasman consultancy presence with offices in Melbourne, Sydney, Brisbane, and Auckland"
+      ]
+    },
+    "bestFor": {
+      "en": "Budget-conscious Australian and New Zealand practitioners wanting live-online ICAgile or Scrum.org courses in half-day blocks from an established agile consultancy."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Elabor8+Melbourne+reviews",
+        "score": 4.3,
+        "count": 18,
+        "note": {
+          "en": "Melbourne HQ holds 4.3 from 18 Google reviews; Sydney office holds 4.7 from 3 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Positive Google ratings (4.3 in Melbourne, 4.7 in Sydney) across transformation and training work",
+          "Low entry pricing for accredited ICAgile and Scrum.org live-online cohorts",
+          "Half-day scheduling format leaves afternoons or mornings open for work commitments"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public academy calendar runs exclusively online with no scheduled in-person public classes",
+          "Advertised academy fees exclude 10% GST and Cprime integration mixes US/global time-zone listings into the calendar",
+          "No Trustpilot profile for course-only student feedback"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tanner-james",
+    "name": "Tanner James Management Consultants",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1994,
+    "foundedLabel": "1994",
+    "website": "https://www.tannerjames.com.au/",
+    "address": "Level 4, 10 Rudd Street, Canberra ACT 2601, Australia",
+    "phone": "+61 1300 774 623",
+    "phoneNote": null,
+    "certifications": [
+      "PRINCE2 Agile Foundation",
+      "PRINCE2 Agile Practitioner",
+      "AgileSHIFT",
+      "PRINCE2 Foundation",
+      "PRINCE2 Practitioner",
+      "MSP Foundation",
+      "MSP Practitioner"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Self-paced PRINCE2 Agile Foundation eLearning is AUD 1,595 and Practitioner eLearning is AUD 1,750 (GST inclusive, including official eBook, mock exam, PeopleCert voucher, and exam re-sit). Public classroom dates are currently paused; in-house courses for 5+ staff are quoted directly."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Australian Government Department of Finance Management Advisory Services Panel (Canberra public-sector supplier)"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PeopleCert PRINCE2 Agile credentials require renewal every 3 years via exam re-sit, a further qualification in the suite, or MyAXELOS CPD logging."
+    },
+    "summary": {
+      "en": "Canberra-based consultancy founded in 1994 and specialising in Australian Public Service project and programme governance, Tanner James is an accredited PeopleCert ATO for PRINCE2 Agile, PRINCE2, and MSP. While public open-enrolment classes are currently paused, individuals can complete GST-inclusive PRINCE2 Agile eLearning and agencies can book tailored in-house workshops."
+    },
+    "highlights": {
+      "en": [
+        "All-in GST-inclusive eLearning fees bundle the official PRINCE2 Agile manual, mock tests, exam voucher, and re-sit insurance",
+        "Over three decades serving Australian federal departments and Canberra agencies",
+        "In-house deliveries include tailored workplace case studies, a half-day implementation workshop, and trainer follow-up calls",
+        "Small-cohort commitment capping in-person/virtual group workshops at 14 participants"
+      ]
+    },
+    "bestFor": {
+      "en": "Australian federal government staff and Canberra project managers needing flexible PRINCE2 Agile eLearning or agency-tailored governance workshops."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Tanner+James+Management+Consultants+Canberra+reviews",
+        "score": 4.5,
+        "count": 4,
+        "note": {
+          "en": "Canberra office holds 4.5 from 4 Google reviews; very small public review count."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Transparent GST-inclusive eLearning pricing with Take2 exam re-sit and official manual included",
+          "Strong practical translation of PRINCE2 Agile governance for Australian public-sector executives",
+          "Post-course implementation pack and 1-hour trainer phone support included for in-house clients"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public scheduled classroom and virtual courses are currently unavailable for solo learners",
+          "Narrow catalogue centred on PeopleCert PRINCE2 Agile/MSP/PRINCE2 with no Scrum.org, Scrum Alliance, or SAFe tracks",
+          "Very small Google review sample (4 reviews) and no Trustpilot profile"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aim-education",
+    "name": "AIM Education & Training (Australian Institute of Management)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1941,
+    "foundedLabel": "1941 (RTO 0049; higher-education partner AIM Business School PRV12071)",
+    "website": "https://www.aim.com.au/",
+    "address": "Ground Floor, 7 Macquarie Place, Sydney NSW 2000, Australia",
+    "phone": "+61 1300 658 337",
+    "phoneNote": null,
+    "certifications": [
+      "Agile Fundamentals (AIM Short Course)",
+      "Agile Project Management (AIM Short Course)",
+      "BSB50820 Diploma of Project Management"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "1-day Agile Fundamentals short course is AUD 1,150 and 2-day Agile Project Management short course is AUD 2,080 (on-campus or virtual). Two-day short course bookings include 3 bonus self-paced online courses."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "FEE-HELP (eligible AIM Business School postgraduate degrees, Provider ID PRV12071)",
+      "NSW Smart and Skilled (VET qualifications; new enrolments currently paused as allocation reached)"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "AIM certificates of attainment and AQF vocational diplomas do not expire; these represent AIM institutional and Australian VET awards rather than third-party Scrum body memberships."
+    },
+    "summary": {
+      "en": "Operating since 1941 across campuses in Sydney, Melbourne, Brisbane, Canberra, and Adelaide, AIM Education & Training (RTO 0049, Scentia Group) delivers non-technical Agile Fundamentals and Agile Project Management short courses alongside AQF vocational project-management diplomas. Sessions focus on shifting business and traditional project managers toward agile ways of working rather than preparing for external Scrum.org or SAFe exams."
+    },
+    "highlights": {
+      "en": [
+        "CBD campuses in Sydney, Melbourne, Brisbane, Canberra, and Adelaide plus live virtual sessions",
+        "Practical, framework-agnostic introduction bridging traditional waterfall managers into Agile delivery",
+        "2-day Agile Project Management fee includes bonus access to 3 supplementary online short courses",
+        "Backed by registered RTO 0049 and higher-education sister entity AIM Business School"
+      ]
+    },
+    "bestFor": {
+      "en": "Non-technical Australian managers, business leads, and traditional project managers seeking in-person foundational agile skills at a recognised national management institute."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Australian+Institute+of+Management+Sydney+Melbourne+reviews",
+        "score": 4.1,
+        "count": 52,
+        "note": {
+          "en": "Sydney campus holds 4.1 from 52 Google reviews; Melbourne campus lists 4.2 on its official campus page."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Convenient Circular Quay (Sydney) and Southern Cross (Melbourne) CBD training rooms with catering included",
+          "Approachable facilitators who explain agile concepts clearly for non-IT professionals",
+          "Prompt booking confirmations, advance learning materials, and responsive post-course surveys"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Agile short courses grant AIM institutional certificates rather than Scrum.org, Scrum Alliance, APMG, or SAFe credentials",
+          "NSW Smart and Skilled new enrolments are paused after hitting funding limits and VET Student Loans are unavailable",
+          "Higher daily fee (AUD 1,040 to 1,150 per day) than online-only agile academies"
+        ]
+      }
+    }
+  },
+  {
+    "id": "scrumcraft",
+    "name": "ScrumCraft",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2017,
+    "foundedLabel": "2017",
+    "website": "https://scrumcraft.com/",
+    "address": "PO Box 604, Mount Barker SA 5251, Australia",
+    "phone": "+61 411 655 919",
+    "phoneNote": null,
+    "certifications": [
+      "Registered Scrum Basics",
+      "Registered Scrum Master",
+      "Registered Product Owner",
+      "Registered Scrum@Scale Practitioner",
+      "Registered Agile Coach",
+      "Registered Agile Leader@Scale",
+      "Registered Scrum Trainer",
+      "Leading SAFe",
+      "SAFe Scrum Master",
+      "SAFe POPM",
+      "SAFe RTE",
+      "SAFe LPM"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Free 7-module self-paced Registered Scrum Basics course with official badge and certificate. Live-online 2-day Registered Scrum Master & Product Owner, Scrum@Scale Practitioner, and Agile Leader@Scale cost AUD 1,500 + GST early bird (AUD 1,995 + GST standard); 3-day Registered Agile Coach is AUD 4,000 + GST early bird (AUD 5,000 + GST standard); train-now-pay-later plans available."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Inc. Registered credentials and Scaled Agile (SAFe) certifications follow annual renewal requirements."
+    },
+    "summary": {
+      "en": "Founded in South Australia in 2017 by Scrum Inc. Agile Education Fellow Jason Cameron, ScrumCraft is the Australian Regional Partner for Dr Jeff Sutherland's Scrum Inc. Agile Education Program alongside Scaled Agile Transformation Partner delivery. It blends a free Registered Scrum Basics entry course with AI-enhanced Registered Scrum, Scrum@Scale, and SAFe classes across Australia and New Zealand."
+    },
+    "highlights": {
+      "en": [
+        "Genuinely free 7-module Registered Scrum Basics course including official completion certificate and RSB badge",
+        "Australian Regional Partner and Fellow of Scrum Inc.'s Agile Education Program, endorsed by Scrum co-creator Dr Jeff Sutherland",
+        "2025 AFR Fast Starters honouree combining Scrum@Scale, SAFe, and AI-enabled delivery workshops",
+        "Substantial early-bird savings (AUD 495+ off standard rates) plus train-now-pay-later payment options"
+      ]
+    },
+    "bestFor": {
+      "en": "Beginners testing Scrum for free via Registered Scrum Basics, South Australian organisations, and agile practitioners pursuing Scrum@Scale or Scrum Inc. credentials."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ScrumCraft+Adelaide+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile found; detailed client endorsements from SA Health, Schneider Electric, SA Water, and BAE Systems appear on scrumcraft.com."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Energetic, relatable facilitation backed by real transformation stories from Australian utilities and government",
+          "Free 2-hour Registered Scrum Basics course gives newcomers zero-cost access to verified Scrum Inc. credentials",
+          "Clear early-bird pricing tiers and accessible coaching support for South Australian and national teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Boutique consultancy centred heavily on principal trainer Jason Cameron with quarterly public dates",
+          "Public certification schedule runs live online in AUD + GST; onsite classrooms require private team bookings",
+          "Scrum Inc. Registered credentials appear less often in local Australian job ads than Scrum.org PSM or Scrum Alliance CSM"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cce-usyd",
+    "name": "Centre for Continuing Education, University of Sydney",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "AU",
+    "countries": [
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1886,
+    "foundedLabel": "1886 (University of Sydney adult education; ABN 15 211 513 464)",
+    "website": "https://cce.sydney.edu.au/",
+    "address": "160 Missenden Road, Newtown NSW 2042, Australia",
+    "phone": "+61 2 7255 1577",
+    "phoneNote": {
+      "en": "Support phone line answered Monday to Thursday, 9am to 5pm AEST (live chat Monday to Friday)."
+    },
+    "certifications": [
+      "SMC",
+      "Agile Project Management: Introduction (CCE Certificate)",
+      "PRINCE2 Foundation"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "2-day Agile Scrum Master Certified (SMC) course is AUD 1,520 via Zoom or AUD 1,620 face-to-face in Sydney (including SCRUMstudy proctored exam voucher valid 180 days); 1-day Agile Project Management Introduction is AUD 840 via Zoom or AUD 890 in person. Alumni, staff, multiple-enrolment, and 15% follow-on PM course discounts apply."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "SCRUMstudy SMC certification follows SCRUMstudy's 3-year recertification policy; CCE's 1-day Agile Project Management certificate does not expire."
+    },
+    "summary": {
+      "en": "The University of Sydney's Centre for Continuing Education (offering short courses since 1886) runs regular public face-to-face classes in Sydney and live Zoom cohorts for both Agile Project Management: Introduction and the 2-day SCRUMstudy Scrum Master Certified (SMC) exam course. Transparent fees, university discounts, and verified practitioner facilitators make it an accessible academic-backed choice in Sydney."
+    },
+    "highlights": {
+      "en": [
+        "Frequent confirmed 2027 Sydney face-to-face and live Zoom dates with clear published fees",
+        "SMC fee includes SCRUMstudy exam voucher (180-day validity) and electronic SBOK guide access",
+        "15% repeat project-management discount plus University of Sydney alumni, staff, and seniors concessions",
+        "Strong 4.2 Google rating across 88 Newtown campus reviews"
+      ]
+    },
+    "bestFor": {
+      "en": "Sydney-based professionals, University of Sydney alumni, and career changers wanting structured university-hosted Scrum Master (SMC) or introductory agile classes."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Centre+for+Continuing+Education+University+of+Sydney+reviews",
+        "score": 4.2,
+        "count": 88,
+        "note": {
+          "en": "Newtown CCE campus holds 4.2 from 88 Google reviews; individual course testimonials are published on CCE course pages."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Energetic facilitators (such as Marshal Alkouz and Angela Chellas) using practical role-plays and exam prep drills",
+          "Well-paced 1-day and 2-day formats with catering at Sydney venues and helpful student support staff",
+          "Transparent pricing with built-in exam voucher and follow-on course savings"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Certifies through SCRUMstudy (SMC) rather than Scrum.org (PSM) or Scrum Alliance (CSM)",
+          "Agile track stops after two core courses, lacking advanced Scrum Master, Product Owner, or SAFe paths",
+          "Telephone enquiries limited to Monday to Thursday business hours"
+        ]
+      }
+    }
+  },
+  {
+    "id": "nomad8",
+    "name": "Nomad8",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ",
+      "LT"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2007,
+    "foundedLabel": "2007 (co-founded by Sandy Mamoli)",
+    "website": "https://www.nomad8.com/",
+    "address": "5 Hohipere Street, Auckland 1010, New Zealand",
+    "phone": null,
+    "phoneNote": {
+      "en": "Nomad8 handles training enquiries through its website contact form rather than publishing a public telephone number."
+    },
+    "certifications": [
+      "ICP",
+      "ICP-ATF",
+      "Lean Agile Procurement",
+      "ICAgile Product Ownership",
+      "Leadership in an Agile Context",
+      "Creating Great Teams (Self-Selection)"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "In-house, tailored 1:1, and on-demand public courses across New Zealand (in person or remote) are quoted upon enquiry; extensive free agile canvases, cards, and self-selection guides are freely downloadable."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "ICAgile certifications (ICP and ICP-ATF) never expire and incur no ongoing renewal charges."
+    },
+    "summary": {
+      "en": "Co-founded in New Zealand in 2007 by Sandy Mamoli, Nomad8 is a boutique consultancy of senior coaches operating across Auckland, Wellington, and Vilnius (Lithuania). It delivers interactive ICAgile Foundations, Agile Team Facilitation (ICP-ATF), Product Ownership, Lean Agile Procurement, and Self-Selection workshops backed by widely used free canvases."
+    },
+    "highlights": {
+      "en": [
+        "Led by internationally published practitioners including Creating Great Teams co-authors Sandy Mamoli and David Mole",
+        "Specialises in ICAgile Foundations, Agile Team Facilitation, Lean Agile Procurement, and team Self-Selection",
+        "Schedules in-house or on-demand public courses anywhere in New Zealand plus European outreach via Nomad8 Lithuania",
+        "Publishes an active library of free facilitation, retrospective, opportunity, and farewell canvases"
+      ]
+    },
+    "bestFor": {
+      "en": "New Zealand technology, banking, and public-sector organisations seeking high-seniority ICAgile, facilitation, and team self-selection training rather than off-the-shelf exam bootcamps."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Nomad8+Auckland+Wellington+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot or aggregated Google Business rating found; named enterprise client endorsements (Southern Cross Health Society, Gentrack) appear on nomad8.com."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Pragmatic, candid coaching style focused on mindset and self-organisation rather than rigid checklists",
+          "Interactive training adapted for both software and non-IT teams (legal, finance, marketing, leadership)",
+          "Valuable free facilitation and self-selection canvases shared openly with the global community"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No published per-seat course fees or public calendar dates listed online",
+          "Does not provide a public contact phone number on nomad8.com",
+          "Does not offer Scrum.org, Scrum Alliance CSM, or SAFe certifications"
+        ]
+      }
+    }
+  },
+  {
+    "id": "radically",
+    "name": "Radically",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ",
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2018,
+    "foundedLabel": "2018 (founded by Edwin Dando and Dan Teo)",
+    "website": "https://radically.co.nz/",
+    "address": "Ground Floor, HB Central, 3 Lorne Street, Auckland 1010, New Zealand",
+    "phone": "+64 21 361 937",
+    "phoneNote": null,
+    "certifications": [
+      "PSM I",
+      "AI-Augmented Product Ownership (Radically)",
+      "Facilitation Mastery",
+      "Mastering Big Room Planning"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Auckland 2-day AI-Augmented Product Ownership is NZD 1,595 + GST; Australian 2-day in-person Scrum.org PSM I (taught by Edwin Dando, exam included) is AUD 1,600 + GST early bird or AUD 1,800 + GST standard. In-house leadership and AI workshops are quoted separately."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I never expires; Radically's applied Product Ownership, Big Room Planning, and Facilitation workshops carry no recurring renewal."
+    },
+    "summary": {
+      "en": "Founded in Auckland in 2018 by Edwin Dando (founder of Clarus and Assurity Education) and Dan Teo, Radically is a New Zealand management consultancy that expanded into Melbourne in 2025. It combines enterprise operating-model design and AI readiness with hands-on public training in AI-Augmented Product Ownership, Big Room Planning, and in-person Scrum.org PSM I."
+    },
+    "highlights": {
+      "en": [
+        "PSM I delivered strictly in person by New Zealand's longest-standing Scrum.org trainer Edwin Dando, with exam included",
+        "Practical NZ curriculum updated for AI-augmented product ownership, Big Room Planning, and operating-model governance",
+        "Clear, published per-seat NZD and AUD pricing with early-bird savings",
+        "Active trans-Tasman footprint spanning downtown Auckland and Australian expansion"
+      ]
+    },
+    "bestFor": {
+      "en": "Product owners, delivery leads, and enterprise Scrum Masters in Auckland and Melbourne facing complex stakeholder governance rather than greenfield Scrum theory."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Radically+Auckland+3+Lorne+Street+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot or aggregated Google Business score found; named testimonials from Mercury NZ, Stats NZ, MYOB, and Origin Energy appear on official pages."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Realistic enterprise examples drawn from Mercury NZ, ASB, and Origin Energy transformations",
+          "Taught directly by senior practicing consultants who adapt discussions to delegates' live problems",
+          "PSM I fee includes the assessment and focuses on navigating enterprise politics beyond textbook Scrum"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "PSM I runs in person only, excluding remote learners who cannot travel to venue cities",
+          "Advertised prices exclude 15% NZ GST or 10% AU GST",
+          "Most courses prioritise applied practice over external certification except for Scrum.org PSM I"
+        ]
+      }
+    }
+  },
+  {
+    "id": "equinox-it",
+    "name": "Equinox IT",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "1995 (delivering training since 2003)",
+    "website": "https://www.equinox.co.nz/training",
+    "address": "Level 5, Equinox House, 111 The Terrace, Wellington 6011, New Zealand",
+    "phone": "+64 800 378 466",
+    "phoneNote": {
+      "en": "Freephone 0800 378 466 within New Zealand; international callers +64 4 499 9450."
+    },
+    "certifications": [
+      "Agile Fundamentals (Equinox)",
+      "The Agile Project Manager",
+      "The Role of Product Owner",
+      "The Agile Architect",
+      "Agile Coaching & Scrum Mastery"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Public-demand and tailored in-house workshops in Wellington, Auckland, and live online are quoted on enquiry; NZ government agencies can procure via All-of-Government (AoG) consultancy panels."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "New Zealand All-of-Government (AoG) Consultancy Services Panel (HR Advisory & Learning and Development; GCDO Assurance)",
+      "NZ Department of Internal Affairs (DIA) Marketplace"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Equinox IT's practitioner-led Agile and Business Analysis workshops carry no ongoing certification renewal requirements."
+    },
+    "summary": {
+      "en": "Established in Wellington in 1995, Equinox IT is an independent New Zealand IT consultancy with offices in Wellington and Auckland that has run over 1,600 training courses for more than 12,000 professionals since 2003. Pre-approved on the All-of-Government consultancy panel and DIA Marketplace, it pairs agile coaching and DevOps delivery with demand-based Agile, Product Owner, and Business Analysis training."
+    },
+    "highlights": {
+      "en": [
+        "Over 1,600 training deliveries and 12,000+ alumni trained in New Zealand since 2003",
+        "All-of-Government (AoG) Consultancy Services Panel and DIA Marketplace pre-approved supplier for NZ public agencies",
+        "Facilitators are active technical, Agile, and Business Analysis consultants working across Wellington and Auckland",
+        "Dedicated agile role modules including The Agile Architect, Agile Project Manager, and Role of Product Owner"
+      ]
+    },
+    "bestFor": {
+      "en": "Wellington government ministries and NZ enterprises looking to combine All-of-Government procurement with tailored Agile, architecture, and Business Analysis team upskilling."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Equinox+IT+Wellington+reviews",
+        "score": 2.3,
+        "count": 3,
+        "note": {
+          "en": "Wellington Google listing shows 2.3 across only 3 uncontexted reviews; too small a sample to reflect over 12,000 course participants."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Pragmatic, New Zealand-context training taught by practising consultants rather than career lecturers",
+          "Strong alignment between Agile practices, Business Analysis (BABOK/BPMN), and cloud/DevOps architecture",
+          "Streamlined AoG panel onboarding for Wellington public-sector teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Core Agile and Product Owner workshops run on demand or in-house rather than on a fixed public calendar",
+          "No public per-seat course fees published online",
+          "Tiny 3-review Google score in Wellington (2.3) gives limited verified independent sentiment"
+        ]
+      }
+    }
+  },
+  {
+    "id": "millpond",
+    "name": "Millpond",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ",
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2011,
+    "foundedLabel": "2011 (training expanded via 2015 Falcon Training acquisition and 2020 merger)",
+    "website": "https://millpond.group/",
+    "address": "11 St James Court, 77 Gloucester Street, Christchurch 8051, New Zealand",
+    "phone": "+64 3 366 4383",
+    "phoneNote": {
+      "en": "Christchurch headquarters +64 3 366 4383; Australian line +61 488 898 740."
+    },
+    "certifications": [
+      "PMI-ACP",
+      "AgilePM",
+      "AgileBA",
+      "PRINCE2 Foundation",
+      "PRINCE2 Practitioner",
+      "PMP",
+      "CAPM"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "21-hour PMI-ACP exam prep is NZD 2,499 excl. GST standard (NZD 2,299.08 early bird or NZD 2,249.10 for PMI members); the USD 435 to 495 PMI exam fee is separate unless bundled. 1-day Agile Masterclass is NZD 919.08 excl. GST early bird."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PMI-ACP requires 30 PDUs every 3 years (PMP 60 PDUs); APMG AgilePM/AgileBA and PeopleCert PRINCE2 credentials follow periodic renewal rules."
+    },
+    "summary": {
+      "en": "Formed in Christchurch in 2011 and expanded through its 2015 acquisition of Falcon Training, 100% New Zealand-owned Millpond delivers project and agile certification across Auckland, Wellington, Christchurch, and Australia. As a PMI Premier Authorized Training Partner and APMG Accredited Training Organisation, it specialises in PMI-ACP, AgilePM, AgileBA, and Agile Masterclasses."
+    },
+    "highlights": {
+      "en": [
+        "100% New Zealand-owned PMI Premier Authorized Training Partner and APMG ATO serving both NZ and AU",
+        "21-hour PMI-ACP prep includes 3 mock exams (120+ questions), textbook, study checklists, and PMI application support",
+        "Available in Auckland, Wellington, Christchurch, and live-online formats with member and early-bird discounts",
+        "High 4.8 Google rating in Christchurch alongside repeat corporate and public-sector training engagements"
+      ]
+    },
+    "bestFor": {
+      "en": "Experienced New Zealand project managers (especially in the South Island and Wellington) preparing for PMI-ACP, AgilePM, or blended PMP/PRINCE2 careers."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Millpond+Christchurch+reviews",
+        "score": 4.8,
+        "count": 5,
+        "note": {
+          "en": "Christchurch headquarters holds 4.8 from 5 Google reviews; client and alumni testimonials also appear on millpond.group."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging trainers who adapt pacing to individual learning styles and review post-course feedback consistently",
+          "Thorough post-course exam materials, mock question banks, and personalised application guidance",
+          "All-inclusive local tuition transparency with optional NZD/AUD exam fee bundling"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "PMI-ACP course price excludes the mandatory USD 435 to 495 PMI exam fee",
+          "Published NZD prices exclude 15% GST, pushing total exam-inclusive cost above AUD/NZD 3,000",
+          "Small public Google review sample (5 reviews) and no Trustpilot profile"
+        ]
+      }
+    }
+  },
+  {
+    "id": "boost",
+    "name": "Boost",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "NZ",
+    "countries": [
+      "NZ"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2000,
+    "foundedLabel": "2000 (delivering Agile & Lean training since 2011)",
+    "website": "https://www.boost.co.nz/agile-training/",
+    "address": "Level 7, 44 Victoria Street, Wellington 6011, New Zealand",
+    "phone": "+64 4 939 0062",
+    "phoneNote": null,
+    "certifications": [
+      "ICP (ICAgile Agile Professional Foundation)",
+      "Introduction to Agile (Boost Workshop)"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "2-hour virtual Introduction to Agile workshop is free. 4-morning live-online ICAgile Agile Professional Foundation (ICP, 16 PMI PDUs) costs NZD 1,700 excl. GST, with 2 free seats per course reserved for eligible New Zealand charities."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "New Zealand All-of-Government (AoG) Consultancy Services Panel",
+      "NZ Government Marketplace"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "ICAgile Agile Professional Foundation (ICP) is a lifetime credential with no renewal fee; graduates can also log 16 PMI PDUs."
+    },
+    "summary": {
+      "en": "Founded in Wellington in 2000, employee-owned software and Agile consultancy Boost began training external teams in Agile and Lean in 2011 after adopting Scrum internally in 2007. Alongside All-of-Government digital delivery, Boost offers a free 2-hour Introduction to Agile workshop and its 4-morning ICAgile Agile Professional Foundation course with complimentary seats reserved for charities."
+    },
+    "highlights": {
+      "en": [
+        "Genuinely free 2-hour virtual Introduction to Agile workshop plus 2 free charity seats on every paid ICP course",
+        "Delivered by practising Wellington software developers and Agile coaches drawing on live client projects",
+        "Designed for both technical and non-IT teams (policy, communications, strategy, and charities)",
+        "4-morning remote schedule plus All-of-Government consultancy panel and Government Marketplace status"
+      ]
+    },
+    "bestFor": {
+      "en": "New Zealand public-sector policy/digital teams, charities, and newcomers wanting a free taster or an approachable ICAgile Foundation course."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Boost+44+Victoria+Street+Wellington+reviews",
+        "score": 4.5,
+        "count": 8,
+        "note": {
+          "en": "Wellington studio holds 4.5 from 8 Google reviews across Agile development and training services."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Instructors build real digital services daily, grounding course exercises in practical New Zealand government and enterprise projects",
+          "Social-impact model reserving free ICP seats for charities and offering free community workshops and guides",
+          "Format accessible to policy, communications, and business teams outside software engineering"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Catalogue covers only one accredited certification track (ICAgile ICP) without advanced Scrum Master, Product Owner, or SAFe credentials",
+          "Paid ICP price of NZD 1,700 excludes 15% GST",
+          "Small Google review volume (8 reviews) and no Trustpilot profile"
+        ]
+      }
+    }
+  }
+]

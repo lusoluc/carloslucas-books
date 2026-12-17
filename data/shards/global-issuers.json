@@ -1,0 +1,1963 @@
+[
+  {
+    "id": "scrum-org",
+    "name": "Scrum.org",
+    "shortName": "Scrum.org",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Burlington, MA",
+    "website": "https://www.scrum.org/",
+    "address": "131 Middlesex Turnpike, Burlington, MA 01803, USA",
+    "phone": null,
+    "phoneNote": {
+      "en": "Online Support Center and email support (support@scrum.org); no public telephone number listed.",
+      "de": "Online-Support-Center und E-Mail-Support (support@scrum.org); keine öffentliche Telefonnummer angegeben.",
+      "es": "Centro de soporte en línea y correo (support@scrum.org); sin teléfono público indicado.",
+      "pt": "Centro de apoio online e suporte por e-mail (support@scrum.org); sem número de telefone público.",
+      "lt": "Pagalba internetu ir el. paštu (support@scrum.org); viešas telefono numeris nenurodytas."
+    },
+    "foundedYear": 2009,
+    "foundedLabel": "2009",
+    "languages": [
+      "en",
+      "ja",
+      "zh"
+    ],
+    "certifications": [
+      "PSM I",
+      "PSM II",
+      "PSM III",
+      "PSM-AI Essentials",
+      "PSPO I",
+      "PSPO II",
+      "PSPO III",
+      "PSPO-AI Essentials",
+      "AIF I",
+      "PSD I",
+      "PAL I",
+      "PAL-EBM",
+      "SPS",
+      "PSK I",
+      "PSU I",
+      "PSF Skills",
+      "PSPBM Skills",
+      "PPDV"
+    ],
+    "priceTier": "mid",
+    "priceDisplay": {
+      "en": "Exams $200 – $500 USD per attempt (no mandatory course); self-paced courses from $279 USD; optional PST live courses $1,000 – $1,500+ USD.",
+      "de": "Prüfungen 200 – 500 USD pro Versuch (ohne Pflichtkurs); Selbstlernkurse ab 279 USD; optionale Live-Kurse mit PST meist 1.000 – 1.500+ USD.",
+      "es": "Exámenes de 200 a 500 USD por intento (sin curso obligatorio); cursos a tu ritmo desde 279 USD; formación en directo opcional de 1.000 a 1.500+ USD.",
+      "pt": "Exames entre 200 e 500 USD por tentativa (sem curso obrigatório); cursos autónomos desde 279 USD; formação ao vivo opcional entre 1.000 e 1.500+ USD.",
+      "lt": "Egzaminai kainuoja 200 – 500 USD už bandymą (be privalomų kursų); savarankiški kursai nuo 279 USD; pasirenkami gyvi mokymai su PST apie 1 000 – 1 500+ USD."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Lifetime validity: no expiry date and no annual renewal fees or continuing education credits required.",
+      "de": "Lebenslange Gültigkeit: kein Ablaufdatum, keine jährlichen Verlängerungsgebühren und keine Pflichtpunkte.",
+      "es": "Validez vitalicia: sin fecha de caducidad, cuotas anuales ni créditos de renovación obligatorios.",
+      "pt": "Validade vitalícia: sem data de expiração, taxas anuais de renovação nem créditos obrigatórios.",
+      "lt": "Galioja visą gyvenimą: nėra galiojimo pabaigos datos, metinių atnaujinimo mokesčių ar privalomų kreditų."
+    },
+    "summary": {
+      "en": "Founded in 2009 by Scrum co-creator Ken Schwaber, Scrum.org issues assessment-based Professional Scrum certifications ranging from PSM I and PSPO I to essay-graded Level III credentials. Training is recommended via its global network of Professional Scrum Trainers, yet you can sit every online assessment directly after independent study. Free Open Assessments and the official Scrum Guide in over 30 languages help candidates gauge readiness before paying.",
+      "de": "Scrum.org wurde 2009 von Scrum-Miterfinder Ken Schwaber gegründet und vergibt prüfungsbasierte Professional-Scrum-Zertifikate von PSM I und PSPO I bis zur Essay-Prüfung auf Level III. Ein Kurs bei einem Professional Scrum Trainer ist hilfreich, aber keine Pflicht: du kannst alle Online-Assessments direkt nach dem Selbststudium ablegen. Kostenlose Open Assessments und der Scrum Guide in über 30 Sprachen erleichtern die Vorbereitung.",
+      "es": "Fundada en 2009 por Ken Schwaber, cocreador de Scrum, Scrum.org emite certificaciones Professional Scrum basadas en examen, desde PSM I y PSPO I hasta el nivel III con preguntas abiertas. Aunque recomienda formarse con su red mundial de Professional Scrum Trainers, puedes presentarte directamente tras estudiar por tu cuenta. Sus Open Assessments gratuitos y la Guía Scrum en más de 30 idiomas ayudan a medir tu nivel antes de pagar.",
+      "pt": "Fundada em 2009 por Ken Schwaber, coautor do Scrum, a Scrum.org atribui certificações Professional Scrum baseadas em exame, desde PSM I e PSPO I até ao nível III com resposta aberta. A formação com a rede global de Professional Scrum Trainers é recomendada, mas não obrigatória: podes fazer qualquer avaliação online após estudo autónomo. Os Open Assessments gratuitos e o Guia Scrum em mais de 30 idiomas ajudam a testar a tua preparação antes de pagar.",
+      "lt": "2009 m. vieno iš Scrum kūrėjų Keno Schwaberio įkurta Scrum.org teikia egzaminais pagrįstus Professional Scrum sertifikatus nuo PSM I ir PSPO I iki III lygio rašto užduočių. Mokymai pas sertifikuotus trenerius (PST) yra rekomenduojami, bet neprivalomi: egzaminą galima laikyti savarankiškai. Nemokami Open Assessments testai ir Scrum gidas daugiau nei 30 kalbų padeda įsivertinti žinias prieš mokant už bandymą."
+    },
+    "highlights": {
+      "en": [
+        "Decouples certification from mandatory classroom attendance, keeping entry costs to $200 USD per exam attempt.",
+        "Lifetime credentials with zero recurring renewal fees and free Open Assessments for self-testing.",
+        "Consistent 85% passing threshold and scenario-heavy questions recognised by technical and business recruiters."
+      ],
+      "de": [
+        "Trennt Zertifizierung vom Pflichtkurs und hält den Einstieg mit 200 USD pro Prüfungsversuch schlank.",
+        "Lebenslange Gültigkeit ohne laufende Folgekosten sowie kostenlose Open Assessments zum Üben.",
+        "Einheitliche 85-%-Bestehensgrenze und anspruchsvolle Szenariofragen mit hoher Marktakzeptanz."
+      ],
+      "es": [
+        "Separa el examen de la asistencia obligatoria a clase, manteniendo el acceso en 200 USD por intento.",
+        "Credenciales sin caducidad ni cuotas de renovación y pruebas Open Assessments gratuitas para practicar.",
+        "Nota de corte del 85 % y preguntas de escenario muy valoradas en selección técnica y de negocio."
+      ],
+      "pt": [
+        "Separa a certificação da frequência obrigatória de curso e mantém a entrada em 200 USD por tentativa.",
+        "Credenciais vitalícias sem taxas de renovação e testes Open Assessments gratuitos para treino.",
+        "Exigência uniforme de 85% e questões de cenário amplamente reconhecidas por recrutadores."
+      ],
+      "lt": [
+        "Atskiria sertifikatą nuo privalomų kursų, todėl pradinis egzaminas kainuoja 200 USD už bandymą.",
+        "Sertifikatai galioja neribotą laiką be metinių mokesčių, o pasirengti padeda nemokami bandomieji testai.",
+        "Griežtas 85 % išlaikymo slenkstis ir praktiniai scenarijai vertinami tiek IT, tiek verslo darbdavių."
+      ]
+    },
+    "bestFor": {
+      "en": "Self-directed learners, Scrum Masters, and Product Owners seeking an internationally respected, lifetime credential without mandatory course fees.",
+      "de": "Ideal für Selbstlerner, Scrum Master und Product Owner, die ein weltweit anerkanntes, unbefristetes Zertifikat ohne Kurspflicht suchen.",
+      "es": "Ideal para autodidactas, Scrum Masters y Product Owners que buscan una certificación reconocida y sin caducidad, sin pagar un curso obligatorio.",
+      "pt": "Ideal para autodidatas, Scrum Masters e Product Owners que procuram uma certificação vitalícia e reconhecida internacionalmente sem curso obrigatório.",
+      "lt": "Puikiai tinka savarankiškai besimokantiems specialistams, Scrum Master ir Product Owner rolėms, ieškantiems pripažinto neterminuoto sertifikato be privalomų mokymų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/scrum.org",
+        "score": 4.9,
+        "count": 31770,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Scrum.org+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Highly rated interactive PST workshops with practical exercises and knowledgeable facilitators.",
+          "Transparent exam-first model with lifetime validity and no hidden renewal subscriptions.",
+          "Free Open Assessments and Scrum competencies make self-study preparation straightforward."
+        ],
+        "de": [
+          "Sehr gut bewertete, interaktive PST-Trainings mit Praxisbeispielen und erfahrenen Trainerinnen und Trainern.",
+          "Transparentes Prüfungsmodell ohne Ablaufdatum und ohne laufende Verlängerungskosten.",
+          "Kostenlose Open Assessments und klar strukturierte Lernpfade erleichtern das Selbststudium."
+        ],
+        "es": [
+          "Talleres interactivos con formadores PST muy bien valorados por su enfoque práctico.",
+          "Modelo transparente basado en examen con validez permanente y sin cuotas de mantenimiento.",
+          "Pruebas gratuitas Open Assessments y guías oficiales claras para preparar el examen por libre."
+        ],
+        "pt": [
+          "Workshops interativos com formadores PST muito elogiados pelos exemplos práticos e clareza.",
+          "Modelo transparente centrado no exame, com validade permanente e sem anuidades ocultas.",
+          "Testes gratuitos Open Assessments e recursos oficiais claros facilitam a preparação autónoma."
+        ],
+        "lt": [
+          "Labai gerai vertinami interaktyvūs PST mokymai su praktiniais pavyzdžiais ir patyrusiais dėstytojais.",
+          "Skaidrus egzamino modelis su galiojimu visam gyvenimui ir be jokių paslėptų mokesčių.",
+          "Nemokami Open Assessments testai ir aiškūs kompetencijų aprašai palengvina pasiruošimą."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "High 85% pass mark and subtle scenario phrasing frequently catch unprepared candidates off guard.",
+          "Each purchased exam password covers one attempt only, so retakes require paying the fee again.",
+          "Most assessments run only in English, leaving non-English speakers reliant on browser translation."
+        ],
+        "de": [
+          "Die hohe Bestehensgrenze von 85 % und präzise Szenario-Nuancen führen bei unzureichender Vorbereitung oft zu Wiederholungen.",
+          "Ein Einzelpasswort gilt nur für einen Versuch; bei Nichtbestehen fällt die Prüfungsgebühr erneut an.",
+          "Fast alle Prüfungen gibt es nur auf Englisch, abgesehen von Japanisch und Chinesisch bei einzelnen Tests."
+        ],
+        "es": [
+          "El corte del 85 % y los matices en preguntas de escenario suelen exigir más de un intento si no practicas bien.",
+          "Cada contraseña de examen comprada por libre cubre un único intento sin repetición gratuita.",
+          "La mayoría de evaluaciones solo están disponibles en inglés, salvo excepciones puntuales como PSM I."
+        ],
+        "pt": [
+          "A nota mínima de 85% e as nuances nos cenários exigem preparação rigorosa para evitar reprovações.",
+          "Cada senha comprada diretamente dá direito apenas a uma tentativa, o que exige novo pagamento para repetir.",
+          "Quase todas as provas existem apenas em inglês, à exceção do japonês e chinês em exames introdutórios."
+        ],
+        "lt": [
+          "Aukšta 85 % išlaikymo riba ir subtilios scenarijų formuluotės dažnai pareikalauja kruopštaus pasirengimo.",
+          "Tiesiogiai pirktas egzamino slaptažodis galioja tik vienam bandymui, todėl neišlaikius tenka mokėti iš naujo.",
+          "Dauguma egzaminų vyksta tik anglų kalba, išskyrus kelis testus japonų ir kinų kalbomis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "scrum-alliance",
+    "name": "Scrum Alliance",
+    "shortName": "Scrum Alliance",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Denver, CO",
+    "website": "https://www.scrumalliance.org/",
+    "address": "1580 N Logan St Ste 660, PMB 865611, Denver, CO 80203-1994, USA",
+    "phone": null,
+    "phoneNote": {
+      "en": "Online Help Center and email support (support@scrumalliance.org); no public telephone number listed.",
+      "de": "Online-Hilfecenter und E-Mail-Support (support@scrumalliance.org); keine öffentliche Telefonnummer angegeben.",
+      "es": "Centro de ayuda en línea y soporte por correo (support@scrumalliance.org); sin teléfono público indicado.",
+      "pt": "Centro de ajuda online e apoio por e-mail (support@scrumalliance.org); sem número de telefone público.",
+      "lt": "Pagalbos centras internetu ir el. paštu (support@scrumalliance.org); viešas telefono numeris nenurodytas."
+    },
+    "foundedYear": 2001,
+    "foundedLabel": "2001",
+    "languages": [
+      "en",
+      "es",
+      "pt",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "zh",
+      "da",
+      "cs",
+      "pl",
+      "ru"
+    ],
+    "certifications": [
+      "CSM",
+      "A-CSM",
+      "CSP-SM",
+      "CSPO",
+      "A-CSPO",
+      "CSP-PO",
+      "CSD",
+      "A-CSD",
+      "CSP-D",
+      "CAF",
+      "CAL 1",
+      "CAL 2",
+      "CASP",
+      "CTC",
+      "CEC",
+      "CST"
+    ],
+    "priceTier": "premium",
+    "priceDisplay": {
+      "en": "Mandatory CST-led courses typically $400 – $1,500+ USD (includes exam and 2 attempts within 90 days; extra attempts $25 USD); two-year renewal $100 – $250 USD.",
+      "de": "Pflichtkurse bei CSTs kosten je nach Anbieter meist 400 – 1.500+ USD (inkl. Prüfung und 2 Versuchen binnen 90 Tagen; weitere Versuche 25 USD); Verlängerung alle 2 Jahre 100 – 250 USD.",
+      "es": "Cursos obligatorios con formadores CST de 400 a 1.500+ USD según centro (incluyen examen y 2 intentos en 90 días; extras a 25 USD); renovación bienal de 100 a 250 USD.",
+      "pt": "Cursos obrigatórios com formadores CST entre 400 e 1.500+ USD conforme a entidade (incluem exame e 2 tentativas em 90 dias; extras a 25 USD); renovação bienal de 100 a 250 USD.",
+      "lt": "Privalomi CST mokymai paprastai kainuoja 400 – 1 500+ USD (įskaičiuotas egzaminas ir 2 bandymai per 90 d., papildomi bandymai po 25 USD); atnaujinimas kas 2 metus 100 – 250 USD."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Every 2 years: 20 – 40 Scrum Education Units (SEUs) plus $100 USD (foundational), $175 USD (advanced), or $250 USD (professional); completing a higher-tier certification renews active credentials.",
+      "de": "Alle 2 Jahre: 20 – 40 SEUs plus 100 USD (Foundational), 175 USD (Advanced) bzw. 250 USD (Professional); ein höherer Kurs verlängert bestehende Zertifikate automatisch.",
+      "es": "Cada 2 años: 20 – 40 unidades SEU más 100 USD (básico), 175 USD (avanzado) o 250 USD (profesional); cursar un nivel superior renueva las credenciales previas.",
+      "pt": "De 2 em 2 anos: 20 – 40 unidades SEU mais 100 USD (base), 175 USD (avançado) ou 250 USD (profissional); concluir um nível superior renova as certificações anteriores.",
+      "lt": "Kas 2 metus: 20 – 40 SEU kreditų ir 100 USD (pradinis), 175 USD (pažengęs) arba 250 USD (profesinis) mokestis; aukštesnio lygio kursas atnaujina turimus sertifikatus."
+    },
+    "summary": {
+      "en": "Established in 2001, Scrum Alliance is the oldest and largest non-profit membership body for Agile and Scrum practitioners, surpassing 1.5 million certified professionals worldwide. Core credentials such as CSM, CSPO, and CSD require attending a live course with a Certified Scrum Trainer before taking the online exam or receiving certification. Its ecosystem blends role-based progression paths, microcredentials, local user groups, and Global or Regional Scrum Gatherings.",
+      "de": "Die 2001 gegründete Scrum Alliance ist die älteste und mit über 1,5 Millionen Zertifizierten weltweit größte Non-Profit-Mitgliederorganisation rund um Scrum. Zertifikate wie CSM, CSPO oder CSD setzen einen akkreditierten Live-Kurs bei einem Certified Scrum Trainer voraus. Neben gestuften Rollenpfaden und Microcredentials bietet der Verband ein aktives Netzwerk aus lokalen User Groups und internationalen Scrum Gatherings.",
+      "es": "Fundada en 2001, Scrum Alliance es la asociación sin ánimo de lucro más veterana y numerosa de Scrum, con más de 1,5 millones de profesionales certificados en todo el mundo. Credenciales clave como CSM, CSPO o CSD exigen asistir a un curso con un Certified Scrum Trainer antes de obtener el título o realizar la prueba. Su propuesta combina itinerarios por rol, microcredenciales, grupos locales y congresos Scrum Gathering.",
+      "pt": "Fundada em 2001, a Scrum Alliance é a organização sem fins lucrativos mais antiga e abrangente do universo Scrum, com mais de 1,5 milhões de profissionais certificados. Credenciais como CSM, CSPO e CSD exigem formação com um Certified Scrum Trainer antes da emissão do título ou exame. O ecossistema integra percursos progressivos por papel, microcredenciais, grupos comunitários e conferências Scrum Gathering.",
+      "lt": "2001 m. įkurta Scrum Alliance yra seniausia ir didžiausia ne pelno narystės organizacija, vienijanti daugiau nei 1,5 milijono sertifikuotų specialistų visame pasaulyje. Pagrindiniai sertifikatai (CSM, CSPO, CSD) reikalauja baigti gyvus mokymus su sertifikuotu treneriu (CST). Organizacija siūlo nuoseklias karjeros pakopas, mikrokredencialus, bendruomenės grupes ir regionines konferencijas."
+    },
+    "highlights": {
+      "en": [
+        "Highest brand familiarity for CSM and CSPO across North American and global HR job postings.",
+        "Mandatory live instruction by vetted CSTs ensures workshop discussion and peer practice.",
+        "CSM test available in 12+ languages including German, Castilian Spanish, Portuguese, and Polish."
+      ],
+      "de": [
+        "Höchster Bekanntheitsgrad von CSM und CSPO in internationalen und nordamerikanischen Stellenausschreibungen.",
+        "Verpflichtende Live-Trainings durch geprüfte CSTs sichern interaktiven Austausch und Praxisübungen.",
+        "Die CSM-Prüfung steht in über 12 Sprachen bereit, darunter Deutsch, Spanisch, Portugiesisch und Polnisch."
+      ],
+      "es": [
+        "Máximo reconocimiento de las siglas CSM y CSPO en ofertas laborales internacionales y norteamericanas.",
+        "Formación en directo obligatoria con formadores CST evaluados para garantizar práctica en grupo.",
+        "Examen CSM disponible en más de 12 idiomas, incluidos español, alemán, portugués y polaco."
+      ],
+      "pt": [
+        "Elevadíssimo reconhecimento das siglas CSM e CSPO em anúncios de emprego na América do Norte e Europa.",
+        "Formação obrigatória ao vivo com formadores CST certificados garante prática colaborativa.",
+        "Exame CSM disponível em mais de 12 idiomas, incluindo português, espanhol, alemão e polaco."
+      ],
+      "lt": [
+        "Didžiausias CSM ir CSPO atpažįstamumas tarptautiniuose ir Šiaurės Amerikos darbo skelbimuose.",
+        "Privalomi gyvi mokymai pas atrinktus CST trenerius užtikrina praktines diskusijas ir simuliacijas.",
+        "CSM egzaminas laikomas daugiau nei 12 kalbų, įskaitant anglų, vokiečių, ispanų, lenkų ir portugalų."
+      ]
+    },
+    "bestFor": {
+      "en": "Professionals seeking interactive, trainer-led Scrum workshops, strong community networking, and maximum CV recognition with US and international employers.",
+      "de": "Geeignet für alle, die interaktive Live-Workshops, Community-Zugang und maximale Lebenslauf-Bekanntheit bei internationalen Arbeitgebern bevorzugen.",
+      "es": "Recomendada para quienes prefieren talleres guiados en directo, red profesional activa y un título muy reconocido por departamentos de selección.",
+      "pt": "Recomendada para quem valoriza workshops interativos com formador, acesso comunitário e forte reconhecimento curricular junto de empregadores.",
+      "lt": "Geriausiai tinka norintiems interaktyvių mokymų su treneriu, aktyvios bendruomenės ir maksimalaus atpažįstamumo tarptautinėje darbo rinkoje."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/scrumalliance.org",
+        "score": 4.9,
+        "count": 72007,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Scrum+Alliance+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging, collaborative multi-day workshops taught by experienced Certified Scrum Trainers.",
+          "Accessible 50-question CSM exam included in tuition with two initial attempts and wide language choice.",
+          "Active global community, webinars, and structured advanced tracks (A-CSM, CSP-SM)."
+        ],
+        "de": [
+          "Lebendige, kollaborative Kurstage mit praxiserfahrenen Certified Scrum Trainers.",
+          "Gut machbare 50-Fragen-Prüfung inklusive Kursgebühr, zwei Erstversuchen und breiter Sprachauswahl.",
+          "Aktive Community, Webinare sowie klare Aufbaupfade wie A-CSM und CSP-SM."
+        ],
+        "es": [
+          "Cursos dinámicos y participativos impartidos por Certified Scrum Trainers con experiencia real.",
+          "Examen CSM de 50 preguntas incluido en el curso, con dos intentos iniciales y múltiples idiomas.",
+          "Comunidad global activa, seminarios y progresión hacia A-CSM o CSP-SM."
+        ],
+        "pt": [
+          "Cursos dinâmicos e colaborativos orientados por formadores CST experientes.",
+          "Exame CSM de 50 questões incluído na inscrição, com duas tentativas iniciais e vários idiomas.",
+          "Comunidade ativa, webinars e percurso estruturado para níveis avançados (A-CSM, CSP-SM)."
+        ],
+        "lt": [
+          "Įtraukiantys ir praktiški kelių dienų mokymai su patyrusiais CST treneriais.",
+          "Į kursų kainą įskaičiuotas 50 klausimų CSM egzaminas su dviem pirmaisiais bandymais ir plačia kalbų pasiūla.",
+          "Aktyvi pasaulinė bendruomenė, seminarai ir aiškios pažengusiųjų pakopos (A-CSM, CSP-SM)."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Significantly higher upfront cost due to mandatory instructor-led training compared with exam-only bodies.",
+          "Recurring two-year renewal fees and 20-SEU logging requirements add long-term overhead.",
+          "Some learners report rushed pacing in compressed two-day classes or clunky learning portal navigation."
+        ],
+        "de": [
+          "Deutlich höhere Einstiegskosten durch die Kurspflicht im Vergleich zu reinen Prüfungsanbietern.",
+          "Wiederkehrende Gebühren und SEU-Nachweise alle zwei Jahre verursachen laufenden Aufwand.",
+          "Einzelne Teilnehmende kritisieren hohes Tempo in kompakten Zweitageskursen oder unübersichtliche Portalmenüs."
+        ],
+        "es": [
+          "Coste inicial elevado por la formación obligatoria frente a entidades de examen directo.",
+          "Las tasas bienales y el registro de horas SEU suponen un gasto y trámite continuo.",
+          "Algunos alumnos señalan ritmo apresurado en cursos de dos días y navegación mejorable en la plataforma."
+        ],
+        "pt": [
+          "Custo inicial bastante superior devido à formação obrigatória face a entidades focadas apenas em exame.",
+          "As taxas bienais e o registo de unidades SEU representam custos e gestão contínua.",
+          "Alguns formandos apontam ritmo acelerado em cursos de dois dias ou navegação pouco intuitiva no portal."
+        ],
+        "lt": [
+          "Žymiai didesnė pradinė kaina dėl privalomų mokymų, lyginant su vien egzaminus organizuojančiomis įstaigomis.",
+          "Kas dvejus metus mokamas pratęsimo mokestis ir SEU kreditų rinkimas sukuria nuolatinių išlaidų.",
+          "Dalis dalyvių mini per greitą dviejų dienų kursų tempą ar nepatogią mokymosi portalo navigaciją."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pmi",
+    "name": "Project Management Institute (PMI)",
+    "shortName": "PMI",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Newtown Square, PA",
+    "website": "https://www.pmi.org/",
+    "address": "14 Campus Boulevard, Newtown Square, PA 19073, USA",
+    "phone": "+1 610-915-2273",
+    "phoneNote": null,
+    "foundedYear": 1969,
+    "foundedLabel": "1969",
+    "languages": [
+      "en",
+      "es",
+      "pt",
+      "fr",
+      "de",
+      "ja",
+      "zh",
+      "ar",
+      "ko"
+    ],
+    "certifications": [
+      "PMI-ACP",
+      "DASM",
+      "DASSM",
+      "DAC",
+      "DAVSC",
+      "PMP",
+      "CAPM"
+    ],
+    "priceTier": "mid",
+    "priceDisplay": {
+      "en": "PMI-ACP exam $435 USD (PMI members) / $495 USD (non-members); DASM course & exam package $399 USD (members) / $499 USD (non-members).",
+      "de": "PMI-ACP-Prüfung 435 USD (Mitglieder) / 495 USD (Nicht-Mitglieder); DASM-Kurs inklusive Prüfung 399 USD (Mitglieder) / 499 USD (Nicht-Mitglieder).",
+      "es": "Examen PMI-ACP por 435 USD (socios) / 495 USD (no socios); paquete de curso y examen DASM por 399 USD (socios) / 499 USD (no socios).",
+      "pt": "Exame PMI-ACP por 435 USD (membros) / 495 USD (não membros); pacote de curso e exame DASM por 399 USD (membros) / 499 USD (não membros).",
+      "lt": "PMI-ACP egzaminas kainuoja 435 USD (PMI nariams) / 495 USD (ne nariams); DASM kursų ir egzamino paketas 399 USD (nariams) / 499 USD (ne nariams)."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PMI-ACP renews every 3 years with 30 Agile PDUs plus renewal fee ($60 members / $150 non-members); Disciplined Agile credentials renew annually with 7 PDUs ($20 members / $50 non-members).",
+      "de": "PMI-ACP verlängert sich alle 3 Jahre mit 30 Agile-PDUs und Gebühr (60 USD Mitglieder / 150 USD Nicht-Mitglieder); Disciplined-Agile-Titel jährlich mit 7 PDUs (20 / 50 USD).",
+      "es": "PMI-ACP se renueva cada 3 años con 30 PDU ágiles y tasa (60 USD socios / 150 USD no socios); las credenciales Disciplined Agile son anuales con 7 PDU (20 / 50 USD).",
+      "pt": "O PMI-ACP renova de 3 em 3 anos com 30 PDUs ágeis e taxa (60 USD membros / 150 USD não membros); as credenciais Disciplined Agile renovam anualmente com 7 PDUs (20 / 50 USD).",
+      "lt": "PMI-ACP atnaujinamas kas 3 metus surinkus 30 PDUs ir sumokėjus mokestį (60 USD nariams / 150 USD ne nariams); Disciplined Agile kasmet su 7 PDUs (20 / 50 USD)."
+    },
+    "summary": {
+      "en": "Founded in 1969 in Pennsylvania, the Project Management Institute is the global standard-setting association behind the PMP and two distinct Agile tracks: the experience-verified PMI Agile Certified Practitioner (PMI-ACP) and the Disciplined Agile (DA) Scrum Master suite. PMI-ACP requires documented project experience and 21 Agile contact hours before sitting a three-hour Pearson VUE exam covering Scrum, Kanban, Lean, and hybrid delivery. Disciplined Agile credentials (DASM, DASSM) pair structured online or partner training with flexible toolkit-driven tailoring.",
+      "de": "Das 1969 gegründete Project Management Institute ist der weltweite Fachverband hinter dem PMP sowie zwei agilen Zertifizierungslinien: dem erfahrungsbasierten PMI-ACP und der Disciplined-Agile-Familie (DASM, DASSM). Für den PMI-ACP weist du vorab Praxismonate und 21 Agil-Trainingsstunden nach, bevor du die dreistündige Pearson-VUE-Prüfung zu Scrum, Kanban, Lean und hybriden Methoden ablegst. Disciplined Agile verbindet Online- oder Partnerkurse mit einem kontextbezogenen Methoden-Baukasten.",
+      "es": "Fundado en 1969 en Pensilvania, el Project Management Institute es la asociación referente tras el PMP y dos líneas ágiles propias: la certificación por experiencia PMI-ACP y la gama Disciplined Agile (DASM, DASSM). El PMI-ACP exige experiencia previa demostrada y 21 horas de formación ágil antes de realizar el examen de tres horas en Pearson VUE sobre Scrum, Kanban, Lean y entrega híbrida. Disciplined Agile orienta a equipos a elegir su forma de trabajo.",
+      "pt": "Fundado em 1969 na Pensilvânia, o Project Management Institute é a associação global responsável pelo PMP e por duas vertentes ágeis: a certificação PMI-ACP baseada em experiência e a família Disciplined Agile (DASM, DASSM). O PMI-ACP exige meses de prática comprovada e 21 horas de formação antes de realizar o exame de três horas na Pearson VUE sobre Scrum, Kanban, Lean e gestão híbrida. Já o Disciplined Agile aposta na adaptação flexível de práticas.",
+      "lt": "1969 m. JAV įkurtas Project Management Institute (PMI) yra pasaulinė projektų valdymo asociacija, siūlanti dvi judriųjų metodų linijas: patirtimi pagrįstą PMI-ACP ir Disciplined Agile (DASM, DASSM). Norint laikyti 3 valandų PMI-ACP egzaminą per Pearson VUE, reikia pagrįsti projektinę patirtį ir 21 mokymų valandą apie Scrum, Kanban bei Lean. Disciplined Agile mokymai padeda pritaikyti metodiką pagal organizacijos kontekstą."
+    },
+    "highlights": {
+      "en": [
+        "Broad corporate authority recognised across IT, engineering, construction, finance, and government.",
+        "Method-agnostic PMI-ACP validates multi-framework fluency across Scrum, Kanban, XP, and Lean.",
+        "24/7 multichannel support, extensive Study Hall prep tools, and local PMI chapters in most countries."
+      ],
+      "de": [
+        "Hohe Akzeptanz in Konzernen, Industrie, Bauwesen, Finanzsektor und öffentlicher Verwaltung.",
+        "Der methodenneutrale PMI-ACP prüft Wissen über Scrum, Kanban, Lean und XP hinweg.",
+        "Globales Chapter-Netzwerk, Study-Hall-Übungstools und mehrsprachiger 24/7-Support."
+      ],
+      "es": [
+        "Fuerte prestigio corporativo en TI, ingeniería, construcción, banca y sector público.",
+        "El PMI-ACP es agnóstico de marco y evalúa dominio conjunto de Scrum, Kanban, Lean y XP.",
+        "Amplia red de capítulos locales, simuladores Study Hall y atención multicanal 24/7."
+      ],
+      "pt": [
+        "Elevado prestígio corporativo em TI, engenharia, construção, banca e setor público.",
+        "O PMI-ACP é agnóstico de metodologia e valida domínio integrado de Scrum, Kanban, Lean e XP.",
+        "Rede global de capítulos locais, simuladores Study Hall e suporte multicanal 24/7."
+      ],
+      "lt": [
+        "Tvirtas autoritetas IT, inžinerijos, statybų, finansų ir viešojo sektoriaus įmonėse.",
+        "PMI-ACP nėra pririštas prie vieno karkaso ir tikrina Scrum, Kanban, Lean bei XP išmanymą.",
+        "Platus vietinių PMI skyrių tinklas, Study Hall praktikos įrankiai ir visą parą veikianti pagalba."
+      ]
+    },
+    "bestFor": {
+      "en": "Experienced project managers, hybrid delivery leads, and enterprise Scrum practitioners whose employers value PMI governance and multi-method Agile mastery.",
+      "de": "Ideal für erfahrene Projektleitungen und hybride Delivery-Teams in Unternehmen, in denen PMI-Standards und methodenübergreifende Agilität zählen.",
+      "es": "Ideal para responsables de proyecto con experiencia y entornos híbridos donde se valora el respaldo del PMI junto con varias metodologías ágiles.",
+      "pt": "Ideal para gestores de projeto experientes e ambientes híbridos onde as empresas valorizam a credibilidade do PMI e domínio multi-metodologia.",
+      "lt": "Labiausiai tinka patyrusiems projektų vadovams ir mišrioms organizacijoms, kur darbdaviai vertina PMI standartus bei kelias judriąsias metodikas."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/pmi.org",
+        "score": 4.6,
+        "count": 4625,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Project+Management+Institute+PMI+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Comprehensive Study Hall practice questions and clear Pearson VUE testing procedures.",
+          "Rigorous, experience-backed credentials that carry strong weight in senior hiring.",
+          "Broad global network of chapters, webinars, and PDU earning opportunities."
+        ],
+        "de": [
+          "Umfangreiche Übungsfragen über Study Hall und klar strukturierte Pearson-VUE-Prüfungsabläufe.",
+          "Anspruchsvolle, erfahrungsgeprüfte Zertifikate mit hohem Gewicht in Führungspositionen.",
+          "Weltweites Chapter-Netzwerk mit Webinaren und vielfältigen Möglichkeiten zum PDU-Sammeln."
+        ],
+        "es": [
+          "Simuladores Study Hall completos y procesos ordenados de examen en Pearson VUE.",
+          "Credenciales exigentes basadas en experiencia previa con peso real en puestos sénior.",
+          "Amplia oferta de seminarios, capítulos locales y recursos para acumular PDU."
+        ],
+        "pt": [
+          "Simuladores Study Hall abrangentes e procedimentos claros de exame na Pearson VUE.",
+          "Credenciais exigentes apoiadas em experiência comprovada e valorizadas em funções sénior.",
+          "Rede internacional de capítulos, webinars e formação contínua para somar PDUs."
+        ],
+        "lt": [
+          "Išsamūs Study Hall praktikos klausimai ir sklandus egzaminų laikymas per Pearson VUE.",
+          "Patirtimi pagrįsti sertifikatai, turintys didelį svorį vyresniųjų specialistų atrankose.",
+          "Platus renginių, vebinarų ir skyrių tinklas PDU kreditams rinkti."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lengthy application process with random experience audits before exam booking.",
+          "Some candidates find online exam break rules, proctoring instructions, and question wording confusing.",
+          "Ongoing membership fees, PDU tracking, and periodic renewal charges add recurring costs."
+        ],
+        "de": [
+          "Aufwendige Prüfungszulassung mit stichprobenartigen Erfahrungsaudits vor der Terminbuchung.",
+          "Einzelne Prüflinge bemängeln strenge Online-Pausenregeln und teils missverständliche Fragen.",
+          "Laufende Mitglieds-, PDU- und Verlängerungsgebühren verursachen dauerhafte Folgekosten."
+        ],
+        "es": [
+          "Proceso de solicitud exigente con posibles auditorías de experiencia antes de reservar examen.",
+          "Algunos candidatos señalan confusión en normas de descanso online y redacción ambigua en ciertas preguntas.",
+          "Las cuotas de membresía, registro de PDU y renovaciones periódicas suman gasto recurrente."
+        ],
+        "pt": [
+          "Candidatura trabalhosa com possibilidade de auditoria aleatória da experiência antes da marcação.",
+          "Alguns candidatos referem regras rígidas de pausa online e enunciados complexos ou pouco diretos.",
+          "Quotas de adesão, registo de PDUs e taxas periódicas de renovação aumentam o custo total."
+        ],
+        "lt": [
+          "Ilgas paraiškos pildymo procesas su galimais atsitiktiniais patirties auditais prieš egzaminą.",
+          "Dalis laikančiųjų mini griežtas nuotolinio egzamino pertraukų taisykles ir painias klausimų formuluotes.",
+          "Narystės, PDU administravimo ir periodinio atnaujinimo mokesčiai didina bendrą kainą."
+        ]
+      }
+    }
+  },
+  {
+    "id": "scrum-inc",
+    "name": "Scrum Inc.",
+    "shortName": "Scrum Inc.",
+    "flagship": true,
+    "providerType": "both",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Cambridge, MA",
+    "website": "https://www.scruminc.com/",
+    "address": "1 Broadway, 14th Floor, Cambridge, MA 02142, USA",
+    "phone": "+1 617-329-9862",
+    "phoneNote": null,
+    "foundedYear": 2006,
+    "foundedLabel": "2006",
+    "languages": [
+      "en",
+      "es",
+      "pt",
+      "ja"
+    ],
+    "certifications": [
+      "RSB",
+      "RSM",
+      "RPO",
+      "RS@SP",
+      "RSM@S",
+      "RPO@S",
+      "RAL@S",
+      "RAC",
+      "RGAP",
+      "RVSM",
+      "RST"
+    ],
+    "priceTier": "premium",
+    "priceDisplay": {
+      "en": "Registered Scrum Basics free on-demand; live Registered Scrum Master / Product Owner courses typically $749 – $1,995 USD (exam included); renewal $50 USD/year or $399 USD lifetime upgrade.",
+      "de": "Registered Scrum Basics kostenlos auf Abruf; Live-Kurse für RSM oder RPO kosten meist 749 – 1.995 USD inkl. Prüfung; Verlängerung 50 USD/Jahr oder 399 USD lebenslang.",
+      "es": "Registered Scrum Basics gratuito bajo demanda; cursos en directo RSM / RPO de 749 a 1.995 USD (examen incluido); renovación 50 USD/año o 399 USD vitalicia.",
+      "pt": "Registered Scrum Basics gratuito a pedido; cursos ao vivo RSM / RPO entre 749 e 1.995 USD com exame incluído; renovação 50 USD/ano ou 399 USD vitalícia.",
+      "lt": "Registered Scrum Basics kursas nemokamas; gyvi RSM ir RPO mokymai su egzaminu paprastai kainuoja 749 – 1 995 USD; atnaujinimas 50 USD per metus arba 399 USD visam gyvenimui."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Annual renewal ($50 USD/year + short renewal exam for RSM/RPO; $500 USD/year for RAC); ScrumLab also offers 5-year ($199 USD) and lifetime ($399 USD) extension options for practitioner credentials.",
+      "de": "Jährliche Verlängerung (50 USD/Jahr inkl. Kurzprüfung für RSM/RPO; 500 USD/Jahr für RAC); über ScrumLab auch als 5-Jahres-Paket (199 USD) oder Lifetime-Option (399 USD) buchbar.",
+      "es": "Renovación anual (50 USD/año con breve examen para RSM/RPO; 500 USD/año para RAC); en ScrumLab existen extensiones de 5 años (199 USD) o vitalicia (399 USD).",
+      "pt": "Renovação anual (50 USD/ano com breve exame para RSM/RPO; 500 USD/ano para RAC); o portal ScrumLab disponibiliza também extensão de 5 anos (199 USD) ou vitalícia (399 USD).",
+      "lt": "Kasmetinis atnaujinimas (50 USD/metus su trumpu testu RSM/RPO; 500 USD/metus RAC); ScrumLab taip pat siūlo 5 metų (199 USD) arba neterminuotą (399 USD) pratęsimą."
+    },
+    "summary": {
+      "en": "Founded in 2006 in Cambridge, Massachusetts by Scrum co-creator Dr. Jeff Sutherland, Scrum Inc. combines enterprise Agile transformation consulting with its Agile Education credential programme on ScrumLab. Alongside role credentials such as Registered Scrum Master (RSM) and Registered Product Owner (RPO), it is the home of the Scrum@Scale framework and offers a free self-paced Registered Scrum Basics course. Live practitioner classes emphasise Scrum patterns, Lean principles, and measurable throughput.",
+      "de": "Scrum Inc. wurde 2006 in Cambridge (Massachusetts) von Scrum-Miterfinder Dr. Jeff Sutherland gegründet und verbindet Transformationsberatung mit eigenen Registered-Scrum-Zertifikaten auf ScrumLab. Neben RSM und RPO verantwortet das Unternehmen das Skalierungs-Framework Scrum@Scale und bietet mit Registered Scrum Basics einen kostenlosen Online-Einstieg. Die Live-Trainings setzen stark auf Scrum-Muster, Lean-Prinzipien und messbare Durchlaufzeit.",
+      "es": "Fundada en 2006 en Cambridge (Massachusetts) por el cocreador de Scrum Dr. Jeff Sutherland, Scrum Inc. combina consultoría de transformación ágil con su programa Registered Scrum en ScrumLab. Además de credenciales como RSM y RPO, impulsa el marco Scrum@Scale y ofrece gratis bajo demanda Registered Scrum Basics. Sus cursos presenciales y en directo ponen el foco en patrones Scrum, principios Lean y velocidad de entrega.",
+      "pt": "Fundada em 2006 em Cambridge (Massachusetts) pelo coautor do Scrum Dr. Jeff Sutherland, a Scrum Inc. combina consultoria de transformação ágil com o programa de certificação Registered Scrum na plataforma ScrumLab. Além das credenciais RSM e RPO, é a criadora do framework Scrum@Scale e disponibiliza gratuitamente o curso Registered Scrum Basics. As formações dão destaque a padrões de equipa, princípios Lean e métricas de entrega.",
+      "lt": "2006 m. Kembridže (JAV) vieno iš Scrum kūrėjų dr. Jeffo Sutherlando įkurta Scrum Inc. derina organizacijų transformacijos konsultacijas su Registered Scrum sertifikavimo programa ScrumLab platformoje. Be RSM ir RPO sertifikatų, bendrovė kuria Scrum@Scale sistemą ir siūlo nemokamą įvadinį kursą Registered Scrum Basics. Mokymuose pabrėžiami Lean principai, praktiniai modeliai ir našumo rodikliai."
+    },
+    "highlights": {
+      "en": [
+        "Direct pedagogical lineage from Scrum co-creator Jeff Sutherland and the Scrum@Scale Guide.",
+        "Free on-demand Registered Scrum Basics (RSB) course developed with Atlassian and Accenture.",
+        "Blends classic Scrum accountabilities with Lean flow, pattern languages, and multi-team scaling."
+      ],
+      "de": [
+        "Direkte Herkunft von Scrum-Miterfinder Jeff Sutherland und dem Scrum@Scale Guide.",
+        "Kostenloser On-Demand-Kurs Registered Scrum Basics (RSB), entwickelt mit Atlassian und Accenture.",
+        "Verbindet klassisches Scrum mit Lean-Flow, Scrum-Patterns und Multi-Team-Skalierung."
+      ],
+      "es": [
+        "Vínculo directo con el cocreador de Scrum Jeff Sutherland y la guía oficial de Scrum@Scale.",
+        "Curso gratuito bajo demanda Registered Scrum Basics (RSB) creado con Atlassian y Accenture.",
+        "Integra los roles de Scrum con flujo Lean, patrones de alto rendimiento y escalado."
+      ],
+      "pt": [
+        "Ligação direta ao coautor do Scrum Jeff Sutherland e ao guia oficial Scrum@Scale.",
+        "Curso gratuito a pedido Registered Scrum Basics (RSB) desenvolvido com a Atlassian e a Accenture.",
+        "Cruza os papéis do Scrum com fluxo Lean, padrões de desempenho e escalamento ágil."
+      ],
+      "lt": [
+        "Tiesioginė sąsaja su Scrum bendraautoriumi Jeffu Sutherlandu ir Scrum@Scale metodika.",
+        "Nemokamas savarankiškas Registered Scrum Basics (RSB) kursas, sukurtas kartu su Atlassian ir Accenture.",
+        "Jungia klasikines Scrum atsakomybes su Lean srauto valdymu ir komandų mastelio didinimu."
+      ]
+    },
+    "bestFor": {
+      "en": "Teams adopting Scrum@Scale, organisations working with Scrum Inc. consultants, and learners drawn to Jeff Sutherland's Lean-Scrum patterns.",
+      "de": "Ideal für Organisationen mit Scrum@Scale-Fokus und Teams, die Jeff Sutherlands Lean-Scrum-Patterns in Live-Workshops vertiefen wollen.",
+      "es": "Ideal para organizaciones que implantan Scrum@Scale y profesionales interesados en los patrones Lean-Scrum de Jeff Sutherland.",
+      "pt": "Ideal para equipas a adotar Scrum@Scale e profissionais interessados nos padrões Lean-Scrum desenvolvidos por Jeff Sutherland.",
+      "lt": "Labiausiai tinka organizacijoms, taikančioms Scrum@Scale, ir komandoms, vertinančioms Jeffo Sutherlando Lean-Scrum modelius."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Scrum+Inc+Jeff+Sutherland+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Hands-on workshops grounded in real transformation case studies and Jeff Sutherland's Scrum patterns.",
+          "Accessible 30-question exam format with no timer pressure once started after completing live training.",
+          "Strong regional presence in the US, Japan, and Latin America alongside free RSB onboarding."
+        ],
+        "de": [
+          "Praxisnahe Trainings auf Basis realer Transformationsprojekte und der Scrum-Patterns von Jeff Sutherland.",
+          "Übersichtliche 30-Fragen-Prüfung ohne Zeitdruck nach Abschluss des verpflichtenden Live-Kurses.",
+          "Starke Präsenz in den USA, Japan und Lateinamerika plus kostenloser RSB-Einstieg."
+        ],
+        "es": [
+          "Talleres prácticos apoyados en casos reales de transformación y los patrones de Jeff Sutherland.",
+          "Examen de 30 preguntas sin límite estricto de reloj tras completar el curso en directo.",
+          "Buena implantación en Estados Unidos, Japón y Latinoamérica, junto al curso gratuito RSB."
+        ],
+        "pt": [
+          "Workshops práticos baseados em casos reais de transformação e nos padrões de Jeff Sutherland.",
+          "Exame de 30 questões sem pressão de cronómetro após a conclusão da formação obrigatória.",
+          "Forte presença nos EUA, Japão e América Latina, além do curso gratuito RSB."
+        ],
+        "lt": [
+          "Praktinės dirbtuvės, paremtos realiais transformacijų atvejais ir Jeffo Sutherlando modeliais.",
+          "30 klausimų egzaminas be griežto laiko limito pabaigus privalomus gyvus mokymus.",
+          "Stiprus įsitvirtinimas JAV, Japonijoje bei Lotynų Amerikoje ir nemokamas RSB įvadas."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lower brand recognition among European HR recruiters than Scrum.org or Scrum Alliance.",
+          "High mandatory course pricing ($749 – $1,995 USD) paired with annual renewal fees unless purchasing a lifetime upgrade.",
+          "Limited independent third-party review presence outside community forums."
+        ],
+        "de": [
+          "Geringere Bekanntheit bei europäischen Personalabteilungen als Scrum.org oder Scrum Alliance.",
+          "Hohe Kurspreise (749 – 1.995 USD) kombiniert mit jährlicher Verlängerung ohne Lifetime-Upgrade.",
+          "Kaum unabhängige Bewertungsprofile abseits von Fachforen."
+        ],
+        "es": [
+          "Menor reconocimiento entre departamentos de RR. HH. en Europa frente a Scrum.org o Scrum Alliance.",
+          "Precio elevado del curso obligatorio (749 – 1.995 USD) sumado a la cuota anual si no amplías a vitalicia.",
+          "Escasa presencia de reseñas verificadas en plataformas abiertas como Trustpilot."
+        ],
+        "pt": [
+          "Menor reconhecimento entre recrutadores europeus em comparação com a Scrum.org ou a Scrum Alliance.",
+          "Preço elevado da formação obrigatória (749 – 1.995 USD) aliado à renovação anual sem o pacote vitalício.",
+          "Poucas avaliações independentes disponíveis em plataformas públicas."
+        ],
+        "lt": [
+          "Mažesnis atpažįstamumas Europos darbdavių tarpe nei Scrum.org ar Scrum Alliance.",
+          "Aukšta privalomų mokymų kaina (749 – 1 995 USD) ir metiniai pratęsimo mokesčiai be neterminuoto plano.",
+          "Nedaug nepriklausomų atsiliepimų atvirose apžvalgų platformose."
+        ]
+      }
+    }
+  },
+  {
+    "id": "exin",
+    "name": "EXIN",
+    "shortName": "EXIN",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "city": "Utrecht",
+    "website": "https://www.exin.com/",
+    "address": "Arthur van Schendelstraat 650, 3511 MJ Utrecht, Netherlands",
+    "phone": "+31 30 234 4880",
+    "phoneNote": null,
+    "foundedYear": 1984,
+    "foundedLabel": "1984",
+    "languages": [
+      "en",
+      "de",
+      "nl",
+      "fr",
+      "pt",
+      "es",
+      "ja",
+      "zh"
+    ],
+    "certifications": [
+      "EXIN ASF",
+      "EXIN ASM",
+      "EXIN ASPO",
+      "EXIN ASPOB",
+      "EXIN Kanban Foundation",
+      "EXIN DevOps Master"
+    ],
+    "priceTier": "mid",
+    "priceDisplay": {
+      "en": "Foundation exam vouchers typically €190 – €250 EUR excl. VAT (~$240 USD); accredited training bundles €490 – €1,000+ EUR depending on partner and region.",
+      "de": "Prüfungsgutscheine für Foundation meist 190 – 250 EUR zzgl. MwSt. (~240 USD); akkreditierte Trainingspakete je nach Partner 490 – 1.000+ EUR.",
+      "es": "Bonos de examen Foundation habituales de 190 a 250 EUR sin IVA (~240 USD); cursos acreditados de 490 a 1.000+ EUR según centro.",
+      "pt": "Vouchers de exame Foundation entre 190 e 250 EUR sem IVA (~240 USD); formações acreditadas entre 490 e 1.000+ EUR consoante o parceiro.",
+      "lt": "Foundation egzamino kuponai paprastai kainuoja 190 – 250 EUR be PVM (~240 USD); akredituoti mokymų paketai 490 – 1 000+ EUR."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Lifetime validity: EXIN Agile Scrum Foundation, Master, and Product Owner credentials do not expire and carry no renewal fees.",
+      "de": "Lebenslange Gültigkeit: EXIN Agile Scrum Foundation, Master und Product Owner laufen nicht ab und kosten keine Verlängerungsgebühr.",
+      "es": "Validez vitalicia: las certificaciones EXIN Agile Scrum Foundation, Master y Product Owner no caducan ni exigen cuotas de renovación.",
+      "pt": "Validade vitalícia: as certificações EXIN Agile Scrum Foundation, Master e Product Owner não expiram nem têm taxas de renovação.",
+      "lt": "Galioja visą gyvenimą: EXIN Agile Scrum Foundation, Master ir Product Owner sertifikatai nesibaigia ir nereikalauja atnaujinimo mokesčių."
+    },
+    "summary": {
+      "en": "Founded in 1984 in Utrecht on an initiative of the Dutch Ministry of Economic Affairs and acquired by Software Improvement Group (SIG) in 2021, EXIN is an independent IT and digital certification institute with nearly three million professionals certified worldwide. Its Agile Scrum suite spans Foundation (ASF), Master (ASM), Product Owner (ASPO), and Product Owner Bridge, mapped to European e-CF competences and ECTS academic credits. Foundation exams can be booked directly online, whereas advanced tiers require accredited training.",
+      "de": "EXIN wurde 1984 auf Initiative des niederländischen Wirtschaftsministeriums in Utrecht gegründet, gehört seit 2021 zur Software Improvement Group (SIG) und hat weltweit fast drei Millionen Fachkräfte zertifiziert. Das Agile-Scrum-Programm umfasst Foundation (ASF), Master (ASM), Product Owner (ASPO) und Bridge-Zertifikate mit Zuordnung zu europäischen e-CF-Kompetenzen und ECTS-Punkten. Während ASF auch direkt per Online-Prüfung buchbar ist, setzen die Aufbaustufen akkreditierte Trainings voraus.",
+      "es": "Fundado en 1984 en Utrecht por iniciativa del Ministerio de Asuntos Económicos neerlandés y adquirido por Software Improvement Group (SIG) en 2021, EXIN es un instituto independiente que ha certificado a casi tres millones de profesionales. Su gama Agile Scrum abarca Foundation (ASF), Master (ASM), Product Owner (ASPO) y Bridge, alineada con competencias europeas e-CF y créditos ECTS. El nivel Foundation permite examen directo online; los avanzados requieren formación acreditada.",
+      "pt": "Fundado em 1984 em Utreque por iniciativa do Ministério dos Assuntos Económicos neerlandês e integrado no Software Improvement Group (SIG) desde 2021, o EXIN é um instituto independente com quase três milhões de profissionais certificados. A sua linha Agile Scrum inclui Foundation (ASF), Master (ASM), Product Owner (ASPO) e Bridge, com equivalência às competências europeias e-CF e créditos ECTS. O exame ASF pode ser marcado diretamente, enquanto os níveis avançados exigem formação acreditada.",
+      "lt": "1984 m. Nyderlandų ekonomikos ministerijos iniciatyva Utrechte įkurtas EXIN (nuo 2021 m. priklausantis Software Improvement Group) yra nepriklausomas egzaminavimo institutas, sertifikavęs beveik 3 milijonus specialistų. Agile Scrum liniją sudaro Foundation (ASF), Master (ASM), Product Owner (ASPO) ir Bridge sertifikatai, susieti su Europos e-CF kompetencijomis bei ECTS kreditais. Pradinį egzaminą galima laikyti tiesiogiai, o pažengusiųjų lygiams būtini akredituoti mokymai."
+    },
+    "highlights": {
+      "en": [
+        "Extensive native exam translations including German, Dutch, French, Portuguese, Chinese, and Japanese.",
+        "Mapped to the European e-Competence Framework (e-CF) with ECTS credits (2 ECTS for ASF, 4 ECTS for ASM).",
+        "Lifetime validity with online proctoring via EXIN Anywhere and 450+ accredited training partners."
+      ],
+      "de": [
+        "Breite Prüfungsübersetzung unter anderem auf Deutsch, Niederländisch, Französisch, Portugiesisch, Chinesisch und Japanisch.",
+        "Ausrichtung am europäischen Kompetenzrahmen e-CF inklusive ECTS-Anrechnung (2 ECTS für ASF, 4 ECTS für ASM).",
+        "Unbefristete Gültigkeit, Online-Proctoring über EXIN Anywhere und über 450 Trainingspartner."
+      ],
+      "es": [
+        "Exámenes traducidos a alemán, neerlandés, francés, portugués, chino y japonés además del inglés.",
+        "Vinculado al marco europeo e-CF con créditos ECTS universitarios (2 ECTS en ASF y 4 ECTS en ASM).",
+        "Certificados sin caducidad, supervisión online EXIN Anywhere y red de más de 450 socios."
+      ],
+      "pt": [
+        "Provas traduzidas para alemão, neerlandês, francês, português, chinês e japonês, além de inglês.",
+        "Alinhamento com o quadro europeu e-CF e atribuição de créditos ECTS (2 ECTS no ASF e 4 ECTS no ASM).",
+        "Validade vitalícia, vigilância online via EXIN Anywhere e mais de 450 parceiros acreditados."
+      ],
+      "lt": [
+        "Egzaminai prieinami vokiečių, olandų, prancūzų, portugalų, kinų, japonų ir anglų kalbomis.",
+        "Siejama su Europos e-CF kompetencijų sistema ir ECTS kreditais (2 ECTS už ASF, 4 ECTS už ASM).",
+        "Neterminuotas galiojimas, nuotolinis egzaminavimas per EXIN Anywhere ir daugiau nei 450 partnerių."
+      ]
+    },
+    "bestFor": {
+      "en": "European IT, service management, and project professionals wanting native-language Scrum exams, ECTS/e-CF alignment, and lifetime credentials.",
+      "de": "Ideal für Fachkräfte im europäischen IT- und Service-Umfeld, die muttersprachliche Scrum-Prüfungen, ECTS-Bezug und lebenslange Gültigkeit schätzen.",
+      "es": "Muy recomendable en Europa para perfiles de TI y gestión de servicios que buscan exámenes en su idioma, créditos ECTS y validez permanente.",
+      "pt": "Muito indicado para profissionais europeus de TI e gestão de serviços que procuram exames em português ou alemão, créditos ECTS e validade vitalícia.",
+      "lt": "Labiausiai tinka Europos IT ir paslaugų valdymo specialistams, ieškantiems egzaminų keliomis kalbomis, ECTS kreditų ir neterminuoto sertifikato."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/exin.com",
+        "score": 4.8,
+        "count": 73,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=EXIN+certification+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Helpful, fast candidate support for exam rescheduling, ID queries, and retrieving decades-old certificates.",
+          "Straightforward self-paced options and clear online proctoring instructions.",
+          "Multilingual exam papers and free online sample exams on the EXIN Practice Portal."
+        ],
+        "de": [
+          "Hilfsbereiter Support bei Umbuchungen, Ausweisrückfragen und selbst Jahrzehnte zurückliegenden Nachweisen.",
+          "Klare Prüfungsabläufe beim Online-Proctoring sowie gut verständliche Selbstlernunterlagen.",
+          "Mehrsprachige Prüfungen und kostenlose Musterprüfungen im EXIN Practice Portal."
+        ],
+        "es": [
+          "Atención ágil para cambios de fecha, incidencias con el documento de identidad y recuperación de títulos antiguos.",
+          "Procedimiento claro y ordenado en los exámenes online supervisados.",
+          "Disponibilidad en varios idiomas y exámenes de muestra gratuitos en el portal de prácticas."
+        ],
+        "pt": [
+          "Apoio ao cliente rápido na remarcação de exames, envio de identificação e recuperação de certificados antigos.",
+          "Processo lógico e claro na realização de exames online com vigilância.",
+          "Provas disponíveis em vários idiomas e simulados gratuitos no EXIN Practice Portal."
+        ],
+        "lt": [
+          "Greitas ir paslaugus kandidatų aptarnavimas keičiant egzamino laiką ar atkuriant senus sertifikatus.",
+          "Aiškus nuotolinio egzamino procesas ir suprantama pasiruošimo medžiaga.",
+          "Egzaminai keliomis kalbomis ir nemokami bandomieji testai EXIN Practice Portal."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Advanced tiers such as Agile Scrum Master require mandatory accredited training rather than exam-only entry.",
+          "Lower Scrum-specific demand outside Europe and Asia compared with Scrum.org or Scrum Alliance.",
+          "Strict ID upload and room-check procedures in remote proctoring."
+        ],
+        "de": [
+          "Aufbaustufen wie Agile Scrum Master erfordern ein akkreditiertes Pflichttraining statt reiner Prüfungsbuchung.",
+          "Außerhalb Europas und Asiens im reinen Scrum-Arbeitsmarkt weniger verbreitet als Scrum.org oder Scrum Alliance.",
+          "Strenge Vorgaben für Ausweisprüfung und Raumcheck beim Online-Proctoring."
+        ],
+        "es": [
+          "Los niveles avanzados como Agile Scrum Master exigen formación acreditada obligatoria.",
+          "Menor presencia en ofertas Scrum de Norteamérica frente a Scrum.org o Scrum Alliance.",
+          "Requisitos estrictos de verificación de identidad y entorno durante la supervisión remota."
+        ],
+        "pt": [
+          "Os níveis avançados como o Agile Scrum Master exigem formação acreditada obrigatória.",
+          "Menor expressão em recrutamento Scrum na América do Norte face à Scrum.org ou à Scrum Alliance.",
+          "Regras rigorosas de envio de identificação e controlo de ambiente na vigilância online."
+        ],
+        "lt": [
+          "Pažengusio lygio sertifikatams, pavyzdžiui, Agile Scrum Master, būtini akredituoti mokymai.",
+          "Silpnesnis atpažįstamumas už Europos ir Azijos ribų, lyginant su Scrum.org ar Scrum Alliance.",
+          "Griežti tapatybės dokumentų ir kambario patikros reikalavimai nuotolinio egzamino metu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "icagile",
+    "name": "ICA (International Certification Alliance, formerly ICAgile)",
+    "shortName": "ICA / ICAgile",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Irvine, CA",
+    "website": "https://www.icagile.com/",
+    "address": "76 Woodhill, Irvine, CA 92620, USA",
+    "phone": null,
+    "phoneNote": {
+      "en": "Online contact form and email support (info@ica-certified.com); no public telephone number listed.",
+      "de": "Online-Kontaktformular und E-Mail-Support (info@ica-certified.com); keine öffentliche Telefonnummer angegeben.",
+      "es": "Formulario web y soporte por correo (info@ica-certified.com); sin teléfono público indicado.",
+      "pt": "Formulário de contacto online e suporte por e-mail (info@ica-certified.com); sem número de telefone público.",
+      "lt": "Kontaktų forma internete ir pagalba el. paštu (info@ica-certified.com); viešas telefono numeris nenurodytas."
+    },
+    "foundedYear": 2010,
+    "foundedLabel": "2010 (rebranded to ICA in Sept 2026)",
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "pt",
+      "fr",
+      "ja",
+      "zh"
+    ],
+    "certifications": [
+      "ICP",
+      "ICP-ATF",
+      "ICP-ACC",
+      "ICP-APO",
+      "ICP-BVA",
+      "ICP-ENT",
+      "ICP-CAT",
+      "ICP-PDM",
+      "ICP-TST",
+      "ICP-LPM",
+      "ICE-AC"
+    ],
+    "priceTier": "premium",
+    "priceDisplay": {
+      "en": "No direct exam purchases; tuition is set by 350+ Member Organizations and typically ranges from $600 – $1,500+ USD per accredited course.",
+      "de": "Kein direkter Einzelprüfungsverkauf; Preise legen über 350 Member Organizations fest, meist 600 – 1.500+ USD pro akkreditiertem Kurs.",
+      "es": "No vende exámenes directos; las tarifas las fijan sus más de 350 organizaciones miembro y suelen situarse entre 600 y 1.500+ USD por curso.",
+      "pt": "Sem venda direta de exames avulsos; os valores são definidos pelas mais de 350 organizações membro, geralmente entre 600 e 1.500+ USD por curso.",
+      "lt": "Tiesioginių egzaminų neparduoda; kainą nustato daugiau nei 350 narių organizacijų, paprastai 600 – 1 500+ USD už akredituotą kursą."
+    },
+    "hasFreeOption": false,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Lifetime validity: zero annual renewal fees once earned across both legacy ICAgile and post-September 2026 ICA credentials.",
+      "de": "Lebenslange Gültigkeit: keinerlei jährliche Verlängerungsgebühren für bestehende ICAgile- und neue ICA-Zertifikate.",
+      "es": "Validez vitalicia: cero cuotas de renovación tanto en los títulos históricos de ICAgile como en la nueva etapa ICA.",
+      "pt": "Validade vitalícia: zero taxas de renovação tanto para certificações antigas da ICAgile como para a nova fase ICA.",
+      "lt": "Galioja visą gyvenimą: nėra jokių metinių pratęsimo mokesčių tiek ankstesniems ICAgile, tiek naujiems ICA sertifikatams."
+    },
+    "summary": {
+      "en": "Founded in 2010 as ICAgile and rebranded in September 2026 as the International Certification Alliance (ICA), this independent US accreditation body focuses on methodology-neutral, learning-outcome-driven education rather than standardised multiple-choice exams. Accredited courses are delivered in 15+ languages by over 350 Member Organizations, spanning foundational agility, team facilitation (ICP-ATF), Agile coaching (ICP-ACC), product ownership, and newly introduced Tomorrow-Ready skills recorded via SkillPrint. Existing ICAgile certifications remain valid for life with no renewal fees.",
+      "de": "Die 2010 als ICAgile gegründete Organisation firmierte im September 2026 zur International Certification Alliance (ICA) um und setzt auf methodenneutrale Lernergebnisse statt standardisierter Multiple-Choice-Tests. Über 350 akkreditierte Member Organizations unterrichten in mehr als 15 Sprachen zu Themen von agilen Grundlagen über Facilitation (ICP-ATF) und Coaching (ICP-ACC) bis zu Produktarbeit und den neuen Tomorrow-Ready-Kompetenzen rund um SkillPrint. Bestehende ICAgile-Zertifikate bleiben lebenslang und ohne Verlängerungsgebühr gültig.",
+      "es": "Fundada en 2010 como ICAgile y renovada en septiembre de 2026 bajo el nombre International Certification Alliance (ICA), esta entidad estadounidense acredita cursos basados en resultados de aprendizaje prácticos en lugar de exámenes tipo test. Más de 350 organizaciones miembro imparten formación en más de 15 idiomas sobre facilitación (ICP-ATF), coaching ágil (ICP-ACC), producto y las nuevas competencias Tomorrow-Ready vinculadas a SkillPrint. Los títulos siguen siendo vitalicios y sin cuotas de renovación.",
+      "pt": "Fundada em 2010 como ICAgile e rebatizada em setembro de 2026 como International Certification Alliance (ICA), esta entidade norte-americana acredita formação baseada em competências e resultados de aprendizagem, sem exames padronizados de escolha múltipla. Mais de 350 organizações membro lecionam em mais de 15 idiomas áreas como facilitação (ICP-ATF), coaching ágil (ICP-ACC), produto e competências Tomorrow-Ready associadas ao SkillPrint. Os títulos mantêm validade vitalícia sem taxas.",
+      "lt": "2010 m. įkurta kaip ICAgile ir 2026 m. rugsėjį tapusi International Certification Alliance (ICA), ši akreditavimo institucija vertina praktinius mokymosi rezultatus, o ne standartizuotus testus. Daugiau nei 350 narių organizacijų veda kursus per 15 kalbų nuo pagrindų iki fasilitavimo (ICP-ATF), koučingo (ICP-ACC) ir naujų Tomorrow-Ready įgūdžių su SkillPrint profiliu. Visi turimi sertifikatai išlieka neterminuoti be jokių atnaujinimo mokesčių."
+    },
+    "highlights": {
+      "en": [
+        "September 2026 evolution into International Certification Alliance (ICA) expands into AI and Tomorrow-Ready skills via SkillPrint.",
+        "Competency-based practitioner paths (especially ICP-ATF and ICP-ACC) assessed continuously during live workshops.",
+        "Zero renewal fees ever and broad international delivery across 350+ Member Organizations in 15+ languages."
+      ],
+      "de": [
+        "Die Weiterentwicklung zur International Certification Alliance (ICA) im September 2026 erweitert das Portfolio um KI- und Tomorrow-Ready-Kompetenzen via SkillPrint.",
+        "Praxisorientierte Coach- und Moderationspfade (vor allem ICP-ATF und ICP-ACC) ohne starres Auswendiglernen.",
+        "Keine Verlängerungsgebühren und globale Durchführung über mehr als 350 Partnerorganisationen in über 15 Sprachen."
+      ],
+      "es": [
+        "Su evolución en septiembre de 2026 a International Certification Alliance (ICA) amplía el catálogo hacia IA y competencias Tomorrow-Ready con SkillPrint.",
+        "Rutas muy respetadas en facilitación y coaching ágil (ICP-ATF, ICP-ACC) evaluadas mediante práctica en taller.",
+        "Sin cuotas de renovación y amplia oferta en más de 15 idiomas a través de 350+ organizaciones miembro."
+      ],
+      "pt": [
+        "A evolução em setembro de 2026 para International Certification Alliance (ICA) alarga o portefólio a competências de IA e Tomorrow-Ready com SkillPrint.",
+        "Percursos muito respeitados em facilitação e coaching ágil (ICP-ATF, ICP-ACC) avaliados em contexto prático.",
+        "Sem taxas de renovação e oferta global em mais de 15 idiomas por via de mais de 350 parceiros."
+      ],
+      "lt": [
+        "2026 m. rugsėjo pertvarka į International Certification Alliance (ICA) praplėtė pasiūlą DI ir Tomorrow-Ready įgūdžiais per SkillPrint.",
+        "Praktika grįstos fasilitavimo ir koučingo programos (ypač ICP-ATF ir ICP-ACC), vertinamos seminarų metu.",
+        "Nulis atnaujinimo mokesčių ir mokymai daugiau nei 15 kalbų per 350+ organizacijų tinklą."
+      ]
+    },
+    "bestFor": {
+      "en": "Agile Coaches, team facilitators, and product leaders seeking hands-on, cohort-based skill mastery and recognised coaching tracks such as ICP-ACC.",
+      "de": "Erste Wahl für Agile Coaches, Moderatorinnen, Moderatoren und Führungskräfte, die praxisnahe Workshop-Kompetenz wie ICP-ATF oder ICP-ACC suchen.",
+      "es": "Referencia para Agile Coaches, facilitadores y perfiles de producto que priorizan el aprendizaje práctico en grupo con rutas como ICP-ACC.",
+      "pt": "Referência para Agile Coaches, facilitadores e líderes de produto que procuram domínio prático em grupo e percursos como o ICP-ACC.",
+      "lt": "Labiausiai tinka Agile koučeriams, fasilitatoriams ir produktų lyderiams, vertinantiems praktinius seminarus ir ICP-ACC pakopą."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ICAgile+ICA+certifications+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Deep experiential training focused on coaching skills, facilitation, and real team dynamics.",
+          "Methodology-neutral learning objectives avoid rigid dogma and carry strong respect in coaching roles.",
+          "Lifetime credentials with no annual maintenance fees."
+        ],
+        "de": [
+          "Intensive Erfahrungstrainings zu Coaching, Moderation und echter Teamdynamik statt reiner Theorieabfrage.",
+          "Methodenoffene Lernziele genießen im Coaching-Markt hohes Ansehen.",
+          "Dauerhafte Gültigkeit ohne wiederkehrende Gebühren."
+        ],
+        "es": [
+          "Formación vivencial profunda centrada en facilitación, coaching y dinámicas reales de equipo.",
+          "Enfoque neutral respecto a marcos concretos, muy valorado para puestos de Agile Coach.",
+          "Certificaciones permanentes sin pagos anuales de mantenimiento."
+        ],
+        "pt": [
+          "Formação experiencial aprofundada em facilitação, coaching e dinâmicas reais de equipa.",
+          "Objetivos independentes de metodologias rígidas, com elevado respeito no mercado de coaching.",
+          "Certificações vitalícias sem encargos anuais."
+        ],
+        "lt": [
+          "Gilūs patyriminiai mokymai apie fasilitavimą, koučingą ir realią komandų dinamiką.",
+          "Metodologiškai neutralus požiūris labai vertinamas Agile Coach pozicijose.",
+          "Neterminuotas sertifikatų galiojimas be jokių metinių mokesčių."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Classroom and instructor quality varies widely across Member Organizations because ICA does not deliver courses itself.",
+          "Mandatory partner-led tuition makes credentials expensive compared with exam-only certifications.",
+          "Lack of an independent proctored exam leads some technical employers to check trainer reputation closely."
+        ],
+        "de": [
+          "Qualität schwankt je nach Member Organization und Trainer spürbar, da ICA keine eigenen Kurse durchführt.",
+          "Pflichtkurse bei Partnern machen den Erwerb deutlich teurer als reine Zertifikatsprüfungen.",
+          "Ohne zentrale Abschlussprüfung achten manche Unternehmen stark darauf, bei welchem Anbieter der Kurs absolviert wurde."
+        ],
+        "es": [
+          "La calidad depende mucho del centro miembro y del docente elegido, pues ICA no imparte cursos propios.",
+          "La obligatoriedad del curso eleva el coste frente a certificaciones con examen directo.",
+          "La ausencia de un examen independiente estandarizado hace que el prestigio dependa en parte del centro."
+        ],
+        "pt": [
+          "A qualidade varia bastante consoante a entidade formadora, uma vez que a ICA não dá aulas diretamente.",
+          "A formação obrigatória com parceiros torna o investimento elevado face a exames autónomos.",
+          "A falta de exame externo padronizado faz com que alguns recrutadores avaliem também a reputação do formador."
+        ],
+        "lt": [
+          "Mokymų kokybė pastebimai skiriasi priklausomai nuo partnerio ir trenerio, nes pati ICA kursų neveda.",
+          "Privalomi partnerių mokymai reiškia aukštą kainą, lyginant su vien egzaminus siūlančiomis įstaigomis.",
+          "Standartizuoto išorinio egzamino nebuvimas lemia, kad dalis darbdavių vertina mokymo centro reputaciją."
+        ]
+      }
+    }
+  },
+  {
+    "id": "certiprof",
+    "name": "CertiProf",
+    "shortName": "CertiProf",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Sunrise, FL",
+    "website": "https://certiprof.com/",
+    "address": "1401 Sawgrass Corporate Pkwy, Sunrise, FL 33323, USA",
+    "phone": "+1 305-676-7373",
+    "phoneNote": null,
+    "foundedYear": 2015,
+    "foundedLabel": "2015",
+    "languages": [
+      "en",
+      "es",
+      "pt"
+    ],
+    "certifications": [
+      "SFPC",
+      "SMPC",
+      "SPOPC",
+      "SDPC",
+      "SAPC",
+      "KPC",
+      "OKRCP"
+    ],
+    "priceTier": "low",
+    "priceDisplay": {
+      "en": "Free entry Open exams (e.g. SFPC; $10 – $50 USD optional certificate & badge after passing); role exams such as SMPC and SPOPC $150 USD (2 attempts + PDF guide); All Access pass $550 USD/year.",
+      "de": "Kostenlose Open-Einstiegsprüfungen (z. B. SFPC; Zertifikat/Badge nach Bestehen optional 10 – 50 USD); Rollenprüfungen wie SMPC und SPOPC 150 USD inkl. 2 Versuchen; All-Access-Pass 550 USD/Jahr.",
+      "es": "Exámenes Open gratuitos (ej. SFPC; certificado e insignia opcionales tras aprobar por 10 – 50 USD); exámenes de rol como SMPC y SPOPC por 150 USD (2 intentos + guía PDF); pase anual 550 USD.",
+      "pt": "Exames Open gratuitos (ex. SFPC; certificado e distintivo opcionais após aprovação por 10 – 50 USD); exames de função como SMPC e SPOPC por 150 USD (2 tentativas + guia PDF); passe anual 550 USD.",
+      "lt": "Pradiniai Open egzaminai nemokami (pvz., SFPC; oficialus sertifikatas ir ženkliukas po išlaikymo pasirinktinai 10 – 50 USD); rolių egzaminai SMPC ir SPOPC po 150 USD (2 bandymai); metinis pasas 550 USD."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Most role certifications (SMPC, SPOPC, SDPC) are valid for 3 years; renewable online via the CertiProf Renewal Portal for 1 – 3 years, by retaking the exam, or via CPD credits.",
+      "de": "Rollenzertifikate (SMPC, SPOPC, SDPC) gelten meist 3 Jahre; Verlängerung online im Renewal-Portal für 1 – 3 Jahre, per Wiederholungsprüfung oder CPD-Nachweis.",
+      "es": "Las certificaciones profesionales (SMPC, SPOPC, SDPC) suelen tener 3 años de validez; renovables online por 1 – 3 años en el portal, repitiendo examen o con créditos CPD.",
+      "pt": "A maioria das certificações profissionais (SMPC, SPOPC, SDPC) é válida por 3 anos; renovação online no Portal de Renovação por 1 – 3 anos, por novo exame ou por créditos CPD.",
+      "lt": "Dauguma rolių sertifikatų (SMPC, SPOPC, SDPC) galioja 3 metus; atnaujinami internetu per Renewal Portal 1 – 3 metams, perlaikant egzaminą arba pateikiant CPD."
+    },
+    "summary": {
+      "en": "Founded in 2015 in Sunrise, Florida, CertiProf is a fast-growing online certification body that has issued credentials to over two million learners in 130+ countries, with particular popularity across Spanish- and Portuguese-speaking markets. It develops and administers exams directly without delivering training courses, pairing official PDF study materials with non-proctored or scheduled online testing and Open Badges 3.0 credentials via BadgeClaimed. Its Scrum portfolio aligns with the 2020 Scrum Guide and spans free Open entry tests (SFPC) through SMPC, SPOPC, SDPC, and SAPC.",
+      "de": "CertiProf wurde 2015 in Sunrise (Florida) gegründet und hat über zwei Millionen Lernende in mehr als 130 Ländern zertifiziert, mit besonders starker Verbreitung im spanisch- und portugiesischsprachigen Raum. Das Institut führt selbst keine Trainings durch, sondern liefert PDF-Unterlagen direkt zum Online-Exam inklusive Open-Badges-3.0-Nachweis über BadgeClaimed. Das am Scrum Guide 2020 ausgerichtete Portfolio reicht vom kostenlosen Open-Test SFPC bis zu SMPC, SPOPC, SDPC und SAPC.",
+      "es": "Fundada en 2015 en Sunrise (Florida), CertiProf es una entidad certificadora online que supera los dos millones de profesionales acreditados en más de 130 países, con gran presencia en mercados hispanohablantes y lusófonos. No imparte clases sino que desarrolla exámenes propios junto con guías PDF oficiales e insignias Open Badges 3.0 mediante BadgeClaimed. Su catálogo Scrum sigue la Guía Scrum 2020 e incluye pruebas gratuitas como SFPC y certificaciones SMPC, SPOPC, SDPC y SAPC.",
+      "pt": "Fundada em 2015 em Sunrise (Florida), a CertiProf é uma entidade certificadora online com mais de dois milhões de profissionais certificados em mais de 130 países e forte expressão nos mercados de língua portuguesa e espanhola. Não ministra cursos: disponibiliza os exames diretamente com manuais em PDF e distintivos digitais Open Badges 3.0 na BadgeClaimed. A sua gama Scrum segue o Guia Scrum 2020 e abrange desde a prova aberta gratuita SFPC até SMPC, SPOPC, SDPC e SAPC.",
+      "lt": "2015 m. Sanraize (Florida, JAV) įkurta CertiProf yra internetinė sertifikavimo įstaiga, išdavusi sertifikatus daugiau nei dviem milijonams besimokančiųjų per 130 šalių. Pati įstaiga mokymų neveda, tačiau teikia oficialius PDF mokymo vadovus, nuotolinius egzaminus ir skaitmeninius Open Badges 3.0 ženkliukus per BadgeClaimed. Jos Scrum programa paremta 2020 m. Scrum gidu ir apima nemokamą pradinį SFPC egzaminą bei SMPC, SPOPC, SDPC ir SAPC pakopas."
+    },
+    "highlights": {
+      "en": [
+        "Free entry-level SFPC Open exam and study guide; only pay ($10 – $50 USD) if you pass and choose the official certificate.",
+        "Role exams cost $150 USD including two attempts, a 6-month voucher window, and official PDF self-study guide.",
+        "Native English, Spanish, and Portuguese exam tracks with transparent online verification."
+      ],
+      "de": [
+        "Kostenloser Einstiegstest SFPC samt PDF-Unterlagen; Gebühr (10 – 50 USD) fällt nur bei bestandenem Wunsch nach Zertifikat an.",
+        "Rollenprüfungen für 150 USD beinhalten zwei Versuche, sechs Monate Gültigkeit und offizielle Lern-PDFs.",
+        "Durchgehende Prüfungsangebote auf Englisch, Spanisch und Portugiesisch samt Online-Verifizierung."
+      ],
+      "es": [
+        "Examen abierto gratuito SFPC con manual descargable; solo pagas (10 – 50 USD) tras aprobar si deseas el certificado oficial.",
+        "Los exámenes de rol cuestan 150 USD e incluyen dos intentos, 6 meses de vigencia del bono y guía PDF.",
+        "Pruebas completas en inglés, español y portugués con verificación digital pública."
+      ],
+      "pt": [
+        "Prova aberta gratuita SFPC com manual de estudo incluído; só pagas (10 – 50 USD) após aprovação se quiseres o certificado oficial.",
+        "Os exames de função custam 150 USD com duas tentativas, validade de 6 meses e guia oficial em PDF.",
+        "Disponibilidade nativa em inglês, espanhol e português com verificação pública online."
+      ],
+      "lt": [
+        "Nemokamas pradinis SFPC egzaminas ir mokymo vadovas; mokama (10 – 50 USD) tik išlaikius ir norint oficialaus sertifikato.",
+        "Rolių egzaminai kainuoja 150 USD su dviem bandymais, 6 mėnesių galiojimu ir oficialia PDF medžiaga.",
+        "Pilnos egzaminų versijos anglų, ispanų ir portugalų kalbomis su vieša patikra internetu."
+      ]
+    },
+    "bestFor": {
+      "en": "Budget-conscious beginners, Latin American and Iberian teams, and self-paced learners wanting low-cost Spanish, Portuguese, or English Scrum credentials.",
+      "de": "Geeignet für preisbewusste Einsteigerinnen und Einsteiger sowie internationale Teams mit Bedarf an spanischen, portugiesischen oder englischen Zertifikaten.",
+      "es": "Muy adecuada para perfiles que buscan iniciarse con presupuesto ajustado o equipos de España y Latinoamérica que prefieren examinarse en español o portugués.",
+      "pt": "Indicada para iniciantes com orçamento controlado e equipas lusófonas ou ibéricas que pretendem certificar-se em português, espanhol ou inglês a baixo custo.",
+      "lt": "Puikiai tinka taupantiems pradedantiesiems ir tarptautinėms komandoms, ieškančioms nebrangių Scrum sertifikatų anglų, ispanų ar portugalų kalbomis."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/certiprof.com",
+        "score": 4.3,
+        "count": 467,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=CertiProf+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible online format with two attempts included, fair complexity, and instant digital badges.",
+          "Responsive customer service for certificate renewals and voucher support.",
+          "Low-barrier free Open tests and broad Spanish/Portuguese availability."
+        ],
+        "de": [
+          "Zugängliches Online-Format mit zwei Versuchen, fairer Schwierigkeit und schnellen Digital-Badges.",
+          "Freundlicher Kundendienst bei Verlängerungen und Gutscheinfragen.",
+          "Niedrigschwellige kostenlose Open-Tests sowie starke spanische und portugiesische Lokalisierung."
+        ],
+        "es": [
+          "Formato online accesible con dos intentos incluidos, dificultad equilibrada e insignias inmediatas.",
+          "Soporte atento en renovaciones y gestión de bonos de examen.",
+          "Pruebas Open gratuitas y amplia oferta en español y portugués."
+        ],
+        "pt": [
+          "Formato online acessível com duas tentativas incluídas, complexidade equilibrada e distintivos digitais rápidos.",
+          "Apoio ao cliente atencioso em renovações e questões com vouchers.",
+          "Testes Open gratuitos e excelente cobertura em português e espanhol."
+        ],
+        "lt": [
+          "Patogus internetinis formatas su dviem bandymais, subalansuotu sudėtingumu ir greitais skaitmeniniais ženkliukais.",
+          "Paslaugus klientų aptarnavimas sprendžiant atnaujinimo ir kuponų klausimus.",
+          "Nemokami pradiniai testai ir stiprus pasirinkimas ispanų bei portugalų kalbomis."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Unproctored entry and lower exam difficulty carry less weight with senior European and US hiring managers than Scrum.org or PMI.",
+          "Reviewers occasionally note typos in translated study guides and visual materials.",
+          "Three-year periodic renewal fees apply to most professional credentials."
+        ],
+        "de": [
+          "Unbeaufsichtigte Online-Prüfungen und geringere Einstiegshürde haben bei erfahrenen Arbeitgebern weniger Gewicht als Scrum.org oder PMI.",
+          "Einzelne Lernende bemängeln Tippfehler in übersetzten Lernunterlagen und Grafiken.",
+          "Berufsbezogene Zertifikate erfordern nach drei Jahren eine kostenpflichtige Verlängerung."
+        ],
+        "es": [
+          "Al no exigir supervisión en la mayoría de pruebas, tiene menor peso curricular en empresas exigentes frente a Scrum.org o PMI.",
+          "Algunos usuarios señalan erratas tipográficas en guías traducidas y gráficos.",
+          "La vigencia de 3 años implica pagar renovaciones periódicas en credenciales profesionales."
+        ],
+        "pt": [
+          "Por ter exames sem vigilância e exigência mais baixa, tem menor peso em seleções exigentes face à Scrum.org ou ao PMI.",
+          "Alguns utilizadores apontam gralhas tipográficas em materiais de estudo traduzidos.",
+          "As certificações profissionais exigem pagamento periódico de renovação a cada 3 anos."
+        ],
+        "lt": [
+          "Dėl nuotolinių egzaminų be priežiūros ir lengvesnio barjero darbdaviai šiuos sertifikatus vertina atsargiau nei Scrum.org ar PMI.",
+          "Kai kurie vartotojai pastebi rašybos klaidų išverstoje mokomojoje medžiagoje.",
+          "Profesiniams sertifikatams taikomi periodiniai 3 metų atnaujinimo mokesčiai."
+        ]
+      }
+    }
+  },
+  {
+    "id": "scrumstudy",
+    "name": "SCRUMstudy (VMEdu, Inc.)",
+    "shortName": "SCRUMstudy",
+    "flagship": true,
+    "providerType": "both",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Avondale, AZ",
+    "website": "https://www.scrumstudy.com/",
+    "address": "12725 W. Indian School Road, Suite F-112, Avondale, AZ 85392, USA",
+    "phone": "+1 855-248-4440",
+    "phoneNote": null,
+    "foundedYear": 2008,
+    "foundedLabel": "2008 (VMEdu) / 2013 (SCRUMstudy)",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "certifications": [
+      "SFC",
+      "SAC",
+      "SODFC",
+      "SDC",
+      "SMC",
+      "SPOC",
+      "SAMC",
+      "SSMC",
+      "SSPOC",
+      "ESMC"
+    ],
+    "priceTier": "low",
+    "priceDisplay": {
+      "en": "SFC, SAC, and SODFC online courses & exams are free; paid self-study + exam bundles cost $200 USD (SDC), $450 USD (SMC), $550 USD (SAMC), $600 USD (SPOC), and $800 USD (ESMC).",
+      "de": "SFC, SAC und SODFC sind komplett kostenlos; kostenpflichtige Selbstlernpakete inklusive Prüfung liegen bei 200 USD (SDC), 450 USD (SMC), 550 USD (SAMC), 600 USD (SPOC) und 800 USD (ESMC).",
+      "es": "SFC, SAC y SODFC son gratuitos; los paquetes online con curso y examen cuestan 200 USD (SDC), 450 USD (SMC), 550 USD (SAMC), 600 USD (SPOC) y 800 USD (ESMC).",
+      "pt": "SFC, SAC e SODFC são gratuitos; os pacotes de autoestudo com exame custam 200 USD (SDC), 450 USD (SMC), 550 USD (SAMC), 600 USD (SPOC) e 800 USD (ESMC).",
+      "lt": "SFC, SAC ir SODFC kursai bei egzaminai nemokami; mokami savarankiškų mokymų ir egzamino paketai kainuoja 200 USD (SDC), 450 USD (SMC), 550 USD (SAMC), 600 USD (SPOC) ir 800 USD (ESMC)."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Beginner SFC is valid for life; paid credentials (SDC, SMC, SPOC, SAMC, ESMC) require recertification every 3 years via a recertification exam or earning another SCRUMstudy credential.",
+      "de": "Das kostenlose SFC-Zertifikat gilt lebenslang; kostenpflichtige Stufen (SDC, SMC, SPOC, SAMC, ESMC) erfordern alle 3 Jahre eine Rezertifizierungsprüfung oder ein weiteres SCRUMstudy-Zertifikat.",
+      "es": "El título inicial SFC es vitalicio; las certificaciones de pago (SDC, SMC, SPOC, SAMC, ESMC) exigen recertificación cada 3 años mediante examen o un nuevo certificado SCRUMstudy.",
+      "pt": "O certificado inicial SFC tem validade vitalícia; as credenciais pagas (SDC, SMC, SPOC, SAMC, ESMC) exigem recertificação a cada 3 anos por exame ou nova certificação SCRUMstudy.",
+      "lt": "Pradinis SFC sertifikatas galioja visą gyvenimą; mokami sertifikatai (SDC, SMC, SPOC, SAMC, ESMC) turi būti atnaujinami kas 3 metus perlaikant egzaminą arba įgyjant kitą SCRUMstudy sertifikatą."
+    },
+    "summary": {
+      "en": "Operated by Arizona-based VMEdu, Inc. (founded 2008; SCRUMstudy launched alongside its SBOK® Guide in 2013), SCRUMstudy delivers online self-study courses and certifications globally while also licensing a large Authorized Training Partner network. Rather than building exams solely on the official Schwaber/Sutherland Scrum Guide, all exams follow SCRUMstudy's own comprehensive Scrum Body of Knowledge (SBOK® Guide). Its completely free Scrum Fundamentals Certified (SFC) and Scrum with AI Certified (SAC) tracks make it a common zero-cost starting point.",
+      "de": "SCRUMstudy gehört zur in Arizona ansässigen VMEdu, Inc. (gegründet 2008; SCRUMstudy startete 2013 mit dem SBOK® Guide) und bietet sowohl direkte Online-Selbstlernpakete als auch Präsenzkurse über ein großes weltweites Partnernetzwerk. Alle Prüfungen basieren nicht nur auf dem offiziellen Scrum Guide, sondern auf dem eigenen umfangreichen Scrum Body of Knowledge (SBOK® Guide). Durch kostenlose Einstiege wie Scrum Fundamentals Certified (SFC) und SAC dient die Plattform oft als unverbindlicher Startpunkt.",
+      "es": "Gestionada por VMEdu, Inc. desde Arizona (fundada en 2008; SCRUMstudy nació en 2013 junto a la guía SBOK®), SCRUMstudy combina formación online propia a tu ritmo con una extensa red global de centros autorizados. A diferencia de otros organismos, sus exámenes siguen su propia Guía del Cuerpo de Conocimiento de Scrum (SBOK® Guide) en lugar de ceñirse únicamente a la Scrum Guide oficial. Sus cursos gratuitos SFC y SAC la convierten en una puerta de entrada sin coste.",
+      "pt": "Operada pela norte-americana VMEdu, Inc. (fundada em 2008; a marca SCRUMstudy arrancou em 2013 com o guia SBOK®), a SCRUMstudy disponibiliza cursos online de autoestudo e certificação direta, além de uma ampla rede de parceiros acreditados. Os exames baseiam-se no seu próprio manual Scrum Body of Knowledge (SBOK® Guide) em vez de se cingirem apenas ao Scrum Guide oficial. As certificações gratuitas SFC e SAC tornam-na uma porta de entrada sem custos.",
+      "lt": "Arizonoje įsikūrusios bendrovės VMEdu, Inc. (įkurtos 2008 m.; SCRUMstudy veiklą pradėjo 2013 m.) valdoma SCRUMstudy teikia tiek tiesioginius nuotolinius kursus, tiek mokymus per partnerių tinklą. Skirtingai nei Scrum.org ar Scrum Alliance, visi egzaminai remiasi jos pačios parengtu SBOK® gidu, o ne oficialiuoju Scrum gidu. Nemokamos SFC ir SAC programos dažnai pasirenkamos pirmajai pažinčiai be jokių išlaidų."
+    },
+    "highlights": {
+      "en": [
+        "Completely free SFC, SAC, and SODFC online courses, videos, digital SBOK® Guide, and exams with lifetime validity.",
+        "Bundled pricing ($200 – $800 USD) combines self-paced video lessons, study guides, and unproctored/proctored exams.",
+        "Wide English and Spanish exam availability with optional physical certificate copies on higher tiers."
+      ],
+      "de": [
+        "Kostenlose Online-Kurse samt Videos, SBOK®-E-Book und lebenslanger Prüfung für SFC, SAC und SODFC.",
+        "Transparente Paketpreise (200 – 800 USD) bündeln Lernvideos, Materialien und Online-Prüfung.",
+        "Prüfungen durchgängig auf Englisch und Spanisch sowie optional gedruckte Urkunden bei höheren Stufen."
+      ],
+      "es": [
+        "Cursos, vídeos, guía SBOK® y exámenes completamente gratuitos con validez vitalicia en SFC, SAC y SODFC.",
+        "Paquetes todo incluido (200 – 800 USD) que combinan videoclases a tu ritmo y examen oficial.",
+        "Disponibilidad de exámenes en inglés y español, con envío físico opcional en niveles superiores."
+      ],
+      "pt": [
+        "Cursos, vídeos, livro digital SBOK® e exames gratuitos com validade vitalícia nas opções SFC, SAC e SODFC.",
+        "Preços fechados (200 – 800 USD) que incluem aulas em vídeo, guias de estudo e exame online.",
+        "Exames disponíveis em inglês e espanhol, com opção de certificado físico nos níveis superiores."
+      ],
+      "lt": [
+        "Visiškai nemokami SFC, SAC ir SODFC vaizdo kursai, SBOK® knyga bei egzaminai su neterminuotu galiojimu.",
+        "Aiškios paketų kainos (200 – 800 USD) apima vaizdo paskaitas, medžiagą ir egzaminą.",
+        "Egzaminai anglų ir ispanų kalbomis bei galimybė gauti popierinį sertifikatą aukštesniuose lygiuose."
+      ]
+    },
+    "bestFor": {
+      "en": "Absolute beginners testing Scrum concepts at zero cost via SFC or learners working inside organisations that already recognise the SBOK® Guide.",
+      "de": "Geeignet für Einsteigerinnen und Einsteiger zum kostenlosen Reinschnuppern (SFC) oder Lernende in Unternehmen mit SBOK®-Bezug.",
+      "es": "Útil para principiantes que quieren explorar Scrum gratis mediante SFC o profesionales de empresas que ya utilizan la guía SBOK®.",
+      "pt": "Indicada para iniciantes que pretendem experimentar Scrum gratuitamente através do SFC ou equipas que adotem o manual SBOK®.",
+      "lt": "Tinka pradedantiesiems, norintiems nemokamai susipažinti su Scrum per SFC, arba įmonėms, jau naudojančioms SBOK® gidą."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/scrumstudy.com",
+        "score": 4.3,
+        "count": 216,
+        "status": "active",
+        "note": {
+          "en": "Parent company VMEdu also maintains a separate profile (vmedu.com, 20 reviews).",
+          "de": "Die Muttergesellschaft VMEdu führt zudem ein separates Profil (vmedu.com, 20 Bewertungen).",
+          "es": "La empresa matriz VMEdu mantiene además un perfil separado (vmedu.com, 20 opiniones).",
+          "pt": "A empresa-mãe VMEdu mantém também um perfil separado (vmedu.com, 20 avaliações).",
+          "lt": "Patronuojanti bendrovė VMEdu taip pat turi atskirą profilį (vmedu.com, 20 atsiliepimų)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=SCRUMstudy+VMEdu+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Easy-to-follow introductory video lessons and structured step-by-step SBOK® study materials.",
+          "Zero-cost SFC course and supportive after-sales staff for training and exam queries.",
+          "Affordable all-in-one self-study packages compared with live instructor-led alternatives."
+        ],
+        "de": [
+          "Leicht verständliche Lernvideos und strukturiertes SBOK®-Begleitmaterial für Einsteiger.",
+          "Kostenloser SFC-Zugang sowie hilfsbereiter Support bei Kurs- und Prüfungsfragen.",
+          "Günstige Selbstlern-Komplettpakete im Vergleich zu teuren Präsenztrainings."
+        ],
+        "es": [
+          "Vídeos introductorios fáciles de seguir y temario SBOK® bien estructurado paso a paso.",
+          "Acceso gratuito al curso SFC y buena atención del equipo de soporte.",
+          "Paquetes de autoestudio económicos frente a cursos presenciales obligatorios."
+        ],
+        "pt": [
+          "Aulas em vídeo fáceis de acompanhar e materiais de estudo SBOK® bem organizados.",
+          "Curso SFC gratuito e apoio prestável em questões comerciais ou técnicas.",
+          "Pacotes completos de autoestudo acessíveis face à formação presencial obrigatória."
+        ],
+        "lt": [
+          "Aiškios vaizdo pamokos ir nuosekliai susisteminta SBOK® mokymosi medžiaga.",
+          "Nemokamas SFC kursas ir paslaugus aptarnavimas sprendžiant mokymų klausimus.",
+          "Įperkami savarankiškų mokymų paketai, lyginant su brangiais gyvais kursais."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Diverges from the canonical Schwaber/Sutherland Scrum Guide in terminology and process structure, reducing credibility with Agile purists and many recruiters.",
+          "Lower market acceptance for paid SMC/SPOC titles compared with PSM I or CSM.",
+          "Paid credentials expire after three years unless renewed via recertification or a new exam."
+        ],
+        "de": [
+          "Weicht in Begriffen und Prozesslogik vom offiziellen Scrum Guide ab, was bei vielen agilen Praktikern und Recruitern auf Skepsis stößt.",
+          "Bezahlte Titel wie SMC oder SPOC genießen am Arbeitsmarkt deutlich weniger Gewicht als PSM I oder CSM.",
+          "Kostenpflichtige Zertifikate verfallen nach drei Jahren ohne Rezertifizierung."
+        ],
+        "es": [
+          "Se aparta de la terminología de la Scrum Guide oficial, lo que resta prestigio ante seleccionadores y comunidad ágil.",
+          "Menor aceptación laboral de SMC y SPOC frente a certificaciones como PSM I o CSM.",
+          "Las credenciales de pago caducan a los 3 años si no realizas una recertificación."
+        ],
+        "pt": [
+          "Afasta-se da terminologia da Scrum Guide oficial, o que reduz a aceitação junto de recrutadores e agilistas experientes.",
+          "Menor peso no mercado de trabalho para títulos pagos como SMC ou SPOC face a PSM I ou CSM.",
+          "As certificações pagas expiram após três anos sem recertificação."
+        ],
+        "lt": [
+          "Skiriasi nuo oficialaus Scrum gido terminologijos, todėl dalis praktikų ir darbdavių į ją žiūri skeptiškai.",
+          "Mokami SMC ir SPOC sertifikatai darbo rinkoje vertinami silpniau nei PSM I ar CSM.",
+          "Mokami sertifikatai galioja tik 3 metus be papildomo perlaikymo ar naujo sertifikato."
+        ]
+      }
+    }
+  },
+  {
+    "id": "apmg-international",
+    "name": "APMG International",
+    "shortName": "APMG International",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "city": "High Wycombe",
+    "website": "https://apmg-international.com/",
+    "address": "Sword House, Totteridge Road, High Wycombe, Buckinghamshire HP13 6DG, United Kingdom",
+    "phone": "+44 1494 452450",
+    "phoneNote": null,
+    "foundedYear": 1993,
+    "foundedLabel": "1993",
+    "languages": [
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pl",
+      "nl",
+      "es",
+      "pt",
+      "zh",
+      "ja",
+      "da",
+      "sv",
+      "ro"
+    ],
+    "certifications": [
+      "AgilePM3F",
+      "AgilePM3P",
+      "AgileBA Foundation",
+      "AgileBA Practitioner",
+      "AgilePgM",
+      "AgileDS",
+      "APMG Scrum Master",
+      "APMG Scrum Product Owner",
+      "APMG Scrum Essentials"
+    ],
+    "priceTier": "mid",
+    "priceDisplay": {
+      "en": "Self-study exam vouchers or partner e-learning bundles typically €430 – £1,195 (~$450 – $950+ USD) depending on tier, region, and Accredited Training Organization.",
+      "de": "Selbstlern-Prüfungen und E-Learning-Pakete über akkreditierte Trainingspartner meist 430 EUR – 1.195 GBP (~450 – 950+ USD) je nach Stufe und Region.",
+      "es": "Exámenes por libre o paquetes e-learning con centros acreditados suelen costar de 430 EUR a 1.195 GBP (~450 – 950+ USD) según nivel y país.",
+      "pt": "Exames em autoestudo ou pacotes e-learning com parceiros acreditados situam-se geralmente entre 430 EUR e 1.195 GBP (~450 – 950+ USD) consoante o nível.",
+      "lt": "Savarankiški egzaminai arba partnerių nuotoliniai paketai dažniausiai kainuoja 430 EUR – 1 195 GBP (~450 – 950+ USD), priklausomai nuo lygio ir šalies."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Foundation exams never expire; AgilePM and AgileBA Registered Practitioner status is valid for 5 years and maintained via a re-registration exam between years 3 and 5.",
+      "de": "Foundation-Prüfungen gelten lebenslang; der Status als Registered Practitioner (AgilePM, AgileBA) läuft 5 Jahre und wird zwischen Jahr 3 und 5 per Re-Registrierungsprüfung verlängert.",
+      "es": "Los exámenes Foundation no caducan; el estatus Registered Practitioner (AgilePM, AgileBA) dura 5 años y se renueva mediante reexamen entre los años 3 y 5.",
+      "pt": "Os exames Foundation não expiram; o estatuto Registered Practitioner (AgilePM, AgileBA) vigora por 5 anos e renova-se por reexame entre o 3.º e o 5.º ano.",
+      "lt": "Foundation lygio egzaminai galioja neribotai; Registered Practitioner statusas (AgilePM, AgileBA) galioja 5 metus ir atnaujinamas perlaikant egzaminą tarp 3 ir 5 metų."
+    },
+    "summary": {
+      "en": "Started in 1993 in High Wycombe, UK, APMG International is a global examination and accreditation body administering nearly 100 certification schemes across 190+ countries. In partnership with the Agile Business Consortium, APMG assesses and awards AgilePM (including AgilePM v3 with Scrum integration), AgileBA, AgilePgM, AgileDS, and dedicated Scrum Master and Product Owner exams aligned with the 2020 Scrum Guide. Candidates may self-study directly through APMG's Public Exam Portal or train with over 500 Accredited Training Organizations.",
+      "de": "APMG International wurde 1993 im britischen High Wycombe gegründet und betreut als unabhängiges Prüfungs- und Akkreditierungsinstitut fast 100 Zertifizierungsprogramme in über 190 Ländern. In Partnerschaft mit dem Agile Business Consortium nimmt APMG die Prüfungen für AgilePM (inkl. AgilePM v3 mit Scrum-Integration), AgileBA, AgilePgM, AgileDS sowie eigene Scrum-Master- und Product-Owner-Zertifikate ab. Du kannst dich über akkreditierte Trainingspartner vorbereiten oder die Prüfung direkt im Self-Study-Portal buchen.",
+      "es": "Fundada en 1993 en High Wycombe (Reino Unido), APMG International es una entidad examinadora y acreditadora con casi un centenar de esquemas en más de 190 países. Junto al Agile Business Consortium administra los exámenes oficiales de AgilePM (incluyendo AgilePM v3 con Scrum), AgileBA, AgilePgM, AgileDS y sus certificaciones de Scrum alineadas con la Guía Scrum 2020. Puedes prepararte por libre en su portal de exámenes públicos o con sus centros acreditados.",
+      "pt": "Fundada em 1993 em High Wycombe (Reino Unido), a APMG International é uma entidade acreditadora e examinadora global presente em mais de 190 países. Em parceria com o Agile Business Consortium, avalia e emite as certificações AgilePM (incluindo AgilePM v3 com práticas Scrum), AgileBA, AgilePgM, AgileDS e a sua linha Scrum alinhada com o Guia Scrum 2020. Podes estudar de forma autónoma através do portal público de exames ou inscrever-te numa entidade acreditada.",
+      "lt": "1993 m. Jungtinėje Karalystėje įkurta APMG International yra tarptautinė egzaminavimo ir akreditavimo įstaiga, vykdanti beveik 100 sertifikavimo programų daugiau nei 190 šalių. Kartu su Agile Business Consortium ji organizuoja AgilePM (įskaitant AgilePM v3 su Scrum integracija), AgileBA, AgilePgM, AgileDS bei Scrum egzaminus. Galima mokytis savarankiškai ir užsisakyti egzaminą tiesiogiai arba rinktis akredituotą mokymo partnerį."
+    },
+    "highlights": {
+      "en": [
+        "Official examiner for AgilePM v3, AgileBA, AgilePgM, and ABC/APMG Scrum certifications across Europe and the Commonwealth.",
+        "Permits direct self-study exam booking via the APMG Public Exam Portal as well as ATO courses.",
+        "Foundation certificates never expire, while AgilePM examinations are offered in English, German, Polish, Italian, and French."
+      ],
+      "de": [
+        "Offizielles Prüfungsinstitut für AgilePM v3, AgileBA, AgilePgM sowie ABC/APMG Scrum mit starker Verbreitung in Europa und Großbritannien.",
+        "Ermöglicht neben ATO-Kursen auch die direkte Buchung als Selbstlern-Prüfung über das APMG-Portal.",
+        "Foundation-Titel gelten unbefristet; AgilePM-Prüfungen gibt es unter anderem auf Deutsch, Englisch, Polnisch, Italienisch und Französisch."
+      ],
+      "es": [
+        "Examinador oficial de AgilePM v3, AgileBA, AgilePgM y certificaciones Scrum ABC/APMG con fuerte arraigo europeo.",
+        "Permite reservar el examen por libre en el portal público de APMG o mediante centros acreditados.",
+        "Los títulos Foundation no caducan y AgilePM cuenta con exámenes en español (formación), alemán, inglés, francés, italiano y polaco."
+      ],
+      "pt": [
+        "Entidade examinadora oficial de AgilePM v3, AgileBA, AgilePgM e Scrum ABC/APMG com forte peso na Europa e Reino Unido.",
+        "Permite inscrição direta para exame por autoestudo no portal da APMG ou através de entidades acreditadas.",
+        "Os certificados Foundation são vitalícios e os exames AgilePM existem em inglês, alemão, polaco, italiano e francês."
+      ],
+      "lt": [
+        "Oficiali AgilePM v3, AgileBA, AgilePgM ir ABC/APMG Scrum egzaminavimo įstaiga, stipriai vertinama Europoje.",
+        "Suteikia galimybę laikyti egzaminus savarankiškai per APMG portalą arba mokytis pas akredituotus partnerius.",
+        "Foundation sertifikatai galioja neribotai, o AgilePM egzaminai vyksta anglų, vokiečių, lenkų, italų ir prancūzų kalbomis."
+      ]
+    },
+    "bestFor": {
+      "en": "European and UK project managers, business analysts, and PMO teams who need structured Agile governance (AgilePM / AgileBA) alongside Scrum.",
+      "de": "Optimal für europäische Projektleitungen, Business Analystinnen, Business Analysten und PMOs, die strukturierte Projekt-Governance (AgilePM/AgileBA) brauchen.",
+      "es": "Ideal para responsables de proyecto, analistas de negocio y PMOs europeos que necesitan gobierno estructurado (AgilePM/AgileBA) combinado con Scrum.",
+      "pt": "Ideal para gestores de projeto, analistas de negócio e PMOs europeus que necessitam de governação estruturada (AgilePM/AgileBA) aliada ao Scrum.",
+      "lt": "Puikiai tinka Europos projektų vadovams, verslo analitikams ir PMO komandoms, kurioms reikia struktūruoto Agile valdymo (AgilePM / AgileBA)."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/apmg-international.com",
+        "score": 2.5,
+        "count": 14,
+        "status": "warning",
+        "note": {
+          "en": "Very small direct Trustpilot sample (14 reviews); most candidate feedback is collected via Accredited Training Organizations.",
+          "de": "Sehr kleine direkte Trustpilot-Stichprobe (14 Bewertungen); die meisten Rückmeldungen laufen über akkreditierte Trainingspartner.",
+          "es": "Muestra muy reducida en Trustpilot (14 opiniones); la mayoría de valoraciones se recogen a través de sus centros acreditados.",
+          "pt": "Amostra muito reduzida na Trustpilot (14 avaliações); a maioria das opiniões é recolhida através das entidades formadoras acreditadas.",
+          "lt": "Labai maža tiesioginė Trustpilot imtis (14 atsiliepimų); dauguma atsiliepimų renkama per akredituotus mokymo partnerius."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=APMG+International+AgilePM+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Pragmatic governance and clear project lifecycle controls bridging traditional PMOs and Agile delivery.",
+          "Consistent international exam standards trusted by FTSE 100 and European public-sector employers.",
+          "Fast negative-review response and global regional support desks."
+        ],
+        "de": [
+          "Praxisnahe Projekt-Governance als Brücke zwischen klassischem PMO und agilen Lieferteams.",
+          "Hohes Vertrauen bei britischen und europäischen Großunternehmen sowie Behörden.",
+          "Schnelle Reaktion auf Support-Anfragen über regionale Ansprechpartner."
+        ],
+        "es": [
+          "Gobernanza práctica que tiende un puente sólido entre PMOs tradicionales y equipos ágiles.",
+          "Estándar muy reconocido por grandes corporaciones europeas y administraciones públicas.",
+          "Respuesta rápida ante incidencias y oficinas regionales de atención."
+        ],
+        "pt": [
+          "Governação pragmática que cria uma ponte sólida entre PMOs tradicionais e equipas ágeis.",
+          "Norma reconhecida por grandes empresas europeias e organismos do setor público.",
+          "Resposta rápida a reclamações e linhas de apoio regionais dedicadas."
+        ],
+        "lt": [
+          "Praktiškas projekto valdymas, jungiantis tradicinius PMO procesus su judriuoju darbu.",
+          "Aukštas tarptautinių korporacijų ir viešojo sektoriaus pasitikėjimas Europoje.",
+          "Greitas reagavimas į užklausas ir regioninių biurų pagalba."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Direct candidate reviews cite rigid online invigilation checks and occasional portal usability friction.",
+          "Pricing is opaque on the main site because most courses and bundles are sold via third-party ATOs.",
+          "Practitioner status requires a paid re-registration exam every 3 – 5 years to remain active."
+        ],
+        "de": [
+          "Direkte Prüflingsbewertungen bemängeln strenge Online-Aufsichtsregeln und teils umständliche Portalabläufe.",
+          "Intransparente Preisübersicht auf der Hauptseite, da Kurse fast nur über Drittanbieter verkauft werden.",
+          "Für den aktiven Practitioner-Status ist alle 3 – 5 Jahre eine kostenpflichtige Re-Registrierungsprüfung nötig."
+        ],
+        "es": [
+          "Las opiniones directas critican la rigidez de la supervisión online y cierta fricción en el portal del candidato.",
+          "Falta de precios visibles unificados al comercializarse principalmente mediante centros terceros.",
+          "Mantener el estatus Practitioner exige superar un reexamen de pago cada 3 – 5 años."
+        ],
+        "pt": [
+          "Avaliações diretas apontam rigor excessivo na vigilância online e alguma fricção no portal do candidato.",
+          "Preços pouco visíveis no site principal por dependerem de entidades formadoras parceiras.",
+          "Manter o estatuto Practitioner exige novo exame pago entre os 3 e os 5 anos."
+        ],
+        "lt": [
+          "Tiesioginiuose atsiliepimuose kritikuojama griežta nuotolinio egzamino priežiūra ir portalo nepatogumai.",
+          "Pagrindinėje svetainėje trūksta aiškių kainų, nes dauguma kursų parduodami per partnerius.",
+          "Practitioner statusui išlaikyti kas 3 – 5 metus reikalingas pakartotinis egzaminas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "peoplecert",
+    "name": "PeopleCert",
+    "shortName": "PeopleCert",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "Greece",
+    "countryCode": "GR",
+    "city": "Athens",
+    "website": "https://www.peoplecert.org/",
+    "address": "3 Korai Street, 10564 Athens, Greece",
+    "phone": "+30 210 372 9050",
+    "phoneNote": null,
+    "foundedYear": 2000,
+    "foundedLabel": "2000",
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "nl",
+      "it",
+      "pl",
+      "zh",
+      "ja"
+    ],
+    "certifications": [
+      "PRINCE2 Agile Foundation",
+      "PRINCE2 Agile Practitioner",
+      "PeopleCert Scrum Master I",
+      "PeopleCert Scrum Master II",
+      "PeopleCert Scrum Product Owner I",
+      "PeopleCert Scrum Product Owner II",
+      "PeopleCert Scrum Developer"
+    ],
+    "priceTier": "premium",
+    "priceDisplay": {
+      "en": "Official PRINCE2 Agile exam bundles on peoplecert.org range from ~$778 to $1,544 USD incl. VAT & eBook; PeopleCert Scrum e-learning/exam vouchers typically $350 – $650+ USD via partners.",
+      "de": "Offizielle PRINCE2-Agile-Prüfungspakete liegen auf peoplecert.org bei rund 778 – 1.544 USD inkl. MwSt. und Pflicht-E-Book; PeopleCert-Scrum-Pakete über Partner meist 350 – 650+ USD.",
+      "es": "Los paquetes oficiales de PRINCE2 Agile en peoplecert.org oscilan entre 778 y 1.544 USD con IVA y eBook incluidos; los bonos de PeopleCert Scrum suelen costar 350 – 650+ USD.",
+      "pt": "Os pacotes oficiais PRINCE2 Agile em peoplecert.org variam entre cerca de 778 e 1.544 USD com IVA e eBook incluídos; os vouchers PeopleCert Scrum rondam 350 – 650+ USD.",
+      "lt": "Oficialūs PRINCE2 Agile paketai peoplecert.org svetainėje kainuoja apie 778 – 1 544 USD su PVM ir el. knyga; PeopleCert Scrum paketai pas partnerius 350 – 650+ USD."
+    },
+    "hasFreeOption": false,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "PRINCE2 Agile and AXELOS certifications require renewal every 3 years via PeopleCert Plus CPD (20 points/year) or passing another suite exam; standalone PeopleCert Scrum editions have varied by version.",
+      "de": "PRINCE2 Agile und AXELOS-Titel verlangen alle 3 Jahre eine Verlängerung über PeopleCert Plus (20 CPD-Punkte/Jahr) oder eine weitere Prüfung; ältere PeopleCert-Scrum-Module galten teils unbefristet.",
+      "es": "PRINCE2 Agile y las credenciales AXELOS exigen renovación cada 3 años mediante puntos CPD en PeopleCert Plus o un nuevo examen de la serie; las pruebas PeopleCert Scrum varían según edición.",
+      "pt": "PRINCE2 Agile e credenciais AXELOS exigem renovação a cada 3 anos via pontos CPD no PeopleCert Plus ou novo exame na mesma linha; os módulos PeopleCert Scrum variam consoante a edição.",
+      "lt": "PRINCE2 Agile ir AXELOS sertifikatai atnaujinami kas 3 metus per PeopleCert Plus CPD programą (20 taškų/metus) arba išlaikant kitą tos serijos egzaminą."
+    },
+    "summary": {
+      "en": "Founded in Athens in 2000, PeopleCert is the global examination institute behind ITIL, PRINCE2, PRINCE2 Agile (v2), DevOps Institute, and its own PeopleCert Scrum qualification suite, delivering exams in over 200 countries. Following its 2021 acquisition of AXELOS and 2025 acquisition of City & Guilds, it operates both an Accredited Training Organization ecosystem and direct 24/7 online proctoring via ExamShield. Official exam vouchers bundle mandatory digital reference books and optional Take2 resit cover.",
+      "de": "PeopleCert wurde im Jahr 2000 in Athen gegründet und ist das globale Prüfungsinstitut hinter ITIL, PRINCE2, PRINCE2 Agile (Version 2), DevOps Institute sowie der eigenen PeopleCert-Scrum-Reihe in über 200 Ländern. Nach den Übernahmen von AXELOS (2021) und City & Guilds (2025) kombiniert der Anbieter ein weltweites Partnernetz mit eigener 24/7-Online-Aufsicht über ExamShield. Offizielle Prüfungspakete enthalten verpflichtend das jeweilige E-Book sowie optionalen Take2-Zweitversuch.",
+      "es": "Fundada en Atenas en el año 2000, PeopleCert es la entidad examinadora responsable de ITIL, PRINCE2, PRINCE2 Agile (v2), DevOps Institute y su línea PeopleCert Scrum en más de 200 países. Tras adquirir AXELOS en 2021 y City & Guilds en 2025, opera una amplia red de centros acreditados junto con supervisión online 24/7 mediante ExamShield. Los bonos oficiales incluyen el libro electrónico obligatorio y la opción de segundo intento Take2.",
+      "pt": "Fundada em Atenas no ano 2000, a PeopleCert é a instituição global de exames por trás da ITIL, PRINCE2, PRINCE2 Agile (v2), DevOps Institute e da sua própria linha PeopleCert Scrum em mais de 200 países. Após adquirir a AXELOS (2021) e a City & Guilds (2025), combina uma vasta rede de entidades formadoras com vigilância online 24/7 através do ExamShield. Os exames oficiais integram o eBook obrigatório e a opção de repetição Take2.",
+      "lt": "2000 m. Atėnuose įkurta PeopleCert yra tarptautinis egzaminavimo centras, valdantis ITIL, PRINCE2, PRINCE2 Agile (v2), DevOps Institute ir PeopleCert Scrum sertifikatus daugiau nei 200 šalių. Įsigijusi AXELOS (2021 m.) ir City & Guilds (2025 m.), bendrovė jungia akredituotus mokymo partnerius ir visą parą veikiantį nuotolinį egzaminavimą per ExamShield. Oficialiuose paketuose įtrauktos el. knygos ir pasirenkama Take2 perlaikymo apsauga."
+    },
+    "highlights": {
+      "en": [
+        "Sole owner and examiner of PRINCE2 Agile, widely requested in European enterprise and government project roles.",
+        "24/7/365 web-based online proctoring plus 25% extra exam time for non-native test-takers.",
+        "Direct phone support across Europe, the UK, the US, and India alongside official mock exams and Take2 resit add-ons."
+      ],
+      "de": [
+        "Alleiniger Rechteinhaber und Prüfer für PRINCE2 Agile, stark nachgefragt in europäischen Konzernen und Behörden.",
+        "24/7-Online-Proctoring plus 25 % Zeitverlängerung für Nicht-Muttersprachlerinnen und -Muttersprachler.",
+        "Telefonischer Support in Europa, UK, USA und Indien sowie offizielle Probeprüfungen und Take2-Absicherung."
+      ],
+      "es": [
+        "Propietario y examinador exclusivo de PRINCE2 Agile, muy demandado en proyectos corporativos y públicos europeos.",
+        "Supervisión online 24/7 todo el año y un 25 % de tiempo extra para candidatos no nativos.",
+        "Atención telefónica internacional junto con exámenes de prueba oficiales y cobertura Take2."
+      ],
+      "pt": [
+        "Detentor exclusivo do PRINCE2 Agile, muito valorizado em grandes projetos corporativos e públicos na Europa.",
+        "Vigilância online 24/7 durante todo o ano e 25% de tempo adicional para falantes não nativos.",
+        "Apoio telefónico internacional, exames simulados oficiais e opção de segunda tentativa Take2."
+      ],
+      "lt": [
+        "Išskirtinis PRINCE2 Agile savininkas ir egzaminuotojas, plačiai vertinamas Europos įmonėse ir viešajame sektoriuje.",
+        "Visą parą veikianti nuotolinė egzaminų priežiūra ir 25 % papildomo laiko ne gimtakalbiams.",
+        "Tarptautinė pagalba telefonu, oficialūs bandomieji testai ir Take2 antrojo bandymo opcija."
+      ]
+    },
+    "bestFor": {
+      "en": "Project managers and PMO leads working in PRINCE2 or ITIL organisations who need PRINCE2 Agile governance rather than pure team-level Scrum.",
+      "de": "Ideal für Projektleitungen und PMOs in PRINCE2- oder ITIL-geprägten Organisationen, die agile Steuerung mit klassischer Projekt-Governance verbinden.",
+      "es": "Ideal para responsables de proyecto y PMOs en organizaciones con PRINCE2 o ITIL que necesitan PRINCE2 Agile más allá de Scrum básico.",
+      "pt": "Ideal para gestores de projeto e PMOs em organizações com PRINCE2 ou ITIL que pretendem combinar governação formal com práticas ágeis.",
+      "lt": "Labiausiai tinka projektų vadovams ir PMO specialistams PRINCE2 ar ITIL organizacijose, derinančioms formalų valdymą su Agile."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/peoplecert.org",
+        "score": 4.0,
+        "count": 7762,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=PeopleCert+PRINCE2+Agile+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Helpful, polite live online proctors and smooth self-paced e-learning resources when ExamShield runs cleanly.",
+          "Flexible 24/7 online exam scheduling across global time zones.",
+          "Strong official study manuals and structured exam preparation paths."
+        ],
+        "de": [
+          "Freundliche Online-Aufsichtspersonen und gut aufbereitete E-Learning-Unterlagen bei reibungsloser Technik.",
+          "Flexible Terminwahl rund um die Uhr über alle Zeitzonen hinweg.",
+          "Solide offizielle Handbücher und klare Prüfungsvorbereitung."
+        ],
+        "es": [
+          "Supervisores online atentos y materiales e-learning claros cuando el entorno técnico funciona bien.",
+          "Flexibilidad horaria 24/7 para programar exámenes desde cualquier zona horaria.",
+          "Manuales oficiales completos e itinerarios estructurados de preparación."
+        ],
+        "pt": [
+          "Vigilantes online cordiais e bons materiais de e-learning quando o sistema técnico corre sem falhas.",
+          "Horários flexíveis 24/7 para agendar exames em qualquer fuso horário.",
+          "Manuais oficiais completos e preparação bem estruturada."
+        ],
+        "lt": [
+          "Mandagūs nuotolinio egzamino prižiūrėtojai ir aiški savarankiško mokymosi medžiaga.",
+          "Lankstus egzaminų planavimas visą parą bet kurioje laiko juostoje.",
+          "Išsamūs oficialūs vadovėliai ir nuoseklus pasirengimas."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "High compulsory exam-and-eBook bundle prices and recurring 3-year Plus membership renewal costs.",
+          "Strict ExamShield lockdown software, room-check rules, and occasional proctor connection delays or tight December slot availability.",
+          "Complex, interpretation-heavy question phrasing reported by some candidates."
+        ],
+        "de": [
+          "Hohe Pflichtpreise durch gebündelte E-Books sowie laufende Gebühren für die Dreijahres-Verlängerung über PeopleCert Plus.",
+          "Strenge ExamShield-Software, penible Raumkontrollen sowie teils Wartezeiten auf Proctors oder knappe Termine.",
+          "Komplexe, stark interpretationslastige Prüfungsformulierungen."
+        ],
+        "es": [
+          "Precios elevados al incluir el eBook obligatorio y suscripción de renovación cada tres años.",
+          "Software ExamShield estricto, requisitos rígidos de habitación y esperas ocasionales para conectar con el supervisor.",
+          "Redacción compleja y abierta a interpretación en varias preguntas de examen."
+        ],
+        "pt": [
+          "Preços elevados devido aos pacotes obrigatórios com eBook e ao custo da subscrição de renovação trienal.",
+          "Software ExamShield restritivo, regras exigentes de verificação da sala e ocasionais atrasos de ligação ou falta de vagas.",
+          "Questões complexas e sujeitas a interpretação referidas por vários candidatos."
+        ],
+        "lt": [
+          "Didelė privaloma egzamino ir el. knygos paketo kaina bei kas trejus metus mokamas atnaujinimo planas.",
+          "Griežta ExamShield programa, reiklūs kambario patikros reikalavimai ir kartais vėluojantis prižiūrėtojų prisijungimas.",
+          "Sudėtingos ir nevienareikšmiškos kai kurių egzamino klausimų formuluotės."
+        ]
+      }
+    }
+  },
+  {
+    "id": "scaled-agile",
+    "name": "Scaled Agile, Inc.",
+    "shortName": "Scaled Agile",
+    "flagship": true,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Boulder, CO",
+    "website": "https://scaledagile.com/",
+    "address": "4845 Pearl East Circle, Suite 101, Boulder, CO 80301, USA",
+    "phone": "+1 303-554-4367",
+    "phoneNote": null,
+    "foundedYear": 2011,
+    "foundedLabel": "2011",
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "pt",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "certifications": [
+      "SA",
+      "SSM",
+      "SASM",
+      "POPM",
+      "SP",
+      "RTE",
+      "LPM",
+      "SPC",
+      "SDP",
+      "ARCH",
+      "APM",
+      "ASE"
+    ],
+    "priceTier": "premium",
+    "priceDisplay": {
+      "en": "Mandatory partner-led courses typically $700 – $1,500+ USD for SSM, POPM, or SA ($2,500+ USD for SPC), including first exam attempt and 1 year of Studio membership; annual renewal $195 – $995 USD.",
+      "de": "Pflichtkurse über Partner kosten für SSM, POPM oder SA meist 700 – 1.500+ USD (SPC 2.500+ USD) inkl. erstem Prüfungsversuch und 1 Jahr Studio-Mitgliedschaft; jährliche Verlängerung 195 – 995 USD.",
+      "es": "Los cursos obligatorios con socios cuestan entre 700 y 1.500+ USD para SSM, POPM o SA (2.500+ USD para SPC), con primer intento de examen y 1 año de Studio; renovación anual de 195 a 995 USD.",
+      "pt": "Os cursos obrigatórios com parceiros custam geralmente 700 – 1.500+ USD para SSM, POPM ou SA (2.500+ USD para SPC), com 1.ª tentativa e 1 ano de Studio; renovação anual de 195 a 995 USD.",
+      "lt": "Privalomi partnerių kursai SSM, POPM ar SA kainuoja apie 700 – 1 500+ USD (SPC 2 500+ USD) su pirmuoju bandymu ir 1 metų Studio naryste; metinis atnaujinimas 195 – 995 USD."
+    },
+    "hasFreeOption": false,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Annual SAFe Studio membership renewal required ($195 USD/year Foundational tier; $295 USD/year AI-Native Value Architect/Change Agent; $995 USD/year Expert/SPC); no retake exam needed.",
+      "de": "Jährliche Verlängerung über SAFe Studio nötig (195 USD/Jahr Foundational, 295 USD/Jahr AI-Native Value Architect/Change Agent, 995 USD/Jahr Expert/SPC); keine erneute Prüfung erforderlich.",
+      "es": "Renovación anual obligatoria mediante SAFe Studio (195 USD/año nivel Foundational; 295 USD/año AI-Native Value Architect/Change Agent; 995 USD/año Expert/SPC) sin reexamen.",
+      "pt": "Renovação anual obrigatória na SAFe Studio (195 USD/ano nível Foundational; 295 USD/ano AI-Native Value Architect/Change Agent; 995 USD/ano Expert/SPC), sem necessidade de novo exame.",
+      "lt": "Privalomas metinis atnaujinimas per SAFe Studio (195 USD/metus Foundational lygis; 295 USD/metus AI-Native Value Architect/Change Agent; 995 USD/metus Expert/SPC) be pakartotinio egzamino."
+    },
+    "summary": {
+      "en": "Founded in 2011 in Boulder, Colorado alongside Dean Leffingwell's Scaled Agile Framework (SAFe®), Scaled Agile, Inc. has trained over two million professionals in enterprise Lean-Agile delivery. Certifications such as SAFe Scrum Master (SSM), SAFe Advanced Scrum Master (SASM), Product Owner/Product Manager (POPM), and Release Train Engineer (RTE) focus on coordinating multiple Scrum teams on Agile Release Trains. Every credential requires completing a partner-delivered course and maintaining an active annual Studio subscription.",
+      "de": "Scaled Agile, Inc. wurde 2011 in Boulder (Colorado) rund um Dean Leffingwells Scaled Agile Framework (SAFe®) gegründet und hat weltweit über zwei Millionen Fachkräfte für unternehmensweite Agilität geschult. Zertifikate wie SAFe Scrum Master (SSM), Advanced Scrum Master (SASM), Product Owner/Product Manager (POPM) und Release Train Engineer (RTE) richten sich an Multi-Team-Strukturen in Agile Release Trains. Jede Zertifizierung setzt einen Partnerkurs sowie ein aktives Jahresabo in SAFe Studio voraus.",
+      "es": "Fundada en 2011 en Boulder (Colorado) junto al marco Scaled Agile Framework (SAFe®) de Dean Leffingwell, Scaled Agile, Inc. ha formado a más de dos millones de profesionales en agilidad empresarial a gran escala. Credenciales como SAFe Scrum Master (SSM), SASM, POPM y Release Train Engineer (RTE) preparan para coordinar múltiples equipos en Agile Release Trains. Exigen curso obligatorio con un socio oficial y suscripción anual activa en SAFe Studio.",
+      "pt": "Fundada em 2011 em Boulder (Colorado) em torno do Scaled Agile Framework (SAFe®) de Dean Leffingwell, a Scaled Agile, Inc. formou já mais de dois milhões de profissionais em agilidade empresarial. Certificações como SAFe Scrum Master (SSM), SASM, POPM e Release Train Engineer (RTE) focam-se na coordenação de várias equipas em Agile Release Trains. Todas exigem formação prévia com parceiro autorizado e renovação anual da subscrição SAFe Studio.",
+      "lt": "2011 m. Boulderyje (Koloradas, JAV) kartu su Deano Leffingwello Scaled Agile Framework (SAFe®) įkurta Scaled Agile, Inc. yra apmokiusi daugiau nei du milijonus verslo ir IT specialistų. Sertifikatai, tokie kaip SAFe Scrum Master (SSM), SASM, POPM ir Release Train Engineer (RTE), skirti kelių komandų koordinavimui didelėse organizacijose. Visoms programoms būtini partnerių mokymai ir kasmetinis SAFe Studio narystės pratęsimas."
+    },
+    "highlights": {
+      "en": [
+        "Dominant enterprise scaling credential requested by large banks, insurers, telecoms, and public programmes.",
+        "Comprehensive SAFe Studio learning platform with unlimited practice tests, coaching reports, and AI-empowered updates.",
+        "Clear multi-role progression covering team Scrum Masters (SSM), Product Owners (POPM), RTEs, and SPC consultants."
+      ],
+      "de": [
+        "Führender Enterprise-Standard in großen Banken, Versicherungen, Telekommunikation und Industrieprogrammen.",
+        "Umfangreiche SAFe-Studio-Plattform mit unbegrenzten Probetests, Coaching-Auswertungen und KI-Modulen.",
+        "Durchgängige Rollenarchitektur von SSM und POPM über RTE bis zum SAFe Practice Consultant (SPC)."
+      ],
+      "es": [
+        "Estándar dominante en gran empresa (banca, seguros, telecomunicaciones y grandes programas públicos).",
+        "Plataforma SAFe Studio con exámenes de práctica ilimitados, informes de mejora y contenidos actualizados.",
+        "Progresión clara por roles desde SSM y POPM hasta RTE y consultor SPC."
+      ],
+      "pt": [
+        "Referência dominante em grandes empresas na banca, seguros, telecomunicações e setor público.",
+        "Plataforma SAFe Studio completa com testes práticos ilimitados, relatórios de desempenho e conteúdos atualizados.",
+        "Progressão estruturada de SSM e POPM até RTE e consultor SPC."
+      ],
+      "lt": [
+        "Pagrindinis mastelio standartas dideliuose bankuose, draudimo, telekomunikacijų ir pramonės sektoriuose.",
+        "Išsami SAFe Studio platforma su neribotais bandomaisiais testais ir įgūdžių ataskaitomis.",
+        "Aiški rolių hierarchija nuo SSM ir POPM iki RTE bei SPC konsultantų."
+      ]
+    },
+    "bestFor": {
+      "en": "Scrum Masters, Product Owners, and programme leads working inside large multi-team enterprises operating Agile Release Trains and PI Planning.",
+      "de": "Ideal für Scrum Master, Product Owner und Programmverantwortliche in Großunternehmen mit Agile Release Trains und PI-Planning.",
+      "es": "Imprescindible para Scrum Masters, Product Owners y responsables de programa en corporaciones con Agile Release Trains y PI Planning.",
+      "pt": "Indicada para Scrum Masters, Product Owners e gestores de programa em grandes organizações que aplicam Agile Release Trains e PI Planning.",
+      "lt": "Geriausiai tinka Scrum Master, Product Owner ir programų vadovams didelėse įmonėse, dirbančiose su Agile Release Trains ir PI planavimu."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Scaled+Agile+SAFe+certification+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High corporate hiring demand across enterprise IT, finance, defence, and regulated industries.",
+          "Unlimited practice tests, question-level coaching feedback, and structured workbooks inside SAFe Studio.",
+          "Shared vocabulary for cross-team dependency management and PI Planning."
+        ],
+        "de": [
+          "Starke Nachfrage in Großkonzernen, Finanzinstituten und regulierten Branchen.",
+          "Unbegrenzte Übungstests mit detailliertem Feedback und strukturierten Arbeitsunterlagen in SAFe Studio.",
+          "Gemeinsame Sprache für Team-übergreifende Abhängigkeiten und PI-Planning."
+        ],
+        "es": [
+          "Alta demanda en procesos de selección de grandes corporaciones, banca y sectores regulados.",
+          "Pruebas de simulación ilimitadas con informe de errores y cuadernos completos en SAFe Studio.",
+          "Lenguaje común eficaz para coordinar dependencias entre múltiples equipos."
+        ],
+        "pt": [
+          "Forte procura em processos de recrutamento de grandes grupos financeiros e tecnológicos.",
+          "Testes práticos ilimitados com diagnóstico detalhado e manuais estruturados na SAFe Studio.",
+          "Vocabulário comum útil para gerir dependências entre múltiplas equipas no PI Planning."
+        ],
+        "lt": [
+          "Didelė paklausa didžiųjų korporacijų, finansų ir reguliuojamo verslo atrankose.",
+          "Neriboti praktiniai testai su klaidų analize ir darbo knygomis SAFe Studio aplinkoje.",
+          "Bendra kalba sprendžiant tarpkomandines priklausomybes ir PI planavimą."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Recurring annual renewal fees ($195 – $995 USD/year) and loss of access to digital certificates if membership lapses.",
+          "High mandatory course prices via partners with no self-study exam-only pathway.",
+          "Frequent practitioner criticism that SAFe introduces top-down bureaucracy unsuited to small autonomous teams."
+        ],
+        "de": [
+          "Hohe jährliche Verlängerungsgebühren (195 – 995 USD/Jahr) sowie Sperrung digitaler Nachweise bei abgelaufener Mitgliedschaft.",
+          "Hohe Pflichtkurskosten ohne reinen Selbstlern-Prüfungszugang.",
+          "Wiederkehrende Kritik aus der Agile-Community an zu viel Top-down-Bürokratie für kleinere Teams."
+        ],
+        "es": [
+          "Cuotas anuales elevadas (195 – 995 USD/año) y retirada del acceso al certificado digital si caduca la suscripción.",
+          "Coste alto por la formación obligatoria con socios, sin vía directa de solo examen.",
+          "Críticas frecuentes en la comunidad ágil por añadir burocracia jerárquica innecesaria en equipos pequeños."
+        ],
+        "pt": [
+          "Taxas anuais elevadas (195 – 995 USD/ano) com perda de acesso ao certificado digital caso a subscrição expire.",
+          "Custo elevado dos cursos obrigatórios, sem opção de candidatura apenas ao exame.",
+          "Críticas recorrentes na comunidade ágil quanto ao peso burocrático do modelo em equipas pequenas."
+        ],
+        "lt": [
+          "Dideli kasmetiniai atnaujinimo mokesčiai (195 – 995 USD/metus) ir prieigos prie sertifikato praradimas pasibaigus narystei.",
+          "Aukšta privalomų kursų kaina be galimybės laikyti tik egzaminą savarankiškai.",
+          "Dažna praktikų kritika dėl didelės biurokratijos ir hierarchijos mažesnėms komandoms."
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-business-consortium",
+    "name": "Agile Business Consortium",
+    "shortName": "Agile Business Consortium",
+    "flagship": false,
+    "providerType": "issuer",
+    "region": "Global",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "city": "Ashford, Kent",
+    "website": "https://www.agilebusiness.org/",
+    "address": "Regus Ashford, The Panorama, Park Street, Ashford, Kent TN24 8DF, United Kingdom",
+    "phone": null,
+    "phoneNote": {
+      "en": "Online contact form and email support (hello@agilebusiness.org); no public telephone number listed."
+    },
+    "foundedYear": 1994,
+    "foundedLabel": "1994 (as DSDM Consortium)",
+    "languages": [
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pl",
+      "zh"
+    ],
+    "certifications": [
+      "AgilePM Foundation",
+      "AgilePM Practitioner",
+      "AgileBA Foundation",
+      "AgileBA Practitioner",
+      "AgilePgM",
+      "AgileDS",
+      "ABC Scrum Essentials",
+      "ABC Scrum Master",
+      "ABC Scrum Product Owner"
+    ],
+    "priceTier": "mid",
+    "priceDisplay": {
+      "en": "Does not sell certifications directly; training and APMG-administered exams are priced by Accredited Training Organizations (~£400 – £1,100+); optional membership £165 GBP/year."
+    },
+    "hasFreeOption": true,
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Foundation-level certifications do not expire; Registered Practitioner status is valid for 5 years and renewed via a re-registration exam."
+    },
+    "summary": {
+      "en": "Originally founded in 1994 as the non-profit DSDM Consortium before adopting its current name in 2016, the Agile Business Consortium is the UK-based professional body and intellectual property owner behind the DSDM Agile Project Framework, AgilePM, AgileBA, and a business-wide Scrum portfolio. All formal certification exams are independently assessed and awarded through APMG International and delivered via Accredited Training Organizations. The Consortium publishes free DSDM guidance alongside non-IT agility resources covering HR, marketing, finance, and governance."
+    },
+    "highlights": {
+      "en": [
+        "Creator and IP steward of DSDM, AgilePM, AgileBA, and business-agility Scrum syllabi designed beyond software.",
+        "Free open access to the DSDM Agile Project Framework handbook and free community registration tier.",
+        "Independent exam administration and global badge verification handled through APMG International."
+      ]
+    },
+    "bestFor": {
+      "en": "Practitioners in the UK and Europe looking for the authoritative framework owner behind AgilePM, AgileBA, and non-IT Scrum applications."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Business+Consortium+AgilePM+reviews",
+        "score": null,
+        "count": null,
+        "note": null
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Non-profit heritage with openly accessible DSDM reference materials and practical non-IT business agility focus.",
+          "Independent assessment separation via APMG International ensures exam credibility."
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Candidates must navigate third-party training providers and APMG portals rather than direct unified checkout.",
+          "Scrum-specific credentials from ABC/APMG carry much smaller market share than Scrum.org or Scrum Alliance."
+        ]
+      }
+    }
+  }
+]

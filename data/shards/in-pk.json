@@ -1,0 +1,1868 @@
+[
+  {
+    "id": "simplilearn",
+    "name": "Simplilearn",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "SG"],
+    "languages": ["en"],
+    "foundedYear": 2010,
+    "foundedLabel": "2010",
+    "website": "https://www.simplilearn.com/",
+    "address": "NALANDA 53/1 C, Manoj Arcade, 24th Main Rd, Sector 2, HSR Layout, Bengaluru 560102, Karnataka, India (US office: 5851 Legacy Circle, 6th Floor, Plano, TX 75024)",
+    "phone": "1800-212-7688 (India) / +1-844-532-7688 (US)",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PSM I",
+      "PMI-ACP",
+      "Leading SAFe (6.0)",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "From ~$399 USD (approx. INR 25,000 in India cohorts) for Certified ScrumMaster (CSM) including exam fee and one free retake; $599 for Leading SAFe 6.0; free introductory Agile and Scrum courses on SkillUp",
+      "de": "Ab ca. 399 USD (ca. 25.000 INR in Indien-Kohorten) für Certified ScrumMaster (CSM) inklusive Prüfungsgebühr und einer kostenlosen Wiederholung; 599 USD für Leading SAFe 6.0; kostenlose Einführungsmodule über SkillUp",
+      "es": "Desde unos 399 USD (aprox. 25.000 INR en cohortes de la India) para Certified ScrumMaster (CSM) con tasa de examen y un segundo intento gratuito; 599 USD para Leading SAFe 6.0; cursos gratuitos introductorios en SkillUp",
+      "pt": "A partir de cerca de 399 USD (aprox. 25.000 INR em turmas da Índia) para Certified ScrumMaster (CSM) com taxa de exame e uma repetição gratuita; 599 USD para Leading SAFe 6.0; cursos introdutórios gratuitos na plataforma SkillUp",
+      "lt": "Nuo maždaug 399 USD (apie 25 000 INR Indijos grupėse) už Certified ScrumMaster (CSM) su egzamino mokesčiu ir vienu nemokamu perlaikymu; 599 USD už Leading SAFe 6.0; nemokami įvadiniai kursai per SkillUp"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Varies by credential: Scrum Alliance (CSM/CSPO/A-CSM) renews every 2 years; Scrum.org (PSM I) is lifetime; PMI-ACP and PMP renew every 3 years; Scaled Agile SAFe renews annually",
+      "de": "Abhängig vom Zertifikat: Scrum Alliance (CSM/CSPO/A-CSM) alle 2 Jahre; Scrum.org (PSM I) lebenslang ohne Verlängerung; PMI-ACP und PMP alle 3 Jahre; Scaled Agile SAFe jährlich",
+      "es": "Varía según la credencial: Scrum Alliance (CSM/CSPO/A-CSM) se renueva cada 2 años; Scrum.org (PSM I) es vitalicia; PMI-ACP y PMP cada 3 años; Scaled Agile SAFe es anual",
+      "pt": "Varia consoante a credencial: Scrum Alliance (CSM/CSPO/A-CSM) renova a cada 2 anos; Scrum.org (PSM I) é vitalícia; PMI-ACP e PMP a cada 3 anos; Scaled Agile SAFe renova anualmente",
+      "lt": "Priklauso nuo sertifikato: Scrum Alliance (CSM/CSPO/A-CSM) atnaujinama kas 2 metus; Scrum.org (PSM I) galioja visą gyvenimą; PMI-ACP ir PMP kas 3 metus; Scaled Agile SAFe atnaujinama kasmet"
+    },
+    "summary": {
+      "en": "Large Bengaluru-headquartered online bootcamp provider offering live virtual Certified ScrumMaster, CSPO, PSM, PMI-ACP, and Leading SAFe cohorts alongside free self-paced primers via SkillUp.",
+      "de": "Großer Online-Weiterbildungsanbieter mit Hauptsitz in Bengaluru, der live-virtuelle Kohorten für Certified ScrumMaster, CSPO, PSM, PMI-ACP und Leading SAFe sowie kostenlose Selbstlernkurse über SkillUp anbietet.",
+      "es": "Gran proveedor de formación en línea con sede en Bengaluru que imparte cohortes virtuales en directo de Certified ScrumMaster, CSPO, PSM, PMI-ACP y Leading SAFe, junto con cursos introductorios gratuitos en SkillUp.",
+      "pt": "Grande fornecedor de formação online sediado em Bengaluru que disponibiliza turmas virtuais em direto para Certified ScrumMaster, CSPO, PSM, PMI-ACP e Leading SAFe, além de cursos introdutórios gratuitos na plataforma SkillUp.",
+      "lt": "Didelis internetinių mokymų teikėjas su būstine Bengalūre, siūlantis tiesiogines virtualias Certified ScrumMaster, CSPO, PSM, PMI-ACP ir Leading SAFe grupes bei nemokamus įvadinius kursus per SkillUp."
+    },
+    "highlights": {
+      "en": [
+        "High cohort frequency across Indian and US time zones for CSM, CSPO, PSM I, and Leading SAFe 6.0",
+        "Free SkillUp library includes Agile and Scrum Foundations, Scrumban, and PMI-ACP introductory certificates",
+        "Large public review volume on Trustpilot (4.5/5 across ~32,354 reviews) and Google Maps Bengaluru (4.4/5)"
+      ],
+      "de": [
+        "Hohe Kursfrequenz über indische und US-amerikanische Zeitzonen für CSM, CSPO, PSM I und Leading SAFe 6.0",
+        "Kostenlose SkillUp-Bibliothek mit zertifizierten Einführungskursen zu Agile, Scrum Foundations, Scrumban und PMI-ACP",
+        "Sehr großes öffentliches Bewertungsprofil auf Trustpilot (4,5/5 bei ca. 32.354 Bewertungen) und Google Maps Bengaluru (4,4/5)"
+      ],
+      "es": [
+        "Alta frecuencia de convocatorias en husos horarios de la India y EE. UU. para CSM, CSPO, PSM I y Leading SAFe 6.0",
+        "La biblioteca gratuita SkillUp ofrece cursos introductorios certificados sobre Agile, Scrum, Scrumban y PMI-ACP",
+        "Amplio volumen de reseñas públicas en Trustpilot (4,5/5 en unas 32.354 opiniones) y Google Maps Bengaluru (4,4/5)"
+      ],
+      "pt": [
+        "Elevada frequência de turmas em fusos horários da Índia e dos EUA para CSM, CSPO, PSM I e Leading SAFe 6.0",
+        "A biblioteca gratuita SkillUp inclui cursos introdutórios com certificado sobre Agile, Scrum, Scrumban e PMI-ACP",
+        "Grande volume de avaliações públicas no Trustpilot (4,5/5 em cerca de 32.354 opiniões) e Google Maps Bengaluru (4,4/5)"
+      ],
+      "lt": [
+        "Dažni tiesioginių grupių tvarkaraščiai Indijos ir JAV laiko juostose CSM, CSPO, PSM I ir Leading SAFe 6.0 kursams",
+        "Nemokamoje SkillUp platformoje siūlomi įvadiniai Agile, Scrum, Scrumban ir PMI-ACP kursai su pažymėjimais",
+        "Didelis viešų atsiliepimų kiekis Trustpilot (4,5/5 iš maždaug 32 354 vertinimų) ir Google Maps Bengalūre (4,4/5)"
+      ]
+    },
+    "bestFor": {
+      "en": "Professionals seeking frequent live-virtual weekend or weekday CSM and SAFe cohorts with structured exam retakes and budget-friendly free intro modules.",
+      "de": "Berufstätige, die häufige virtuelle Wochenend- oder Werktagskohorten für CSM und SAFe mit klarer Prüfungsabwicklung und kostenlosen Einstiegsmodulen suchen.",
+      "es": "Profesionales que buscan convocatorias virtuales frecuentes de fin de semana o entre semana para CSM y SAFe con módulos introductorios gratuitos.",
+      "pt": "Profissionais que procuram turmas virtuais frequentes ao fim de semana ou durante a semana para CSM e SAFe com módulos introdutórios gratuitos.",
+      "lt": "Specialistams, ieškantiems dažnų tiesioginių nuotolinių CSM ir SAFe grupių savaitgaliais arba darbo dienomis bei nemokamų įvadinių modulių."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/simplilearn.com",
+        "score": 4.5,
+        "count": "~32,354",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Simplilearn+Bengaluru+reviews",
+        "score": 4.4,
+        "count": "~5,749",
+        "note": {
+          "en": "Google Maps rating for the HSR Layout Bengaluru headquarters (~5,749 reviews as of 2026-12).",
+          "de": "Google-Maps-Bewertung für den Hauptsitz in HSR Layout, Bengaluru (ca. 5.749 Rezensionen, Stand 2026-12).",
+          "es": "Puntuación en Google Maps para la sede de HSR Layout en Bengaluru (unas 5.749 reseñas a 2026-12).",
+          "pt": "Classificação no Google Maps para a sede em HSR Layout, Bengaluru (cerca de 5.749 avaliações em 2026-12).",
+          "lt": "Google Maps įvertinimas Bengalūro HSR Layout būstinei (apie 5 749 atsiliepimai, patikrinta 2026-12)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible scheduling with multiple weekly live virtual batches across time zones",
+          "Structured exam preparation materials and clear certification onboarding support",
+          "Responsive support agents for rescheduling and voucher activation on short workshops"
+        ],
+        "de": [
+          "Flexible Terminwahl durch wöchentliche virtuelle Live-Kurse in mehreren Zeitzonen",
+          "Strukturierte Prüfungsvorbereitung und klare Begleitung bis zum Zertifikatsabschluss",
+          "Schnelle Unterstützung bei Terminumbuchungen und Prüfungsgutscheinen für Kurzworkshops"
+        ],
+        "es": [
+          "Horarios accesibles con convocatorias semanales en directo en múltiples zonas horarias",
+          "Materiales estructurados de preparación y acompañamiento claro para activar el examen",
+          "Soporte ágil para reprogramar sesiones y gestionar códigos de examen en talleres breves"
+        ],
+        "pt": [
+          "Horários acessíveis com várias turmas virtuais semanais em diferentes fusos horários",
+          "Materiais estruturados de preparação e acompanhamento claro para ativação do exame",
+          "Apoio célere na remarcação de sessões e gestão de códigos de exame em workshops curtos"
+        ],
+        "lt": [
+          "Patogus tvarkaraštis su dažnomis tiesioginėmis grupėmis keliose laiko juostose",
+          "Aiški pasiruošimo egzaminui medžiaga ir sklandus sertifikato aktyvinimo procesas",
+          "Greita pagalba keičiant kursų datas ir aktyvinant egzaminų kuponus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Aggressive follow-up calls from sales teams reported by prospective learners",
+          "Trainer facilitation quality and depth vary between cohorts compared with boutique CST boutiques",
+          "Disputed refund or cancellation requests on longer multi-course bundled programmes"
+        ],
+        "de": [
+          "Häufige und aufdringliche Nachfassanrufe durch Vertriebsteams nach Anfragen",
+          "Moderationstiefe der Trainer schwankt stärker zwischen Kohorten als bei kleineren Fachboutiquen",
+          "Streitigkeiten bei Rückerstattungs- oder Stornoanträgen für längere Paketprogramme"
+        ],
+        "es": [
+          "Llamadas comerciales insistentes tras solicitar información o folletos",
+          "La calidad didáctica varía según el formador asignado en comparación con consultoras boutique",
+          "Quejas ocasionales por procesos de cancelación o reembolso en programas largos empaquetados"
+        ],
+        "pt": [
+          "Contactos comerciais insistentes relatados após pedido de informações",
+          "A profundidade da facilitação varia consoante o formador em comparação com consultoras especializadas",
+          "Queixas ocasionais sobre pedidos de reembolso ou cancelamento em pacotes de longa duração"
+        ],
+        "lt": [
+          "Įkyrūs pardavimų komandos skambučiai pateikus užklausą svetainėje",
+          "Dėstytojų darbo kokybė tarp grupių svyruoja labiau nei specializuotose Agile studijose",
+          "Ginčai dėl pinigų grąžinimo ir atšaukimo sąlygų ilgesnėse paketų programose"
+        ]
+      }
+    }
+  },
+  {
+    "id": "knowledgehut",
+    "name": "KnowledgeHut (upGrad KnowledgeHut)",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "GB", "AU"],
+    "languages": ["en"],
+    "foundedYear": 2011,
+    "foundedLabel": "2011",
+    "website": "https://www.knowledgehut.com/",
+    "address": "10, Reliable Plaza, 14th Main Road, Sector 5, HSR Layout, Bengaluru 560102, Karnataka, India (upGrad HSR Learning Centre: 3rd Floor, HSR Optima, No. 1672/A, 14th Main Rd, 7th Sector, HSR Layout, Bengaluru 560102)",
+    "phone": "+91-95382-36399 / +91-74837-47177 / 080-4152-0045",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PSM I",
+      "Leading SAFe",
+      "SAFe SSM",
+      "PMI-ACP",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "INR 18,000 to 25,000 for CSM in India cohorts (US list ~$995 USD); CSPO ~INR 23,999; PSM INR 25,999 (US $1,299); A-CSM INR 41,999; free introductory Agile and Scrum online courses offered",
+      "de": "18.000 bis 25.000 INR für CSM in indischen Kohorten (US-Listenpreis ca. 995 USD); CSPO ca. 23.999 INR; PSM 25.999 INR (US 1.299 USD); A-CSM 41.999 INR; kostenlose Einführungskurse verfügbar",
+      "es": "Entre 18.000 y 25.000 INR para CSM en cohortes de la India (lista en EE. UU. ~995 USD); CSPO ~23.999 INR; PSM 25.999 INR (EE. UU. 1.299 USD); A-CSM 41.999 INR; cursos introductorios gratuitos disponibles",
+      "pt": "Entre 18.000 e 25.000 INR para CSM em turmas da Índia (tabela nos EUA ~995 USD); CSPO ~23.999 INR; PSM 25.999 INR (EUA 1.299 USD); A-CSM 41.999 INR; cursos introdutórios gratuitos disponíveis",
+      "lt": "18 000–25 000 INR už CSM Indijos grupėse (JAV kaina ~995 USD); CSPO ~23 999 INR; PSM 25 999 INR (JAV 1 299 USD); A-CSM 41 999 INR; siūlomi nemokami įvadiniai kursai"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance (CSM/CSPO/A-CSM) renews every 2 years; Scrum.org (PSM) is lifetime; PMI-ACP and PMP renew every 3 years; SAFe renews annually",
+      "de": "Scrum Alliance (CSM/CSPO/A-CSM) alle 2 Jahre; Scrum.org (PSM) lebenslang; PMI-ACP und PMP alle 3 Jahre; SAFe jährlich",
+      "es": "Scrum Alliance (CSM/CSPO/A-CSM) cada 2 años; Scrum.org (PSM) es vitalicia; PMI-ACP y PMP cada 3 años; SAFe anualmente",
+      "pt": "Scrum Alliance (CSM/CSPO/A-CSM) a cada 2 anos; Scrum.org (PSM) é vitalícia; PMI-ACP e PMP a cada 3 anos; SAFe anualmente",
+      "lt": "Scrum Alliance (CSM/CSPO/A-CSM) kas 2 metus; Scrum.org (PSM) galioja visą gyvenimą; PMI-ACP ir PMP kas 3 metus; SAFe kasmet"
+    },
+    "summary": {
+      "en": "Bengaluru-based Agile and tech training provider operating under upGrad Education, delivering Scrum Alliance, Scrum.org, and SAFe courses worldwide alongside an active Trustpilot integrity warning.",
+      "de": "In Bengaluru ansässiger Agile- und Tech-Schulungsanbieter unter upGrad Education, der weltweit Scrum-Alliance-, Scrum.org- und SAFe-Kurse durchführt und auf Trustpilot einen aktiven Richtlinienwarnhinweis trägt.",
+      "es": "Proveedor de formación Agile y tecnológica con sede en Bengaluru que opera bajo upGrad Education e imparte cursos de Scrum Alliance, Scrum.org y SAFe, con un aviso activo en Trustpilot por infracción de directrices.",
+      "pt": "Fornecedor de formação Agile e tecnológica sediado em Bengaluru integrado na upGrad Education, com cursos Scrum Alliance, Scrum.org e SAFe e um aviso ativo no Trustpilot por incumprimento de diretrizes.",
+      "lt": "Bengalūre įsikūręs Agile ir technologijų mokymų teikėjas, veikiantis su upGrad Education prekės ženklu ir rengiantis Scrum Alliance, Scrum.org bei SAFe kursus, tačiau turintis aktyvų Trustpilot įspėjimą."
+    },
+    "highlights": {
+      "en": [
+        "Scrum Alliance Licensed Training Partner (LTP) and Scaled Agile Silver/Gold/Platform partner portfolio",
+        "Dual-market pricing in India (INR 18,000–41,999) and international live-virtual cohorts",
+        "Strong Bengaluru Google Maps rating (4.8/5 across ~8,835 reviews), contrasting sharply with Trustpilot's fake-review sanction"
+      ],
+      "de": [
+        "Scrum Alliance Licensed Training Partner (LTP) mit breitem Scrum-, PSM-, PMI-ACP- und SAFe-Programmangebot",
+        "Marktdifferenzierte Preise in Indien (18.000–41.999 INR) neben internationalen Live-Online-Kohorten",
+        "Hohe Google-Maps-Wertung in Bengaluru (4,8/5 bei ca. 8.835 Rezensionen) im Kontrast zur Trustpilot-Sperre der Gesamtnote"
+      ],
+      "es": [
+        "Socio formativo con licencia de Scrum Alliance (LTP) y amplia oferta en Scrum.org, PMI-ACP y SAFe",
+        "Tarifas diferenciadas para la India (18.000–41.999 INR) frente a cohortes virtuales internacionales",
+        "Alta valoración en Google Maps Bengaluru (4,8/5 en unas 8.835 reseñas) en contraste con el aviso de Trustpilot"
+      ],
+      "pt": [
+        "Parceiro licenciado da Scrum Alliance (LTP) com oferta abrangente em Scrum.org, PMI-ACP e SAFe",
+        "Preçário diferenciado na Índia (18.000–41.999 INR) a par de turmas virtuais internacionais",
+        "Classificação elevada no Google Maps em Bengaluru (4,8/5 em cerca de 8.835 avaliações), contrastando com o aviso no Trustpilot"
+      ],
+      "lt": [
+        "Scrum Alliance licencijuotas mokymų partneris (LTP), siūlantis ir Scrum.org, PMI-ACP bei SAFe programas",
+        "Regioninė kainodara Indijoje (18 000–41 999 INR) ir tarptautinės nuotolinės grupės",
+        "Aukštas Google Maps įvertinimas Bengalūre (4,8/5 iš ~8 835 atsiliepimų), smarkiai kontrastuojantis su Trustpilot sankcija"
+      ]
+    },
+    "bestFor": {
+      "en": "Candidates comparing frequent India-priced CSM/CSPO/PSM schedules who verify trainer credentials directly rather than relying solely on aggregated review badges.",
+      "de": "Teilnehmende, die häufige indische CSM-, CSPO- oder PSM-Termine suchen und Trainerqualifikationen sowie Stornobedingungen direkt prüfen möchten.",
+      "es": "Candidatos que comparan fechas frecuentes de CSM, CSPO o PSM en rupias y verifican directamente al instructor y las condiciones de cancelación.",
+      "pt": "Candidatos que comparam datas frequentes de CSM, CSPO ou PSM com preços na Índia e verificam diretamente o formador e as regras de cancelamento.",
+      "lt": "Kandidatams, ieškantiems dažnų CSM, CSPO ar PSM tvarkaraščių Indijos kainomis ir tiesiogiai tikrinantiems dėstytojo kvalifikaciją bei grąžinimo sąlygas."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.knowledgehut.com",
+        "score": null,
+        "count": "~3,997",
+        "status": "warning",
+        "note": {
+          "en": "Trustpilot displays a breach-of-guidelines warning: rating unavailable due to removed fake reviews among ~3,997 entries (checked 2026-12).",
+          "de": "Trustpilot zeigt einen Richtlinienverstoß-Hinweis: Die Bewertung ist nicht verfügbar, da gefälschte Bewertungen aus ca. 3.997 Einträgen entfernt wurden (Stand 2026-12).",
+          "es": "Trustpilot muestra un aviso por incumplimiento de directrices: la puntuación no está disponible tras eliminarse reseñas falsas entre unas 3.997 opiniones (2026-12).",
+          "pt": "O Trustpilot apresenta um aviso por violação de diretrizes: a pontuação está indisponível após a remoção de avaliações falsas entre cerca de 3.997 registos (2026-12).",
+          "lt": "Trustpilot rodo gairių pažeidimo įspėjimą: įvertinimas nepasiekiamas dėl pašalintų suklastotų atsiliepimų tarp ~3 997 įrašų (patikrinta 2026-12)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=KnowledgeHut+Bengaluru+reviews",
+        "score": 4.8,
+        "count": "~8,835",
+        "note": {
+          "en": "Bengaluru Google Maps profile shows 4.8/5 across ~8,835 reviews, contrasting with Trustpilot's suppressed rating.",
+          "de": "Das Google-Maps-Profil in Bengaluru weist 4,8/5 bei ca. 8.835 Rezensionen auf, was deutlich von der Trustpilot-Warnung abweicht.",
+          "es": "El perfil de Google Maps en Bengaluru marca 4,8/5 en unas 8.835 reseñas, en contraste con el aviso de Trustpilot.",
+          "pt": "O perfil no Google Maps em Bengaluru regista 4,8/5 em cerca de 8.835 avaliações, contrastando com o aviso no Trustpilot.",
+          "lt": "Bengalūro Google Maps paskyroje nurodomas 4,8/5 įvertinimas iš ~8 835 atsiliepimų, priešingai nei Trustpilot įspėjimas."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Interactive two-day Scrum Alliance workshops when led by senior independent CST instructors",
+          "Fast post-class Scrum Alliance exam portal activation and clear SEU credit reporting",
+          "Frequent weekend cohort dates suitable for working software and QA engineers"
+        ],
+        "de": [
+          "Interaktive Zweitage-Workshops bei erfahrenen unabhängigen Certified Scrum Trainern",
+          "Schnelle Freischaltung im Scrum-Alliance-Prüfungsportal und unkomplizierte SEU-Gutschrift",
+          "Regelmäßige Wochenendtermine für berufstätige Software- und QA-Teams"
+        ],
+        "es": [
+          "Talleres interactivos de dos días cuando los imparte un CST independiente experimentado",
+          "Activación rápida del portal de examen de Scrum Alliance y registro claro de créditos SEU",
+          "Abundantes convocatorias de fin de semana para profesionales en activo"
+        ],
+        "pt": [
+          "Workshops interativos de dois dias quando orientados por um CST independente experiente",
+          "Ativação célere do portal de exame da Scrum Alliance e registo claro de créditos SEU",
+          "Disponibilidade frequente de turmas de fim de semana para profissionais em atividade"
+        ],
+        "lt": [
+          "Įtraukiantys dviejų dienų seminarai, kai juos veda patyrę nepriklausomi CST dėstytojai",
+          "Greitas Scrum Alliance egzamino paskyros aktyvinimas ir SEU kreditų įskaitymas",
+          "Dažni savaitgalio kursai dirbantiems programinės įrangos ir QA specialistams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Trustpilot removed fake reviews and disabled its TrustScore due to a breach of platform guidelines",
+          "Rescheduling fees, rigid refund policies, and abrupt session changes noted in critical complaints",
+          "Follow-up sales pressure after downloading syllabi or requesting corporate quotes"
+        ],
+        "de": [
+          "Trustpilot entfernte gefälschte Bewertungen und deaktivierte den TrustScore wegen Richtlinienverstößen",
+          "Kritik an Umbuchungsgebühren, strengen Stornoklauseln und kurzfristigen Terminverschiebungen",
+          "Anhaltende Vertriebskontakte nach dem Herunterladen von Kursunterlagen"
+        ],
+        "es": [
+          "Trustpilot eliminó reseñas falsas y deshabilitó la puntuación por infringir sus directrices",
+          "Quejas por cargos de reprogramación, políticas rígidas de reembolso y cambios de horario",
+          "Insistencia telefónica comercial tras descargar programas o solicitar presupuesto"
+        ],
+        "pt": [
+          "O Trustpilot removeu avaliações falsas e desativou a pontuação por incumprimento de diretrizes",
+          "Críticas a taxas de remarcação, regras rígidas de reembolso e alterações de calendário",
+          "Pressão comercial insistente após descarregamento de brochuras ou pedidos de informação"
+        ],
+        "lt": [
+          "Trustpilot pašalino netikrus atsiliepimus ir išjungė reitingą už platformos taisyklių pažeidimą",
+          "Skundai dėl datų keitimo mokesčių, griežtų grąžinimo sąlygų ir staigių tvarkaraščio pakeitimų",
+          "Įkyrūs pardavimo skambučiai atsisiuntus kursų programą ar pateikus užklausą"
+        ]
+      }
+    }
+  },
+  {
+    "id": "navttc",
+    "name": "NAVTTC (National Vocational & Technical Training Commission)",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en", "ur"],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://navttc.gov.pk/",
+    "address": "Plot No. 38, Kirthar Road, Sector H-9/4, Islamabad, Pakistan",
+    "phone": "0800-88866 / +92-51-9044-357",
+    "phoneNote": null,
+    "certifications": [
+      "Certified ScrumMaster (CSM) TLM (National Qualification Code 040413CSM)"
+    ],
+    "priceTier": "free",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "0 PKR tuition (100% federally funded under PMYSDP and Hunarmand Pakistan); external Scrum Alliance exam fees are not guaranteed outside domestic assessment",
+      "de": "0 PKR Kursgebühr (100 % staatlich finanziert über PMYSDP und Hunarmand Pakistan); externe Scrum-Alliance-Prüfungsgebühren sind nicht Teil des nationalen Abschlusses",
+      "es": "0 PKR de matrícula (100 % financiado por el Estado a través de PMYSDP y Hunarmand Pakistan); las tasas externas de Scrum Alliance no están garantizadas fuera de la evaluación nacional",
+      "pt": "0 PKR de propina (100% financiado pelo Estado através do PMYSDP e Hunarmand Pakistan); taxas externas da Scrum Alliance não estão incluídas na avaliação nacional",
+      "lt": "0 PKR mokestis (100 % finansuojama valstybės per PMYSDP ir Hunarmand Pakistan); išoriniai Scrum Alliance egzaminų mokesčiai už nacionalinės programos ribų nėra garantuoti"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Prime Minister's Youth Skill Development Program (PMYSDP)",
+      "Hunarmand Pakistan"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "National TVET competency qualification has no renewal fee; if candidates later pursue Scrum Alliance CSM independently, 2-year SEU/USD 100 renewal applies",
+      "de": "Der nationale TVET-Kompetenznachweis erfordert keine Verlängerung; bei einem anschließenden externen Scrum-Alliance-CSM gilt deren Zweijahreszyklus (SEUs/100 USD)",
+      "es": "La cualificación nacional TVET no tiene cuota de renovación; si el alumno cursa luego el CSM externo de Scrum Alliance, aplica su ciclo bienal",
+      "pt": "A qualificação nacional TVET não tem taxa de renovação; caso o formando obtenha posteriormente o CSM da Scrum Alliance, aplica-se a renovação bienal",
+      "lt": "Nacionalinė TVET kvalifikacija nereikalauja atnaujinimo; vėliau savarankiškai siekiant Scrum Alliance CSM, taikomas dvejų metų pratęsimo ciklas"
+    },
+    "summary": {
+      "en": "Pakistan's apex federal vocational commission under the Ministry of Federal Education, running a 100% state-funded 1-month Certified ScrumMaster (CSM) TLM IT track via accredited partner institutes.",
+      "de": "Pakistans oberste staatliche Berufsbildungsbehörde unter dem Bundesbildungsministerium, die über akkreditierte Partnerinstitute einen vollständig staatlich finanzierten einmonatigen Certified-ScrumMaster-(CSM)-TLM-Lehrgang anbietet.",
+      "es": "Comisión federal superior de formación profesional de Pakistán, adscrita al Ministerio de Educación Federal, que imparte un itinerario público gratuito de un mes en Certified ScrumMaster (CSM) TLM mediante centros acreditados.",
+      "pt": "Comissão federal superior de formação técnico-profissional do Paquistão, tutelada pelo Ministério da Educação Federal, que promove o percurso público gratuito de 1 mês em Certified ScrumMaster (CSM) TLM através de centros acreditados.",
+      "lt": "Pakistano aukščiausioji federalinė profesinio mokymo komisija prie Švietimo ministerijos, per akredituotus centrus vykdanti 100 % valstybės finansuojamą 1 mėnesio Certified ScrumMaster (CSM) TLM programą."
+    },
+    "highlights": {
+      "en": [
+        "100% state-funded tuition (0 PKR) under Prime Minister's Youth Skill Development Program cohorts",
+        "Official published IT qualification: Certified ScrumMaster (CSM) TLM (Code 040413CSM, 1-month duration)",
+        "Delivered nationwide through accredited partner universities and private institutes via cycle-based admissions"
+      ],
+      "de": [
+        "Vollständig staatlich finanzierte Ausbildung (0 PKR) im Rahmen der PMYSDP-Kohorten",
+        "Offiziell registrierter IT-Lehrgang: Certified ScrumMaster (CSM) TLM (Code 040413CSM, 1 Monat Dauer)",
+        "Landesweite Durchführung über akkreditierte Partnerhochschulen und private Institute in zyklischen Ausschreibungen"
+      ],
+      "es": [
+        "Matrícula 100 % financiada por el Estado (0 PKR) dentro de las convocatorias del programa juvenil PMYSDP",
+        "Cualificación oficial publicada en TI: Certified ScrumMaster (CSM) TLM (código 040413CSM, 1 mes)",
+        "Impartición nacional en universidades y centros privados acreditados mediante ciclos periódicos de admisión"
+      ],
+      "pt": [
+        "Formação 100% financiada pelo Estado (0 PKR) nas turmas do programa juvenil PMYSDP",
+        "Qualificação oficial publicada em TI: Certified ScrumMaster (CSM) TLM (código 040413CSM, 1 mês)",
+        "Oferta nacional através de universidades e institutos parceiros acreditados em ciclos periódicos de admissão"
+      ],
+      "lt": [
+        "100 % valstybės finansuojamas mokymas (0 PKR) pagal Ministro Pirmininko jaunimo įgūdžių programą PMYSDP",
+        "Oficiali IT kvalifikacija: Certified ScrumMaster (CSM) TLM (kodas 040413CSM, 1 mėnesio trukmė)",
+        "Vykdoma visoje šalyje per akredituotus partnerius universitetuose ir mokymo centruose pagal kvietimų ciklus"
+      ]
+    },
+    "bestFor": {
+      "en": "Eligible Pakistani youth and graduates seeking zero-cost domestic IT and Scrum training without commercial bootcamp fees.",
+      "de": "Förderberechtigte junge Erwachsene und Hochschulabsolventen in Pakistan, die eine kostenlose staatliche Scrum- und IT-Qualifizierung suchen.",
+      "es": "Jóvenes y titulados pakistaníes elegibles que buscan formación gratuita en Scrum y TI sin abonar tasas comerciales.",
+      "pt": "Jovens e licenciados paquistaneses elegíveis que procuram formação gratuita em Scrum e TI sem custos comerciais.",
+      "lt": "Pakistano jaunuoliams ir absolventams, atitinkantiems atrankos kriterijus ir siekiantiems nemokamų nacionalinių Scrum bei IT mokymų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=NAVTTC+Sector+H-9+Islamabad+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No official Trustpilot profile exists for navttc.gov.pk (an unrelated lookalike domain nvtti.pk carries warnings); course quality varies across partner delivery centres.",
+          "de": "Für navttc.gov.pk existiert kein offizielles Trustpilot-Profil (die unverbundene Domain nvtti.pk wird von Nutzern kritisch gemeldet); die Qualität hängt stark vom jeweiligen Partnerinstitut ab.",
+          "es": "No existe perfil oficial de Trustpilot para navttc.gov.pk (un dominio externo similar, nvtti.pk, acumula avisos); la calidad docente varía según el centro colaborador.",
+          "pt": "Não existe perfil oficial no Trustpilot para navttc.gov.pk (um domínio distinto semelhante, nvtti.pk, recebe alertas); a qualidade varia consoante o centro parceiro.",
+          "lt": "Oficialiai navttc.gov.pk paskyrai Trustpilot profilio nėra (svetainė nvtti.pk yra nesusijęs klonas); mokymų kokybė priklauso nuo konkretaus partnerių centro."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Removes financial barriers via 0 PKR federal tuition across urban and underserved districts",
+          "Recognised government certification pathways alongside high-demand technical and project tracks",
+          "Publicly audited outcomes in strong delivery centres reporting high graduate placement rates"
+        ],
+        "de": [
+          "Beseitigt finanzielle Hürden durch gebührenfreie Bundesförderung in Städten wie in ländlichen Regionen",
+          "Staatlich anerkannte Qualifikationen in gefragten IT- und Projektmanagementbereichen",
+          "Nachweisbare Vermittlungserfolge an leistungsstarken akkreditierten Partnerstandorten"
+        ],
+        "es": [
+          "Elimina barreras económicas con matrícula pública de 0 PKR en zonas urbanas y regionales",
+          "Certificaciones nacionales reconocidas en áreas técnicas y de gestión con alta demanda",
+          "Buenos resultados de inserción laboral en los centros colaboradores mejor gestionados"
+        ],
+        "pt": [
+          "Elimina barreiras financeiras com propina estatal de 0 PKR em centros urbanos e regiões menos servidas",
+          "Qualificações oficiais reconhecidas em áreas técnicas e de gestão de elevada procura",
+          "Resultados positivos de empregabilidade nos centros parceiros com melhor gestão"
+        ],
+        "lt": [
+          "Pašalina finansines kliūtis suteikiant 0 PKR valstybinį mokymą didmiesčiuose ir regionuose",
+          "Pripažinta valstybinė kvalifikacija paklausiose IT ir projektų valdymo srityse",
+          "Geri įsidarbinimo rodikliai stipriausiuose akredituotuose mokymo centruose"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Uneven teaching and lab standards across third-party partner institutes, with Reddit reports flagging aggressive internship upsells and forced positive reviews at specific centres",
+          "Cycle-based admissions with limited enrolment windows and administrative or stipend delays",
+          "Domestic TVET certificate does not automatically include paid global Scrum Alliance exam membership"
+        ],
+        "de": [
+          "Stark schwankende Unterrichts- und Laborqualität zwischen den Partnerinstituten bis hin zu dokumentierten Missständen bei Praktikaversprechen",
+          "Nur zyklische Anmeldefenster mit begrenzten Plätzen sowie gelegentliche Verzögerungen in der Verwaltung",
+          "Das nationale Zertifikat ersetzt keine bezahlte internationale Scrum-Alliance-Mitgliedschaft"
+        ],
+        "es": [
+          "Calidad desigual entre centros colaboradores privados, con quejas públicas sobre prácticas mal gestionadas o solicitud de reseñas forzadas en sedes concretas",
+          "Convocatorias cerradas por ciclos con plazas limitadas y demoras administrativas",
+          "El certificado nacional no incluye automáticamente la cuota de examen internacional de Scrum Alliance"
+        ],
+        "pt": [
+          "Qualidade desigual entre institutos parceiros privados, com queixas públicas sobre estágios mal geridos e pressão para avaliações positivas em certos centros",
+          "Admissões por ciclos fechados com vagas limitadas e atrasos administrativos",
+          "O certificado nacional não inclui automaticamente a taxa do exame internacional da Scrum Alliance"
+        ],
+        "lt": [
+          "Nevienoda partnerių institutų mokymo kokybė; pasitaiko skundų dėl prastų praktikos sąlygų ir spaudimo rašyti teigiamus atsiliepimus konkrečiuose centruose",
+          "Priėmimas vyksta tik ribotais ciklais, pasitaiko administravimo vėlavimų",
+          "Nacionalinis TVET pažymėjimas automatiškai neapima mokamos tarptautinės Scrum Alliance narystės"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-beams",
+    "name": "Agile Beams (Pakistan Agile Education)",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en"],
+    "foundedYear": 2019,
+    "foundedLabel": "2019",
+    "website": "https://www.agilebeams.com/",
+    "address": "Lahore, Pakistan (in-person public workshops in Lahore, Islamabad, and Karachi)",
+    "phone": "+92 319 9838790",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "AI for Scrum Masters",
+      "TBR Practitioner"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "$300 USD (list $500) for CSM and $300 USD (list $475) for CSPO, with dedicated local-citizen discounts in Pakistan; $135 USD for AI for Scrum Masters; $1,195 USD for TBR Practitioner",
+      "de": "300 USD (regulär 500 USD) für CSM und 300 USD (regulär 475 USD) für CSPO mit gezielten Rabatten für Teilnehmende in Pakistan; 135 USD für AI for Scrum Masters; 1.195 USD für TBR Practitioner",
+      "es": "300 USD (tarifa base 500 USD) para CSM y 300 USD (475 USD) para CSPO, con descuentos específicos para ciudadanos pakistaníes; 135 USD para AI for Scrum Masters; 1.195 USD para TBR Practitioner",
+      "pt": "300 USD (tabela 500 USD) para CSM e 300 USD (475 USD) para CSPO, com descontos dedicados para cidadãos paquistaneses; 135 USD para AI for Scrum Masters; 1.195 USD para TBR Practitioner",
+      "lt": "300 USD (standartinė kaina 500 USD) už CSM ir 300 USD (475 USD) už CSPO su specialia nuolaida Pakistano piliečiams; 135 USD už AI for Scrum Masters; 1 195 USD už TBR Practitioner"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials (CSM, CSPO, A-CSM) renew every 2 years (SEUs + fee); Training from the BACK of the Room (TBR Practitioner) requires no renewal",
+      "de": "Scrum-Alliance-Zertifikate (CSM, CSPO, A-CSM) werden alle 2 Jahre verlängert; Training from the BACK of the Room (TBR Practitioner) erfordert keine Verlängerung",
+      "es": "Las credenciales de Scrum Alliance (CSM, CSPO, A-CSM) se renuevan cada 2 años; TBR Practitioner no requiere renovación",
+      "pt": "As credenciais da Scrum Alliance (CSM, CSPO, A-CSM) renovam a cada 2 anos; TBR Practitioner não exige renovação",
+      "lt": "Scrum Alliance sertifikatai (CSM, CSPO, A-CSM) atnaujinami kas 2 metus; TBR Practitioner atnaujinimo nereikalauja"
+    },
+    "summary": {
+      "en": "Pakistan's flagship specialist Scrum Alliance education house founded by CST/CTC Mohsin Shahzad, running CSM, CSPO, A-CSM, and TBR workshops across Lahore, Islamabad, Karachi, and online.",
+      "de": "Pakistans führendes spezialisiertes Scrum-Alliance-Ausbildungshaus unter der Leitung von CST/CTC Mohsin Shahzad mit CSM-, CSPO-, A-CSM- und TBR-Workshops in Lahore, Islamabad, Karatschi sowie online.",
+      "es": "Escuela especialista de referencia en Pakistán vinculada a Scrum Alliance y fundada por el CST/CTC Mohsin Shahzad, con talleres CSM, CSPO, A-CSM y TBR en Lahore, Islamabad, Karachi y en línea.",
+      "pt": "Escola especialista de referência da Scrum Alliance no Paquistão fundada pelo CST/CTC Mohsin Shahzad, com formações CSM, CSPO, A-CSM e TBR em Lahore, Islamabad, Karachi e online.",
+      "lt": "Pagrindinė specializuota Scrum Alliance mokymų organizacija Pakistane, įkurta CST/CTC Mohsino Shahzado, vedanti CSM, CSPO, A-CSM ir TBR mokymus Lahore, Islamabade, Karačyje ir nuotoliniu būdu."
+    },
+    "highlights": {
+      "en": [
+        "Led by Mohsin Shahzad (Scrum Alliance CST, CTC, CSC, and SAFe SPC) and organiser of Regional Scrum Gathering Karachi 2026",
+        "Official Scrum Alliance organisation delivering authentic CSM, CSPO, and A-CSM with PKR payment and local discounts",
+        "Brain-based Training from the BACK of the Room (TBR) facilitation methodology replacing slide-heavy lectures"
+      ],
+      "de": [
+        "Geleitet von Mohsin Shahzad (Scrum Alliance CST, CTC, CSC und SAFe SPC), Organisator des Regional Scrum Gathering Karachi 2026",
+        "Offizieller Scrum-Alliance-Anbieter für CSM, CSPO und A-CSM mit PKR-Zahlungsmöglichkeit und lokalen Rabatten",
+        "Gehirngerechte TBR-Didaktik (Training from the BACK of the Room) statt reiner Folienvorträge"
+      ],
+      "es": [
+        "Dirigido por Mohsin Shahzad (CST, CTC, CSC de Scrum Alliance y SAFe SPC), organizador del Regional Scrum Gathering Karachi 2026",
+        "Organización oficial de Scrum Alliance para CSM, CSPO y A-CSM con pagos en PKR y descuentos locales",
+        "Metodología experiencial Training from the BACK of the Room (TBR) centrada en dinámicas participativas"
+      ],
+      "pt": [
+        "Liderado por Mohsin Shahzad (CST, CTC, CSC da Scrum Alliance e SAFe SPC), organizador do Regional Scrum Gathering Karachi 2026",
+        "Entidade oficial da Scrum Alliance para CSM, CSPO e A-CSM com opção de pagamento em PKR e descontos locais",
+        "Metodologia participativa Training from the BACK of the Room (TBR) em vez de aulas baseadas em diapositivos"
+      ],
+      "lt": [
+        "Vadovauja Mohsinas Shahzadas (Scrum Alliance CST, CTC, CSC ir SAFe SPC), Regional Scrum Gathering Karachi 2026 organizatorius",
+        "Oficiali Scrum Alliance mokymų įstaiga, teikianti CSM, CSPO ir A-CSM su atsiskaitymu PKR bei vietinėmis nuolaidomis",
+        "Taiko aktyviąją Training from the BACK of the Room (TBR) metodiką vietoj pasyvių skaidrių paskaitų"
+      ]
+    },
+    "bestFor": {
+      "en": "Pakistani Scrum Masters, Product Owners, and Agile coaches wanting official Scrum Alliance CST-led certification without paying Western USD rates.",
+      "de": "Scrum Master, Product Owner und Agile Coaches in Pakistan, die authentische Scrum-Alliance-Zertifikate mit CST-Leitung zu regional angepassten Preisen suchen.",
+      "es": "Scrum Masters, Product Owners y coaches ágiles en Pakistán que buscan certificación oficial de Scrum Alliance con un CST local a tarifas accesibles.",
+      "pt": "Scrum Masters, Product Owners e coaches ágeis no Paquistão que procuram certificação oficial da Scrum Alliance com CST local a preços ajustados.",
+      "lt": "Pakistano Scrum meistrams, produkto savininkams ir Agile koučeriams, siekiantiems oficialaus Scrum Alliance sertifikato su sertifikuotu dėstytoju už prieinamą kainą."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Beams+Mohsin+Shahzad+Lahore+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot or aggregated Google Maps star summary indexed for agilebeams.com; verified learner testimonials appear directly on Scrum Alliance and Agile Beams course pages.",
+          "de": "Für agilebeams.com liegen keine aggregierten Trustpilot- oder Google-Maps-Sternebewertungen vor; verifizierte Teilnehmendenstimmen stehen auf Scrum Alliance und den Kursseiten.",
+          "es": "No constan perfiles agregados en Trustpilot ni Google Maps para agilebeams.com; las reseñas de alumnos se publican directamente en sus páginas y en Scrum Alliance.",
+          "pt": "Não existem pontuações agregadas no Trustpilot nem no Google Maps para agilebeams.com; os testemunhos de alunos constam diretamente nas páginas da escola e na Scrum Alliance.",
+          "lt": "Trustpilot ar suvestinių Google Maps įvertinimų svetainei agilebeams.com nėra; dalyvių atsiliepimai skelbiami Scrum Alliance ir oficialiuose kursų puslapiuose."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging group exercises, real-life scenarios, and brain-based memory retention techniques",
+          "Instructor Mohsin Shahzad's clarity, politeness, and deep technical-to-agile background",
+          "Direct local support including PKR payment options, student discounts, and jobless concessions"
+        ],
+        "de": [
+          "Praxisnahe Gruppenübungen, realistische Fallbeispiele und lernpsychologische Methoden",
+          "Hohe Verständlichkeit, Zugänglichkeit und breite Praxisbasis des Trainers Mohsin Shahzad",
+          "Lokale Unterstützung durch PKR-Zahlung sowie Ermäßigungen für Studierende und Arbeitsuchende"
+        ],
+        "es": [
+          "Ejercicios grupales dinámicos, ejemplos reales y técnicas activas de retención",
+          "Claridad expositiva, cercanía y sólida trayectoria técnica del formador Mohsin Shahzad",
+          "Facilidades locales como pago en rupias pakistaníes y descuentos para estudiantes o desempleados"
+        ],
+        "pt": [
+          "Exercícios de grupo dinâmicos, exemplos práticos reais e técnicas ativas de aprendizagem",
+          "Clareza, acessibilidade e sólida experiência técnica do formador Mohsin Shahzad",
+          "Apoio local com pagamento em PKR e descontos para estudantes ou candidatos sem emprego"
+        ],
+        "lt": [
+          "Įtraukiančios grupinės užduotys, praktiniai pavyzdžiai ir aktyvaus mokymosi metodai",
+          "Dėstytojo Mohsino Shahzado aiškumas, dėmesingumas ir ilgametė techninė bei Agile patirtis",
+          "Vietinė pagalba, įskaitant atsiskaitymą PKR bei nuolaidas studentams ir darbo ieškantiems asmenims"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No third-party aggregated consumer review profiles on Trustpilot or Google Maps",
+          "Limited public cohort calendar frequency compared with high-volume Indian multi-trainer marketplaces",
+          "Select workshops such as TBR Practitioner operate strictly in person rather than virtually"
+        ],
+        "de": [
+          "Keine unabhängige aggregierte Gesamtbewertung auf Trustpilot oder Google Maps vorhanden",
+          "Weniger häufige öffentliche Termine als bei großen indischen Mehrfach-Trainer-Plattformen",
+          "Einzelne Spezialformate wie TBR Practitioner finden ausschließlich in Präsenz statt"
+        ],
+        "es": [
+          "Ausencia de perfiles de reseñas agregadas de terceros en Trustpilot o Google Maps",
+          "Menor frecuencia de convocatorias abiertas frente a grandes academias multinacionales",
+          "Talleres concretos como TBR Practitioner se imparten únicamente de forma presencial"
+        ],
+        "pt": [
+          "Ausência de perfis de avaliação independentes no Trustpilot ou Google Maps",
+          "Menor frequência de datas abertas em comparação com grandes plataformas comerciais",
+          "Workshops específicos como o TBR Practitioner decorrem apenas em formato presencial"
+        ],
+        "lt": [
+          "Trūksta nepriklausomų suvestinių atsiliepimų profilių Trustpilot ar Google Maps sistemose",
+          "Retesni atvirų grupių tvarkaraščiai nei didelėse tarptautinėse mokymų platformose",
+          "Kai kurie seminarai, pavyzdžiui, TBR Practitioner, vyksta tik gyvai"
+        ]
+      }
+    }
+  },
+  {
+    "id": "staragile",
+    "name": "StarAgile",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "GB", "AE"],
+    "languages": ["en"],
+    "foundedYear": 2016,
+    "foundedLabel": "2016",
+    "website": "https://staragile.com/",
+    "address": "3rd Floor, Hustle hub, H1703, 17th Cross Rd, Sector 4, HSR Layout, Bengaluru 560102, Karnataka, India",
+    "phone": "+91 95133 93880",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PSM I",
+      "Leading SAFe",
+      "SAFe SSM",
+      "PMI-ACP",
+      "ICP-ACC",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "From INR 17,135 (India avg. ~INR 25,000 / US $399 promo from $499) for CSM; CSPO INR 17,135+; PSM I INR 17,999–39,999"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance (CSM/CSPO/A-CSM) renews every 2 years; Scrum.org (PSM I) is lifetime; SAFe renews annually; PMI-ACP and PMP renew every 3 years"
+    },
+    "summary": {
+      "en": "High-volume Bengaluru Agile, Scrum, and DevOps training provider serving corporate and individual cohorts globally, flagged by Trustpilot for removed fake reviews."
+    },
+    "highlights": {
+      "en": [
+        "Wide Agile catalog spanning Scrum Alliance (CSM/CSPO/A-CSM), Scrum.org (PSM I/II), SAFe, and PMI-ACP",
+        "Competitive India entry pricing from INR 17,135 plus weekend live virtual cohorts",
+        "Active Trustpilot guideline-breach warning disables its public TrustScore"
+      ]
+    },
+    "bestFor": {
+      "en": "Cost-focused learners in India looking for frequent weekend CSM/PSM batches who verify refund and guarantee terms in writing first."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/staragile.com",
+        "score": null,
+        "count": "~2,375",
+        "status": "warning",
+        "note": {
+          "en": "Trustpilot marks the rating as unavailable due to a breach of guidelines and notes it removed a number of fake reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=StarAgile+HSR+Layout+Bengaluru+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Official Trustpilot score is suppressed (~2,375 reviews); local directory and learner forums show positive trainer feedback alongside placement-guarantee complaints."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging scenario-based CSM and PSM sessions led by experienced guest CST and PST instructors",
+          "Helpful operations team for class rescheduling and exam activation"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Trustpilot disabled the company's rating due to removed fake reviews",
+          "Frequent sales follow-ups and complaints around money-back and placement-guarantee conditions"
+        ]
+      }
+    }
+  },
+  {
+    "id": "izenbridge",
+    "name": "iZenBridge",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "CA", "AE"],
+    "languages": ["en"],
+    "foundedYear": 2012,
+    "foundedLabel": "2012",
+    "website": "https://izenbridge.com/",
+    "address": "Unit No. 526, Vipul Trade Center, Sector 48, Sohna Road, Gurugram 122001, Haryana, India",
+    "phone": "+91-9958287711",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSP-SM",
+      "PSM I",
+      "PSM-A",
+      "PSPO",
+      "CAL-1",
+      "Leading SAFe",
+      "PMI-ACP",
+      "PMP",
+      "PgMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "INR 18,000 to 23,000 + GST for CSM in India ($320–$700 USD live virtual worldwide; free PMI-ACP/PMP introductory courses and mock tests included)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance (CSM/CSPO/A-CSM/CSP-SM/CAL-1) renews every 2 years; Scrum.org (PSM/PSPO) is lifetime; PMI credentials renew every 3 years; SAFe is annual"
+    },
+    "summary": {
+      "en": "Gurugram-headquartered Agile and PMI training boutique founded by Certified Scrum Trainer Saket Bansal, combining Scrum Alliance/Scrum.org tracks with deep video and YouTube study libraries."
+    },
+    "highlights": {
+      "en": [
+        "Led by founder and CST Saket Bansal with 4.9/5 Trustpilot score across 600 reviews",
+        "Holds accreditations with Scrum Alliance, Scrum.org, PMI Premier ATP, Scaled Agile, ICAgile, and Kanban University",
+        "Provides free introductory Agile/PMI courses, mock exams, and extensive educational video tutorials"
+      ]
+    },
+    "bestFor": {
+      "en": "Practitioners who want CST-led CSM or advanced Scrum/PMI mentoring paired with structured self-paced revision videos."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.izenbridge.com",
+        "score": 4.9,
+        "count": "~600",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=iZenBridge+Consultancy+Gurugram+reviews",
+        "score": 4.9,
+        "count": "~26",
+        "note": {
+          "en": "Gurugram local Google profile shows ~26 reviews at 4.9/5 (Justdial lists 4.9 across 28 ratings)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Saket Bansal's technical depth, scenario clarity, and patient query resolution",
+          "Interactive breakout rooms simulating real Scrum team ceremonies and conflict resolution"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Much smaller Google Maps footprint in Gurugram (~26 reviews) than Trustpilot (~600 reviews)",
+          "Fewer in-person city schedules outside Gurugram/Delhi NCR, Bengaluru, and Pune"
+        ]
+      }
+    }
+  },
+  {
+    "id": "premieragile",
+    "name": "PremierAgile",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "GB", "AE"],
+    "languages": ["en"],
+    "foundedYear": 2018,
+    "foundedLabel": "2018",
+    "website": "https://premieragile.com/",
+    "address": "F-505, Aparna Lake Breeze, Chandanagar, Hyderabad 500050, Telangana, India (Bengaluru office: 2Cr-6Mn, Marathahalli, Bengaluru 560037)",
+    "phone": "+91-8977024453 / +91-9160018581",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "A-CSPO",
+      "CSP-SM",
+      "CAL-1"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "INR 21,525 to 27,982 + GST for scheduled live-virtual CSM batches (typical India range INR 19,000–25,000; US ~$400–$500 USD)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "All Scrum Alliance certifications (CSM, CSPO, A-CSM, CSP-SM, CAL-1) require 2-year renewal with SEUs and Scrum Alliance fees"
+    },
+    "summary": {
+      "en": "Hyderabad and Bengaluru Scrum Alliance training and transformation consultancy founded by CST Suresh Konduru and Amy Devarapalli, known for Zero Slides interactive workshops."
+    },
+    "highlights": {
+      "en": [
+        "Distinctive 'Zero Slides' Training from the Back of the Room facilitation model",
+        "Official Scrum Alliance partner since 2020 with 4.9/5 Trustpilot score across 113 reviews",
+        "Transparent live-virtual batch pricing (INR 21,525–27,982 + GST) with published schedules"
+      ]
+    },
+    "bestFor": {
+      "en": "Learners who dislike PowerPoint lectures and prefer hands-on roleplay and CST-led facilitation."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/premieragile.com",
+        "score": 4.9,
+        "count": "~113",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=PremierAgile+Hyderabad+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Review volume is concentrated on Trustpilot (4.9/5 across 113 reviews) and corporate client testimonials."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Interactive Zero-Slides format keeping full-day Zoom workshops energetic and practical",
+          "Strong post-workshop coaching and support from CST Suresh Konduru for CSM and A-CSM"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Focuses strictly on Scrum Alliance pathways rather than Scrum.org or PMI multi-vendor catalogs",
+          "GST added on top of headline INR batch fees at checkout"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tryscrum",
+    "name": "tryScrum",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "SG", "MY", "GB"],
+    "languages": ["en"],
+    "foundedYear": 2018,
+    "foundedLabel": "2018",
+    "website": "https://tryscrum.com/",
+    "address": "Plot 20, Kanagaraj Avenue, Chitlapakkam, Tambaram, Chennai 600064, Tamil Nadu, India (Trustpilot listing: Chennai 600048)",
+    "phone": "+91 97894 90848",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PSM I",
+      "PSM-A",
+      "PSPO",
+      "PAL-E",
+      "PMI-ACP",
+      "ICP-ACC",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "INR 21,525 promo (list INR 30,000) for CSM; INR 26,600 for PSM I and PSPO; INR 24,500–28,000 for PSM-A; INR 34,356–40,000 for A-CSM"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org (PSM/PSPO/PAL-E) credentials are lifetime; Scrum Alliance (CSM/CSPO/A-CSM) renews every 2 years; PMI-ACP and PMP renew every 3 years"
+    },
+    "summary": {
+      "en": "Chennai-based Scrum.org Professional Training Network and Scrum Alliance provider founded by CST/PST Dr. Venkatesh Rajamani, serving over 15,000 Agile practitioners across 20+ countries."
+    },
+    "highlights": {
+      "en": [
+        "Rare dual-accredited faculty holding both Scrum Alliance CST/CTC and Scrum.org PST credentials",
+        "Strong Trustpilot track record (4.9/5 across 384 reviews) with direct trainer interaction",
+        "Clear published INR fees across Scrum.org, Scrum Alliance, Kanban, and AI-for-Scrum courses"
+      ]
+    },
+    "bestFor": {
+      "en": "Practitioners in South India and globally seeking dual Scrum.org PST and Scrum Alliance CST depth from a Chennai-headquartered boutique."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/tryscrum.com",
+        "score": 4.9,
+        "count": "~384",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=tryScrum+Chennai+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Verified learner feedback is concentrated on Trustpilot (4.9/5 across 384 reviews); older Chennai street directories note virtual/office transitions."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Dr. Venkatesh Rajamani and Arunvignesh Ramakrishnan connect Scrum Guide theory with real workplace anti-patterns",
+          "Patient multi-angle explanations tailored for both PSM assessment depth and daily Scrum practice"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Almost all public open-enrolment classes run live online rather than guaranteed walk-in Chennai classrooms",
+          "Support replies take 1 to 3 business days as stated on course registration pages"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agilemania",
+    "name": "Agilemania",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "MY", "SG", "AU"],
+    "languages": ["en"],
+    "foundedYear": 2016,
+    "foundedLabel": "2016",
+    "website": "https://agilemania.com/",
+    "address": "399, Jal Vayu Vihar, Kammanahalli, Bengaluru 560043, Karnataka, India (Malaysia office: Amcorp Mall, 350, 3rd Floor, 46050 Petaling Jaya)",
+    "phone": "+91 96064 00491 (India) / +60 17-327 5650 (Malaysia)",
+    "phoneNote": null,
+    "certifications": [
+      "PSM I",
+      "PSM-A",
+      "PSPO I",
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "Leading SAFe (6.0)",
+      "SAFe SSM",
+      "ICP-ACC",
+      "PMI-ACP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PSM I at $600 USD (list $800, India instalments from INR 788/month); SAFe 6.0 SSM approx. INR 35,400 in India cohorts; PSM-A from INR 892/month"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org (PSM/PSPO) and ICAgile credentials are lifetime; Scrum Alliance renews every 2 years; Scaled Agile SAFe renews annually; PMI-ACP every 3 years"
+    },
+    "summary": {
+      "en": "Bengaluru and Kuala Lumpur enterprise Agile coaching collective staffed by Scrum.org PSTs, SAFe SPCs, and ICAgile authorised instructors delivering Scrum, SAFe, Kanban, and AI-enabled Agile courses."
+    },
+    "highlights": {
+      "en": [
+        "Practitioner-owned collective featuring PSTs, LeSS trainers, Certified Enterprise Coaches (CEC), and SAFe SPCs",
+        "4.9/5 on Trustpilot (~580 reviews) matched by 4.9/5 on Google Maps Bengaluru (~1,541 reviews)",
+        "Expanded catalog covering PSM-AI, PSPO-AI, Jira Agile delivery, and enterprise coaching tracks"
+      ]
+    },
+    "bestFor": {
+      "en": "Scrum Masters and Product Owners across India and Southeast Asia targeting Scrum.org PST or enterprise SAFe and coaching credentials."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.agilemania.com",
+        "score": 4.9,
+        "count": "~580",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agilemania+Kammanahalli+Bengaluru+reviews",
+        "score": 4.9,
+        "count": "~1,541",
+        "note": {
+          "en": "Bengaluru Google Maps rating of 4.9/5 across ~1,541 reviews matches Agilemania's 4.9/5 Trustpilot score."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Instructors go beyond exam prep into real product management and enterprise transformation cases",
+          "Consistent 4.9/5 learner satisfaction across both Google and Trustpilot platforms"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Higher headline USD pricing ($600 for PSM I) than domestic budget Indian bootcamps",
+          "Heavy portfolio of 100+ AI and technical offerings can make choosing the right Scrum track confusing"
+        ]
+      }
+    }
+  },
+  {
+    "id": "koenig-solutions",
+    "name": "Koenig Solutions",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "AE", "GB", "US", "AU"],
+    "languages": ["en"],
+    "foundedYear": 1993,
+    "foundedLabel": "1993",
+    "website": "https://www.koenig-solutions.com/",
+    "address": "Unit 202, 2nd Floor, Emaar The Palm Spring Plaza, DLF Phase 5, Sector 54, Gurugram 122022, Haryana, India (Delhi heritage centre: DLF Tower, Shivaji Marg, Najafgarh Road Industrial Area, New Delhi 110015)",
+    "phone": "+91 9513762021 / +91 9560108722 (Gurugram) / +91 9886888455 (Bengaluru)",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CASP",
+      "Leading SAFe",
+      "AgilePM",
+      "ICAgile",
+      "SCRUMstudy",
+      "PMP"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "$950 USD (2 days / 16 hours) for Certified ScrumMaster (CSM) with taxes included; quote-based pricing for 1-on-1, Flexi self-paced, and Fly-Me-a-Trainer"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance CSM renews every 2 years; SAFe renews annually; PMP/PMI renews every 3 years; PeopleCert/APMG renewals follow vendor schedules"
+    },
+    "summary": {
+      "en": "One of India's oldest global IT training houses, established in Delhi in 1993, delivering Scrum Alliance, SAFe, AgilePM, and technical certifications via 1-on-1, Guaranteed-to-Run, and corporate formats."
+    },
+    "highlights": {
+      "en": [
+        "33-year operational history (founded 1993) with 300+ in-house trainers across 18 countries",
+        "Rare 1-on-1 personalised scheduling and refusal to cancel single-enrolment cohorts",
+        "Broad vendor catalogue spanning Scrum Alliance, Scaled Agile, ICAgile, APMG AgilePM, and PMI"
+      ]
+    },
+    "bestFor": {
+      "en": "Enterprise and international learners needing guaranteed-to-run 1-on-1 dates or bundled technical plus Agile/ITIL training."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.koenig-solutions.com",
+        "score": 3.9,
+        "count": "~322",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Koenig+Solutions+Gurugram+Delhi+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Trustpilot holds 3.9/5 across 322 reviews (with Trustpilot noting the company has not recently replied to negative reviews); Justdial Delhi shows 366 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Willingness to run 1-on-1 sessions without cancelling when only a single learner is enrolled",
+          "Patient instructors able to tailor Q&A across 5,000+ IT and management courses"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Published USD 950 CSM price is substantially higher than India boutique CST providers",
+          "Reviewers criticise restrictions on sharing class recordings, accent mismatches on international classes, and lagging file uploads"
+        ]
+      }
+    }
+  },
+  {
+    "id": "invensis-learning",
+    "name": "Invensis Learning",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "GB", "AU"],
+    "languages": ["en"],
+    "foundedYear": 2018,
+    "foundedLabel": "2018 (Invensis Group 2000)",
+    "website": "https://www.invensislearning.com/",
+    "address": "Axis Praha, 4th Floor, Ranka Colony Rd, Munivenkatppa Layout, Bilekahalli, Bengaluru 560076, Karnataka, India (US office: 2785 Rockbrook Dr Ste 204, Lewisville, TX 75067)",
+    "phone": "+91 96202-00784 (India) / +1 470-260-0084 (US)",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PSM",
+      "PMI-ACP",
+      "SAFe",
+      "AgilePM",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "INR 25,000 for CSM and CSPO in Bengaluru/India cohorts; free live webinars, consultation calls, and mock question banks available"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years; Scrum.org is lifetime; PMI-ACP and PMP renew every 3 years; SAFe renews annually"
+    },
+    "summary": {
+      "en": "Bengaluru certification provider within the Invensis Group offering 60+ project management, Scrum Alliance, PSM, AgilePM, and Six Sigma courses across live-virtual and corporate batches."
+    },
+    "highlights": {
+      "en": [
+        "Active Trustpilot profile (4.7/5 headline across 223 reviews) with 100% response rate to negative feedback",
+        "Flat INR 25,000 India pricing for CSM and CSPO with money-back guarantee options",
+        "Free webinar series and exam practice question banks for Agile and PMI credentials"
+      ]
+    },
+    "bestFor": {
+      "en": "Corporate teams and professionals combining Agile/Scrum credentials with ITIL, PRINCE2, or Lean Six Sigma under one vendor."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.invensislearning.com",
+        "score": 4.7,
+        "count": "~223",
+        "status": "active",
+        "note": {
+          "en": "Trustpilot displays a 4.7 'Excellent' score alongside a rounded 'TrustScore 4.5 out of 5' across 223 reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Invensis+Learning+Bilekahalli+Bengaluru+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Public review aggregation is anchored on Trustpilot (223 reviews, 100% negative-review reply rate)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Knowledgeable, patient instructors breaking down concepts with practical real-world examples",
+          "Well-organised interactive sessions including occasional small-group or 1-on-1 delivery"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Some Trustpilot reviewers noted course materials arriving late before workshops started",
+          "Occasional delayed break schedules and uneven instructor communication reported in isolated modules"
+        ]
+      }
+    }
+  },
+  {
+    "id": "leanpitch",
+    "name": "Leanpitch",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "SG", "JP", "GB"],
+    "languages": ["en"],
+    "foundedYear": 2011,
+    "foundedLabel": "2011",
+    "website": "https://leanpitch.com/",
+    "address": "309, Ground Floor, 4th B Cross Rd, HRBR Layout 3rd Block, Kammanahalli, Bengaluru 560043, Karnataka, India",
+    "phone": "+91 7305814631 / +91 73580 62677",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSP-SM",
+      "CAL-1",
+      "ICP-ACC"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "INR 18,000 to 20,000 published India CSM range (up to ~INR 28,000 with add-ons); free Scrum Essentials online course and community webinars"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance certifications (CSM, CSPO, A-CSM, CSP-SM, CAL-1) renew every 2 years (USD 100–250); ICAgile (ICP-ACC) requires no renewal"
+    },
+    "summary": {
+      "en": "Bengaluru Agile and product-thinking training organisation founded in 2011, featuring in-house Scrum Alliance CSTs (Satisha Venkataramaiah, Apeksha Patel) and experiential, game-based Scrum and coaching workshops."
+    },
+    "highlights": {
+      "en": [
+        "Includes 7 bonus self-paced crash courses (Kanban, LeSS, SAFe, Scrum at Scale, Jira) with CSM enrolment",
+        "Free self-paced Scrum Essentials course plus regular community mentoring events",
+        "Strong local Bengaluru review footprint (4.8/5 across ~3,572 Google/Justdial entries)"
+      ]
+    },
+    "bestFor": {
+      "en": "Scrum practitioners seeking CST-led simulations, free starter content, and supplementary Jira and scaling mini-courses."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/leanpitch.com",
+        "score": 3.7,
+        "count": "~1",
+        "status": "active",
+        "note": {
+          "en": "Minimal Trustpilot sample (1 review); Google and Justdial carry the main public review base."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Leanpitch+Kammanahalli+Bengaluru+reviews",
+        "score": 4.8,
+        "count": "~3,572",
+        "note": {
+          "en": "Kammanahalli Bengaluru listings report 4.8/5 across ~3,572–3,580 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Experiential sprint roleplay and game-based simulations instead of passive slide reading",
+          "Experienced CST and ICAgile trainers plus post-workshop community mentoring access"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Negligible Trustpilot presence (single review) compared with peers",
+          "Several advanced classroom tracks show unscheduled 'coming soon' dates"
+        ]
+      }
+    }
+  },
+  {
+    "id": "excelr",
+    "name": "ExcelR",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "MY", "GB"],
+    "languages": ["en"],
+    "foundedYear": 2014,
+    "foundedLabel": "2014",
+    "website": "https://www.excelr.com/",
+    "address": "49, 1st Cross, 27th Main Rd, Behind Tata Motors, 1st Stage, BTM Layout, Bengaluru 560068, Karnataka, India",
+    "phone": "1800-212-2121 / +91 96321 56744",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "PMI-ACP",
+      "PMP",
+      "AgilePM",
+      "PRINCE2"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "INR 18,000 to 25,000 typical CSM benchmark (up to INR 38,000 listed on Bengaluru directories); PMP from INR 29,000; AgilePM from INR 40,000"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance CSM renews every 2 years; PMI-ACP and PMP renew every 3 years; PeopleCert/APMG follow respective cycles"
+    },
+    "summary": {
+      "en": "Large multi-city Bengaluru EdTech and franchise trainer offering two-day CSM workshops with Jumbo Pass repeat access alongside data science and PMP programmes, carrying an active Trustpilot guideline warning."
+    },
+    "highlights": {
+      "en": [
+        "Bundles complimentary PMI-ACP self-paced e-learning and Jumbo Pass 1-year live batch repeat access with CSM",
+        "Large Bengaluru Google rating (4.5/5 across ~5,826 reviews), though Trustpilot removed fake reviews",
+        "Blend of classroom franchises and instructor-led virtual classes across Indian metro cities"
+      ]
+    },
+    "bestFor": {
+      "en": "Learners attracted by multi-batch repeat access (Jumbo Pass) who verify exact refund policies and CSM trainer allocation beforehand."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/excelr.com",
+        "score": null,
+        "count": "~140",
+        "status": "warning",
+        "note": {
+          "en": "Trustpilot marks ExcelR's rating as unavailable due to a breach of guidelines and states it removed a number of fake reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ExcelR+BTM+Layout+Bengaluru+reviews",
+        "score": 4.5,
+        "count": "~5,826",
+        "note": {
+          "en": "Bengaluru Google Maps shows 4.5/5 (~5,826 reviews), contrasting with Trustpilot's guideline-breach warning."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "1-year Jumbo Pass enabling repeat attendance across multiple live virtual trainer batches",
+          "Practical LMS recordings and structured exam preparation support"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Trustpilot removed fake reviews and suspended its rating for breaching platform guidelines",
+          "Rigid refund terms when learners cancel early due to personal schedule changes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "prothoughts",
+    "name": "ProThoughts Solutions",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN"],
+    "languages": ["en"],
+    "foundedYear": 2015,
+    "foundedLabel": "2015 (operations late 2014)",
+    "website": "https://prothoughts.co.in/",
+    "address": "Office No. 405, 4th Floor, Vijaylaxmi Venture, AT by AGM, Mahakali Caves Rd, Shanti Nagar, Andheri East, Mumbai 400093, Maharashtra, India",
+    "phone": "+91 91373 09091 / +91 84229 07604",
+    "phoneNote": null,
+    "certifications": [
+      "PMI-ACP",
+      "DASM (Disciplined Agile Scrum Master)",
+      "DASSM",
+      "Disciplined Agile Foundations (DAF)",
+      "PMP",
+      "PgMP",
+      "PfMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Training fees typically INR 15,000–20,000 + GST online (INR 30,000–40,000 + GST classroom); PMI-ACP exam fee is separate (INR 26,535 PMI member / INR 30,189 non-member)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PMI-ACP and PMP renew every 3 years (30–60 PDUs); PMI Disciplined Agile (DASM/DASSM) renews on an annual PDU cycle"
+    },
+    "summary": {
+      "en": "Mumbai-headquartered PMI Authorized Training Partner founded by Ashish Sadekar, specialising in game-based PMI-ACP, Disciplined Agile (DASM/DASSM), and PMP preparation rather than Scrum Alliance CSM."
+    },
+    "highlights": {
+      "en": [
+        "India's early adopter and leading partner for PMI Disciplined Agile (DASM, DASSM, DAF) and updated 2024/2026 PMI-ACP",
+        "Game-based classroom and online workshops built around Rita Mulcahy materials and ProMock exam simulator",
+        "End-to-end PMI application, audit counselling, and PDUs support included with live cohorts"
+      ]
+    },
+    "bestFor": {
+      "en": "Experienced Agile and project leads in India pursuing PMI-ACP or Disciplined Agile (DASM/DASSM) rather than entry-level CSM."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ProThoughts+Solutions+Andheri+East+Mumbai+reviews",
+        "score": 4.9,
+        "count": null,
+        "note": {
+          "en": "ProThoughts cites 4.8–4.9 out of 5 on Google across Mumbai and India pages; total Google review count was not independently verified on a public map snippet."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Game-based instructional style and meticulous concept clarity from founders Ashish Sadekar and faculty",
+          "Strong support for PMI eligibility checks, exam audit handling, and simulator practice"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not offer Scrum Alliance CSM/CSPO or Scrum.org PSM certifications",
+          "Separate PMI exam and membership fees add INR 26,535–30,189+ beyond tuition"
+        ]
+      }
+    }
+  },
+  {
+    "id": "techcanvass",
+    "name": "Techcanvass",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IN",
+    "countries": ["IN", "US", "CA"],
+    "languages": ["en"],
+    "foundedYear": 2012,
+    "foundedLabel": "2012",
+    "website": "https://techcanvass.com/",
+    "address": "265, 2nd Floor, Powai Plaza, Hiranandani Gardens, Powai, Mumbai 400076, Maharashtra, India",
+    "phone": "+91 93255 66777",
+    "phoneNote": null,
+    "certifications": [
+      "IIBA-AAC (Agile Analysis Certification)",
+      "Certified Agile Business Analyst (Scrum & Kanban)",
+      "ECBA",
+      "CCBA",
+      "CBAP",
+      "PMI-ACP",
+      "PMP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Exam-bundled packages such as CCBA Mega Bundle from INR 49,500 + GST; IIBA/Agile BA course pricing quoted by format and bundle"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "IIBA credentials (IIBA-AAC, CCBA, CBAP) follow IIBA's ongoing CDU/annual or 3-year recertification rules; ECBA has no renewal; PMI follows 3-year PDUs"
+    },
+    "summary": {
+      "en": "Mumbai-based IIBA and PMI endorsed education provider founded by Abhishek Srivastava, focused on Agile Business Analysis (IIBA-AAC), Scrum/Kanban for product analysts, and project management."
+    },
+    "highlights": {
+      "en": [
+        "Specialises in the intersection of Agile/Scrum delivery and Business Analysis (IIBA-AAC, Scrum/Kanban BA)",
+        "Active Trustpilot track record of 4.3/5 across ~267–272 reviews",
+        "Physical Powai, Mumbai presence alongside global online self-paced and live cohorts"
+      ]
+    },
+    "bestFor": {
+      "en": "Business Analysts and aspiring Product Owners seeking IIBA-AAC and Scrum/Kanban backlog mastery rather than generic Scrum Master workshops."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/techcanvass.com",
+        "score": 4.3,
+        "count": "~267",
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Techcanvass+Powai+Plaza+Mumbai+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Public review history is centred on Trustpilot (4.3/5 across ~267 reviews) and Justdial Mumbai listings."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Structured exam-oriented study guides, question banks, and clear IIBA-AAC and BABOK explanations",
+          "Practical focus on backlog slicing, user stories, and Agile BA responsibilities"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Narrower Scrum Master coaching depth compared with pure CST-led houses like tryScrum or Agilemania",
+          "Upfront course fee transparency varies across individual course landing pages"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pseb-techdestination",
+    "name": "PSEB (Tech Destination Skills Program)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en"],
+    "foundedYear": 1995,
+    "foundedLabel": "1995 (PSEB)",
+    "website": "https://skills.techdestination.com/",
+    "address": "2nd Floor, Evacuee Trust Complex, Sector F-5/1, Aga Khan Road, Islamabad 44000, Pakistan",
+    "phone": "0800-01010 / +92-51-9205267 / +92-51-9205269",
+    "phoneNote": null,
+    "certifications": [
+      "CSM (Reimbursed)",
+      "PMP (Reimbursed)",
+      "PRINCE2 Practitioner (Reimbursed)"
+    ],
+    "priceTier": "free",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Reimburses up to PKR 70,000 of verified international certification costs after passing an approved exam (candidates pay upfront and claim post-pass)"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Prime Minister's IT Certification Reimbursement Program (PSEB / MoITT)"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Ongoing vendor renewal fees (e.g. Scrum Alliance 2-year CSM renewal or PMI 3-year PMP renewal) remain the candidate's responsibility after initial reimbursement"
+    },
+    "summary": {
+      "en": "Pakistan Software Export Board's national skills and export initiative under MoITT, reimbursing up to PKR 70,000 for Pakistani IT graduates and professionals passing approved certifications including CSM, PMP, and PRINCE2 Practitioner."
+    },
+    "highlights": {
+      "en": [
+        "Reimburses up to PKR 70,000 per candidate for passing international credentials including CSM, PMP, and PRINCE2",
+        "Backed by federal Ministry of IT and Telecom (MoITT) with 0800 helpline and digital application portal",
+        "Covers recognised global vendor exams alongside AWS, Microsoft, Cisco, Google, and Oracle tracks"
+      ]
+    },
+    "bestFor": {
+      "en": "Pakistani IT graduates and working developers who register before their exam to recover up to PKR 70,000 on global CSM or PMP fees."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Pakistan+Software+Export+Board+PSEB+Islamabad+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot or consumer Google rating applies to PSEB's government reimbursement portal; programme uptake and rule guides are documented in Pakistani tech press."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Meaningful PKR 70,000 subsidy lowering high USD certification barriers for Pakistani IT talent",
+          "Supports globally portable credentials (CSM, PMP, PRINCE2) rather than domestic-only attendance certificates"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Reimbursement model requires candidates to fund exam/training upfront and pre-register on the portal before sitting exams",
+          "Limited to one claim per programme cycle and depends on federal budget release timelines"
+        ]
+      }
+    }
+  },
+  {
+    "id": "10pearls-university",
+    "name": "10Pearls University",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "PK",
+    "countries": ["PK", "US", "CO", "GB"],
+    "languages": ["en"],
+    "foundedYear": 2016,
+    "foundedLabel": "2016 (10Pearls 2004; portal 2021)",
+    "website": "https://10pearlsuniversity.org/",
+    "address": "3rd Floor (NASTP), Main Shahra-e-Faisal, Karachi, Pakistan (Lahore: 32 Block C/1, Ghalib Road, Gulberg-III; Islamabad: 4th Floor, One Expressway, Gulberg Greens)",
+    "phone": "+92 21 34328447-9 (Karachi) / +92 42 32150119-21 (Lahore) / +92 51 8749814 (Islamabad)",
+    "phoneNote": null,
+    "certifications": [
+      "10Pearls Certificate: Understanding Agile and Scrum at A Deeper Level",
+      "Managing Agile Scrum Projects with Jira",
+      "Writing Effective User Stories"
+    ],
+    "priceTier": "free",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "0 PKR / $0 USD (100% free open-access self-paced LMS courses and completion certificates)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Non-expiring free course completion certificates; does not confer paid Scrum Alliance CSM or Scrum.org PSM credentials"
+    },
+    "summary": {
+      "en": "Open corporate learning academy run by Pakistan-founded digital engineering firm 10Pearls, providing free, self-paced Agile, Scrum, user-story, and Jira courses accessible across Pakistan and globally."
+    },
+    "highlights": {
+      "en": [
+        "Completely free access to practical industry courses including 'Understanding Agile and Scrum at A Deeper Level' (1,673+ enrolled)",
+        "Backed by 10Pearls' active engineering centres in Karachi, Lahore, and Islamabad",
+        "Practical tooling focus covering Jira Scrum boards and writing effective user stories"
+      ]
+    },
+    "bestFor": {
+      "en": "Pakistani CS students, junior developers, and QA engineers learning applied Scrum and Jira workflows at zero cost."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=10Pearls+Karachi+Lahore+Islamabad+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "LMS course pages list participant ratings (e.g. 5.0/5 across 5 ratings on the main Scrum course); parent firm 10Pearls holds 36 Clutch enterprise reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible free curriculum taught by practicing product and delivery engineers",
+          "Hands-on integration with Jira Agile workflows and user-story writing"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Issues internal academy completion certificates rather than accredited Scrum Alliance or Scrum.org credentials",
+          "Small volume of public course reviews on individual LMS course pages"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lums-redc",
+    "name": "LUMS Rausing Executive Development Centre (REDC)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en"],
+    "foundedYear": 1989,
+    "foundedLabel": "1989 (LUMS 1985)",
+    "website": "https://redc.lums.edu.pk/",
+    "address": "Suleman Dawood School of Business, LUMS, Opposite Sector 'U', DHA, Lahore Cantt 54792, Pakistan",
+    "phone": "+92 42 3560 8243",
+    "phoneNote": null,
+    "certifications": [
+      "LUMS Executive Certificate in Project Management (covering Modern Agile Project Management)"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PKR 250,000 non-residential tuition for the 4-day Project Management executive programme (+ PKR 100,000 optional campus residential)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Non-expiring university executive education completion certificate from AACSB-accredited SDSB"
+    },
+    "summary": {
+      "en": "Pakistan's flagship university executive centre within AACSB-accredited Suleman Dawood School of Business at LUMS, delivering an intensive Project Management executive programme covering modern Agile project delivery."
+    },
+    "highlights": {
+      "en": [
+        "Part of LUMS Suleman Dawood School of Business (Pakistan's first AACSB-accredited business school, renewed 2024)",
+        "4-day intensive executive format explicitly integrating Modern Agile Project Management case studies",
+        "Purpose-built residential executive campus in DHA Lahore Cantt since 1989"
+      ]
+    },
+    "bestFor": {
+      "en": "Senior project directors and enterprise managers in Pakistan seeking university executive credentials and peer networking."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=LUMS+Rausing+Executive+Development+Centre+Lahore+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Consumer review aggregators are not used; programme quality is reflected via corporate alumni testimonials and AACSB accreditation."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Faculty calibre and case-study teaching integrating predictive controls with Modern Agile practices",
+          "High-calibre senior corporate cohort networking in purpose-built Lahore executive facilities"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "PKR 250,000 tuition (+ PKR 100,000 residential) puts it out of reach for individual self-funded learners",
+          "Not an accredited Scrum Alliance CSM or Scrum.org PSM exam prep provider"
+        ]
+      }
+    }
+  },
+  {
+    "id": "iba-cee",
+    "name": "IBA Karachi Center for Executive Education (CEE)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en"],
+    "foundedYear": 1955,
+    "foundedLabel": "1955 (IBA Karachi)",
+    "website": "https://cee.iba.edu.pk/",
+    "address": "City Campus, Plot # 68 & 88 Garden, Kiyani Shaheed Road, Karachi, Pakistan (Islamabad classes at NIBAF, Pitras Bukhari Rd, H-8/1)",
+    "phone": "+92 21 38104701 (Ext. 1808, 1809, 1812, 1822)",
+    "phoneNote": null,
+    "certifications": [
+      "IBA Diploma in Project Management (Agile & Hybrid Approaches)",
+      "Mastering Project Management (35 PDUs)",
+      "PMI / PRINCE2 Fundamentals Coverage"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PKR 175,000 + 3% SST (15% early-bird discount available) for the 17-week weekend Diploma in Project Management; PKR 180,000 + 3% tax for 4-day Mastering Project Management (35 PDUs)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "IBA executive diploma and workshop certificates carry lifetime institutional validity; 35 contact-hour workshop qualifies candidates for PMP application"
+    },
+    "summary": {
+      "en": "Executive education arm of Pakistan's historic Institute of Business Administration (UNICON member), running active Karachi and Islamabad diplomas and workshops explicitly covering Agile, Hybrid, PRINCE2, and PMBOK project delivery."
+    },
+    "highlights": {
+      "en": [
+        "17-week weekend Diploma in Project Management covers Agile and Hybrid approaches, PRINCE2 fundamentals, and capstone assessment",
+        "4-day Mastering Project Management workshop (PKR 180,000) awards 35 PDUs with Agile project management modules",
+        "Active 2026–2027 open-enrolment calendars at both Karachi City Campus and Islamabad H-8/1"
+      ]
+    },
+    "bestFor": {
+      "en": "Working managers in Karachi and Islamabad seeking a structured university diploma or 35-PDU PMP/Agile workshop."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=IBA+Center+for+Executive+Education+Karachi+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "UNICON member institution backed by corporate client evaluations; no consumer review score verified on Google/Trustpilot."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Weekend scheduling tailored to full-time professionals alongside industry practitioner faculty",
+          "Practical blend of Agile/Hybrid methods, PRINCE2 fundamentals, and live capstone projects"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "High corporate tuition (PKR 175,000–180,000 + tax) with strict no-refund rules once provisional confirmation is sent",
+          "No standalone Scrum Alliance CSM or Scrum.org PSM assessment voucher included"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pny-trainings",
+    "name": "PNY Trainings",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "PK",
+    "countries": ["PK"],
+    "languages": ["en", "ur"],
+    "foundedYear": 2014,
+    "foundedLabel": "2014",
+    "website": "https://www.pnytrainings.com/",
+    "address": "Office # 1, Level # 14, Arfa Software Technology Park, Ferozepur Road, Lahore 54000, Pakistan",
+    "phone": "+92 304 1111774 / +92 327 7771361 (WhatsApp)",
+    "phoneNote": null,
+    "certifications": [
+      "PMP Exam Prep (Predictive, Agile & Hybrid)"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Quote on request for Arfa Tower Lahore and online PMP (Predictive, Agile, and Hybrid) cohorts; short courses locally priced in PKR"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Institute completion certificates do not expire; external PMI PMP credential renews every 3 years via PDUs"
+    },
+    "summary": {
+      "en": "Large Lahore-headquartered private IT institute at Arfa Software Technology Park running multi-branch classroom and online cohorts including PMP training across Predictive, Agile, and Hybrid project approaches."
+    },
+    "highlights": {
+      "en": [
+        "Flagship campus inside Lahore's Arfa Software Technology Park plus branches in Rawalpindi, Multan, and Sargodha",
+        "PMP preparation curriculum (35 PDUs) explicitly addresses Predictive, Agile, and Hybrid delivery approaches",
+        "Verified Trustpilot (4.1/5 across 22 reviews) and substantial Lahore local review base"
+      ]
+    },
+    "bestFor": {
+      "en": "Students and early-career managers in Punjab preferring on-campus evening or weekend PMP and IT batches."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/pnytrainings.com",
+        "score": 4.1,
+        "count": "~22",
+        "status": "active",
+        "note": {
+          "en": "Trustpilot indicates the profile has not replied to negative reviews (22 entries as of 2026-12)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=PNY+Trainings+Arfa+Software+Technology+Park+Lahore+reviews",
+        "score": 4.5,
+        "count": "~786",
+        "note": {
+          "en": "Arfa Tower Lahore listing shows ~786 reviews (4.3–4.5 stars across Google/third-party summaries)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible Arfa Tower campus location and supportive instructors for beginner IT cohorts",
+          "Practical multi-campus availability across Lahore and Punjab plus live online batches"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mixed Trustpilot feedback citing inconsistent course depth and communication on select technical tracks",
+          "Course pricing for PMP is not transparently published online without lead inquiry"
+        ]
+      }
+    }
+  }
+]

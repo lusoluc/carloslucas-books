@@ -1,0 +1,2500 @@
+[
+  {
+    "id": "mountain-goat-software",
+    "name": "Mountain Goat Software",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1992,
+    "foundedLabel": "Est. 1992",
+    "website": "https://www.mountaingoatsoftware.com/",
+    "address": "Boulder / Broomfield area, CO, USA (corporate client venues and live-online delivery; street address not published on official contact page)",
+    "phone": null,
+    "phoneNote": {
+      "en": "Public telephone number not published; corporate enquiries use hello@mountaingoatsoftware.com or the Book a Call scheduler.",
+      "de": "Es wird keine öffentliche Telefonnummer veröffentlicht; Firmenanfragen laufen über hello@mountaingoatsoftware.com oder das Terminbuchungs-Tool.",
+      "es": "No publica número de teléfono público; las consultas corporativas se gestionan en hello@mountaingoatsoftware.com o mediante reserva de llamada.",
+      "pt": "Não publica número de telefone direto; os pedidos empresariais seguem por hello@mountaingoatsoftware.com ou marcação de chamada.",
+      "lt": "Viešas telefono numeris neskelbiamas; įmonių užklausos priimamos el. paštu hello@mountaingoatsoftware.com arba per skambučio rezervavimo sistemą."
+    },
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "A-CSPO"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Private enterprise cohorts quoted per engagement (individual public classes discontinued); extensive free calculators, diagnostics, video library and guides.",
+      "de": "Private Unternehmens-Kohorten auf Anfrage nach Projektumfang (keine offenen Einzelkurse mehr); umfangreiche kostenlose Tools, Rechner und Videobibliothek.",
+      "es": "Cohortes privadas para empresas bajo presupuesto (ya no ofrece cursos abiertos individuales); amplia biblioteca gratuita de guías, vídeos y herramientas.",
+      "pt": "Turmas privadas para empresas mediante orçamento (deixou de oferecer cursos públicos individuais); extensa biblioteca gratuita de guias, vídeos e calculadoras.",
+      "lt": "Privačios įmonių grupės pagal individualią sąmatą (viešų kursų pavieniams asmenims neberengia); plati nemokamų įrankių, skaičiuoklių ir vaizdo įrašų biblioteka."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require renewal every 2 years (SEUs plus USD 100 fee); proprietary non-certification workshops do not expire.",
+      "de": "Scrum-Alliance-Zertifikate müssen alle 2 Jahre verlängert werden (SEUs plus 100 USD Gebühr); firmeneigene Workshops ohne Zertifikat laufen nicht ab.",
+      "es": "Las credenciales de Scrum Alliance requieren renovación cada 2 años (SEU más 100 USD); los talleres privados sin certificación no caducan.",
+      "pt": "As certificações da Scrum Alliance exigem renovação a cada 2 anos (SEUs e taxa de 100 USD); as oficinas privadas sem certificação não caducam.",
+      "lt": "Scrum Alliance sertifikatai atnaujinami kas 2 metus (SEU kreditai ir 100 USD mokestis); vidiniai seminarai be sertifikato galioja neribotai."
+    },
+    "summary": {
+      "en": "Led by Scrum co-pioneer and author Mike Cohn, Mountain Goat Software operates from Colorado across North America. While the firm has retired open-enrolment seats for individuals, it delivers private Scrum Alliance certification tracks and custom team workshops alongside one of the largest libraries of free planning calculators, Agile videos and Agile Mentors guides.",
+      "de": "Das von Scrum-Pionier und Fachbuchautor Mike Cohn geführte Unternehmen arbeitet von Colorado aus in ganz Nordamerika. Offene Einzelkurse wurden eingestellt, doch für Firmen bietet der Anbieter private Scrum-Alliance-Lehrgänge und maßgeschneiderte Team-Workshops. Hinzu kommt eine der umfangreichsten kostenlosen Sammlungen aus Planungstools, Leitfäden und Lehrvideos.",
+      "es": "Dirigida por el autor y pionero de Scrum Mike Cohn, esta firma con sede en Colorado atiende a equipos en toda Norteamérica. Aunque retiró las plazas abiertas para particulares, imparte cohortes privadas de certificación con Scrum Alliance y talleres a medida, además de ofrecer calculadoras, vídeos y guías gratuitas.",
+      "pt": "Liderada pelo autor e pioneiro do Scrum Mike Cohn, esta consultora do Colorado trabalha com equipas de toda a América do Norte. Embora tenha encerrado as inscrições individuais abertas ao público, realiza turmas privadas de certificação Scrum Alliance e oficinas à medida, acompanhadas de vastos guias, vídeos e calculadoras gratuitas.",
+      "lt": "Scrum pradininko ir knygų autoriaus Mike Cohn vadovaujama įmonė iš Kolorado aptarnauja komandas visoje Šiaurės Amerikoje. Nors atvirų kursų pavieniams dalyviams nebeorganizuoja, ji veda privačius Scrum Alliance sertifikavimo mokymus ir seminarus komandoms bei siūlo gausią nemokamų skaičiuoklių, gidų ir vaizdo pamokų biblioteką."
+    },
+    "highlights": {
+      "en": [
+        "Led by Mike Cohn, author of Agile Estimating and Planning and Succeeding with Agile",
+        "Private enterprise cohorts for CSM, CSPO, A-CSM, A-CSPO and tailored team workshops",
+        "Free Velocity Range Calculator, Scrum Reset Diagnostic, cheat sheets and Agile Mentors Podcast"
+      ],
+      "de": [
+        "Geleitet von Mike Cohn, Autor von Agile Estimating and Planning und Succeeding with Agile",
+        "Private Firmen-Kohorten für CSM, CSPO, A-CSM, A-CSPO sowie individuelle Team-Workshops",
+        "Kostenlose Rechner für Sprint-Velocity, Scrum-Diagnose-Tools, Kurzleitfäden und Podcast"
+      ],
+      "es": [
+        "Dirigida por Mike Cohn, autor de Agile Estimating and Planning y Succeeding with Agile",
+        "Cohortes corporativas privadas para CSM, CSPO, A-CSM, A-CSPO y talleres adaptados",
+        "Incluye herramientas gratuitas de velocidad, diagnóstico Scrum, guías y pódcast propio"
+      ],
+      "pt": [
+        "Liderada por Mike Cohn, autor de Agile Estimating and Planning e Succeeding with Agile",
+        "Turmas empresariais privadas para CSM, CSPO, A-CSM, A-CSPO e oficinas personalizadas",
+        "Calculadoras gratuitas de velocidade, diagnóstico Scrum, folhas de apoio e podcast próprio"
+      ],
+      "lt": [
+        "Vadovauja Mike Cohn, knygų Agile Estimating and Planning ir Succeeding with Agile autorius",
+        "Privatūs įmonių kursai CSM, CSPO, A-CSM, A-CSPO ir individualūs komandų seminarai",
+        "Nemokama greičio diapazono skaičiuoklė, Scrum diagnostika, atmintinės ir tinklalaidė"
+      ]
+    },
+    "bestFor": {
+      "en": "Engineering, product and leadership teams seeking private corporate cohorts grounded in Mike Cohn's estimation and planning methods.",
+      "de": "Entwicklungs-, Produkt- und Führungsteams, die geschlossene Firmentrainings auf Basis von Mike Cohns Schätz- und Planungsmethodik suchen.",
+      "es": "Equipos de ingeniería, producto y dirección que buscan formación privada basada en las técnicas de estimación y planificación de Mike Cohn.",
+      "pt": "Equipas de engenharia, produto e liderança que procuram formação privada assente nos métodos de estimativa e planeamento de Mike Cohn.",
+      "lt": "Inžinerijos, produktų ir vadovų komandoms, ieškančioms uždarų mokymų pagal Mike Cohn vertinimo ir planavimo metodiką."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/mountaingoatsoftware.com",
+        "score": 3.7,
+        "count": 1,
+        "status": "warning",
+        "note": {
+          "en": "Single uninvited Trustpilot entry limits statistical reliability for a primarily B2B training practice.",
+          "de": "Ein einzelner ungeprüfter Trustpilot-Eintrag lässt für einen reinen B2B-Anbieter keine belastbare Bewertung zu.",
+          "es": "Una única reseña no solicitada en Trustpilot limita la representatividad para una firma centrada en empresas.",
+          "pt": "Um único registo não solicitado no Trustpilot limita a fiabilidade para uma empresa focada em clientes empresariais.",
+          "lt": "Vienintelis atsiliepimas Trustpilot platformoje neatspindi plataus įmonių mokymų masto."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Mountain+Goat+Software+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business rating published; reputation rests on corporate client feedback, industry books and free community tools.",
+          "de": "Kein öffentliches Google-Unternehmensprofil mit Bewertung; Reputation stützt sich auf Firmenfeedback, Fachbücher und Community-Ressourcen.",
+          "es": "No figura una calificación pública consolidada en Google; su prestigio se apoya en clientes corporativos, libros y recursos abiertos.",
+          "pt": "Sem classificação pública agregada no Google; a reputação assenta em referências empresariais, livros e recursos abertos.",
+          "lt": "Viešo Google verslo įvertinimo nėra; reputacija remiasi įmonių atsiliepimais, knygomis ir atvirais įrankiais."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Clear explanations of user stories, story points and sprint estimation grounded in real product work",
+          "High-utility free calculators and Agile Mentors guides widely used before formal training"
+        ],
+        "de": [
+          "Klare Vermittlung von User Stories, Story Points und Sprint-Schätzung aus der Praxis",
+          "Hochgeschätzte kostenlose Rechner und Agile-Mentors-Leitfäden für den Arbeitsalltag"
+        ],
+        "es": [
+          "Explicaciones claras sobre historias de usuario, puntos de historia y estimación aplicadas al trabajo real",
+          "Recursos y calculadoras gratuitas muy valorados por equipos antes de contratar formación"
+        ],
+        "pt": [
+          "Explicações claras sobre histórias de utilizador, pontos de história e estimativas aplicadas ao trabalho real",
+          "Calculadoras e guias gratuitos muito úteis para equipas antes mesmo da formação paga"
+        ],
+        "lt": [
+          "Aiškūs naudotojo istorijų, įverčių taškų ir sprinto planavimo paaiškinimai iš praktikos",
+          "Praktiškos nemokamos skaičiuoklės ir gidai, plačiai taikomi prieš užsakant mokymus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No open public classes for individual learners seeking a solo seat",
+          "Private corporate engagement pricing requires direct scoping and sits in the premium tier"
+        ],
+        "de": [
+          "Keine offenen Kurse mehr für Einzelpersonen auf eigene Rechnung",
+          "Private Firmenprogramme erfordern individuelle Angebotseinholung im oberen Preissegment"
+        ],
+        "es": [
+          "Sin plazas públicas abiertas para profesionales que deseen inscribirse por separado",
+          "Las tarifas privadas para empresas exigen presupuesto previo y se sitúan en la franja alta"
+        ],
+        "pt": [
+          "Sem turmas públicas abertas para participantes individuais",
+          "Os programas privados exigem orçamento dedicado e situam-se no patamar superior de preço"
+        ],
+        "lt": [
+          "Nebėra atvirų grupių pavieniams dalyviams be įmonės užsakymo",
+          "Privačių mokymų kaina derinama individualiai ir atitinka aukštesnį kainų lygį"
+        ]
+      }
+    }
+  },
+  {
+    "id": "berteig",
+    "name": "BERTEIG",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2004,
+    "foundedLabel": "Est. 2004",
+    "website": "https://www.berteig.com/",
+    "address": "96 Carnegie Lane, London, ON N6C 5X2, Canada (Training Office: 192 Emma Broadbent Court, Newmarket, ON L3X 3K9)",
+    "phone": "+1-800-215-2314",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSP-SM",
+      "TKP",
+      "SAFe",
+      "ICAgile",
+      "BERTEIG Real Agility"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "USD / CAD 1,495 for open-enrolment CSM and CSPO workshops (early-bird and Corporate Loyalty discounts available, plus 100% money-back guarantee); free Real Agility articles and previews.",
+      "de": "1.495 USD / CAD für offene CSM- und CSPO-Kurse (Frühbucher- und Firmenrabatte sowie 100 % Geld-zurück-Garantie); kostenlose Real-Agility-Fachartikel verfügbar.",
+      "es": "1.495 USD / CAD para talleres abiertos CSM y CSPO (descuentos por compra anticipada y fidelidad corporativa, con garantía total de devolución); artículos Real Agility gratuitos.",
+      "pt": "1.495 USD / CAD para oficinas abertas CSM e CSPO (descontos de inscrição antecipada e fidelização empresarial, com garantia integral de reembolso); artigos gratuitos Real Agility.",
+      "lt": "1 495 USD / CAD už atvirus CSM ir CSPO mokymus (išankstinės registracijos ir įmonių lojalumo nuolaidos bei 100 % pinigų grąžinimo garantija); nemokami Real Agility straipsniai."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Canada-Ontario Job Grant (COJG)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; Scaled Agile requires annual renewal; Kanban University (TKP) and proprietary Real Agility badges do not expire.",
+      "de": "Scrum-Alliance-Titel erfordern eine 2-Jahres-Verlängerung, SAFe eine jährliche; TKP (Kanban University) und eigene Real-Agility-Nachweise sind unbefristet.",
+      "es": "Las credenciales de Scrum Alliance se renuevan cada 2 años y SAFe anualmente; TKP de Kanban University y Real Agility no caducan.",
+      "pt": "As certificações Scrum Alliance renovam a cada 2 anos e a SAFe anualmente; os títulos TKP (Kanban University) e Real Agility não caducam.",
+      "lt": "Scrum Alliance sertifikatai atnaujinami kas 2 metus, SAFe kasmet, o Kanban University (TKP) ir Real Agility pažymėjimai galioja neribotai."
+    },
+    "summary": {
+      "en": "Operating across Ontario from London and Newmarket since 2004, BERTEIG is one of Canada's longest-running Scrum Alliance Registered Education Allies. Alongside Scrum, Kanban, ICAgile and SAFe training, BERTEIG directly supports Ontario employers using the Canada-Ontario Job Grant (COJG), which reimburses 50% to 83% of eligible tuition costs.",
+      "de": "Seit 2004 in Ontario tätig (Standorte London und Newmarket), zählt BERTEIG zu den traditionsreichsten Scrum-Alliance-Partnern Kanadas. Neben Scrum-, Kanban-, ICAgile- und SAFe-Zertifikaten unterstützt der Anbieter Arbeitgeber gezielt beim Canada-Ontario Job Grant (COJG), über den 50 % bis 83 % der Kurskosten erstattet werden können.",
+      "es": "Activa en Ontario desde 2004 con sedes en London y Newmarket, BERTEIG es una de las entidades formativas de Scrum Alliance con mayor recorrido en Canadá. Además de impartir Scrum, Kanban, ICAgile y SAFe, asesora a empresas para aprovechar el Canada-Ontario Job Grant (COJG), que cubre entre el 50 % y el 83 % del coste.",
+      "pt": "A operar no Ontário desde 2004 a partir de London e Newmarket, a BERTEIG é uma das mais antigas entidades formadoras acreditadas pela Scrum Alliance no Canadá. Para além de Scrum, Kanban, ICAgile e SAFe, apoia diretamente empresas no acesso ao Canada-Ontario Job Grant (COJG), que comparticipa entre 50 % e 83 % da formação.",
+      "lt": "Nuo 2004 m. Ontarijuje (Londone ir Niumarkete) veikianti BERTEIG yra viena seniausių Scrum Alliance akredituotų mokymo partnerių Kanadoje. Be Scrum, Kanban, ICAgile ir SAFe kursų, įmonė padeda darbdaviams pasinaudoti Canada-Ontario Job Grant (COJG) parama, dengiančia 50-83 % mokymo išlaidų."
+    },
+    "highlights": {
+      "en": [
+        "Supports Canada-Ontario Job Grant (COJG) applications up to CAD 10,000-15,000 per trainee",
+        "Covers Scrum Alliance, Kanban University (TKP), ICAgile and SAFe paths",
+        "100% money-back satisfaction guarantee and Corporate Loyalty discounts"
+      ],
+      "de": [
+        "Begleitet Anträge für den Canada-Ontario Job Grant (COJG) bis 10.000-15.000 CAD pro Teilnehmer",
+        "Deckt Pfade von Scrum Alliance, Kanban University (TKP), ICAgile und SAFe ab",
+        "100 % Geld-zurück-Garantie sowie Corporate-Loyalty-Rabatte für Unternehmen"
+      ],
+      "es": [
+        "Asistencia directa para el Canada-Ontario Job Grant (COJG), hasta 10.000-15.000 CAD por participante",
+        "Catálogo multimetodología con Scrum Alliance, Kanban University (TKP), ICAgile y SAFe",
+        "Garantía total de devolución del importe y descuentos corporativos por fidelidad"
+      ],
+      "pt": [
+        "Apoio direto a candidaturas ao Canada-Ontario Job Grant (COJG), até 10.000-15.000 CAD por formando",
+        "Abrange percursos da Scrum Alliance, Kanban University (TKP), ICAgile e SAFe",
+        "Garantia de reembolso a 100 % e descontos de fidelização para equipas"
+      ],
+      "lt": [
+        "Padeda teikti paraiškas Canada-Ontario Job Grant (COJG) finansavimui iki 10 000-15 000 CAD asmeniui",
+        "Apima Scrum Alliance, Kanban University (TKP), ICAgile ir SAFe sertifikavimo kryptis",
+        "100 % pasitenkinimo pinigų grąžinimo garantija ir lojalumo nuolaidos įmonėms"
+      ]
+    },
+    "bestFor": {
+      "en": "Ontario-based employers accessing COJG subsidies and Canadian teams wanting multi-framework Scrum, Kanban and Real Agility training.",
+      "de": "Arbeitgeber in Ontario mit COJG-Förderanspruch sowie kanadische Teams, die breite Scrum-, Kanban- und Real-Agility-Praxis suchen.",
+      "es": "Empresas de Ontario que aprovechan la subvención COJG y equipos canadienses que combinan Scrum, Kanban y Real Agility.",
+      "pt": "Empregadores do Ontário elegíveis para o apoio COJG e equipas canadianas que procuram formação combinada em Scrum, Kanban e Real Agility.",
+      "lt": "Ontarijo darbdaviams, pasinaudojantiems COJG kompensacijomis, ir Kanados komandoms, derinančioms Scrum, Kanban ir Real Agility."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=BERTEIG+Consulting+Toronto+reviews",
+        "score": 4.9,
+        "count": 98,
+        "note": {
+          "en": "98 Google reviews averaging 4.9 stars across Ontario workshops and coaching engagements.",
+          "de": "98 Google-Rezensionen mit durchschnittlich 4,9 Sternen aus Workshops und Coaching in Ontario.",
+          "es": "98 reseñas en Google con una media de 4,9 estrellas en talleres y proyectos en Ontario.",
+          "pt": "98 avaliações no Google com média de 4,9 estrelas em oficinas e consultoria no Ontário.",
+          "lt": "98 Google atsiliepimai, kurių vidurkis siekia 4,9 žvaigždutės."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Hands-on Canadian trainers using real enterprise examples beyond textbook slides",
+          "Responsive administrative help navigating COJG employer funding paperwork"
+        ],
+        "de": [
+          "Praxisnahe kanadische Trainer mit realen Unternehmensbeispielen statt reiner Folienvorträge",
+          "Hilfsbereite administrative Begleitung bei den COJG-Förderunterlagen"
+        ],
+        "es": [
+          "Formadores canadienses con ejemplos empresariales reales más allá de las diapositivas teóricas",
+          "Soporte ágil en la tramitación documental de las ayudas COJG"
+        ],
+        "pt": [
+          "Formadores experientes com exemplos reais de empresas em vez de apresentações teóricas",
+          "Apoio administrativo eficaz na preparação das candidaturas ao fundo COJG"
+        ],
+        "lt": [
+          "Praktiški Kanados dėstytojai, remdamiesi realiais įmonių pavyzdžiais vietoj sausų skaidrių",
+          "Sklandi pagalba tvarkant COJG finansavimo dokumentus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Standard USD/CAD 1,495 sticker price exceeds budget virtual-only bootcamps without COJG or early-bird rates",
+          "COJG reimbursement rules require advance employer approval before course start dates"
+        ],
+        "de": [
+          "Der reguläre Listenpreis von 1.495 USD/CAD liegt ohne COJG oder Frühbucher deutlich über günstigen Online-Kursen",
+          "COJG-Förderanträge müssen vor Kursbeginn durch den Arbeitgeber genehmigt sein"
+        ],
+        "es": [
+          "La tarifa estándar de 1.495 USD/CAD supera a los cursos virtuales económicos si no se aplica COJG o compra anticipada",
+          "El subsidio COJG exige aprobación previa antes de iniciar las sesiones"
+        ],
+        "pt": [
+          "O valor normal de 1.495 USD/CAD fica acima de cursos puramente económicos sem desconto antecipado ou COJG",
+          "O reembolso COJG exige aprovação prévia do empregador antes do arranque do curso"
+        ],
+        "lt": [
+          "Standartinė 1 495 USD/CAD kaina be COJG ar išankstinės nuolaidos viršija pigius nuotolinius kursus",
+          "COJG parama reikalauja išankstinio patvirtinimo prieš mokymų pradžią"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cprime",
+    "name": "Cprime",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA",
+      "GB",
+      "AU",
+      "SG",
+      "IN"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2003,
+    "foundedLabel": "Est. 2003",
+    "website": "https://www.cprime.com/",
+    "address": "5700 Granite Pkwy, Suite 670, Plano, TX 75024, USA (additional hubs in Cary, NC; Trevose, PA; and Vancouver, BC)",
+    "phone": "+1-877-800-5221",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSP-SM",
+      "PSM I",
+      "SAFe SSM",
+      "SAFe Agilist",
+      "SAFe RTE",
+      "ICAgile"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Live-online CSM and CSPO from USD 695 (USD 850 standard); A-CSM USD 995 (USD 1,495 standard); backed by a 100% Satisfaction Guarantee, plus free webinars and eBooks.",
+      "de": "Live-Online-CSM und -CSPO ab 695 USD (850 USD regulär), A-CSM 995 USD (1.495 USD regulär), mit 100 % Zufriedenheitsgarantie; kostenlose Webinare und E-Books.",
+      "es": "CSM y CSPO en directo desde 695 USD (850 USD tarifa base); A-CSM por 995 USD (1.495 USD tarifa base), con garantía de satisfacción y seminarios web gratuitos.",
+      "pt": "CSM e CSPO em direto desde 695 USD (850 USD valor base); A-CSM a 995 USD (1.495 USD valor base), com garantia de satisfação total além de webinars e livros digitais gratuitos.",
+      "lt": "Tiesioginiai nuotoliniai CSM ir CSPO nuo 695 USD (standartiškai 850 USD); A-CSM: 995 USD (standartiškai 1 495 USD), su 100 % kokybės garantija bei nemokamais vebinarais."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years and Scaled Agile annually, while Scrum.org PSM I and ICAgile credentials remain valid for life.",
+      "de": "Scrum-Alliance-Zertifikate verlängern alle 2 Jahre und SAFe jährlich; PSM I (Scrum.org) sowie ICAgile gelten lebenslang.",
+      "es": "Scrum Alliance renueva cada 2 años y SAFe cada año; las certificaciones de Scrum.org (PSM I) e ICAgile no tienen caducidad.",
+      "pt": "A Scrum Alliance renova a cada 2 anos e a SAFe anualmente; as certificações Scrum.org (PSM I) e ICAgile são vitalícias.",
+      "lt": "Scrum Alliance atnaujinami kas 2 metus, SAFe kasmet, o Scrum.org (PSM I) ir ICAgile sertifikatai galioja visą gyvenimą."
+    },
+    "summary": {
+      "en": "Headquartered in Plano, Texas with offices in Cary, Philadelphia and Vancouver, Cprime is one of North America's largest enterprise Agile, DevOps and Atlassian training providers. Its frequent virtual schedule spans Scrum Alliance, Scrum.org, ICAgile and Scaled Agile credentials alongside custom corporate rollouts.",
+      "de": "Mit Hauptsitz in Plano (Texas) sowie Standorten in Cary, Philadelphia und Vancouver zählt Cprime zu den größten nordamerikanischen Anbietern für Enterprise Agile, DevOps und Atlassian-Trainings. Das laufende Kursprogramm umfasst Zertifikate von Scrum Alliance, Scrum.org, ICAgile und Scaled Agile.",
+      "es": "Con sede en Plano (Texas) y oficinas en Cary, Filadelfia y Vancouver, Cprime es uno de los mayores proveedores corporativos de formación Agile, DevOps y Atlassian de Norteamérica. Su calendario continuo cubre certificaciones de Scrum Alliance, Scrum.org, ICAgile y Scaled Agile.",
+      "pt": "Com sede em Plano, no Texas, e escritórios em Cary, Filadélfia e Vancouver, a Cprime é uma das maiores entidades de formação empresarial em Agile, DevOps e Atlassian na América do Norte. O seu calendário regular abrange certificações Scrum Alliance, Scrum.org, ICAgile e Scaled Agile.",
+      "lt": "Plano (Teksase) įsikūrusi ir biurus Karyje, Filadelfijoje bei Vankuveryje turinti Cprime yra viena didžiausių Šiaurės Amerikos verslo Agile, DevOps ir Atlassian mokymų bendrovių. Reguliariai rengiami Scrum Alliance, Scrum.org, ICAgile ir Scaled Agile kursai."
+    },
+    "highlights": {
+      "en": [
+        "Broad multi-body catalogue covering Scrum Alliance, Scrum.org, SAFe and ICAgile",
+        "High-frequency US and Canadian time-zone schedules with transparent promotional pricing",
+        "100% Satisfaction Guarantee plus Atlassian and DevOps engineering integration"
+      ],
+      "de": [
+        "Breites Portfolio aus Scrum Alliance, Scrum.org, SAFe und ICAgile unter einem Dach",
+        "Hohe Terminfrequenz in nordamerikanischen Zeitzonen mit klaren Aktionspreisen",
+        "100 % Zufriedenheitsgarantie sowie direkte Verknüpfung mit Atlassian und DevOps"
+      ],
+      "es": [
+        "Catálogo multientidad con Scrum Alliance, Scrum.org, SAFe e ICAgile en una sola plataforma",
+        "Alta frecuencia de fechas en horarios de Norteamérica con precios promocionales claros",
+        "Garantía de satisfacción del 100 % junto con formación técnica en Atlassian y DevOps"
+      ],
+      "pt": [
+        "Catálogo abrangente com Scrum Alliance, Scrum.org, SAFe e ICAgile sob um único teto",
+        "Elevada frequência de turmas em fusos norte-americanos com preços promocionais claros",
+        "Garantia de satisfação total aliada a percursos técnicos em Atlassian e DevOps"
+      ],
+      "lt": [
+        "Platus kelių organizacijų katalogas: Scrum Alliance, Scrum.org, SAFe ir ICAgile",
+        "Dažnos sesijos Šiaurės Amerikos laiko juostose su aiškiomis akcijinėmis kainomis",
+        "100 % pasitenkinimo garantija ir derinimas su Atlassian bei DevOps mokymais"
+      ]
+    },
+    "bestFor": {
+      "en": "Mid-to-large North American organisations standardising across Scrum, SAFe, product management and Atlassian tooling.",
+      "de": "Mittlere bis große nordamerikanische Organisationen, die Scrum, SAFe, Produktmanagement und Atlassian-Tools vereinheitlichen.",
+      "es": "Empresas medianas y grandes de Norteamérica que estandarizan formación en Scrum, SAFe, producto y herramientas Atlassian.",
+      "pt": "Médias e grandes organizações norte-americanas que procuram uniformizar Scrum, SAFe, gestão de produto e ferramentas Atlassian.",
+      "lt": "Vidutinėms ir didelėms Šiaurės Amerikos organizacijoms, vienodinančioms Scrum, SAFe, produktų ir Atlassian įgūdžius."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Cprime+Agile+training+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No standalone US Google Business or US Trustpilot rating for cprime.com; its acquired UK arm Radtac carries 4.6/5 across 93 Trustpilot reviews.",
+          "de": "Kein separates US-Google- oder US-Trustpilot-Profil für cprime.com; die übernommene britische Tochter Radtac hält 4,6/5 bei 93 Trustpilot-Bewertungen.",
+          "es": "No consta perfil consolidado propio en Google ni en Trustpilot para cprime.com; su filial británica adquirida Radtac suma 4,6/5 con 93 reseñas en Trustpilot.",
+          "pt": "Sem classificação própria nos EUA para cprime.com no Google ou Trustpilot; a filial britânica adquirida Radtac regista 4,6/5 em 93 avaliações no Trustpilot.",
+          "lt": "Atskiro JAV Google ar Trustpilot profilio cprime.com nėra; įsigyta JK dukterinė įmonė Radtac turi 4,6/5 iš 93 Trustpilot atsiliepimų."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Dependable class guarantees with rare cancellations due to high enrolment volume",
+          "Experienced practitioners able to handle SAFe RTE and enterprise scaling questions"
+        ],
+        "de": [
+          "Hohe Durchführungssicherheit durch große Teilnehmerzahlen über verschiedene Zeitzonen",
+          "Erfahrene Trainer auch für komplexe SAFe-RTE- und Skalierungsfragen"
+        ],
+        "es": [
+          "Alta fiabilidad de convocatoria con pocas cancelaciones gracias al volumen de alumnos",
+          "Formadores habituados a resolver dudas complejas de SAFe RTE y escalado empresarial"
+        ],
+        "pt": [
+          "Elevada fiabilidade de realização das turmas graças ao volume regular de inscrições",
+          "Formadores experientes em questões complexas de SAFe RTE e escalamento empresarial"
+        ],
+        "lt": [
+          "Patikimas kursų vykdymas be dažno atšaukimo dėl didelio dalyvių srauto",
+          "Patyrę dėstytojai, pasirengę atsakyti į sudėtingus SAFe RTE ir mastelio klausimus"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Larger virtual cohorts feel less personal than boutique CST workshops",
+          "Instructor quality varies slightly across the large global associate trainer roster"
+        ],
+        "de": [
+          "Größere Online-Gruppen wirken weniger persönlich als kleine Boutique-Trainings",
+          "Die Trainerqualität schwankt im großen globalen Dozentennetzwerk leicht"
+        ],
+        "es": [
+          "Los grupos virtuales amplios resultan menos cercanos que en talleres boutique reducidos",
+          "Ligera variación entre instructores debido a la amplitud de la red docente"
+        ],
+        "pt": [
+          "Turmas virtuais maiores tornam-se menos personalizadas do que em oficinas boutique pequenas",
+          "Ligeira variação entre formadores devido à dimensão alargada da bolsa de instrutores"
+        ],
+        "lt": [
+          "Didesnės nuotolinės grupės mažiau individualizuotos nei nedideliuose autoriniuose kursuose",
+          "Dėl plataus dėstytojų tinklo instruktorių stilius gali šiek tiek skirtis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "responsive-advisors",
+    "name": "Responsive Advisors",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2016,
+    "foundedLabel": "Est. 2016",
+    "website": "https://responsiveadvisors.com/",
+    "address": "Chicago Loop, IL 60606, USA (additional offices in Los Angeles, New York City and Seattle)",
+    "phone": "+1-877-594-6365",
+    "phoneNote": null,
+    "certifications": [
+      "APS",
+      "PSM I",
+      "PSM II",
+      "PSPO I",
+      "PSPO-A",
+      "SPS",
+      "PAL-E",
+      "PAL-EBM",
+      "PSK",
+      "PSU",
+      "PSFS",
+      "PPDV"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "USD 1,199 standard (USD 1,099 early-bird on scheduled dates) for live PSM and PSPO classes; includes free Scrum.org exam attempt plus free retake if taken within 2 weeks; free Stakeholder Top 3 and YouTube training videos."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "All Scrum.org Professional Scrum assessments carry lifetime validity with no renewal fees or ongoing credit requirements."
+    },
+    "summary": {
+      "en": "Founded in Chicago in 2016 by Scrum.org Professional Scrum Trainer Robert Pieper, Responsive Advisors is one of the busiest Scrum.org Professional Training Network providers in North America. It runs frequent public in-person Chicago Loop classes and capped virtual cohorts across the full Scrum.org track."
+    },
+    "highlights": {
+      "en": [
+        "Deep Scrum.org PTN coverage including PSM II, PSPO-A, PAL-EBM, PSK and Nexus (SPS)",
+        "Capped interactive breakout cohorts with exam attempt and 2-week retake voucher",
+        "Frequent Chicago Loop in-person dates alongside virtual sessions"
+      ]
+    },
+    "bestFor": {
+      "en": "Professionals preferring lifetime Scrum.org credentials (PSM, PSPO, PAL) taught by interactive small-group PSTs."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Responsive+Advisors+Chicago+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Trainer course listings report consistent 5-star Google and Trustpilot alumni evaluations; no standalone aggregate count is exposed publicly."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "High-energy breakout exercises that avoid dry PowerPoint reading",
+          "Practical exam-prep tools and active alumni community of practice"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not offer Scrum Alliance CSM/CSPO or SAFe certificates",
+          "USD 1,199 tuition is pricier than self-study PSM I exam vouchers (USD 200 direct)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "humanizing-work",
+    "name": "Humanizing Work",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2020,
+    "foundedLabel": "Est. 2020 (Agile For All spinoff)",
+    "website": "https://www.humanizingwork.com/",
+    "address": "Colorado / Denver Mountain Time, USA (live-online and client-site delivery; postal street address not listed on official contact page)",
+    "phone": "+1-303-729-3680",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSPO",
+      "CAPED Practitioner",
+      "CCPO",
+      "A-CCPO",
+      "CCTL",
+      "CCF",
+      "CCC"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Self-guided online workshops USD 197; live instructor-led Scrum Alliance and CAPED cohorts priced per public schedule; free podcast, story-splitting guides and facilitation canvases."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Final 2026 Scrum Alliance cohorts follow 2-year SA renewal; proprietary CAPED programme tracks maintain separate credential governance."
+    },
+    "summary": {
+      "en": "Spun off from Agile For All in October 2020 (with roots dating back to 2000), Colorado-based Humanizing Work is led by Peter Green and Richard Lawrence. In 2026 it continues delivering final Scrum Alliance CSM, CSPO and A-CSPO cohorts alongside its new CAPED (Complexity-Aware Product, Execution and Design) practitioner certifications."
+    },
+    "highlights": {
+      "en": [
+        "Known across the industry for Story Splitting patterns and the Cynefin-grounded CAPED curriculum",
+        "Self-guided USD 197 courses make product ownership and backlog slicing affordable",
+        "5.0/5 legacy Trustpilot reputation (289 reviews under pre-spinoff brand Agile For All)"
+      ]
+    },
+    "bestFor": {
+      "en": "Product owners, team leads and managers wanting deep backlog-slicing craft and leadership facilitation beyond basic Scrum mechanics."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/agileforall.com",
+        "score": 5.0,
+        "count": 289,
+        "status": "active",
+        "note": {
+          "en": "Legacy Trustpilot profile remains indexed under pre-spinoff company name Agile For All (humanizingwork.com)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Humanizing+Work+Agile+For+All+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No separate Google Business aggregate score found; strong historical rating record via 289 five-star Trustpilot reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Highly practical Product Backlog slicing and DAVID meeting-facilitation frameworks",
+          "Interactive online exercises on Zoom and Mural that mirror in-person engagement"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Transitioning out of Scrum Alliance certification into proprietary CAPED credentials may mean lower brand recognition on HR filters",
+          "Does not publish a street office or offer SAFe / Scrum.org tracks"
+        ]
+      }
+    }
+  },
+  {
+    "id": "platinum-edge",
+    "name": "Platinum Edge",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "JP"
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ],
+    "foundedYear": 2001,
+    "foundedLabel": "Est. 2001",
+    "website": "https://www.platinumedge.com/",
+    "address": "1810 E Sahara Ave, Suite 1581, Las Vegas, NV 89104, USA (also 5318 East 2nd Street Suite 704, Long Beach, CA 90803)",
+    "phone": "+1-866-652-9866",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSD",
+      "CAL-1",
+      "Certified LeSS Basics",
+      "Disciplined Agile"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "CSM USD 495 early-bird (USD 595 standard) with Price Match and 100% money-back guarantee; USD 99 veteran seats and free seats for unemployed veterans via Scrum Alliance programme; 20% military/unemployed discount."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "US General Services Administration (GSA) Schedule (Veteran-Owned Small Business)"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require 2-year renewal (SEUs plus USD 100 fee); Disciplined Agile follows PMI renewal cycles."
+    },
+    "summary": {
+      "en": "Led by Scrum for Dummies author Mark Layton since 2001, Platinum Edge operates from Las Vegas and Long Beach as a GSA-contracted Veteran-Owned Small Business. It stands out for sharp early-bird pricing, bilingual English and Japanese Scrum deliveries, and generous military and unemployed-worker discounts."
+    },
+    "highlights": {
+      "en": [
+        "Transparent early-bird CSM rate (USD 495) backed by price-match and money-back guarantees",
+        "GSA Schedule Veteran-Owned Small Business with USD 99 / free veteran seats and 20% hardship discounts",
+        "Offers live Scrum Alliance cohorts in both English and Japanese"
+      ]
+    },
+    "bestFor": {
+      "en": "Cost-conscious individuals, US military veterans, federal buyers and Japanese-speaking Scrum learners."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Platinum+Edge+Agile+training+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot aggregate score published."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Lowest mainstream CSM entry cost among established US Scrum Alliance allies",
+          "Dedicated veteran scholarship and military pricing support"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not offer Scrum.org PSM/PSPO or Scaled Agile (SAFe) certification classes",
+          "Limited public third-party review volume on independent portals"
+        ]
+      }
+    }
+  },
+  {
+    "id": "applied-frameworks",
+    "name": "Applied Frameworks",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2003,
+    "foundedLabel": "Est. 2003",
+    "website": "https://www.appliedframeworks.com/",
+    "address": "92 Cornerstone Dr #192, Cary, NC 27519, USA",
+    "phone": "+1-877-505-3684",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "A-CSPO",
+      "CSP-SM",
+      "CSP-PO",
+      "SAFe",
+      "Profit Streams"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "A-CSM Express USD 699 and Premium USD 899; CSM, CSPO and SAFe cohorts priced per live calendar; free webinars and Profit Streams resources."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require 2-year renewal; SAFe certifications renew annually."
+    },
+    "summary": {
+      "en": "Originating as Luke Hohmann Consulting in 2003 before adopting the Applied Frameworks name in 2013, this Cary, North Carolina consultancy blends Scrum Alliance and SAFe training with product strategy and Profit Streams pricing design."
+    },
+    "highlights": {
+      "en": [
+        "Full Scrum Alliance ladder from CSM/CSPO through A-CSM/A-CSPO and CSP-SM/CSP-PO",
+        "4.97/5 average across 69 student ratings on its Scrum Alliance organisation profile",
+        "Strong focus on B2B product pricing, portfolio management and SAFe product delivery"
+      ]
+    },
+    "bestFor": {
+      "en": "Product managers, CSPOs and Agile coaches advancing to A-CSM/A-CSPO or software-pricing strategy."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Applied+Frameworks+Cary+NC+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot aggregate score; Scrum Alliance organisation directory lists 4.97/5 from 69 participant evaluations."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Tiered Express vs Premium formats for advanced A-CSM/A-CSPO cohorts",
+          "Product-management depth beyond basic Scrum ceremonies"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller open-class schedule than high-volume national aggregators",
+          "No Scrum.org PSM/PSPO certification offerings"
+        ]
+      }
+    }
+  },
+  {
+    "id": "industrial-logic",
+    "name": "Industrial Logic",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA",
+      "GB",
+      "IN",
+      "NL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1996,
+    "foundedLabel": "Est. 1996",
+    "website": "https://www.industriallogic.com/",
+    "address": "1442A Walnut Street #482, Berkeley, CA 94709, USA",
+    "phone": null,
+    "phoneNote": {
+      "en": "No public phone line published on the official contact page; corporate training enquiries go via sales@industriallogic.com."
+    },
+    "certifications": [
+      "Industrial Logic Agile eLearning",
+      "Modern Agile Workshops"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Corporate engineering workshops and web-based Agile eLearning licences quoted per team; free Modern Agile resources, Accelerate Survey and articles."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Non-expiring internal skills training and eLearning completion certificates with no renewal fees."
+    },
+    "summary": {
+      "en": "Founded in 1996 in Berkeley, California by Modern Agile creator and author Joshua Kerievsky, Industrial Logic pioneered interactive Agile eLearning in 2006 alongside Extreme Programming, refactoring, TDD and product engineering coaching for Scrum and Kanban organisations."
+    },
+    "highlights": {
+      "en": [
+        "Original pioneer of Modern Agile and Industrial XP technical coaching since 1996",
+        "Self-paced web-based Agile coding, BDD and AI-assisted agentic engineering labs",
+        "Built for software engineers working inside Scrum, XP or continuous-delivery teams"
+      ]
+    },
+    "bestFor": {
+      "en": "Software engineering organisations pairing Scrum roles with deep TDD, refactoring and Modern Agile technical habits."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Industrial+Logic+Berkeley+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot ratings; established B2B client testimonials from technology enterprises."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Hands-on technical labs that improve code quality and defect rates rather than process jargon",
+          "Interactive browser-based eLearning valued for scaling engineering skills across global teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not issue Scrum Alliance, Scrum.org or SAFe credentials",
+          "Geared heavily towards enterprise B2B software engineering rather than individual certification seekers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lithespeed",
+    "name": "LitheSpeed",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2007,
+    "foundedLabel": "Est. 2007",
+    "website": "https://lithespeed.com/",
+    "address": "1300 Janneys Ln, Alexandria, VA 22302, USA (Alexandria classroom venue: 5380 Eisenhower Ave Suite C)",
+    "phone": "+1-703-745-9125",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "A-CSM",
+      "ACS-CF",
+      "CSP-SM",
+      "CSPO",
+      "A-CSPO",
+      "CSP-PO",
+      "SAFe",
+      "Scrum@Scale",
+      "Kanban",
+      "PMI-CPMAI",
+      "ALA-CVP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Live-online and Alexandria classes priced per course event (exam fees included; 35% hardship discount for unemployed applicants, plus group, military, veteran, GSA and student rates); free recorded webinars and templates."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "US Federal Government / GSA Schedule Discounts"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years, SAFe annually and PMI credentials on 3-year PDU cycles; Agile VMO (ALA-CVP) credentials carry separate academy rules."
+    },
+    "summary": {
+      "en": "Founded in Northern Virginia in 2007 by Sanjiv Augustine and Arlen Bankston, LitheSpeed serves commercial and cleared US federal agencies from Alexandria, VA. It pairs Scrum Alliance, SAFe, Kanban and Agile VMO training with GSA, veteran and 35% unemployment discounts."
+    },
+    "highlights": {
+      "en": [
+        "Strong US federal and DC-metro presence holding cleared agency delivery experience",
+        "Wide accreditation stack: Scrum Alliance, SAFe, Scrum@Scale, Kanban, PMI-CPMAI and Agile VMO",
+        "Published discounts for Government/GSA, military/veterans, groups (3+) and unemployed learners (35%)"
+      ]
+    },
+    "bestFor": {
+      "en": "US federal contractors, Washington DC teams, Value Management Offices and learners eligible for GSA or hardship discounts."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=LitheSpeed+Alexandria+VA+reviews",
+        "score": 4.6,
+        "count": 20,
+        "note": {
+          "en": "Google Business Profile in Alexandria, VA holds 4.6/5 across 20 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Capped 25:1 virtual classrooms supported by a dedicated technical co-host on Zoom/Mural",
+          "Veteran, federal GSA and 35% unemployment discount programmes"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public list pricing is less transparent until opening individual event registration pages",
+          "Exam retake fees are not bundled in standard CSM tuition"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-velocity",
+    "name": "Agile Velocity",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2010,
+    "foundedLabel": "Est. 2010",
+    "website": "https://agilevelocity.com/",
+    "address": "2900 West Anderson Lane, Suite 200, #312, Austin, TX 78757, USA",
+    "phone": "+1-512-298-2835",
+    "phoneNote": null,
+    "certifications": [
+      "CSPO",
+      "CAL-1",
+      "SAFe",
+      "Path to Agility"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "CSPO USD 379 early-bird / USD 595 standard; CAL-1 USD 995 early-bird / USD 1,295 standard; SAFe classes USD 800-1,200; free Agile Health Check and webinars."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; Scaled Agile certifications renew annually."
+    },
+    "summary": {
+      "en": "Founded in Austin, Texas in 2010 by David Hawks and recognised multiple times on the Inc. 5000 list, Agile Velocity combines competitive public pricing for CSPO, CAL-1 and SAFe courses with its proprietary Path to Agility framework."
+    },
+    "highlights": {
+      "en": [
+        "Very competitive CSPO early-bird rate (USD 379) alongside leadership CAL-1 and SAFe classes",
+        "Creator of the Path to Agility outcome-driven framework",
+        "Free Path to Agility Health Check diagnostic and regular practitioner webinars"
+      ]
+    },
+    "bestFor": {
+      "en": "Product owners, Agile leaders (CAL-1) and Texas or North American enterprises deploying Path to Agility."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Velocity+Austin+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Trustpilot or aggregate Google rating count found at check date."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Practical leadership and business-outcome focus via Path to Agility",
+          "Sharp early-bird discounts on public Scrum Alliance Product Owner and CAL-1 cohorts"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public CSM cohorts appear less prominently than CSPO, CAL-1 and enterprise coaching",
+          "Independent public review portals show sparse consumer ratings"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rocket-nine-solutions",
+    "name": "Rocket Nine Solutions",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2009,
+    "foundedLabel": "Est. 2009",
+    "website": "https://rocketninesolutions.com/",
+    "address": "Orange County, Southern California, USA (private client & in-person event venues; street address provided upon registration)",
+    "phone": null,
+    "phoneNote": {
+      "en": "Public telephone number not listed on the website; consultations scheduled via discovery-call calendar and web form."
+    },
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "CSD",
+      "A-CSD",
+      "CSP-D",
+      "CAL-1",
+      "AISM",
+      "AIPO",
+      "Scrum Better with Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Live-online CSM from USD 399; in-person Orange County CSM USD 1,200 (exam fees included, Guaranteed to Run); free bi-monthly alumni meetups and video library."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance certifications renew every 2 years (SEUs plus renewal fee); Kanban University SBK does not expire."
+    },
+    "summary": {
+      "en": "Founded in 2009 in Southern California and led by Certified Enterprise Coach and CST Scott Dunn alongside CST Paul Moore, Rocket Nine Solutions is known for developer engineering tracks (CSD, A-CSD, CSP-D, BDD), AI microcredentials and a 99% first-try CSM exam pass rate."
+    },
+    "highlights": {
+      "en": [
+        "Led by dual CST + CEC founder Scott Dunn and technical trainer Paul Moore (CSD track)",
+        "99% first-try pass rate and 9.5+ average course rating reported across classes",
+        "Includes free bi-monthly live online alumni meetups for post-class troubleshooting"
+      ]
+    },
+    "bestFor": {
+      "en": "Software developers pursuing CSD/A-CSD/BDD and Scrum Masters wanting high-touch mentorship after training."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Rocket+Nine+Solutions+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot aggregate rating published; company reports 9.5+ internal average evaluation scores."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Rare availability of authentic TDD, CI and refactoring CSD/A-CSD courses",
+          "Interactive coaching stance backed by ongoing bi-monthly alumni clinics"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No published street address or telephone number on website",
+          "Sharp gap between low-cost virtual slots (USD 399) and in-person Orange County rates (USD 1,200)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "braintrust-consulting",
+    "name": "Braintrust Consulting Group",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2006,
+    "foundedLabel": "Est. 2006",
+    "website": "https://www.braintrustgroup.com/",
+    "address": "1678 Montgomery Hwy Ste 104 PMB 237, Hoover, AL 35216-4900, USA",
+    "phone": "+1-205-329-3794",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "A-CSPO",
+      "CSP-SM",
+      "CSP-PO",
+      "CAF",
+      "CAL-1",
+      "CAL-2",
+      "CSD",
+      "A-CSD",
+      "Leading SAFe",
+      "Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "CSM and CSPO USD 695 early-bird / USD 795 standard; CAF (Certified Agile Facilitator) USD 1,495; free curated guides in the Learning Center."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; Scaled Agile renews annually."
+    },
+    "summary": {
+      "en": "Founded in 2006 in the Birmingham/Hoover, Alabama metro area and operating within the ClearlyAgile network, Braintrust Consulting Group runs one of the most complete Scrum Alliance certification catalogues in North America, spanning CSM, CSPO, CSD, CAF, CASP and CAL 1/2 alongside Leading SAFe."
+    },
+    "highlights": {
+      "en": [
+        "4.85/5 average rating across 256 student reviews on its Scrum Alliance profile",
+        "Covers complete CSM, CSPO, CSD and CAL pathways plus AI for Product Owners",
+        "Predictable USD 695 early-bird entry price with exam and membership included"
+      ]
+    },
+    "bestFor": {
+      "en": "Teams and practitioners climbing multiple Scrum Alliance tiers under one consistent US provider."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Braintrust+Consulting+Group+Hoover+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No standalone Google Business or Trustpilot score surfaced; Scrum Alliance directory shows 4.85/5 across 256 student ratings."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Consistently high facilitator ratings across 250+ Scrum Alliance evaluations",
+          "Interactive live classes backed by coaching and team-augmentation options"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Advanced facilitation classes (CAF USD 1,495) jump sharply above introductory pricing",
+          "Limited presence on independent review aggregators outside Scrum Alliance"
+        ]
+      }
+    }
+  },
+  {
+    "id": "3back",
+    "name": "3Back",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2004,
+    "foundedLabel": "Est. 2004",
+    "website": "https://3back.com/",
+    "address": "United States (live-online Eastern Time cohorts and private client venues; street address not published on official contact page)",
+    "phone": "+1-855-323-2225",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "A-CSM",
+      "CSPO",
+      "Scrum Better with Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "A-CSM listed at USD 825.00 (all Scrum Alliance fees and 2-year membership included); CSM and CSPO priced per public schedule; free Scrum Dictionary and Agile Wellspring."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require renewal every 2 years; Kanban University SBK does not expire."
+    },
+    "summary": {
+      "en": "Founded in 2004 by Certified Scrum Trainers Dan Rawsthorne and Doug Shimp, 3Back delivers CSM, A-CSM, CSPO and Scrum Better with Kanban workshops alongside its Operational Grip executive advisory model and free Scrum Dictionary."
+    },
+    "highlights": {
+      "en": [
+        "Veteran CSTs operating continuously since 2004 with 4.8 average across thousands of reviews",
+        "Includes permanent access to the collaborative workbook built during class",
+        "Publishes Exploring Scrum reference manuals and the free online Scrum Dictionary"
+      ]
+    },
+    "bestFor": {
+      "en": "Scrum Masters and teams wanting long-established US CST instruction with practical workbooks."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=3Back+Scrum+training+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot listing found; 3back.com reports a 4.8 average across thousands of student evaluations."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Multimedia interactive format leaving alumni with permanent shared class notes",
+          "Authors of Exploring Scrum bringing real systems thinking rather than slide reading"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Corporate contact page omits a physical mailing address",
+          "Does not offer SAFe or Scrum.org exam tracks"
+        ]
+      }
+    }
+  },
+  {
+    "id": "winnow-management",
+    "name": "Winnow Management",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2006,
+    "foundedLabel": "Est. 2006",
+    "website": "https://www.winnowmanagement.com/",
+    "address": "P.O. Box 1046, Pompano Beach, FL 33061, USA",
+    "phone": "+1-954-784-3674",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "Leading SAFe",
+      "SAFe SSM",
+      "SAFe ASM",
+      "Scrum4HW"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM USD 795.00 all fees included; SAFe and Scrum4HW quoted per session, with US federal GSA rates available on enquiry."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "US General Services Administration (GSA) Contract Rates"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years; Scaled Agile renews annually."
+    },
+    "summary": {
+      "en": "Operating from South Florida since 2006, Winnow Management pairs standard Scrum Alliance and Scaled Agile courses with specialist Scrum4HW (Scrum for Hardware) workshops and published US federal GSA rates."
+    },
+    "highlights": {
+      "en": [
+        "Specialist Scrum4HW curriculum tailored for hardware, manufacturing and R&D engineering",
+        "Transparent all-inclusive USD 795 CSM rate",
+        "Explicitly supports GSA rates for US government buyers"
+      ]
+    },
+    "bestFor": {
+      "en": "Hardware/physical-product teams adopting Scrum4HW and US federal agencies booking under GSA pricing."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Winnow+Management+Pompano+Beach+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Google Business or Trustpilot aggregate score published."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Rare real-world expertise applying Scrum cycles to physical hardware and embedded systems",
+          "Clear all-in tuition with zero hidden exam fees"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller public calendar and fewer online reviews than major corporate vendors",
+          "Free open educational library is absent compared to larger boutique trainers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "learning-tree-us",
+    "name": "Learning Tree International",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA",
+      "GB",
+      "SE",
+      "JP"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1974,
+    "foundedLabel": "Est. 1974",
+    "website": "https://www.learningtree.com/",
+    "address": "13650 Dulles Technology Drive, Suite 400, Herndon, VA 20171-6156, USA",
+    "phone": "+1-888-843-8733",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "A-CSM",
+      "CSPO",
+      "A-CSPO",
+      "CSP-SM",
+      "CSP-PO",
+      "CSD",
+      "CAL-1",
+      "SAFe SSM",
+      "ICP-APM"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM (Course 1813) USD 1,595 commercial / USD 1,532 US Government, including Scrum Alliance exam and 1 free retake."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "GSA MAS Schedule",
+      "California CMAS",
+      "Texas DIR"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years and SAFe annually; ICAgile ICP-APM remains valid for life."
+    },
+    "summary": {
+      "en": "Established in 1974 and headquartered in Herndon, Virginia near Washington Dulles, Learning Tree International is a long-standing enterprise and public-sector IT training company holding GSA MAS, California CMAS and Texas DIR contracts alongside Scrum Alliance, SAFe and ICAgile certification tracks."
+    },
+    "highlights": {
+      "en": [
+        "Public procurement contracts across US federal GSA MAS, California CMAS and Texas DIR",
+        "Clear commercial (USD 1,595) vs government (USD 1,532) pricing with exam and retake built in",
+        "50+ year IT workforce training history spanning Agile, cybersecurity and project management"
+      ]
+    },
+    "bestFor": {
+      "en": "Federal, state and Fortune 500 procurement teams purchasing bundled IT and Agile seats via GSA, CMAS or DIR."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/learningtree.com",
+        "score": 3.4,
+        "count": 2,
+        "status": "warning",
+        "note": {
+          "en": "Only two uninvited Trustpilot entries; sample is too small to represent enterprise delivery quality."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Learning+Tree+International+Herndon+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No aggregate Google rating surfaced for Herndon HQ."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Direct government invoicing via GSA MAS, CMAS and Texas DIR procurement vehicles",
+          "Standardised courseware with free exam retake protection"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "USD 1,595 commercial tuition is more than double independent CST boutique options",
+          "Administrative coordination and rescheduling receive mixed feedback in public portals"
+        ]
+      }
+    }
+  },
+  {
+    "id": "netcom-learning",
+    "name": "NetCom Learning",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1998,
+    "foundedLabel": "Est. 1998",
+    "website": "https://www.netcomlearning.com/",
+    "address": "1460 Broadway, 8th Floor, Room 8003, New York, NY 10036, USA",
+    "phone": "+1-888-563-8266",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "SAFe",
+      "PMI-ACP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "2-day CSM and enterprise Agile programmes quoted per cohort (adjacent professional/AI tracks USD 995); frequent free cloud, data and AI events."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years, SAFe annually and PMI-ACP every 3 years (PDUs)."
+    },
+    "summary": {
+      "en": "Founded in New York City in 1998 by Russell Sarder, NetCom Learning is a large corporate and public-sector IT training distributor combining vendor cloud academies (Microsoft, AWS, Cisco) with Certified ScrumMaster, SAFe and PMI-ACP workshops."
+    },
+    "highlights": {
+      "en": [
+        "357 Trustpilot reviews (3.9/5) reflecting substantial enterprise delivery scale",
+        "High volume of free virtual cloud, AI and IT leadership masterclasses",
+        "Midtown Manhattan headquarters serving large multi-vendor enterprise L&D budgets"
+      ]
+    },
+    "bestFor": {
+      "en": "Enterprise L&D buyers bundling Scrum/PMI-ACP training inside multi-vendor IT, AWS or Microsoft learning contracts."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/netcomlearning.com",
+        "score": 3.9,
+        "count": 357,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=NetCom+Learning+New+York+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Primary third-party review benchmark is 357 Trustpilot reviews averaging 3.9/5."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Broad IT and cloud catalogue allowing one purchase order for technical and Agile skilling",
+          "Consistent access to free vendor-backed webinars"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Requires direct sales quotes for CSM tuition rather than transparent online checkout",
+          "Agile/Scrum is a secondary line behind core cloud and cybersecurity training"
+        ]
+      }
+    }
+  },
+  {
+    "id": "new-horizons-us",
+    "name": "New Horizons Computer Learning Centers",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1982,
+    "foundedLabel": "Est. 1982",
+    "website": "https://www.newhorizons.com/",
+    "address": "1 S. Market St, 4th Floor, Faneuil Hall Marketplace, Boston, MA 02109, USA (Educate 360 parent)",
+    "phone": "+1-800-500-3135",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "PMI-ACP",
+      "SCRUMstudy SDC",
+      "APMG Agile Change Agent"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM, CSPO and A-CSM USD 995; APMG Agile Change Agent USD 1,195; SCRUMstudy SDC USD 1,495; PMI-ACP USD 1,695; includes 6-month free retake guarantee."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "WIOA & TAA Career Centre Grants (selected centres)",
+      "Post-9/11 GI Bill (selected centres)",
+      "US Military COOL (Army, Air Force, Navy)",
+      "Ohio TechCred",
+      "Michigan Works Going Pro Talent Fund"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years, PMI-ACP every 3 years and SCRUMstudy SDC every 3 years."
+    },
+    "summary": {
+      "en": "Founded in 1982 and now operating under Educate 360 out of Boston, New Horizons runs live virtual and regional US franchise classrooms offering CSM, CSPO, A-CSM, PMI-ACP and APMG Agile Change Agent, with extensive public workforce funding across state and military programmes."
+    },
+    "highlights": {
+      "en": [
+        "Extensive public workforce grant footprint (Ohio TechCred, Michigan Going Pro, Military COOL, WIOA and GI Bill at approved centres)",
+        "6-month free course retake guarantee for eligible open-enrolment classes",
+        "Transparent USD 995 tuition on CSM, CSPO and A-CSM tracks"
+      ]
+    },
+    "bestFor": {
+      "en": "US jobseekers, active military members and state-grant recipients (TechCred, WIOA, COOL) seeking funded Agile credentials."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/newhorizons.com",
+        "score": 2.6,
+        "count": 5,
+        "status": "warning",
+        "note": {
+          "en": "Unclaimed global corporate Trustpilot page with five reviews; delivery varies across independently operated regional centres."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=New+Horizons+Computer+Learning+Centers+Educate+360+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Local Google Business listings are split across individual US franchise locations rather than one single parent profile."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Broad eligibility for state workforce funding, WIOA and military credentialing programmes",
+          "Six-month retake policy reassuring career-changing learners"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Unclaimed corporate Trustpilot profile reflects frustration over scheduling and billing consistency",
+          "Franchise model means trainer quality varies across local centres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "global-knowledge-us",
+    "name": "Skillsoft Global Knowledge US",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA",
+      "GB",
+      "EU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "Est. 1995",
+    "website": "https://www.globalknowledge.com/",
+    "address": "9000 Regency Parkway, Suite 400, Cary, NC 27518, USA",
+    "phone": "+1-800-268-7737",
+    "phoneNote": null,
+    "certifications": [
+      "PSM I",
+      "PSM II",
+      "SAFe SSM",
+      "PMI-ACP"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Live virtual public classes and enterprise Skillsoft Percipio/GK Polaris subscriptions priced per course or seat contract."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I/II credentials never expire; SAFe renews annually and PMI-ACP every 3 years."
+    },
+    "summary": {
+      "en": "Founded in 1995 in Cary, North Carolina and merged into Skillsoft in 2021, Global Knowledge US delivers live instructor-led Scrum.org (PSM I/II), SAFe Scrum Master and PMI-ACP courses as part of large enterprise IT training and subscription agreements."
+    },
+    "highlights": {
+      "en": [
+        "Direct integration with Skillsoft Percipio enterprise LMS and GK Polaris all-access passes",
+        "Combines Scrum.org, Scaled Agile and PMI-ACP under global vendor procurement",
+        "4.6/5 Google rating across 14 reviews for its Cary, NC corporate headquarters"
+      ]
+    },
+    "bestFor": {
+      "en": "Large corporations managing multi-year IT and Agile L&D budgets through Skillsoft Global Knowledge."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Global+Knowledge+Cary+NC+reviews",
+        "score": 4.6,
+        "count": 14,
+        "note": {
+          "en": "Google listing for Global Knowledge Training corporate headquarters in Cary, NC shows 4.6/5 (14 reviews); no active Trustpilot profile for globalknowledge.com."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Enterprise account management and consolidated vendor billing across IT and Agile tracks",
+          "Consistent virtual classroom infrastructure and subscription pass access"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Enterprise-oriented list pricing is steep for self-funded individuals",
+          "Transition from physical regional classrooms to Skillsoft virtual/subscription delivery reduced local touchpoints"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agiledad",
+    "name": "AgileDad",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2007,
+    "foundedLabel": "Est. 2007",
+    "website": "https://www.agiledad.com/",
+    "address": "109 Ambersweet Way, Suite 130, Davenport, FL 33897, USA (also Salt Lake City, UT hub)",
+    "phone": "+1-866-410-1616",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "A-CSPO",
+      "PMI-ACP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "CSM USD 599 early-bird / USD 699 standard (exam and 2-year Scrum Alliance membership included); 25 free lottery seats (USD 0) for military veterans plus 50% military discount."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; PMI-ACP renews every 3 years."
+    },
+    "summary": {
+      "en": "Founded in 2007 by V. Lee Henson and active across Utah and Florida, AgileDad delivers approachable CSM, CSPO, A-CSM, A-CSPO and PMI-ACP classes alongside regular Scrum podcasts and a flagship veteran initiative reserving 25 free seats via lottery."
+    },
+    "highlights": {
+      "en": [
+        "25 free CSM lottery seats for military veterans plus 50% active-duty/veteran discount",
+        "Clear USD 599 early-bird / USD 699 standard CSM pricing",
+        "Supported by an active AgileDad Daily Podcast and human-centred coaching style"
+      ]
+    },
+    "bestFor": {
+      "en": "First-time Scrum learners, US military veterans and practitioners looking for upbeat story-driven CST classes."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=AgileDad+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No aggregate Google Business or Trustpilot score located."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Notable veteran scholarship seats (25 free) and 50% military discount",
+          "Memorable analogies and practical storytelling rather than dry framework slides"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No Scrum.org PSM or Scaled Agile (SAFe) public classes",
+          "Independent third-party review profiles are limited"
+        ]
+      }
+    }
+  },
+  {
+    "id": "hyperdrive-agile",
+    "name": "Hyperdrive Agile",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2009,
+    "foundedLabel": "Est. 2009",
+    "website": "https://www.hyperdriveagile.com/",
+    "address": "1547 Palos Verdes Mall #198, Walnut Creek, CA 94597, USA",
+    "phone": "+1-925-289-9001",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "Scrum Alliance AI Microcredentials"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "CSM cohorts from USD 445; AI microcredentials from USD 199; CSPO and A-CSM priced per scheduled cohort."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require renewal every 2 years."
+    },
+    "summary": {
+      "en": "Tracing its California consultancy roots to 2009 (training division from 2015, Hyperdrive Agile Leadership brand from 2019), Walnut Creek-based Hyperdrive Agile delivers accessible live-online CSM courses starting at USD 445 alongside CSPO, A-CSM and Scrum Alliance AI microcredentials."
+    },
+    "highlights": {
+      "en": [
+        "Entry CSM tuition from USD 445 ranks among the lowest Pacific-time CST options",
+        "Early adopter of Scrum Alliance AI microcredentials starting from USD 199",
+        "Claimed Trustpilot profile (4.0/5 across 3 reviews) and 5-star course feedback"
+      ]
+    },
+    "bestFor": {
+      "en": "West Coast and budget-conscious Scrum Alliance candidates seeking CSM or short AI microcredentials."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/hyperdriveagile.com",
+        "score": 4.0,
+        "count": 3,
+        "status": "active",
+        "note": {
+          "en": "Claimed Trustpilot profile with 3 reviews; company website also notes 5-star Google alumni reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Hyperdrive+Agile+Walnut+Creek+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Course pages highlight 100% 5-star Google feedback, though total review count is not publicly indexed."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Budget-friendly USD 445 CSM pricing compared to corporate aggregators",
+          "Fast-paced practical workshops integrating AI tools into Scrum practice"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Very small review volume on Trustpilot (3 entries)",
+          "Does not deliver Scrum.org or SAFe public courses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "scrum-adventures",
+    "name": "Scrum Adventures",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "US",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2016,
+    "foundedLabel": "Est. 2016",
+    "website": "https://scrumadventures.com/",
+    "address": "309 Pine Ave, Long Beach, CA 90802, USA",
+    "phone": "+1-562-337-9777",
+    "phoneNote": null,
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "CSD",
+      "A-CSD",
+      "CSP-D",
+      "ICAgile ICP",
+      "ICP-APO",
+      "TBR-VE"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Live virtual CSM USD 695 (USD 556 promotional); Long Beach in-person CSM USD 1,195; bundled CSM + AI for Scrum Masters from USD 743 to USD 765.50."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "California Multiple Award Schedules (CMAS Contract 3-19-70-3681A)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials renew every 2 years; ICAgile (ICP, ICP-APO) credentials never expire."
+    },
+    "summary": {
+      "en": "Founded in Long Beach, California in 2016 by CST and CTC Sherman Gomberg, Scrum Adventures delivers Scrum Alliance (CSM, CSPO, CSD/A-CSD/CSP-D), ICAgile and Training from the BACK of the Room (TBR-VE) courses, holding an active California CMAS state procurement contract."
+    },
+    "highlights": {
+      "en": [
+        "5.0/5 Google rating across 82 reviews for Long Beach, California headquarters",
+        "Holds California CMAS Contract 3-19-70-3681A for state and local public agencies",
+        "Brain-science Training from the BACK of the Room (TBR-VE) virtual facilitation plus full CSD track"
+      ]
+    },
+    "bestFor": {
+      "en": "California public-sector buyers using CMAS, educators wanting TBR-VE facilitation and learners seeking bundled CSM + AI cohorts."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Scrum+Adventures+Long+Beach+reviews",
+        "score": 5.0,
+        "count": 82,
+        "note": {
+          "en": "Google Business Profile in Long Beach, CA shows 5.0/5 across 82 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Highly engaging TBR brain-friendly exercises and half-day virtual pacing (7am-11am PST)",
+          "Value-priced bundles pairing CSM with AI for Scrum Masters or CSPO"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Morning PST schedules can be early for East Coast corporate teams",
+          "Website catalogue mixes upcoming AI ecosystem tools with core Scrum courses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-pain-relief",
+    "name": "Agile Pain Relief Consulting",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2011,
+    "foundedLabel": "Est. 2011",
+    "website": "https://agilepainrelief.com/",
+    "address": "45 Rosenfeld Crescent, Ottawa, ON K2K 2L2, Canada",
+    "phone": null,
+    "phoneNote": {
+      "en": "Public telephone number not published; workshop and coaching enquiries go via contact@agilepainrelief.com or the website form."
+    },
+    "certifications": [
+      "CSM",
+      "CSPO",
+      "A-CSM",
+      "CSP-SM",
+      "CSD",
+      "Scrum Better with Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Virtual CSM from CAD 795 + HST (includes two Scrum Alliance exam attempts, post-class 1-on-1 coaching session with Mark Levison and money-back guarantee); free Lean Coffee, Glossary and Resource Library."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance credentials require 2-year renewal (SEUs plus USD 100 fee); Kanban University SBK does not expire."
+    },
+    "summary": {
+      "en": "Led from Ottawa by Certified Scrum Trainer Mark Levison since 2011 with over 8,000 certified alumni, Agile Pain Relief Consulting is renowned in Canada for slide-free, exercise-driven Scrum Alliance workshops backed by a personal post-class coaching session and ongoing Lean Coffee meetups."
+    },
+    "highlights": {
+      "en": [
+        "No-PowerPoint hands-on workshop model running Scrum simulations across live sprints",
+        "Includes 1-on-1 post-course coaching with Mark Levison, Future-Proof Blueprint and money-back guarantee",
+        "Priced directly in Canadian dollars (from CAD 795 + HST) avoiding USD conversion fees"
+      ]
+    },
+    "bestFor": {
+      "en": "Canadian professionals in Ottawa, Toronto and across Canada wanting practical slide-free Scrum training priced in CAD."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Pain+Relief+Consulting+Ottawa+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No standalone Google Business or Trustpilot numeric rating published; extensive alumni testimonials appear on agilepainrelief.com."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Strict no-PowerPoint format running two days as real sprints",
+          "Post-course 1-on-1 coaching session and community access included in CAD tuition"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Smaller public workshop frequency (roughly bi-monthly) compared to large aggregators",
+          "No public phone support line or COJG grant administration portal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "procept-associates",
+    "name": "Procept Associates",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "foundedYear": 1983,
+    "foundedLabel": "Est. 1983",
+    "website": "https://procept.com/",
+    "address": "18 King St East, Suite 1400, Toronto, ON M5C 1C4, Canada",
+    "phone": "+1-416-693-5559",
+    "phoneNote": null,
+    "certifications": [
+      "SCRUMstudy SMC",
+      "PMI-ACP",
+      "SAFe SSM",
+      "Disciplined Agile"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "SCRUMstudy SMC online promotional Eventbrite rate CAD 260 (exam only) or CAD 360 with prep course (USD 395 regular); corporate Agile/PMI-ACP quoted; free webinars and Farndale university scholarships."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Canada Job Grant (CJG)",
+      "Canada-Ontario Job Grant (COJG)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "PMI-ACP and SCRUMstudy SMC credentials renew on 3-year cycles; SAFe renews annually."
+    },
+    "summary": {
+      "en": "Founded in Toronto in July 1983 (establishing PMI's first Registered Education Provider status in Canada), Procept Associates delivers PMI-ACP, Disciplined Agile, SAFe SSM and SCRUMstudy SMC training across Canada with active Canada Job Grant and COJG reimbursement support."
+    },
+    "highlights": {
+      "en": [
+        "40+ years of Canadian project and Agile management history plus university partnerships",
+        "Promotes Canada Job Grants covering 50%-100% of eligible employer training costs",
+        "Free practitioner webinars and Farndale Scholarships for Canadian university students"
+      ]
+    },
+    "bestFor": {
+      "en": "Canadian project managers bridging PMP/PMO careers into PMI-ACP, Disciplined Agile or COJG-funded workshops."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Procept+Associates+Toronto+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No aggregate Google Business or Trustpilot numeric rating found."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Deep PMI PDU governance and Canadian public/university training partnerships",
+          "Very accessible CAD 260-360 SCRUMstudy SMC promotional packages"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not offer Scrum Alliance CSM/CSPO or Scrum.org PSM assessments",
+          "Public agile course fees frequently require clicking through schedule partners or enquiry forms"
+        ]
+      }
+    }
+  },
+  {
+    "id": "global-knowledge-ca",
+    "name": "Skillsoft Global Knowledge Canada",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "Est. 1995",
+    "website": "https://www.globalknowledge.com/ca-en/",
+    "address": "2 Bloor Street East, 31st Floor, Toronto, ON M4W 1A8, Canada",
+    "phone": "+1-866-716-6688",
+    "phoneNote": null,
+    "certifications": [
+      "A-CSM",
+      "SAFe SSM",
+      "PMI-ACP"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Canadian corporate and virtual open-enrolment sessions billed in CAD per course or Skillsoft GK Polaris contract; Canada Job Grant eligible."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Canada Job Grant (CJG)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "A-CSM renews every 2 years (Scrum Alliance), SAFe annually and PMI-ACP every 3 years."
+    },
+    "summary": {
+      "en": "Canadian division of Skillsoft Global Knowledge operating out of Bloor Street East in Toronto, supplying enterprise A-CSM, AI-Empowered SAFe Scrum Master and PMI-ACP classes eligible for Canada Job Grant employer reimbursement."
+    },
+    "highlights": {
+      "en": [
+        "Canada Job Grant eligible enterprise IT and Agile courses",
+        "Canadian bilingual English/French corporate delivery footprint via Toronto headquarters",
+        "Access to Skillsoft enterprise learning agreements alongside live virtual instructors"
+      ]
+    },
+    "bestFor": {
+      "en": "Canadian enterprise teams utilising Skillsoft learning credits or Canada Job Grant funding."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/globalknowledge.ca",
+        "score": 2.8,
+        "count": 3,
+        "status": "warning",
+        "note": {
+          "en": "Small 3-review sample on Canadian Trustpilot domain reflecting post-merger administrative queries."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Global+Knowledge+Toronto+Bloor+reviews",
+        "score": 1.5,
+        "count": 6,
+        "note": {
+          "en": "Toronto Google Business Profile shows 1.5/5 (6 reviews); several older Canadian branch listings closed after shift to virtual delivery."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Broad enterprise course alignment across IT, cloud and Agile governance",
+          "Supports Canada Job Grant documentation for corporate buyers"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Low public Trustpilot (2.8/3) and Toronto Google (1.5/6) scores citing scheduling/admin friction",
+          "Shift away from regional in-person Canadian training centres towards remote-only cohorts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "canadian-management-centre",
+    "name": "Canadian Management Centre",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "foundedYear": 1963,
+    "foundedLabel": "Est. 1963",
+    "website": "https://cmcoutperform.com/",
+    "address": "150 King Street West, Suite 271, Toronto, ON M5H 1J9, Canada",
+    "phone": "+1-877-262-2519",
+    "phoneNote": null,
+    "certifications": [
+      "CMC Agile Leadership and Strategy",
+      "AMA Certified Professional in Management"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Agile Leadership and Strategy CAD 2,695 non-member / CAD 2,395 member (2 days live online or Toronto/Ottawa in-person); free leadership briefing webinars."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Canada Job Grant (CJG)",
+      "Canada-Ontario Job Grant (COJG)",
+      "Quebec Workforce Skills Development Act (Loi sur les compétences)"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Executive leadership seminar completion certificates do not expire."
+    },
+    "summary": {
+      "en": "Serving Canadian business, government and non-profit leaders since 1963 as the Canadian affiliate of AMA, the Toronto-headquartered Canadian Management Centre delivers executive Agile Leadership and Strategy workshops online and in Toronto/Ottawa with COJG and Quebec Law 90 (NEQ) eligibility."
+    },
+    "highlights": {
+      "en": [
+        "Bilingual Canadian footprint recognised under Canada Job Grants and Quebec Training Act",
+        "In-person delivery hubs in Toronto and Ottawa alongside live online executive cohorts",
+        "Course evaluations average 4.5 across 21 workshop reviews on cmcoutperform.com"
+      ]
+    },
+    "bestFor": {
+      "en": "Senior directors, federal public servants and Quebec/Ontario employers booking funded executive leadership training."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Canadian+Management+Centre+Toronto+reviews",
+        "score": 4.2,
+        "count": 6,
+        "note": {
+          "en": "Google Business Profile shows 4.2/5 (6 reviews); Agile Leadership course page displays 4.5/5 across 21 participant ratings."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Executive-level strategic framing tailored to Canadian government and enterprise governance",
+          "Explicit Quebec NEQ and Canada Job Grant administrative support"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "CAD 2,395-2,695 price point sits well above Scrum Alliance or Scrum.org practitioner classes",
+          "Does not grant external CSM or PSM I certification credentials"
+        ]
+      }
+    }
+  },
+  {
+    "id": "schulich-execed",
+    "name": "Schulich ExecEd (York University)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1966,
+    "foundedLabel": "Est. 1966 (Schulich School of Business)",
+    "website": "https://execed.schulich.yorku.ca/",
+    "address": "56 Fine Arts Rd, Toronto, ON M3J 3M6, Canada (Downtown facility: 222 Bay St, Suite 500, Toronto, ON M5K 1K2)",
+    "phone": "+1-800-667-9380",
+    "phoneNote": null,
+    "certifications": [
+      "Masters Certificate in Applied Project Management",
+      "PMI ATP 42 PDUs"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "PM Essentials CAD 1,950; PM Advanced CAD 4,950; Masters Certificate in Applied Project Management CAD 5,950 (includes Agile & Project Acceleration module); COJG eligible."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Canada-Ontario Job Grant (COJG)"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "York University Schulich executive certificates never expire; courses also supply PMI PDUs towards PMP/PMI-ACP maintenance."
+    },
+    "summary": {
+      "en": "The executive education arm of York University's Schulich School of Business (established 1966) in Toronto, Schulich ExecEd teaches Agile & Project Acceleration inside its COJG-eligible Masters Certificate in Applied Project Management and modular executive certificates."
+    },
+    "highlights": {
+      "en": [
+        "Prestigious York University / Schulich brand with Bay Street downtown and North York campuses",
+        "Explicit Canada-Ontario Job Grant (COJG) guidance page for Ontario employers",
+        "169 Trustpilot reviews under legacy SEEC profile plus PMI Authorised Training Partner PDUs"
+      ]
+    },
+    "bestFor": {
+      "en": "Mid-to-senior Canadian project leaders seeking university executive branding alongside COJG employer sponsorship."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/seec.schulich.yorku.ca",
+        "score": 3.2,
+        "count": 169,
+        "status": "active",
+        "note": {
+          "en": "Claimed profile under legacy domain seec.schulich.yorku.ca with 169 reviews across broad executive programmes."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Schulich+ExecEd+Toronto+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Public feedback primarily aggregated on claimed Trustpilot profile (3.2/5 across 169 reviews)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Senior Canadian faculty blending governance, Waterfall and Agile methods",
+          "Downtown Bay Street classrooms and smooth COJG employer co-funding workflows"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mixed 3.2 Trustpilot score reflects occasional administrative delays and programme pricing expectations",
+          "Multi-thousand-dollar executive tuition exceeds standalone Scrum certification bootcamps"
+        ]
+      }
+    }
+  },
+  {
+    "id": "utoronto-scs",
+    "name": "University of Toronto School of Continuing Studies",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1974,
+    "foundedLabel": "Est. 1974",
+    "website": "https://learn.utoronto.ca/",
+    "address": "158 St. George St, Toronto, ON M5S 2V8, Canada",
+    "phone": "+1-416-978-2400",
+    "phoneNote": null,
+    "certifications": [
+      "U of T SCS Certificate in Agile Project Management",
+      "SCS Micro-credential Agile Project Management"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Course 4152 Agile Project Management: Practical Approaches CAD 629.00 (18h online); Agile Essentials CAD 769.00; OSAP Micro-credentials funding eligible."
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "OSAP (Ontario Student Assistance Program) Micro-credentials"
+    ],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "University of Toronto SCS certificates and digital micro-credentials carry lifetime validity."
+    },
+    "summary": {
+      "en": "Officially founded in 1974 in downtown Toronto, the University of Toronto School of Continuing Studies teaches part-time online Agile Project Management courses covering Scrum, Kanban, SAFe and Nexus, with Ontario OSAP Micro-credentials student funding eligibility."
+    },
+    "highlights": {
+      "en": [
+        "OSAP Micro-credentials eligible for qualifying Ontario residents",
+        "Accessible modular CAD 629-769 pricing backed by University of Toronto academic governance",
+        "Covers Scrum, Kanban, SAFe and Nexus scaling within structured multi-week cohorts"
+      ]
+    },
+    "bestFor": {
+      "en": "Ontario residents qualifying for OSAP Micro-credentials funding and working learners preferring paced part-time academic cohorts."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=University+of+Toronto+School+of+Continuing+Studies+reviews",
+        "score": 2.7,
+        "count": 124,
+        "note": {
+          "en": "Google Business Profile at 158 St. George St scores 2.7/5 across 124 reviews, spanning ESL, arts and professional continuing-ed admin queries."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Recognised University of Toronto credential name at moderate CAD 629 entry cost",
+          "OSAP micro-credential financing availability for Ontario learners"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mixed administrative and student-services feedback on Google (2.7/5 across 124 reviews)",
+          "Does not directly award Scrum Alliance CSM or Scrum.org PSM I exam vouchers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mcgill-scs",
+    "name": "McGill School of Continuing Studies",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "CA",
+    "countries": [
+      "CA"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "foundedYear": 1968,
+    "foundedLabel": "Est. 1968",
+    "website": "https://www.mcgill.ca/continuingstudies/",
+    "address": "680 Sherbrooke Street West, 11th Floor, Montreal, QC H3A 2M7, Canada",
+    "phone": "+1-514-398-6200",
+    "phoneNote": null,
+    "certifications": [
+      "McGill YCNG 224 Agile Project Management",
+      "McGill PD Certificate in Project Management",
+      "PMI ATP"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "YCNG 224 Agile Project Management CAD 1,380.64; full Professional Development Certificate in Project Management CAD 5,632.26 (incl. CAD 109.70 application fee)."
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "McGill SCS non-credit professional certificates and digital badges do not expire; PMI ATP hours count towards PMP/PMI-ACP PDUs."
+    },
+    "summary": {
+      "en": "Tracing its origins to McGill University's 1968 Centre of Continuing Education in downtown Montreal, McGill SCS teaches Scrum roles, events and artifacts in YCNG 224 Agile Project Management alongside a PMI-aligned Professional Development Certificate. McGill notes non-credit PD certificates are ineligible for Quebec AFE loans, though Canadian tuition tax receipts apply."
+    },
+    "highlights": {
+      "en": [
+        "McGill University continuing education credential from Montreal's leading bilingual city",
+        "YCNG 224 + YCBS 225 path covers Scrum roles, events and artifacts inside a creative-industries micro-credential",
+        "3.9/5 Google rating across 55 reviews at 680 Sherbrooke St West"
+      ]
+    },
+    "bestFor": {
+      "en": "Montreal, Quebec and bilingual Canadian professionals wanting an academic McGill Agile credential and PMI PDU hours."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=McGill+School+of+Continuing+Studies+Montreal+reviews",
+        "score": 3.9,
+        "count": 55,
+        "note": {
+          "en": "Google Business Profile at 680 Rue Sherbrooke Ouest scores 3.9/5 across 55 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Strong international McGill University reputation and PMI ATP alignment",
+          "Combines Scrum practice with broader project governance and Canadian T2202A/Relevé 8 tax receipts"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Non-credit professional certificates do not qualify for Quebec AFE loans/bursaries",
+          "Longer semester pacing and CAD 1,380+ single-course fee compared to 2-day bootcamps"
+        ]
+      }
+    }
+  }
+]
