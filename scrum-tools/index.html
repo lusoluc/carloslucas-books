@@ -559,6 +559,7 @@
           <a href="/" id="footer-book-link">The Book</a>
           <a href="/scrum-tools/" id="footer-tools-link">Tools</a>
           <a href="/scrum-news/">News</a>
+          <a href="/scrum-certifications/" id="footer-certs-link">Scrum Certifications</a>
           <a href="/imprint">Imprint</a>
           <a href="/imprint#trademarks">Trademarks &amp; Licenses</a>
           <a href="/privacy">Privacy</a>
@@ -1208,6 +1209,15 @@
         if (fBook) { fBook.textContent = c.navBook; fBook.setAttribute('href', c.bookHref); }
         var fTools = document.getElementById('footer-tools-link');
         if (fTools) { fTools.textContent = c.navTools; }
+        var certsMap = {
+          en: ['/scrum-certifications/', 'Scrum Certifications'],
+          de: ['/de/scrum-zertifikate/', 'Scrum-Zertifikate'],
+          es: ['/es/certificaciones-scrum/', 'Certificaciones Scrum'],
+          pt: ['/pt/certificacoes-scrum/', 'Certificações Scrum'],
+          lt: ['/lt/scrum-sertifikatai/', 'Scrum sertifikatai']
+        };
+        var fCerts = document.getElementById('footer-certs-link');
+        if (fCerts && certsMap[lang]) { fCerts.setAttribute('href', certsMap[lang][0]); fCerts.textContent = certsMap[lang][1]; }
 
         document.getElementById('t1-meta').textContent = c.t1Meta;
         document.getElementById('t1-title').textContent = c.t1Title;

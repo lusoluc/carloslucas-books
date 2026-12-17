@@ -1,0 +1,1914 @@
+[
+  {
+    "id": "qa-ltd",
+    "name": "QA Ltd",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1985,
+    "foundedLabel": "1985",
+    "website": "https://www.qa.com/",
+    "address": "International House, First Floor, 1 St Katharine's Way, London, E1W 1UN, United Kingdom",
+    "phone": "+44 113 220 7150",
+    "phoneNote": {
+      "en": "Course enquiries line +44 113 220 7150; Trustpilot and accreditation directories also list +44 333 060 4089 and +44 333 060 4535.",
+      "de": "Kursberatung unter +44 113 220 7150; auf Trustpilot und in Partnerverzeichnissen stehen zudem +44 333 060 4089 und +44 333 060 4535.",
+      "es": "Línea de atención para cursos +44 113 220 7150; Trustpilot y registros de acreditación también muestran +44 333 060 4089 y +44 333 060 4535.",
+      "pt": "Linha de informações sobre cursos +44 113 220 7150; o Trustpilot e registos de acreditação indicam também +44 333 060 4089 e +44 333 060 4535.",
+      "lt": "Kursų užklausų linija +44 113 220 7150; Trustpilot ir partnerių kataloguose taip pat nurodomi +44 333 060 4089 ir +44 333 060 4535."
+    },
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSM-A",
+      "Scrum.org PSPO I",
+      "Scrum.org PSPO-A",
+      "Scrum.org PSK",
+      "Scrum.org PSU",
+      "Scrum.org PAL-E",
+      "SAFe Scrum Master",
+      "ICAgile ICP-ACC",
+      "APMG AgilePM v3",
+      "PRINCE2 Agile",
+      "Scrum Alliance CSM"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£1,099 + VAT (PSF, PSPBM), £1,470 + VAT (SAFe Scrum Master), £1,499 + VAT (PSK, PSU, PAL-E), £1,599 + VAT (PSPO-A), and £2,255 + VAT (ICAgile ICP-ACC); UK employers can fund eligible apprenticeship routes via the Apprenticeship Levy, and paid courses include 6-month Discovery access on QA's learning platform",
+      "de": "1.099 GBP zzgl. MwSt. (PSF, PSPBM), 1.470 GBP zzgl. MwSt. (SAFe Scrum Master), 1.499 GBP zzgl. MwSt. (PSK, PSU, PAL-E), 1.599 GBP zzgl. MwSt. (PSPO-A) und 2.255 GBP zzgl. MwSt. (ICAgile ICP-ACC); britische Arbeitgeber können förderfähige Ausbildungen über die Apprenticeship Levy abrechnen, und gebuchte Kurse enthalten 6 Monate Discovery-Zugang zur Lernplattform",
+      "es": "1.099 GBP + IVA (PSF, PSPBM), 1.470 GBP + IVA (SAFe Scrum Master), 1.499 GBP + IVA (PSK, PSU, PAL-E), 1.599 GBP + IVA (PSPO-A) y 2.255 GBP + IVA (ICAgile ICP-ACC); las empresas británicas pueden financiar itinerarios elegibles con el Apprenticeship Levy y los cursos incluyen 6 meses de acceso Discovery a la plataforma",
+      "pt": "1.099 GBP + IVA (PSF, PSPBM), 1.470 GBP + IVA (SAFe Scrum Master), 1.499 GBP + IVA (PSK, PSU, PAL-E), 1.599 GBP + IVA (PSPO-A) e 2.255 GBP + IVA (ICAgile ICP-ACC); empregadores no Reino Unido podem financiar percursos elegíveis via Apprenticeship Levy e as inscrições incluem 6 meses de acesso Discovery à plataforma",
+      "lt": "1 099 GBP + PVM (PSF, PSPBM), 1 470 GBP + PVM (SAFe Scrum Master), 1 499 GBP + PVM (PSK, PSU, PAL-E), 1 599 GBP + PVM (PSPO-A) ir 2 255 GBP + PVM (ICAgile ICP-ACC); JK darbdaviai gali finansuoti pameistrystės programas per Apprenticeship Levy, o mokami kursai suteikia 6 mėnesių Discovery prieigą prie mokymosi platformos"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "UK Apprenticeship Levy",
+      "UK Public Sector Procurement Frameworks",
+      "ELCAS (Enhanced Learning Credits)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org credentials hold lifetime validity; SAFe renews annually; Scrum Alliance renews every 2 years; PeopleCert PRINCE2 Agile every 3 years; APMG AgilePM Practitioner status every 5 years",
+      "de": "Scrum.org-Zertifikate gelten lebenslang; SAFe verlängert sich jährlich; Scrum Alliance alle 2 Jahre; PeopleCert PRINCE2 Agile alle 3 Jahre; der APMG-AgilePM-Practitioner-Status alle 5 Jahre",
+      "es": "Las credenciales de Scrum.org son vitalicias; SAFe se renueva cada año; Scrum Alliance cada 2 años; PeopleCert PRINCE2 Agile cada 3 años; y el estatus Practitioner de APMG AgilePM cada 5 años",
+      "pt": "As credenciais da Scrum.org são vitalícias; o SAFe renova anualmente; a Scrum Alliance a cada 2 anos; o PeopleCert PRINCE2 Agile a cada 3 anos; e o estatuto Practitioner da APMG AgilePM a cada 5 anos",
+      "lt": "Scrum.org sertifikatai galioja visą gyvenimą; SAFe atnaujinamas kasmet; Scrum Alliance – kas 2 metus; PeopleCert PRINCE2 Agile – kas 3 metus; APMG AgilePM Practitioner statusas – kas 5 metus"
+    },
+    "summary": {
+      "en": "Major UK digital skills and apprenticeship provider serving FTSE 100 employers, NHS trusts, and government departments with 17 active Scrum courses spanning Scrum.org, SAFe, ICAgile, and APMG AgilePM v3 alongside Ofsted 'Good' levy-funded apprenticeships.",
+      "de": "Großer britischer Weiterbildungs- und Apprenticeship-Anbieter für FTSE-100-Unternehmen, den NHS und Ministerien mit 17 aktiven Scrum-Kursen aus den Portfolios von Scrum.org, SAFe, ICAgile und APMG AgilePM v3 sowie Ofsted-'Good'-bewerteten Ausbildungsprogrammen.",
+      "es": "Principal proveedor británico de formación digital y contratos de aprendizaje para empresas del FTSE 100, el NHS y ministerios, con 17 cursos activos de Scrum entre Scrum.org, SAFe, ICAgile y APMG AgilePM v3, además de programas financiados con calificación Ofsted 'Good'.",
+      "pt": "Grande fornecedor britânico de competências digitais e aprendizagem profissional para empresas do FTSE 100, o NHS e departamentos governamentais, com 17 cursos ativos de Scrum entre Scrum.org, SAFe, ICAgile e APMG AgilePM v3 e programas financiados avaliados como 'Good' pela Ofsted.",
+      "lt": "Didelis Jungtinės Karalystės skaitmeninių įgūdžių ir pameistrystės mokymų teikėjas, dirbantis su FTSE 100 įmonėmis, NHS ir valstybės institucijomis bei siūlantis 17 aktyvių Scrum kursų pagal Scrum.org, SAFe, ICAgile ir APMG AgilePM v3 programas."
+    },
+    "highlights": {
+      "en": [
+        "Direct UK Apprenticeship Levy delivery (Ofsted rated 'Good' across all aspects) plus NHS, civil service, and ELCAS routes",
+        "Deep multi-vendor Scrum catalog including 17 live virtual and classroom Scrum.org, SAFe, ICAgile, and AgilePM v3 options",
+        "Includes 6 months of free QA Learning Platform Discovery access alongside instructor-led certification classes"
+      ],
+      "de": [
+        "Direkte Durchführung über die britische Apprenticeship Levy (Ofsted-Bewertung 'Good' in allen Bereichen) sowie NHS-, Behörden- und ELCAS-Wege",
+        "Breites Multi-Vendor-Portfolio mit 17 virtuellen und Präsenzkursen zu Scrum.org, SAFe, ICAgile und AgilePM v3",
+        "Enthält 6 Monate kostenlosen Discovery-Zugang zur QA-Lernplattform zusätzlich zum Live-Unterricht"
+      ],
+      "es": [
+        "Gestión directa de fondos UK Apprenticeship Levy (calificación Ofsted 'Good') junto con marcos para el NHS, administración pública y ELCAS",
+        "Catálogo amplio con 17 cursos presenciales y virtuales de Scrum.org, SAFe, ICAgile y AgilePM v3",
+        "Incluye 6 meses de acceso Discovery a la plataforma QA junto con los cursos dirigidos por formadores"
+      ],
+      "pt": [
+        "Execução direta do UK Apprenticeship Levy (avaliação Ofsted 'Good'), além de acesso por via do NHS, setor público e créditos ELCAS",
+        "Catálogo multifornecedor com 17 cursos presenciais e virtuais de Scrum.org, SAFe, ICAgile e AgilePM v3",
+        "Inclui 6 meses de acesso gratuito Discovery à plataforma da QA com cada formação conduzida por formador"
+      ],
+      "lt": [
+        "Tiesioginis JK Apprenticeship Levy finansavimo administravimas (Ofsted įvertinimas 'Good' visose srityse), taip pat NHS, viešojo sektoriaus ir ELCAS programos",
+        "Platus 17 gyvų ir nuotolinių Scrum kursų pasirinkimas pagal Scrum.org, SAFe, ICAgile ir AgilePM v3 standartus",
+        "Į mokamus kursus įtraukta 6 mėnesių nemokama Discovery prieiga prie QA mokymosi platformos"
+      ]
+    },
+    "bestFor": {
+      "en": "UK employers using Apprenticeship Levy budgets, public-sector teams, and corporate delegates needing accredited multi-framework Scrum and SAFe delivery.",
+      "de": "Britische Arbeitgeber mit Apprenticeship-Levy-Budget, Teams im öffentlichen Dienst und Unternehmenskunden mit Bedarf an mehreren anerkannten Scrum- und SAFe-Rahmenwerken.",
+      "es": "Empresas del Reino Unido que utilizan fondos del Apprenticeship Levy, equipos del sector público y profesionales que necesitan formación acreditada en Scrum y SAFe.",
+      "pt": "Empregadores no Reino Unido que utilizam o Apprenticeship Levy, equipas do setor público e quadros empresariais que precisam de certificação acreditada em Scrum e SAFe.",
+      "lt": "JK darbdaviams, naudojantiems Apprenticeship Levy biudžetą, viešojo sektoriaus komandoms ir įmonėms, kurioms reikia įvairių akredituotų Scrum bei SAFe sertifikatų."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/qa.com",
+        "score": 4.5,
+        "count": 491,
+        "status": "warning",
+        "note": {
+          "en": "Trustpilot flags 'No recent history of asking for reviews' and 'Hasn't replied to negative reviews' on qa.com (491 reviews).",
+          "de": "Trustpilot vermerkt bei qa.com (491 Bewertungen) 'No recent history of asking for reviews' sowie keine Antworten auf negative Bewertungen.",
+          "es": "Trustpilot indica en qa.com (491 opiniones) que no ha solicitado reseñas recientemente y que no ha respondido a críticas negativas.",
+          "pt": "O Trustpilot assinala em qa.com (491 avaliações) ausência de pedidos recentes de avaliação e falta de respostas a críticas negativas.",
+          "lt": "Trustpilot profilyje qa.com (491 atsiliepimas) rodomi įspėjimai, kad įmonė pastaruoju metu nekvietė palikti atsiliepimų ir neatsakė į neigiamus vertinimus."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=QA+Ltd+1+St+Katharines+Way+London+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No single central Google Maps rating aggregates QA's multi-city UK training centres and virtual cohorts.",
+          "de": "Keine zentrale Google-Maps-Gesamtbewertung bündelt die verschiedenen britischen Standorte und virtuellen Kurse von QA.",
+          "es": "No existe una única ficha central de Google Maps que agrupe los distintos centros británicos y sesiones virtuales de QA.",
+          "pt": "Não existe uma classificação única no Google Maps que agregue os vários centros britânicos e turmas virtuais da QA.",
+          "lt": "Vieno bendro Google Maps įvertinimo, apimančio visus QA mokymo centrus Jungtinėje Karalystėje ir nuotolines grupes, nėra."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Knowledgeable, patient instructors delivering well-paced online classes filled with practical examples",
+          "Clear study guides and structured exam materials helping delegates apply skills immediately at work",
+          "Supportive onboarding and career coaches assisting apprenticeship candidates into roles"
+        ],
+        "de": [
+          "Sachkundige und geduldige Dozenten, die virtuelle Kurse in gutem Tempo mit vielen Praxisbeispielen gestalten",
+          "Klare Lernleitfäden und strukturierte Prüfungsunterlagen für die direkte Anwendung im Arbeitsalltag",
+          "Engagierte Betreuung beim Einstieg und Bewerbungscoaching für Apprenticeship-Teilnehmende"
+        ],
+        "es": [
+          "Formadores expertos y pacientes que imparten sesiones virtuales bien dosificadas con ejemplos reales",
+          "Guías de estudio claras y materiales estructurados que facilitan aplicar lo aprendido al puesto de trabajo",
+          "Acompañamiento atento durante la incorporación y apoyo a candidatos de contratos de aprendizaje"
+        ],
+        "pt": [
+          "Formadores experientes e pacientes que conduzem sessões online bem ritmadas com exemplos práticos",
+          "Guias de estudo claros e materiais estruturados que facilitam a aplicação imediata no trabalho",
+          "Acompanhamento dedicado na integração e apoio aos candidatos a programas de aprendizagem"
+        ],
+        "lt": [
+          "Kvalifikuoti ir kantrūs dėstytojai, vedantys geru tempu suplanuotus nuotolinius užsiėmimus su praktiniais pavyzdžiais",
+          "Aiškūs mokymosi gidai ir struktūruota medžiaga, padedanti žinias iškart pritaikyti darbe",
+          "Palaikantis įvedimo procesas ir konsultantų pagalba pameistrystės kandidatams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mixed course quality reported on certain advanced programmes, with some learners sourcing extra material independently",
+          "Apprenticeship applicants cite generic rejection messages without feedback and mismatches in advertised role requirements",
+          "Low responsiveness to negative public reviews on the qa.com Trustpilot profile"
+        ],
+        "de": [
+          "Gemischte Kursqualität in einzelnen Fortgeschrittenenprogrammen, sodass manche Lernende eigenes Zusatzmaterial nutzen",
+          "Bewerber auf Ausbildungsplätze kritisieren pauschale Absagen ohne Feedback und unklare Stellenanforderungen",
+          "Keine erkennbaren Antworten auf kritische Kundenbewertungen auf dem Trustpilot-Profil qa.com"
+        ],
+        "es": [
+          "Calidad desigual en algunos programas avanzados, donde ciertos alumnos recurren a materiales externos por su cuenta",
+          "Aspirantes a contratos de aprendizaje señalan rechazos genéricos sin explicaciones ni coherencia con los requisitos del puesto",
+          "Falta de respuesta pública a las reseñas negativas en su perfil de Trustpilot"
+        ],
+        "pt": [
+          "Qualidade irregular relatada nalguns programas avançados, levando certos formandos a procurar material adicional por conta própria",
+          "Candidatos a programas de aprendizagem apontam recusas genéricas sem retorno e desfasamento nos requisitos das vagas",
+          "Ausência de resposta pública às críticas negativas no perfil qa.com do Trustpilot"
+        ],
+        "lt": [
+          "Nevienoda kai kurių pažengusiųjų programų kokybė, dėl kurios dalis besimokančiųjų savarankiškai ieško papildomos medžiagos",
+          "Pameistrystės kandidatai mini šabloninius atmetimo laiškus be grįžtamojo ryšio ir neatitikimus tarp darbo aprašymų",
+          "Neatsakoma į neigiamus viešus atsiliepimus qa.com Trustpilot profilyje"
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-knowledge-academy",
+    "name": "The Knowledge Academy",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK",
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2009,
+    "foundedLabel": "2009",
+    "website": "https://www.theknowledgeacademy.com/",
+    "address": "Reflex, Cain Road, Bracknell, Berkshire, RG12 1HL, United Kingdom",
+    "phone": "+44 1344 203999",
+    "phoneNote": {
+      "en": "UK Bracknell office +44 1344 203999; dedicated Ireland line +353 1 233 8944.",
+      "de": "Britische Zentrale in Bracknell unter +44 1344 203999; irische Direktwahl +353 1 233 8944.",
+      "es": "Sede británica en Bracknell +44 1344 203999; línea directa en Irlanda +353 1 233 8944.",
+      "pt": "Sede britânica em Bracknell +44 1344 203999; linha direta na Irlanda +353 1 233 8944.",
+      "lt": "JK būstinė Braknelyje +44 1344 203999; atskira Airijos telefono linija +353 1 233 8944."
+    },
+    "certifications": [
+      "PRINCE2 Agile Foundation & Practitioner (v2)",
+      "APMG AgilePM v3",
+      "Scrum Master Certification",
+      "Leading SAFe",
+      "SAFe POPM"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Headline UK list prices run around £2,495, while promotional virtual rates are offered from £1,098 + VAT (AgilePM Foundation), £1,396 + VAT (AgilePM Practitioner), £1,434 + VAT (AgilePM F&P v3), £1,695 (Scrum Master), and £1,995 + VAT (PRINCE2 Agile Foundation v2); 0–30 day cancellations forfeit 100% + VAT and <30 day rescheduling adds a 75% extra charge",
+      "de": "Die regulären britischen Listenpreise liegen um 2.495 GBP, während Aktionspreise für virtuelle Kurse ab 1.098 GBP zzgl. MwSt. (AgilePM Foundation), 1.396 GBP zzgl. MwSt. (AgilePM Practitioner), 1.434 GBP zzgl. MwSt. (AgilePM F&P v3), 1.695 GBP (Scrum Master) und 1.995 GBP zzgl. MwSt. (PRINCE2 Agile Foundation v2) beginnen; Stornierungen 0–30 Tage vor Start kosten 100 % zzgl. MwSt., Umbuchungen unter 30 Tagen zusätzlich 75 %",
+      "es": "Las tarifas oficiales en Reino Unido rondan las 2.495 GBP, aunque suelen publicarse descuentos en formato virtual desde 1.098 GBP + IVA (AgilePM Foundation), 1.396 GBP + IVA (AgilePM Practitioner), 1.434 GBP + IVA (AgilePM F&P v3), 1.695 GBP (Scrum Master) y 1.995 GBP + IVA (PRINCE2 Agile Foundation v2); cancelar entre 0 y 30 días antes supone el 100 % + IVA y reprogramar con menos de 30 días añade un recargo del 75 %",
+      "pt": "Os preços de tabela no Reino Unido rondam as 2.495 GBP, existindo campanhas promocionais em formato virtual desde 1.098 GBP + IVA (AgilePM Foundation), 1.396 GBP + IVA (AgilePM Practitioner), 1.434 GBP + IVA (AgilePM F&P v3), 1.695 GBP (Scrum Master) e 1.995 GBP + IVA (PRINCE2 Agile Foundation v2); cancelamentos entre 0 e 30 dias antes implicam retenção de 100% + IVA e remarcações a menos de 30 dias somam uma taxa adicional de 75%",
+      "lt": "Įprastos JK kainos siekia apie 2 495 GBP, tačiau virtualioms grupėms dažnai taikomos nuolaidos nuo 1 098 GBP + PVM (AgilePM Foundation), 1 396 GBP + PVM (AgilePM Practitioner), 1 434 GBP + PVM (AgilePM F&P v3), 1 695 GBP (Scrum Master) ir 1 995 GBP + PVM (PRINCE2 Agile Foundation v2); atšaukus likus 0–30 dienų taikomas 100 % + PVM mokestis, o perkeliant datą vėliau nei prieš 30 dienų – papildomas 75 % mokestis"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "APMG AgilePM Practitioner Registered status lasts 5 years (Foundation lifetime); PeopleCert PRINCE2 Agile renews every 3 years; SAFe renews annually; internal Scrum Master certificate validity follows course terms",
+      "de": "APMG AgilePM Practitioner Registered gilt 5 Jahre (Foundation lebenslang); PeopleCert PRINCE2 Agile alle 3 Jahre; SAFe jährlich; hauseigene Scrum-Master-Abschlüsse richten sich nach den jeweiligen Prüfungsbedingungen",
+      "es": "El estatus Registered de APMG AgilePM Practitioner dura 5 años (Foundation vitalicio); PeopleCert PRINCE2 Agile se renueva cada 3 años; SAFe anualmente; los certificados propios siguen las condiciones del curso",
+      "pt": "O estatuto Registered da APMG AgilePM Practitioner dura 5 anos (Foundation vitalício); o PeopleCert PRINCE2 Agile renova a cada 3 anos; o SAFe anualmente; os certificados internos seguem os termos do respetivo programa",
+      "lt": "APMG AgilePM Practitioner Registered statusas galioja 5 metus (Foundation – neribotai); PeopleCert PRINCE2 Agile – kas 3 metus; SAFe – kasmet; vidiniai sertifikatai taikomi pagal kurso sąlygas"
+    },
+    "summary": {
+      "en": "High-volume UK and Irish corporate training group running virtual, classroom, and self-paced AgilePM, PRINCE2 Agile, SAFe, and Scrum courses worldwide, widely reviewed on Trustpilot (4.5/5 across 52k+ reviews) alongside recurring complaints over rigid 0–30 day cancellation penalties and post-sale support delays.",
+      "de": "Volumenstarker britischer und irischer Weiterbildungsanbieter für virtuelle, Präsenz- und Selbstlernkurse in AgilePM, PRINCE2 Agile, SAFe und Scrum mit über 52.000 Trustpilot-Bewertungen (4,5/5), aber wiederkehrender Kritik an strengen 0–30-Tage-Stornoklauseln und trägem Kundenservice nach dem Kauf.",
+      "es": "Gran grupo británico e irlandés de formación empresarial con cursos virtuales, presenciales y autoformativos en AgilePM, PRINCE2 Agile, SAFe y Scrum; acumula 4,5/5 en más de 52.000 reseñas de Trustpilot, aunque recibe quejas frecuentes por sus penalizaciones de cancelación entre 0 y 30 días y retrasos en soporte.",
+      "pt": "Grande grupo britânico e irlandês de formação empresarial com cursos virtuais, presenciais e e-learning em AgilePM, PRINCE2 Agile, SAFe e Scrum; regista 4,5/5 em mais de 52.000 avaliações no Trustpilot, mas enfrenta queixas recorrentes pelas penalizações severas de cancelamento entre 0 e 30 dias e atrasos no apoio pós-venda.",
+      "lt": "Didelio masto JK ir Airijos mokymų grupė, rengianti virtualius, auditorinius ir savarankiškus AgilePM, PRINCE2 Agile, SAFe ir Scrum kursus; turi 4,5/5 iš daugiau nei 52 tūkst. Trustpilot vertinimų, tačiau sulaukia nuolatinių skundų dėl griežtų 0–30 d. atšaukimo baudų ir vėluojančio aptarnavimo po pirkimo."
+    },
+    "highlights": {
+      "en": [
+        "Very frequent UK and Dublin dates across classroom, live virtual, and 90-day self-paced e-learning formats",
+        "Holds 4.5/5 across 52,467 Trustpilot reviews alongside a lower 3.7/5 Google Maps score (356 reviews) in Bracknell",
+        "Strict written contract terms charge 100% + VAT for 0–30 day cancellations, 75% extra for <30 day rescheduling, and £299 for missed exams"
+      ],
+      "de": [
+        "Sehr häufige Kurstermine in Großbritannien und Dublin im Präsenz-, Live-Online- und 90-Tage-E-Learning-Format",
+        "4,5/5 bei 52.467 Trustpilot-Bewertungen stehen einer niedrigeren Google-Maps-Wertung von 3,7/5 (356 Rezensionen) in Bracknell gegenüber",
+        "Strenge Vertragsbedingungen berechnen 100 % zzgl. MwSt. bei Storno binnen 0–30 Tagen, 75 % Aufschlag bei Umbuchung unter 30 Tagen und 299 GBP bei verpasster Prüfung"
+      ],
+      "es": [
+        "Calendario muy frecuente en Reino Unido y Dublín en formato presencial, virtual en directo y e-learning de 90 días",
+        "Obtuvo 4,5/5 en 52.467 opiniones de Trustpilot frente a una nota inferior de 3,7/5 (356 reseñas) en Google Maps Bracknell",
+        "Sus condiciones imponen el 100 % + IVA al cancelar con 0–30 días, un 75 % adicional al reprogramar con <30 días y 299 GBP por examen perdido"
+      ],
+      "pt": [
+        "Elevada cadência de datas no Reino Unido e em Dublin nas modalidades presencial, virtual em direto e e-learning de 90 dias",
+        "Regista 4,5/5 em 52.467 avaliações no Trustpilot, em contraste com 3,7/5 no Google Maps (356 avaliações) na sede de Bracknell",
+        "As cláusulas contratuais cobram 100% + IVA em cancelamentos com 0–30 dias, 75% adicionais em remarcações a <30 dias e 299 GBP por exame falhado"
+      ],
+      "lt": [
+        "Labai dažnos datos JK miestuose ir Dubline – auditoriniu, tiesioginiu nuotoliniu ir 90 dienų savarankišku formatu",
+        "Turi 4,5/5 iš 52 467 Trustpilot įvertinimų, tačiau Braknelio Google Maps profilyje vertinimas žemesnis – 3,7/5 (356 atsiliepimai)",
+        "Griežtos sutarties sąlygos: 100 % + PVM bauda atšaukus likus 0–30 d., +75 % mokestis perkeliant datą likus <30 d. ir 299 GBP už praleistą egzaminą"
+      ]
+    },
+    "bestFor": {
+      "en": "Corporate buyers with confirmed attendee dates who negotiate discounts and read the cancellation, FlexiPass expiry, and 30-day exam booking rules carefully before payment.",
+      "de": "Unternehmenskunden mit feststehenden Teilnehmerterminen, die Rabatte verhandeln und Storno-, FlexiPass- sowie die 30-Tage-Prüfungsfristen vor Zahlung genau prüfen.",
+      "es": "Empresas con fechas cerradas que negocian precios con descuento y revisan de antemano las cláusulas de cancelación, caducidad de bonos y reserva de examen en 30 días.",
+      "pt": "Organizações com datas confirmadas que negoceiam tarifas promocionais e verificam previamente as regras de cancelamento, validade dos passes e marcação de exame em 30 dias.",
+      "lt": "Įmonėms su tvirtomis dalyvių datomis, kurios derasi dėl nuolaidų ir prieš apmokėdamos atidžiai įvertina atšaukimo, FlexiPass galiojimo ir 30 dienų egzamino registracijos sąlygas."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/theknowledgeacademy.com",
+        "score": 4.5,
+        "count": 52467,
+        "status": "active",
+        "note": {
+          "en": "Paid Trustpilot profile (52,467 reviews, replying to 23% of negative reviews); Trustpilot also notes no recent history of asking for reviews.",
+          "de": "Kostenpflichtiges Trustpilot-Profil (52.467 Bewertungen, 23 % der negativen beantwortet); Trustpilot vermerkt zugleich keine jüngsten Bewertungseinladungen.",
+          "es": "Perfil de pago en Trustpilot (52.467 reseñas, 23 % de negativas respondidas); la plataforma indica también que no ha enviado invitaciones recientes.",
+          "pt": "Perfil pago no Trustpilot (52.467 avaliações, resposta a 23% das negativas); a plataforma nota ainda ausência de convites recentes.",
+          "lt": "Mokamas Trustpilot profilis (52 467 atsiliepimai, atsakyta į 23 % neigiamų); taip pat pažymima, kad pastaruoju metu nebuvo siunčiami kvietimai vertinti."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=The+Knowledge+Academy+Reflex+Cain+Road+Bracknell+reviews",
+        "score": 3.7,
+        "count": 356,
+        "note": {
+          "en": "Bracknell UK headquarters shows 3.7/5 across 356 Google Maps reviews.",
+          "de": "Die britische Zentrale in Bracknell erreicht 3,7/5 bei 356 Google-Maps-Bewertungen.",
+          "es": "La sede central en Bracknell muestra 3,7/5 en 356 reseñas de Google Maps.",
+          "pt": "A sede em Bracknell apresenta 3,7/5 em 356 avaliações no Google Maps.",
+          "lt": "Braknelio būstinėje Google Maps įvertinimas yra 3,7/5 iš 356 atsiliepimų."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Knowledgeable, patient instructors and invigilators explaining exam topics clearly with practical examples",
+          "Smooth exam logistics and joining instructions when sessions run as scheduled",
+          "Wide selection of UK/IE cities, dates, and delivery formats for common credentials"
+        ],
+        "de": [
+          "Kompetente, geduldige Trainer und Prüfungsaufsichten mit verständlichen Praxisbeispielen",
+          "Reibungsloser Prüfungsablauf und klare Einwahldaten bei plangemäßer Durchführung",
+          "Große Auswahl an Städten, Terminen und Formaten für gängige Zertifikate"
+        ],
+        "es": [
+          "Formadores y supervisores amables y solventes que aclaran los temarios con ejemplos prácticos",
+          "Logística de examen clara y fluida cuando los cursos se celebran según lo previsto",
+          "Amplia variedad de ciudades, fechas y formatos en Reino Unido e Irlanda"
+        ],
+        "pt": [
+          "Formadores e vigilantes de exame conhecedores e pacientes que ilustram os temas com casos práticos",
+          "Logística de exame fluida e instruções claras quando as turmas decorrem conforme previsto",
+          "Grande oferta de cidades, datas e modalidades de ensino no Reino Unido e na Irlanda"
+        ],
+        "lt": [
+          "Patyrę, kantrūs dėstytojai ir egzaminų prižiūrėtojai, aiškiai perteikiantys medžiagą su praktiniais pavyzdžiais",
+          "Sklandi egzaminų eiga ir aiškios prisijungimo instrukcijos, kai mokymai vyksta pagal grafiką",
+          "Platus miestų, datų ir mokymosi formatų pasirinkimas JK ir Airijoje"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Strict 0–30 day cancellation (100% + VAT fee) and <30 day rescheduling (75% surcharge) terms plus £299 missed-exam penalties",
+          "Aggressive outbound sales tactics and pressure to buy non-refundable FlexiPass or multi-course packages",
+          "Slow post-sale customer support, missing exam vouchers, and limited refunds after e-learning access starts"
+        ],
+        "de": [
+          "Strenge Stornoregel (100 % zzgl. MwSt. bei 0–30 Tagen), 75 % Umbuchungsgebühr unter 30 Tagen und 299 GBP Strafe bei verpasster Prüfung",
+          "Aufdringliche Kaltakquise im Vertrieb und Druck hin zu nicht erstattungsfähigen FlexiPass- oder Paketkäufen",
+          "Träger Support nach Vertragsabschluss, verzögerte Prüfungsgutscheine und faktischer Ausschluss von Erstattungen ab E-Learning-Freischaltung"
+        ],
+        "es": [
+          "Política rígida de cancelación entre 0 y 30 días (100 % + IVA) y recargo del 75 % al cambiar fecha con menos de 30 días, además de 299 GBP por examen no realizado",
+          "Tácticas comerciales agresivas tras pedir presupuesto y venta insistente de bonos FlexiPass no reembolsables",
+          "Demoras en atención postventa, retrasos al emitir códigos de examen y falta de seguimiento tras finalizar el curso"
+        ],
+        "pt": [
+          "Política rígida de cancelamento a 0–30 dias (100% + IVA) e taxa extra de 75% para remarcar a menos de 30 dias, além de 299 GBP por falta a exame",
+          "Abordagens comerciais insistentes após pedido de orçamento e venda de passes FlexiPass não reembolsáveis",
+          "Demoras no apoio pós-venda, atrasos no envio de vouchers de exame e ausência de reembolso após ativação do e-learning"
+        ],
+        "lt": [
+          "Griežta 0–30 d. atšaukimo politika (100 % + PVM mokestis), +75 % priemoka perkeliant datą likus <30 d. ir 299 GBP už praleistą egzaminą",
+          "Agresyvi pardavimų komunikacija ir spaudimas pirkti negrąžinamus FlexiPass ar kursų paketus",
+          "Lėtas klientų aptarnavimas po apmokėjimo, vėluojantys egzaminų kuponai ir sunkiai atgaunamos lėšos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "skillnet-ireland",
+    "name": "Skillnet Ireland",
+    "providerType": "trainer",
+    "flagship": true,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1999,
+    "foundedLabel": "1999",
+    "website": "https://www.skillnetireland.ie/",
+    "address": "5th Floor, Q House, Furze Road, Sandyford, Dublin 18, D18 E268, Ireland",
+    "phone": "+353 1 207 9630",
+    "phoneNote": null,
+    "certifications": [
+      "Scrum.org PSM I (via Business Networks)",
+      "ISTQB Agile Tester (via Business Networks)",
+      "Agile Project Management",
+      "DevOps & Digital Leadership Micro-credentials"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "National Training Fund co-funding across 68 Skillnet Business Networks typically cuts commercial course fees by ~25–30% for Republic of Ireland private-sector businesses and sole traders (plus SME Upskill grants); FREE (€0) Skills Connect reskilling and work placements for eligible unemployed jobseekers",
+      "de": "Kofinanzierung aus dem National Training Fund über 68 Skillnet Business Networks senkt Kursgebühren für private Unternehmen und Einzelunternehmer in Irland meist um ca. 25–30 % (zuzüglich KMU-Zuschüssen); für berechtigte Arbeitsuchende ist das Reskilling-Programm Skills Connect samt Praktikum kostenlos (0 EUR)",
+      "es": "La cofinanciación del National Training Fund a través de 68 Skillnet Business Networks reduce normalmente entre un 25 y un 30 % las tarifas para empresas privadas y autónomos con sede en Irlanda; para demandantes de empleo elegibles, el programa Skills Connect es gratuito (0 EUR)",
+      "pt": "O cofinanciamento do National Training Fund através de 68 Skillnet Business Networks reduz habitualmente em cerca de 25–30% as propinas de formação para empresas privadas e trabalhadores independentes na República da Irlanda; o programa Skills Connect é gratuito (0 EUR) para desempregados elegíveis",
+      "lt": "Nacionalinio mokymų fondo (National Training Fund) bendras finansavimas per 68 Skillnet verslo tinklus Airijos privataus sektoriaus įmonėms ir savarankiškai dirbantiesiems kainą paprastai sumažina apie 25–30 %; darbo ieškantiems asmenims programa Skills Connect ir praktika yra nemokamos (0 EUR)"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "National Training Fund (DFHERIS)",
+      "Skillnet Business Networks Employer Co-Funding",
+      "Skills Connect (Free Jobseeker Reskilling)",
+      "European Social Fund Plus (ESF+) Co-Funding"
+    ],
+    "renewalType": "depends",
+    "renewalDisplay": {
+      "en": "Depends on the partner accreditation delivered through each Skillnet Business Network (Scrum.org lifetime; PMI 3 years; PeopleCert 3 years)",
+      "de": "Hängt vom jeweiligen Zertifikat ab, das das ausführende Skillnet-Netzwerk anbietet (Scrum.org lebenslang; PMI 3 Jahre; PeopleCert 3 Jahre)",
+      "es": "Depende de la acreditación impartida en cada Skillnet Business Network (Scrum.org vitalicia; PMI 3 años; PeopleCert 3 años)",
+      "pt": "Depende da certificação ministrada por cada Skillnet Business Network (Scrum.org vitalícia; PMI 3 anos; PeopleCert 3 anos)",
+      "lt": "Priklauso nuo konkretaus Skillnet tinklo vykdomos sertifikacijos (Scrum.org galioja visą gyvenimą; PMI – 3 metus; PeopleCert – 3 metus)"
+    },
+    "summary": {
+      "en": "National workforce development agency of Ireland funded via the National Training Fund through DFHERIS, operating 68 enterprise-led Skillnet Business Networks delivering subsidised Agile/Scrum training for private firms (~25–30% discount) and free Skills Connect reskilling for jobseekers.",
+      "de": "Nationale irische Agentur für betriebliche Weiterbildung, finanziert über den National Training Fund des Ministeriums DFHERIS; koordiniert 68 Branchen- und Regionalnetzwerke für geförderte Agile- und Scrum-Kurse (ca. 25–30 % Nachlass) sowie kostenlose Skills-Connect-Programme für Arbeitsuchende.",
+      "es": "Agencia nacional irlandesa de formación laboral financiada por el National Training Fund a través de DFHERIS; coordina 68 redes empresariales Skillnet con cursos subvencionados de Agile y Scrum (~25–30 % de descuento) y reciclaje gratuito Skills Connect para personas desempleadas.",
+      "pt": "Agência nacional irlandesa de desenvolvimento de competências financiada pelo National Training Fund via DFHERIS, que gere 68 redes empresariais Skillnet com formação subsidiada em Agile e Scrum (~25–30% de desconto) e o programa gratuito Skills Connect para desempregados.",
+      "lt": "Nacionalinė Airijos darbo jėgos ugdymo agentūra, finansuojama iš Nacionalinio mokymų fondo per DFHERIS; koordinuoja 68 verslo tinklus, siūlančius subsidijuotus Agile bei Scrum mokymus privatiems darbdaviams (~25–30 % nuolaida) ir nemokamą Skills Connect perkvalifikavimą bedarbiams."
+    },
+    "highlights": {
+      "en": [
+        "Typical 25–30% state cost-sharing subsidy for Republic of Ireland private companies and sole traders (91% SMEs served)",
+        "Skills Connect provides 100% free upskilling and workplace placements for eligible unemployed applicants",
+        "Strict statutory eligibility: public-sector organisations, registered charities, not-for-profits, and overseas firms do not qualify"
+      ],
+      "de": [
+        "Typischerweise 25–30 % staatlicher Zuschuss für private Unternehmen und Selbstständige in der Republik Irland (91 % KMU-Anteil)",
+        "Skills Connect bietet berechtigten Arbeitsuchenden vollständig kostenlose Weiterbildungen samt Betriebspraktikum",
+        "Klare Ausschlusskriterien: Öffentlicher Dienst, Wohltätigkeitsorganisationen, Non-Profits und ausländische Betriebe sind nicht förderfähig"
+      ],
+      "es": [
+        "Cofinanciación estatal habitual del 25–30 % para empresas privadas y autónomos en la República de Irlanda (91 % pymes)",
+        "Skills Connect ofrece formación 100 % gratuita y prácticas laborales para personas desempleadas elegibles",
+        "Exclusiones legales estrictas: quedan fuera el sector público, ONG y empresas ubicadas fuera de Irlanda"
+      ],
+      "pt": [
+        "Cofinanciamento público habitual de 25–30% para empresas privadas e profissionais independentes na República da Irlanda (91% PME)",
+        "O Skills Connect garante qualificação 100% gratuita e estágios empresariais a desempregados elegíveis",
+        "Critérios legais estritos: setor público, instituições de solidariedade, entidades sem fins lucrativos e empresas estrangeiras não são elegíveis"
+      ],
+      "lt": [
+        "Įprasta 25–30 % valstybinė subsidija Airijos Respublikos privačioms įmonėms ir savarankiškai dirbantiesiems (91 % sudaro MVĮ)",
+        "Skills Connect siūlo 100 % nemokamus perkvalifikavimo kursus ir darbo praktiką atitinkantiems bedarbiams",
+        "Griežti reikalavimai: viešasis sektorius, labdaros organizacijos, NVO ir užsienio įmonės negali naudotis parama"
+      ]
+    },
+    "bestFor": {
+      "en": "Republic of Ireland private employers, SMEs, and jobseekers seeking state-subsidised Agile, Scrum, and digital transformation training via sector or regional networks.",
+      "de": "Private Arbeitgeber, KMU und Arbeitsuchende in Irland, die staatlich geförderte Agile-, Scrum- und Digitalkurse über Branchen- oder Regionalnetzwerke suchen.",
+      "es": "Pymes, empresas privadas y demandantes de empleo en Irlanda que desean acceder a formación subvencionada en Agile, Scrum y transformación digital mediante redes sectoriales o regionales.",
+      "pt": "PME, empresas privadas e desempregados na Irlanda que procuram formação subsidiada pelo Estado em Agile, Scrum e competências digitais através de redes setoriais ou regionais.",
+      "lt": "Airijos Respublikos privačioms įmonėms, MVĮ ir darbo ieškantiems asmenims, siekiantiems valstybės remiamų Agile, Scrum ir skaitmeninių įgūdžių mokymų per regioninius tinklus."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Skillnet+Ireland+Q+House+Sandyford+Dublin+reviews",
+        "score": 5.0,
+        "count": 3,
+        "note": {
+          "en": "No Trustpilot profile exists for this statutory funding agency; Google Maps lists 5.0/5 across 3 reviews at Sandyford HQ, while learner feedback is captured via DFHERIS evaluation surveys across the 68 networks.",
+          "de": "Für die Förderagentur gibt es kein Trustpilot-Profil; Google Maps zeigt 5,0/5 bei 3 Bewertungen am Sitz in Sandyford, während Qualitätsdaten über DFHERIS-Teilnehmerbefragungen der 68 Netzwerke erhoben werden.",
+          "es": "No existe perfil en Trustpilot para esta agencia pública; Google Maps registra 5,0/5 en 3 reseñas en su sede de Sandyford y las evaluaciones se recogen mediante encuestas oficiales en las 68 redes.",
+          "pt": "Não existe perfil no Trustpilot para esta agência pública; o Google Maps mostra 5,0/5 em 3 avaliações na sede em Sandyford e o retorno dos formandos é avaliado nos inquéritos oficiais das 68 redes.",
+          "lt": "Ši valstybinė agentūra Trustpilot profilio neturi; Google Maps nurodomas 5,0/5 įvertinimas iš 3 atsiliepimų Sandifordo būstinėje, o kokybė vertinama DFHERIS apklausose."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Meaningful fee reductions (~25–30%) enabling SMEs to access specialist Agile and technical certification",
+          "Free Skills Connect pathways combining accredited study with real employer work placements",
+          "Enterprise-driven course design shaped directly by Irish regional and sector member companies"
+        ],
+        "de": [
+          "Spürbare Gebührenentlastung (ca. 25–30 %), die KMU den Zugang zu spezialisierten Agile- und Tech-Zertifikaten ermöglicht",
+          "Kostenlose Skills-Connect-Programme verbinden anerkannte Abschlüsse mit bezahlten oder betreuten Praxisphasen",
+          "Bedarfsorientierte Kursgestaltung direkt durch irische Mitgliedsunternehmen in den Regionen und Branchen"
+        ],
+        "es": [
+          "Reducción real de costes (~25–30 %) que permite a las pymes acceder a certificaciones Agile y técnicas",
+          "Itinerarios gratuitos de Skills Connect que combinan formación acreditada y experiencia práctica en empresas",
+          "Contenidos diseñados junto a las empresas miembro según la demanda regional y sectorial de Irlanda"
+        ],
+        "pt": [
+          "Redução significativa de custos (~25–30%) que abre o acesso das PME a certificações Agile e tecnológicas",
+          "Percursos gratuitos Skills Connect que juntam formação acreditada e estágios em empresas reais",
+          "Programas desenhados com as empresas associadas para responder às carências regionais e setoriais"
+        ],
+        "lt": [
+          "Reikšminga kainos lengvata (~25–30 %), leidžianti MVĮ pasiekti specializuotus Agile ir technologijų mokymus",
+          "Nemokamos Skills Connect programos su akredituotais kursais ir realia praktika įmonėse",
+          "Mokymų turinys kuriamas tiesiogiai pagal Airijos įmonių poreikius regioniniuose tinkluose"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public-sector bodies, charities, non-profits, and overseas employers are ineligible for Skillnet fee subsidies",
+          "Course schedules depend on individual network funding cycles rather than a single nationwide Scrum timetable",
+          "Mandatory trainee registration and employment-status verification add administrative steps before enrolment"
+        ],
+        "de": [
+          "Öffentliche Einrichtungen, gemeinnützige Verbände und Unternehmen außerhalb Irlands erhalten keine Förderung",
+          "Kurstermine hängen von den Förderzyklen einzelner Netzwerke statt von einem zentralen festen Kalender ab",
+          "Verpflichtende Teilnehmerregistrierung und Nachweis des Beschäftigungsstatus verursachen Vorlauf vor Kursbeginn"
+        ],
+        "es": [
+          "Las entidades públicas, organizaciones benéficas y empresas extranjeras no pueden acceder a las subvenciones",
+          "Las fechas dependen de los ciclos de cada red sectorial o regional y no de un calendario único continuo",
+          "La verificación obligatoria de datos y situación laboral añade trámites previos a la matrícula"
+        ],
+        "pt": [
+          "Entidades públicas, instituições sem fins lucrativos e empresas estrangeiras não são elegíveis para subsídios",
+          "A disponibilidade de datas depende dos ciclos de cada rede e não de um calendário nacional fixo",
+          "O registo obrigatório do formando e a validação da situação laboral acrescentam passos administrativos antes da inscrição"
+        ],
+        "lt": [
+          "Viešojo sektoriaus institucijos, labdaros organizacijos ir užsienio įmonės negali gauti subsidijų",
+          "Kursų datos priklauso nuo atskirų tinklų finansavimo ciklų, o ne nuo vieningo nuolatinio tvarkaraščio",
+          "Privaloma dalyvio registracija ir užimtumo statuso patikra prideda papildomų administracinių žingsnių"
+        ]
+      }
+    }
+  },
+  {
+    "id": "learning-tree-uk",
+    "name": "Learning Tree International (UK)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1978,
+    "foundedLabel": "1978 (UK subsidiary; US parent founded 1974)",
+    "website": "https://www.learningtree.co.uk/",
+    "address": "Floor 8, One Canada Square, Canary Wharf, London, E14 5AA, United Kingdom",
+    "phone": "+44 20 7874 5000",
+    "phoneNote": {
+      "en": "London Canary Wharf line +44 20 7874 5000 (UK freephone 0800 282 353); registered UK corporate office at Riverbridge House, Guildford Road, Leatherhead, Surrey, KT22 9AD."
+    },
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance CSPO",
+      "Scrum Alliance CSD",
+      "Leading SAFe",
+      "SAFe Scrum Master",
+      "APMG AgilePM v3",
+      "PRINCE2 Agile",
+      "ICAgile ICP-ACC",
+      "PMI-ACP",
+      "Scrum Essentials"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£690 (Scrum Essentials), £1,090–£1,885 (APMG AgilePM v3), £1,325 (PRINCE2 Agile), £1,345 (CSM / CSPO), £1,360 (Leading SAFe), £1,695 (ICAgile ICP-ACC), and £1,960 (PMI-ACP)"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years; Scaled Agile SAFe annually; PMI-ACP every 3 years; APMG AgilePM Practitioner Registered status every 5 years (ICAgile lifetime)"
+    },
+    "summary": {
+      "en": "UK arm of Learning Tree International operating from Canary Wharf, London and Leatherhead, offering 57 Agile and Scrum courses across Scrum Alliance, SAFe, APMG AgilePM v3, PRINCE2 Agile, ICAgile, and PMI-ACP."
+    },
+    "highlights": {
+      "en": [
+        "Extensive 57-course UK Agile and Scrum catalogue spanning Scrum Alliance, SAFe 6.0, ICAgile, APMG, and PeopleCert",
+        "Dedicated Canary Wharf London training centre plus live virtual and on-demand delivery",
+        "Long-standing UK corporate presence incorporated in 1978 serving enterprise and government buyers"
+      ]
+    },
+    "bestFor": {
+      "en": "UK corporate teams needing a single enterprise vendor across Scrum Alliance, SAFe, PRINCE2 Agile, and technical DevOps tracks."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/learningtree.co.uk",
+        "score": 3.2,
+        "count": 1,
+        "status": "warning",
+        "note": {
+          "en": "Unclaimed Trustpilot UK profile with 1 review (3.2/5); global learningtree.com profile also shows only 2 unclaimed reviews (3.4/5)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Learning+Tree+International+One+Canada+Square+London+reviews",
+        "score": 4.4,
+        "count": 14,
+        "note": {
+          "en": "London Canary Wharf Google Maps listing averages 4.4/5 across 14 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Canary Wharf classroom facilities and wide multi-vendor Agile curriculum",
+          "Experienced practitioner instructors used across enterprise IT teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Premium public course pricing (£1,325–£1,960+) compared with UK specialist Scrum boutiques",
+          "Very thin verified public review footprint in the UK (1 unclaimed Trustpilot review and 14 Google reviews)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "firebrand-training",
+    "name": "Firebrand Training",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2001,
+    "foundedLabel": "2001",
+    "website": "https://firebrand.training/uk",
+    "address": "BPP House, Aldine Place, 142-144 Uxbridge Road, London, W12 8AA, United Kingdom",
+    "phone": "+44 20 7907 1120",
+    "phoneNote": {
+      "en": "Central UK sales helpline +44 20 7907 1120; London training delivery also listed at BPP University, 1 Portsoken Street, London, E1 8BT."
+    },
+    "certifications": [
+      "Scrum.org PSM I",
+      "Scrum.org PSPO I & II",
+      "Scrum Alliance CSM",
+      "APMG AgilePM v3"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Quote-based pricing per accelerated classroom, residential, or live online cohort (exam fees and 12-month free Certification Guarantee retake tuition included); UK digital apprenticeships funded via Apprenticeship Levy"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "UK Apprenticeship Levy"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM and PSPO hold lifetime validity; Scrum Alliance CSM renews every 2 years; APMG AgilePM Practitioner Registered status every 5 years"
+    },
+    "summary": {
+      "en": "BPP-owned UK accelerated IT bootcamp and apprenticeship provider delivering intensive extended-hour Scrum.org PSM/PSPO, CSM, and APMG AgilePM v3 training backed by a 12-month free Certification Guarantee retake policy."
+    },
+    "highlights": {
+      "en": [
+        "Accelerated Lecture | Lab | Review format compressing certification and on-site exam sittings into fewer working days",
+        "12-month Certification Guarantee allows free class resits on failed exams (exam fees and accommodation excluded)",
+        "Strong public review volume on Trustpilot (4.5/5 across 2,504 reviews) alongside UK apprenticeship delivery"
+      ]
+    },
+    "bestFor": {
+      "en": "Professionals and UK employers wanting intensive, distraction-free sprint-pace certification or Levy-funded IT apprenticeships."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/firebrand.training",
+        "score": 4.5,
+        "count": 2504,
+        "status": "active",
+        "note": {
+          "en": "Paid Trustpilot subscription (2,504 reviews; TrustScore 4.5, display rating 4.4) inviting all customers to review."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Firebrand+Training+1+Portsoken+Street+London+reviews",
+        "score": 4.0,
+        "count": 81,
+        "note": {
+          "en": "London Portsoken Street training hub holds 4.0/5 across 81 Google Maps reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Intensive fast-track pacing and engaging trainers delivering high first-time exam pass confidence",
+          "Included exam sittings and 12-month Certification Guarantee tuition cover"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No flat transparent public pricing published on UK Scrum and AgilePM course pages",
+          "Long intensive study days can feel rushed without prior prep, and some apprenticeship learners cite slow tutor allocation or admin confusion"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ilx-group",
+    "name": "ILX Group",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK",
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1988,
+    "foundedLabel": "1988",
+    "website": "https://www.ilxgroup.com/uk",
+    "address": "3rd Floor, 86-90 Paul Street, London, EC2A 4NE, United Kingdom",
+    "phone": "+44 1270 611 600",
+    "phoneNote": {
+      "en": "Corporate head office switchboard +44 1270 611 600; Bracknell operations office (The Lightbox, Willoughby Road, RG12 8FB) +44 118 321 5090."
+    },
+    "certifications": [
+      "Agile Business Consortium Scrum Master",
+      "APMG AgilePM v3",
+      "PRINCE2 Agile",
+      "Agile Scrum Master (ASM)",
+      "AgileBA",
+      "AgileDS"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "From £610 (Agile Scrum Master) and £670 (Agile Business Consortium Scrum Master) to £1,135 (AgilePM v3 F&P) and £2,155 (PRINCE2 Agile F&P); virtual transfers 4+ weeks prior incur a £125 fee and issued e-learning licences are non-refundable"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "APMG AgilePM Practitioner status lasts 5 years (Foundation lifetime); PeopleCert PRINCE2 Agile renews every 3 years"
+    },
+    "summary": {
+      "en": "Established UK project and Agile certification provider operating since 1988, delivering e-learning, virtual classroom, and white-labelled partner training across APMG AgilePM v3, PRINCE2 Agile, AgileBA, and Scrum Master tracks."
+    },
+    "highlights": {
+      "en": [
+        "Broad APMG and PeopleCert Agile portfolio from £610 e-learning tiers through £2,155 PRINCE2 Agile combinations",
+        "Major UK accredited training partner also powering Agile qualifications for partner providers like Reed Learning",
+        "High negative-review engagement (100% reply rate within 1 week) on Trustpilot (4.5/5 across 198 reviews)"
+      ]
+    },
+    "bestFor": {
+      "en": "Project managers and UK corporate buyers wanting self-paced or virtual APMG AgilePM, AgileBA, and PRINCE2 Agile certification."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/ilxgroup.com",
+        "score": 4.5,
+        "count": 198,
+        "status": "active",
+        "note": {
+          "en": "Paid Trustpilot profile (198 reviews; TrustScore 4.5, display rating 4.4), replying to 100% of negative reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=ILX+Group+Paul+Street+London+reviews",
+        "score": 2.0,
+        "count": 15,
+        "note": {
+          "en": "London Paul Street registered address lists 2.0/5 across 15 Google reviews, whereas Bracknell operational hub holds 5.0/5 across 3 reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Prompt customer care resolving accidental course bookings and invoice setup smoothly",
+          "Clear explanation of complex project frameworks during live instructor-led coaching"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Mock exam practice questions reported to differ noticeably from real exams alongside dry digital slide decks",
+          "No refunds once e-learning licences are issued and £125 fee for virtual workshop date transfers; low 2.0/5 London Google Maps rating"
+        ]
+      }
+    }
+  },
+  {
+    "id": "good-e-learning",
+    "name": "Good e-Learning",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2012,
+    "foundedLabel": "2012 (acquired 2023 by Omniplex Learning)",
+    "website": "https://goodelearning.com/",
+    "address": "Third Floor, 45 Grosvenor Road, St Albans, Hertfordshire, AL1 3AW, United Kingdom",
+    "phone": "+44 800 085 0550",
+    "phoneNote": {
+      "en": "UK freephone +44 800 085 0550; operated by Omniplex (Group) Ltd (company no. 02584418) after the predecessor entity entered administration in December 2022."
+    },
+    "certifications": [
+      "PRINCE2 Agile Foundation & Practitioner (v2)",
+      "APMG AgileBA",
+      "APMG AgilePgM Foundation"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Global checkout displays USD rates ($2,357 ex VAT for self-paced PRINCE2 Agile F&P with 12-month access, official eBook, and exam vouchers; 30% launch promos common), with UK GBP corporate quotes on request and free course trial previews"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PeopleCert PRINCE2 Agile renews every 3 years; APMG AgilePgM Foundation lifetime (AgileBA follows APMG Foundation lifetime / Practitioner 5-year Registered status)"
+    },
+    "summary": {
+      "en": "St Albans-based self-paced e-learning specialist owned by Omniplex Learning (following a December 2022 administration), offering modular 12-month PeopleCert PRINCE2 Agile v2, AgileBA, and AgilePgM courses with included exam vouchers."
+    },
+    "highlights": {
+      "en": [
+        "Short bite-sized self-paced modules with quizzes, 12-month portal access, and included certification exam vouchers",
+        "Supports corporate LMS dashboards and multi-seat quotes alongside free trial lessons before purchase",
+        "Recovered post-2023 Omniplex Learning acquisition after the predecessor company's December 2022 shutdown"
+      ]
+    },
+    "bestFor": {
+      "en": "Self-paced learners pursuing PRINCE2 Agile v2, AgileBA, or AgilePgM who prefer mobile-ready video micro-lessons over live classrooms."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.goodelearning.com",
+        "score": 4.5,
+        "count": 443,
+        "status": "warning",
+        "note": {
+          "en": "Trustpilot flags 'No recent history of asking for reviews' across 443 reviews; profile discloses the Dec 2022 administration and early 2023 Omniplex Learning takeover."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Good+e-Learning+St+Albans+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Reviews are concentrated on Trustpilot (4.5/5, 443 reviews) and Findcourses UK (4.6/5, 9 reviews); no active St Albans Google rating surfaced."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Short 1–2 minute video units, progress quizzes, and official exam simulators making complex frameworks accessible",
+          "Included exam vouchers, official handbooks, and mobile-compatible 12-month study access"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Temporary support outage and delayed responses occurred during the Dec 2022–April 2023 administration transition",
+          "Background music on older recorded lectures and geo-billed USD checkout defaults frustrate some UK self-funded buyers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "thescrummaster-co-uk",
+    "name": "TheScrumMaster.co.uk",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK",
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2008,
+    "foundedLabel": "2008 (No Limits Media Solutions Ltd)",
+    "website": "https://www.thescrummaster.co.uk/",
+    "address": "18 Pinewood Close, St Albans, Hertfordshire, AL4 0DS, United Kingdom",
+    "phone": "+44 7547 341 301",
+    "phoneNote": {
+      "en": "UK telephone +44 7547 341 301 (email support preferred); sister entity TheScrumMaster.co.uk Ltd is registered at Lytchett House, 13 Freeland Park, Poole, Dorset, BH16 6FA."
+    },
+    "certifications": [
+      "Scrum.org PSM I/II/A",
+      "Scrum.org PSPO I/II/A",
+      "Scrum.org PAL-E & PAL-EBM",
+      "Scrum.org PSK & PSU",
+      "Scrum.org SPS (Nexus)",
+      "Scrum Alliance CSM & CSPO",
+      "ICAgile ICP & ICP-ACC",
+      "Kanban University KMP",
+      "Leading SAFe",
+      "APMG AgilePM Foundation"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "£795 + VAT for 2-day live virtual Scrum Alliance CSM and ICAgile Product Management cohorts; full Scrum.org live/self-paced portfolio priced per cohort; FREE Ultimate Scrum & Agile eLearning courses plus free practice exams"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org and ICAgile credentials are lifetime; Scrum Alliance CSM/CSPO renew every 2 years; Scaled Agile SAFe renews annually"
+    },
+    "summary": {
+      "en": "Specialist UK Scrum.org Professional Scrum Trainer practice led by Simon Kneafsey (operated via No Limits Media Solutions Ltd and TheScrumMaster.co.uk Ltd), offering the full Scrum.org, CSM, ICAgile, and Kanban catalogue alongside extensive free practice exams."
+    },
+    "highlights": {
+      "en": [
+        "One of few UK trainers accredited across the full Scrum.org suite plus Scrum Alliance, ICAgile, SAFe, and Kanban University",
+        "Generous free library: free Scrum/Agile video courses and free practice assessments used by 2M+ learners",
+        "Top learner satisfaction (4.9/5 headline score across 563 Trustpilot reviews plus 950+ LinkedIn recommendations)"
+      ]
+    },
+    "bestFor": {
+      "en": "Practitioners preparing for Scrum.org PSM I/II, PSPO, or PAL assessments who want specialist coaching and free practice exams."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/thescrummaster.co.uk",
+        "score": 4.9,
+        "count": 563,
+        "status": "warning",
+        "note": {
+          "en": "Displays 4.9/5 Excellent (TrustScore 5) across 563 reviews with Poole BH16 6FA address; Trustpilot notes no recent history of asking for reviews."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=TheScrumMaster.co.uk+Simon+Kneafsey+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Feedback is primarily documented on Trustpilot (4.9/5, 563 reviews), LinkedIn (950+ recommendations), and Reviews.io (5.0/5, 2 reviews)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Highly interactive exercises and real-world Scrum insights keeping 2-day live courses engaging",
+          "Up-to-date free PSM/PSPO/CSM practice exams credited by delegates with high first-attempt pass scores"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Support queries route primarily by email rather than a dedicated corporate call desk",
+          "UK public pricing varies across individual cohort listings rather than a single flat rate card"
+        ]
+      }
+    }
+  },
+  {
+    "id": "knowledge-train",
+    "name": "Knowledge Train",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK",
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2005,
+    "foundedLabel": "2005",
+    "website": "https://www.knowledgetrain.co.uk/",
+    "address": "20 Old Bailey, London, EC4M 7AN, United Kingdom",
+    "phone": "+44 20 7148 5985",
+    "phoneNote": null,
+    "certifications": [
+      "Scrum Alliance CSM & CSPO",
+      "Scrum.org PSM & PSPO",
+      "APMG Scrum Essentials / Master",
+      "APMG AgilePM v3",
+      "PRINCE2 Agile",
+      "APMG AgileBA",
+      "PMI-ACP",
+      "Kanban"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£499 (self-paced Scrum Essentials incl. exam); £699 promotional / £1,299 list (2-day live online CSM or CSPO incl. exam); APMG AgilePM v3 from £799 self-paced or £1,299–£2,099 live virtual"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum Alliance renews every 2 years; Scrum.org lifetime; PeopleCert PRINCE2 Agile every 3 years; APMG AgilePM/AgileBA Practitioner Registered status every 5 years"
+    },
+    "summary": {
+      "en": "Central London project and Agile training specialist founded in 2005 by Simon Buehring, delivering Scrum Alliance, Scrum.org, APMG AgilePM v3, AgileBA, and PRINCE2 Agile courses from 20 Old Bailey with transparent online pricing."
+    },
+    "highlights": {
+      "en": [
+        "Clear role comparison across Scrum.org, Scrum Alliance, APMG Scrum, AgilePM v3, and PRINCE2 Agile with upfront GBP pricing",
+        "Strong London Google Maps rating (4.8/5 across 230 reviews) plus PeopleCert Take2 free resit options on select packages",
+        "Offers both 10-hour self-paced Scrum Essentials (£499) and weekend or weekday live online cohorts"
+      ]
+    },
+    "bestFor": {
+      "en": "UK project managers and aspiring Scrum Masters seeking transparent GBP pricing and clear guidance between Scrum.org, CSM, and AgilePM."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://uk.trustpilot.com/review/knowledgetrain.co.uk",
+        "score": 4.5,
+        "count": 31,
+        "status": "warning",
+        "note": {
+          "en": "Displays 4.7/5 (TrustScore 4.5) across 31 reviews; Trustpilot flags no recent history of asking for reviews (most feedback sits on Google)."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Knowledge+Train+20+Old+Bailey+London+reviews",
+        "score": 4.8,
+        "count": 230,
+        "note": {
+          "en": "London Old Bailey headquarters holds 4.8/5 across 230 Google Maps reviews."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Organised administration, responsive booking staff, and relatable trainers making intense courses digestible",
+          "Helpful mock papers, pre-course reading, and recorded class access for exam revision"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Fast, intense classroom pacing on condensed 2-day and 5-day schedules requires focused pre-study",
+          "PMI-ACP course provides self-paced exam prep only without bundling the separate PMI exam fee"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agilekrc",
+    "name": "agileKRC",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "1995 (corporate shell inc. 1985)",
+    "website": "https://agilekrc.com/",
+    "address": "20 Old Bailey, London, EC4M 7AN, United Kingdom",
+    "phone": "+44 20 7039 3679",
+    "phoneNote": {
+      "en": "Dedicated advisory line +44 20 7039 3679; shares 20 Old Bailey, London registered offices and cross-referral partnership with Knowledge Train."
+    },
+    "certifications": [
+      "APMG AgilePM",
+      "PRINCE2 Agile",
+      "APMG AgileBA",
+      "Scrum Master & Product Owner",
+      "Kanban University KMP",
+      "Leading SAFe (SAFe 6.0)"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Public and e-learning PRINCE2 Agile courses benchmarked up to £1,599 + VAT; bespoke corporate rates by quote for in-house AgilePM, Scrum, Kanban, and Leading SAFe delivery"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "PeopleCert PRINCE2 Agile renews every 3 years; APMG AgilePM/AgileBA Practitioner Registered status every 5 years; SAFe annually"
+    },
+    "summary": {
+      "en": "London Agile consultancy and accredited trainer founded in 1995 by Keith Richards (Lead Author of AgilePM and Chief Examiner/Lead Author of PRINCE2 Agile), delivering pragmatic Scrum, Kanban, SAFe, and AgilePM courses."
+    },
+    "highlights": {
+      "en": [
+        "Founded by Keith Richards, Lead Author of AgilePM, DSDM Atern, and Chief Examiner for AXELOS PRINCE2 Agile",
+        "Independently recognised 3 years running (2018–2020) as Trusted Training Radar Leader for AgilePM",
+        "Blends Scrum, Kanban, and DSDM governance for UK regulated enterprises, MOD, and NGOs"
+      ]
+    },
+    "bestFor": {
+      "en": "Organisations and project leaders seeking AgilePM, PRINCE2 Agile, and pragmatic Scrum coaching from the authors behind the UK Agile project standards."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=agileKRC+20+Old+Bailey+London+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No Trustpilot profile exists; external comparisons rely on Trusted Training Radar rankings and named corporate client testimonials (e.g. ESA, Mars, UK MOD)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Direct instruction from practitioners involved in authoring DSDM, AgilePM, and PRINCE2 Agile",
+          "Pragmatic tailoring balancing Agile adaptability with governance for complex corporate projects"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lacks a Trustpilot or public Google review profile for independent crowd-sourced verification",
+          "Focuses heavily on bespoke in-house consultancy rather than published self-checkout price lists"
+        ]
+      }
+    }
+  },
+  {
+    "id": "agile-affinity",
+    "name": "Agile Affinity",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2019,
+    "foundedLabel": "2019",
+    "website": "https://www.agileaffinity.com/",
+    "address": "31 Cattle Market Street, Norwich, Norfolk, NR1 3DY, United Kingdom",
+    "phone": "+44 330 223 4657",
+    "phoneNote": {
+      "en": "UK support line +44 330 223 4657 (Mon–Fri 9:00–17:00); London & Norwich coaching practice (Companies House registered office moved from Chiswick, London W4 5YA to Norwich in April 2025)."
+    },
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance CSPO",
+      "Scrum Alliance A-CSM & CAL2",
+      "ICAgile ICP",
+      "ICAgile ICP-ACC",
+      "ICAgile ICP-ATF",
+      "ICAgile ICP-ENT",
+      "ICAgile ICP-CAT",
+      "ICAgile ICP-PDM"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£300 + VAT for 2-day live online CSM and CSPO; £500 + VAT for A-CSM mentorship; £450 + VAT (€525) for ICAgile ICP-ENT (includes free IC-LGFA badge); all classes include a 30-min 1:1 coaching session and money-back guarantee up to class end"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "ICAgile and ICA credentials never expire; Scrum Alliance certifications renew every 2 years (earning a new Scrum Alliance badge automatically renews prior ones)"
+    },
+    "summary": {
+      "en": "UK boutique Agile coaching and training LLP founded in 2019, offering high-value small-group live online Scrum Alliance (CSM/CSPO £300 + VAT) and dual-badged ICAgile courses alongside Europe's largest Scrum Alliance meetup."
+    },
+    "highlights": {
+      "en": [
+        "Exceptionally competitive UK pricing (£300 + VAT CSM/CSPO; £450 + VAT ICP-ENT) with zero hidden fees and money-back guarantee",
+        "Every class includes a free 30-minute post-course 1:1 trainer session plus lifetime Discord and Scrum Event community access",
+        "Deliberately capped small cohorts (~12–16 learners) led by practising CST/PCC coaches, rated 4.9/5 across 64 Google reviews"
+      ]
+    },
+    "bestFor": {
+      "en": "Self-funded UK Scrum Masters, Product Owners, and Agile coaches seeking small-group CST/ICAgile mentorship at low-tier pricing."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Agile+Affinity+UK+reviews",
+        "score": 4.9,
+        "count": 64,
+        "note": {
+          "en": "Rated 4.9/5 across 64 verified Google reviews; no Trustpilot profile exists."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Warm, interactive small-group Zoom coaching using real organisational challenges rather than textbook slides",
+          "Free 30-minute 1:1 close-out coaching and flexible penalty-free date transfers or end-of-class refunds"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Does not offer Scrum.org, SAFe, or APMG AgilePM/PRINCE2 Agile certification tracks",
+          "Requires active camera-on Zoom attendance without session recordings to protect group confidentiality"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cprime-uk",
+    "name": "Cprime UK (formerly Radtac)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1998,
+    "foundedLabel": "1998 (Radtac; acquired by Cprime 2021)",
+    "website": "https://www.cprime.com/",
+    "address": "Bruntwood Platform, Office 3D, New Station Street, Leeds, LS1 4JB, United Kingdom",
+    "phone": null,
+    "phoneNote": {
+      "en": "No active direct UK sales number is listed on cprime.com contact pages; bookings and PO enquiries route via Cprime US toll-free +1-877-800-5221 (legacy Radtac Trustpilot retains +44 20 3811 0424)."
+    },
+    "certifications": [
+      "Scrum Alliance CSM",
+      "Scrum Alliance CSPO",
+      "Leading SAFe",
+      "Implementing SAFe (SPC)",
+      "SAFe RTE"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£660–£695 ex VAT (promo from £834) for 2-day live online CSPO; £2,395 ex VAT (promo from £2,874) for 4-day Implementing SAFe (SPC); virtual cancellations >6 business days ahead refunded, or $200 admin fee to reschedule within 6 business days"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "Scrum Alliance CSPO/CSM certifications renew every 2 years; Scaled Agile SAFe (SPC/RTE/Leading SAFe) certifications renew annually"
+    },
+    "summary": {
+      "en": "UK arm of Cprime formed from its 2021 acquisition of UK Agile pioneer Radtac (founded 1998), registered in Leeds and delivering UK-timezone live virtual Scrum Alliance and enterprise SAFe training."
+    },
+    "highlights": {
+      "en": [
+        "Heritage from Radtac (est. 1998) combined with Cprime's global SAFe SPCT enterprise portfolio",
+        "100% Satisfaction Guarantee allowing full refund before morning break on day 1 or tuition credit at day's end",
+        "Public UK GBP pricing and BST/GMT live online cohorts (e.g. CSPO from £660 + VAT, Implementing SAFe SPC £2,395 + VAT)"
+      ]
+    },
+    "bestFor": {
+      "en": "UK enterprises scaling SAFe (SPC, RTE) and Product Owner teams needing BST/GMT live virtual cohorts backed by global transformation coaches."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/radtac.com",
+        "score": 4.5,
+        "count": 93,
+        "status": "warning",
+        "note": {
+          "en": "Legacy Cprime (was Radtac) profile on radtac.com shows TrustScore 4.5 (display 4.6) across 93 reviews, flagged 'No recent history of asking for reviews'."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Cprime+Leeds+Radtac+UK+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No active Google Maps review rating for the Leeds UK office; legacy Radtac London Google Maps listing is marked permanently closed."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Knowledgeable, patient SAFe RTE and Scrum trainers keeping virtual breakout groups sharp",
+          "Well-structured exercises translating SAFe portfolio and release train theory into practice"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lack of a current UK telephone line on cprime.com and legacy Trustpilot/Maps fragmentation after the Radtac rebrand",
+          "Occasional slide numbering and virtual breakout-navigation friction reported by remote learners"
+        ]
+      }
+    }
+  },
+  {
+    "id": "global-knowledge-uk",
+    "name": "Global Knowledge UK (Skillsoft)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1995,
+    "foundedLabel": "1995 (merged with Skillsoft 2021)",
+    "website": "https://www.globalknowledge.com/en-gb/",
+    "address": "1st Floor, 5 Arlington Square, Downshire Way, Bracknell, Berkshire, RG12 1WA, United Kingdom",
+    "phone": "+44 118 912 1929",
+    "phoneNote": {
+      "en": "UK Bracknell customer service +44 118 912 1929; partner listings also reference Global Knowledge Network Training Ltd in Wokingham and central London delivery venues."
+    },
+    "certifications": [
+      "APMG AgilePM",
+      "PRINCE2 Agile",
+      "APMG AgileBA",
+      "ISTQB Agile Technical Tester (CT-ATT)",
+      "Agile & Scrum"
+    ],
+    "priceTier": "premium",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Enterprise and public-course pricing by quote for GMT virtual and UK classroom cohorts across AgilePM, PRINCE2 Agile, AgileBA, ISTQB Agile Technical Tester, and Scrum programmes"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "ISTQB Agile Technical Tester lifetime; PeopleCert PRINCE2 Agile every 3 years; APMG AgilePM/AgileBA Practitioner Registered status every 5 years"
+    },
+    "summary": {
+      "en": "UK enterprise IT training arm of Skillsoft operating from Bracknell, delivering GMT virtual and London classroom courses in APMG AgilePM, PRINCE2 Agile, AgileBA, ISTQB Agile testing, and Scrum."
+    },
+    "highlights": {
+      "en": [
+        "Accredited APMG, PeopleCert, and ISTQB partner combining Agile project delivery with technical software testing",
+        "Dedicated UK GMT virtual and London classroom schedules built for enterprise IT departments",
+        "Backed by Skillsoft's wider enterprise compliance and technical skills ecosystem since 2021"
+      ]
+    },
+    "bestFor": {
+      "en": "IT-heavy UK enterprises already contracting with Skillsoft that want bundled ISTQB Agile testing, AgileBA, and AgilePM vendor management."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://uk.trustpilot.com/review/globalknowledge.co.uk",
+        "score": 4.5,
+        "count": 11,
+        "status": "warning",
+        "note": {
+          "en": "Unclaimed globalknowledge.co.uk Trustpilot profile (TrustScore 4.5, display 4.3) across 11 reviews with no history of review invitations."
+        }
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Global+Knowledge+Bracknell+London+reviews",
+        "score": 4.4,
+        "count": 8,
+        "note": {
+          "en": "London Old Broad Street Google listing shows 4.4/5 across 8 reviews (Springest lists 7.7/10 across 3 reviews)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Breadth of technical QA, cloud, and Agile courses under one global corporate vendor agreement",
+          "Reliable GMT virtual scheduling alongside reseller access via UK training partners"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Opaque enterprise-style quoting rather than transparent upfront public GBP course fees",
+          "Unclaimed UK Trustpilot profile and limited recent public review volume following the Skillsoft integration"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cst-training",
+    "name": "CST Training",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "UK",
+    "countries": [
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2019,
+    "foundedLabel": "2019",
+    "website": "https://www.csttraining.co.uk/",
+    "address": "River House, Bexley High Street, Bexley, Kent, DA5 1JX, United Kingdom",
+    "phone": "+44 20 3488 4472",
+    "phoneNote": null,
+    "certifications": [
+      "PRINCE2 Agile Foundation v2",
+      "PRINCE2 Agile Practitioner v2"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "£1,200 + VAT for PRINCE2 Agile Foundation v2 and £1,100 + VAT for Practitioner v2 (self-paced e-learning including 12-month portal access, 1:1 tutor support, exam, and free resit); 0% finance over 10 months and ELCAS military credits accepted"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "ELCAS (Enhanced Learning Credits)"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PeopleCert PRINCE2 Agile Foundation and Practitioner certifications are valid for 3 years"
+    },
+    "summary": {
+      "en": "Bexley-based PeopleCert Accredited Training Organisation founded in 2019, offering transparent GBP pricing, 0% 10-month finance, free exam resits, and ELCAS-eligible PRINCE2 Agile v2 virtual, day-release, and e-learning courses."
+    },
+    "highlights": {
+      "en": [
+        "11,817 Trustpilot reviews at 4.9/5 with 97% of negative reviews answered within one week",
+        "All PRINCE2 Agile v2 courses bundle the official PeopleCert exam, free resit, manual, and 1:1 tutor access",
+        "Accepts UK ELCAS armed-forces credits and offers 0% interest-free finance over 10 months"
+      ]
+    },
+    "bestFor": {
+      "en": "UK self-funded professionals and armed-forces leavers (ELCAS) seeking PRINCE2 Agile v2 with upfront pricing, 0% finance, and free exam resit cover."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": {
+        "url": "https://uk.trustpilot.com/review/www.csttraining.co.uk",
+        "score": 4.9,
+        "count": 11817,
+        "status": "active",
+        "note": null
+      },
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=CST+Training+Bexley+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "Customer feedback is heavily concentrated on Trustpilot (4.9/5 across 11,817 reviews)."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Helpful, attentive tutors and assessors providing clear feedback from induction to exam completion",
+          "User-friendly online portal with straightforward booking and responsive support team"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Agile portfolio focuses strictly on PRINCE2 Agile rather than Scrum.org PSM, Scrum Alliance CSM, or SAFe",
+          "A minority of reviewers cite communication slowdowns after payment or confusing tutor guidance"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tech-industry-alliance-skillnet",
+    "name": "Tech Industry Alliance Skillnet",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2013,
+    "foundedLabel": "2013 (current network; parent cluster it@cork founded 1997)",
+    "website": "https://www.techiaskillnet.ie/",
+    "address": "The Rubicon Centre, MTU Campus, Bishopstown, Cork, T12 Y275, Ireland",
+    "phone": "+353 86 084 8704",
+    "phoneNote": null,
+    "certifications": [
+      "Scrum.org PSM I Exam Prep",
+      "ISTQB Agile Tester",
+      "PMI CAPM",
+      "PMI PMP"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": true,
+    "priceDisplay": {
+      "en": "Subsidised network rates ~25% below commercial fees for eligible ROI private-sector firms (e.g. €550 for 2-day Scrum.org PSM I Exam Prep; €650 for ISTQB Agile Tester); Tech Career Accelerator provides 20 days funded technical training plus workplace placement for eligible jobseekers"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "National Training Fund via Skillnet Ireland",
+      "European Social Fund Plus (ESF+) Co-Funding"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I and ISTQB Agile Tester hold lifetime validity; PMI CAPM and PMP renew every 3 years"
+    },
+    "summary": {
+      "en": "South-West Ireland tech learning network (formerly it@cork Skillnet, linked to it@cork and KerrySciTech) delivering Skillnet-subsidised Scrum.org PSM I prep (€550), ISTQB Agile Tester (€650), and jobseeker conversion programmes from Cork."
+    },
+    "highlights": {
+      "en": [
+        "Concrete subsidised Agile/Scrum fees for Irish private employers (€550 PSM I Prep; €650 ISTQB Agile Tester)",
+        "Co-funded Tech Career Accelerator pairs 20 days funded tech training with 20+ days industry placement",
+        "Serves 200+ South-West Ireland technology, fintech, and life-sciences firms across Cork and Kerry"
+      ]
+    },
+    "bestFor": {
+      "en": "Cork, Kerry, and South-West Ireland private-sector tech companies and eligible jobseekers looking for subsidised Scrum.org and QA Agile certifications."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Tech+Industry+Alliance+Skillnet+Rubicon+Centre+Cork+reviews",
+        "score": null,
+        "count": null,
+        "note": {
+          "en": "No public Trustpilot or Google Maps review profile; employer impact and learner outcomes are documented in Skillnet case studies."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Markedly lower entry cost (€550) for PSM I training compared with unsubsidised commercial Irish providers",
+          "Strong regional employer alignment with Cork and Kerry tech and pharma companies"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Public-sector staff, charities, and businesses registered outside the Republic of Ireland are excluded from subsidies",
+          "Smaller course frequency than full-time commercial Dublin providers with no public Trustpilot review feed"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sureskills",
+    "name": "SureSkills",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE",
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1993,
+    "foundedLabel": "1993",
+    "website": "https://courses.sureskills.com/",
+    "address": "1-4 Terminus Mills, Clonskeagh Road, Dublin, D06 VY62, Ireland",
+    "phone": "+353 1 240 2222",
+    "phoneNote": {
+      "en": "Dublin HQ +353 1 240 2222; training sales desk +353 1 240 2226 (also operates a Belfast office at Urban HQ, 5-7 Upper Queen Street)."
+    },
+    "certifications": [
+      "Scrum.org PSM I Exam Prep",
+      "PRINCE2 Agile Foundation & Practitioner",
+      "Team Primer in Agile & Scrum",
+      "The Product Owner Role"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "€500 (The Product Owner Role), €900 (Team Primer in Agile & Scrum), €1,295 (PSM Exam Prep), €1,765–€1,885 (PRINCE2 Agile Practitioner or Foundation), and €2,295 (PRINCE2 Agile F&P combined); UK cohorts quoted from £925 + VAT"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I holds lifetime validity; PeopleCert PRINCE2 Agile Foundation and Practitioner renew every 3 years"
+    },
+    "summary": {
+      "en": "Veteran Irish IT and project management training provider operating in Dublin and Belfast since 1993, offering transparent EUR pricing on Scrum.org PSM exam prep, Product Owner workshops, and PeopleCert PRINCE2 Agile."
+    },
+    "highlights": {
+      "en": [
+        "Over 30 years serving Irish public and private enterprise teams from Clonskeagh, Dublin and Belfast",
+        "All-inclusive PeopleCert course fees include official digital manuals, exam vouchers, and complimentary Take2 resits",
+        "Transparent EUR pricing across role-specific Agile workshops (€500–€900) and PSM/PRINCE2 Agile certifications"
+      ]
+    },
+    "bestFor": {
+      "en": "Dublin, Belfast, and all-island enterprise IT teams seeking instructor-led PSM prep or PRINCE2 Agile with exam and resit fees bundled."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=SureSkills+Terminus+Mills+Clonskeagh+Dublin+reviews",
+        "score": 4.9,
+        "count": null,
+        "note": {
+          "en": "SureSkills publishes a 4.9/5 Google Reviews standing alongside post-course audits reporting 97.1% expectations met or exceeded; exact Google review count is not publicly displayed."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Practitioner-trainers delivering strong exam pass rates and 94.1% top-rated customer service feedback",
+          "Complimentary PeopleCert Take2 exam resit and one-year post-course support bundled on accredited PeopleCert tracks"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "No public Trustpilot profile to cross-check independent learner complaints",
+          "PSM Exam Prep (€1,295) is noticeably pricier than regional Skillnet-subsidised workshops (€550)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "velopi",
+    "name": "Velopi",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2007,
+    "foundedLabel": "2007 (acquired by Educate 360 in 2022)",
+    "website": "https://www.velopi.com/",
+    "address": "7A, Knocknabohilly, Kinsale Commercial Park, Kinsale, Co. Cork, P17 PW40, Ireland",
+    "phone": "+353 21 240 6250",
+    "phoneNote": {
+      "en": "Cork/Kinsale head office +353 21 240 6250; Dublin office line +353 1 285 0055."
+    },
+    "certifications": [
+      "Introduction to Agile (Scrum/Kanban/Lean)",
+      "Certificate in CPD in Project Management (Agile/Scrum module)",
+      "PMI PMP",
+      "PMI CAPM"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "Standard PM courses run €660–€1,995; Introduction to Agile (1-day virtual) and corporate/Skillnet cohorts priced by group quote, with Skillnet subsidy savings available via partner networks"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Skillnet Ireland Business Networks (Approved Training Supplier)"
+    ],
+    "renewalType": "periodic",
+    "renewalDisplay": {
+      "en": "PMI PMP and CAPM certifications renew every 3 years via PDUs; stand-alone Agile workshops issue non-expiring CPD completion certificates"
+    },
+    "summary": {
+      "en": "Cork-founded PMI Authorized Training Partner (#3348) established in 2007 and backed by Educate 360, delivering Agile/Scrum fundamentals, University College Cork-linked CPD certificates, and Skillnet-subsidised PM training across Irish medtech and pharma firms."
+    },
+    "highlights": {
+      "en": [
+        "Approved delivery supplier for 20+ Skillnet Ireland networks plus NUI / University College Cork academic partnership",
+        "PMP-certified instructors bringing 10+ years of Irish medtech, pharmaceutical, and ICT project experience",
+        "Provides direct trainer phone/email follow-up after class alongside Skillnet-eligible corporate packages"
+      ]
+    },
+    "bestFor": {
+      "en": "Irish medtech, pharma, and engineering teams combining Agile/Scrum basics with PMI PMP/CAPM or Skillnet-subsidised corporate cohorts."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Velopi+Kinsale+Commercial+Park+Cork+reviews",
+        "score": 5.0,
+        "count": 4,
+        "note": {
+          "en": "Kinsale headquarters holds 5.0/5 across 4 Google Maps reviews (US parent Educate 360 holds 2.3/5 across 3 Google reviews); no Trustpilot profile."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible post-course email and phone coaching from Seamus Collins and PMP instructors",
+          "Practical tools and case studies built specifically for Irish medtech and corporate PMO teams"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Introduction to Agile lists no open public dates as of late 2026 (available for private/group booking only)",
+          "Focuses mainly on PMI credentials rather than Scrum.org PSM or Scrum Alliance CSM certifications"
+        ]
+      }
+    }
+  },
+  {
+    "id": "institute-of-project-management",
+    "name": "Institute of Project Management (IPM)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE",
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 1989,
+    "foundedLabel": "1989",
+    "website": "https://projectmanagement.ie/",
+    "address": "25 Mount Street Upper, Dublin 2, D02 E302, Ireland",
+    "phone": "+353 1 661 4677",
+    "phoneNote": null,
+    "certifications": [
+      "IPM Scrum Project Professional (PSM I Prep)",
+      "IPM Agile Project Professional (IPMA-Agile)",
+      "PMI-ACP",
+      "PRINCE2"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "€675 (2-day IPM Scrum Project Professional preparing for Scrum.org PSM I), €1,275 (IPM Agile Project Professional / IPMA-Agile), and €1,395 (PMI-ACP)"
+    },
+    "publicFunding": true,
+    "fundingSchemes": [
+      "Skillnet Ireland Partner Intakes",
+      "Springboard+ (selective postgraduate partner programmes)"
+    ],
+    "renewalType": "mixed",
+    "renewalDisplay": {
+      "en": "Scrum.org PSM I holds lifetime validity; PMI-ACP renews every 3 years; IPMA Level D/Agile validity follows IPMA Ireland rules"
+    },
+    "summary": {
+      "en": "Ireland's longest-running project management institute, founded in Dublin in 1989, delivering accredited Scrum.org PSM I preparation (€675), IPMA-Agile, and PMI-ACP courses alongside university-linked qualifications."
+    },
+    "highlights": {
+      "en": [
+        "Nearly 40 years operating in Dublin 2 as Ireland's flagship IPMA member association and accredited PMI/PRINCE2 provider",
+        "Accessible €675 2-day Scrum Project Professional track preparing candidates for the Scrum.org PSM I exam",
+        "Strong Google Maps track record (4.7/5 across 158 reviews) at its Mount Street Upper headquarters"
+      ]
+    },
+    "bestFor": {
+      "en": "Irish project professionals wanting a reputable domestic institute for PSM I prep (€675), IPMA-Agile, or PMI-ACP without global bootcamp markups."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=Institute+of+Project+Management+Mount+Street+Upper+Dublin+reviews",
+        "score": 4.7,
+        "count": 158,
+        "note": {
+          "en": "Dublin 2 headquarters holds 4.7/5 across 158 Google Maps reviews; no Trustpilot profile."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Experienced Irish practitioner-lecturers connecting Agile theory to local public and corporate project governance",
+          "Well-organised exam preparation resources and responsive Mount Street student coordination"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Lacks a Trustpilot profile for separate exam-voucher or cancellation benchmarking",
+          "Smaller range of specialist Scrum/Kanban/SAFe certifications than pure-play Scrum boutiques"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ucd-professional-academy",
+    "name": "UCD Professional Academy",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2019,
+    "foundedLabel": "2019",
+    "website": "https://www.ucd.ie/professionalacademy/",
+    "address": "Roebuck Castle, University College Dublin, Belfield, Dublin 4, Ireland",
+    "phone": "+353 1 211 8580",
+    "phoneNote": null,
+    "certifications": [
+      "Professional Academy Diploma in Agile Project Management"
+    ],
+    "priceTier": "mid",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "€1,995 standard (€1,595 with promotional discount code) for the 12-week part-time Professional Academy Diploma in Agile Project Management; 3 equal interest-free instalments available after 25% deposit"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "Electronic Professional Academy Diploma does not expire; external certification exams (such as Scrum.org or APMG AgilePM) are not bundled"
+    },
+    "summary": {
+      "en": "Wholly owned workforce upskilling subsidiary of University College Dublin founded in 2019, delivering a 12-week live online Diploma in Agile Project Management covering Scrum, Kanban, Lean, SAFe, and AgilePM v3."
+    },
+    "highlights": {
+      "en": [
+        "12-week live online practitioner diploma with applied 3,000-word Agile Delivery Plan and Action Learning Log assessments",
+        "Syllabus spans Scrum roles/events, Kanban WIP limits, Lean flow, estimation, and scaling (SAFe, Scrum@Scale, AgilePM v3)",
+        "Interest-free 3-instalment payment plans and frequent €400 promotional discounts (€1,595)"
+      ]
+    },
+    "bestFor": {
+      "en": "Irish professionals and corporate-sponsored staff seeking a 12-week UCD-branded applied Agile diploma rather than a 2-day exam cram."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=UCD+Professional+Academy+Roebuck+Castle+Dublin+reviews",
+        "score": 4.3,
+        "count": 74,
+        "note": {
+          "en": "UCD Roebuck Castle campus listing holds 4.3/5 across 74 Google Maps reviews; no Trustpilot profile."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Engaging practitioner lecturers translating Scrum, Kanban, and product concepts into workplace templates",
+          "Flexible 3-hour weekly Zoom evening or morning structure suited to full-time workers"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Explicitly does not lead to an NFQ university degree/master's award and excludes external Scrum.org/APMG exam fees",
+          "Lower Google Maps rating (4.3/5 across 74 reviews) with Reddit learners noting mixed views on fee-to-credential value vs NFQ courses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmit-ireland",
+    "name": "College of Management and IT (CMIT)",
+    "providerType": "trainer",
+    "flagship": false,
+    "primaryCountry": "IE",
+    "countries": [
+      "IE",
+      "UK"
+    ],
+    "languages": [
+      "en"
+    ],
+    "foundedYear": 2004,
+    "foundedLabel": "2004",
+    "website": "https://www.cmit.ie/",
+    "address": "Southern Cross Business Park, Bray, Co. Wicklow, A98 CY94, Ireland",
+    "phone": "+353 1 286 5783",
+    "phoneNote": {
+      "en": "Irish head office +353 1 286 5783; UK portal support line +44 20 8068 9235."
+    },
+    "certifications": [
+      "CMIT Agile Project Management (Scrum Emphasis)",
+      "PMI PMP / CAPM E-Learning Prep"
+    ],
+    "priceTier": "low",
+    "hasFreeOption": false,
+    "priceDisplay": {
+      "en": "€395 self-paced online Agile Project Management (6-month 24/7 access, digital completion certificate included); interest-free phone payment plans and Klarna 3-instalment split available"
+    },
+    "publicFunding": false,
+    "fundingSchemes": [],
+    "renewalType": "lifetime",
+    "renewalDisplay": {
+      "en": "CMIT Digital Certificate of Completion has no renewal fee; candidates sitting external Scrum.org or PMI exams afterwards pay those bodies directly"
+    },
+    "summary": {
+      "en": "Established Irish distance-learning college founded in 2004 in Bray, Co. Wicklow, delivering a budget-friendly €395 self-paced Agile Project Management course focused on Scrum roles, terminology, and non-software adoption."
+    },
+    "highlights": {
+      "en": [
+        "Affordable €395 entry fee with Klarna 3-instalment split and 6-month 24/7 asynchronous study access",
+        "Very high Google Maps volume in Bray (4.9/5 across 1,080 reviews; 4.8/5 across 5 verified course reviews)",
+        "Dedicated Scrum modules covering Agile vs traditional PM, Scrum terminology, and workplace transition case studies"
+      ]
+    },
+    "bestFor": {
+      "en": "Budget-conscious Irish beginners seeking self-paced €395 Agile and Scrum grounding before investing in external certification exams."
+    },
+    "reviews": {
+      "checkedDate": "2026-12",
+      "trustpilot": null,
+      "google": {
+        "searchUrl": "https://www.google.com/search?q=College+of+Management+and+IT+CMIT+Bray+Wicklow+reviews",
+        "score": 4.9,
+        "count": 1080,
+        "note": {
+          "en": "Bray campus holds 4.9/5 across 1,080 Google Maps reviews; the Agile Project Management page lists 4.8/5 across 5 verified student reviews; no Trustpilot profile."
+        }
+      },
+      "yelp": null,
+      "praised": {
+        "en": [
+          "Accessible self-paced video platform with responsive 1-to-1 Irish tutor feedback",
+          "Clear value for money (€395) and flexible enrolment starting any day of the year"
+        ]
+      },
+      "criticised": {
+        "en": [
+          "Agile course issues an internal CMIT digital completion certificate rather than an accredited Scrum.org, Scrum Alliance, or QQI award",
+          "Recorded asynchronous format lacks live cohort facilitation or group Sprint simulations"
+        ]
+      }
+    }
+  }
+]

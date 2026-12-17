@@ -23,6 +23,7 @@ VALID_ROUTE_PREFIXES = (
     "/scrum-news/",
     "/scrum-practice/",
     "/scrum-plain-english/",
+    "/scrum-certifications/",
     "/scrum-klartext/",
     "/de/",
     "/es/",
