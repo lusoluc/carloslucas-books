@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://carloslucas.de"
 DATA_PATH = ROOT / "data" / "cert-providers.json"
-CSS_VER = "20261217b"
+CSS_VER = "20261217c"
 PUBLISH_DATE = "2026-12-17"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -446,6 +446,9 @@ def build_hub_page(lang: str, providers: list[dict]) -> Path:
         c_href = f"{hub_path}{c['slugs'][lang]}/"
         country_cards.append(
             f'          <a href="{c_href}" class="cd-country-link">\n'
+            f'            <span class="cd-flag-pin" aria-hidden="true">'
+            f'<img src="/assets/flags/{code.lower()}.webp?v={CSS_VER}" alt="" width="30" height="30" loading="lazy" decoding="async">'
+            f'</span>\n'
             f'            <span class="cd-country-name">{escape(c["names"][lang])}</span>\n'
             f'            <span class="cd-country-meta">{escape(u["local_count_tpl"].format(n=local_n))}</span>\n'
             f'          </a>'
@@ -783,7 +786,10 @@ def build_country_page(lang: str, country: dict, providers: list[dict]) -> Path:
 
         <header class="cd-header">
           <span class="eyebrow">{u['hub_eyebrow']} &middot; {escape(cname)}</span>
-          <h1>{title.split(' | ')[0]}</h1>
+          <div class="cd-country-title-row">
+            <span class="cd-flag-pin cd-flag-pin-inline" aria-hidden="true"><img src="/assets/flags/{code.lower()}.webp?v={CSS_VER}" alt="" width="34" height="34" decoding="async"></span>
+            <h1>{title.split(' | ')[0]}</h1>
+          </div>
           <p class="cd-lead">{escape(country['intro'][lang])}</p>
           <div class="cd-meta-row">
             <span class="article-meta">Carlos Lucas &middot; {escape(nl['date_label'])} &middot; {len(local_providers)} + {len(global_providers)}</span>
