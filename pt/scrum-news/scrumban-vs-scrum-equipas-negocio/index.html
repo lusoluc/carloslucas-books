@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrumban vs. Scrum: quando a tua equipa precisa dos dois modelos ao mesmo tempo | Carlos Lucas</title>
+  <meta name="description" content="Parte 3 da série de 7 artigos fora de TI: como o Scrumban junta ponto de reposição, planeamento em 3 baldes e pistas separadas para equilibrar projetos e urgências diárias.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-18">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrumban-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/scrumban-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">
+  <meta property="og:title" content="Scrumban vs. Scrum: quando a tua equipa precisa dos dois modelos ao mesmo tempo">
+  <meta property="og:description" content="Porque 61 % em marketing misturam modelos, como funcionam o Order Point e os 3 baldes e quando o Scrumban descamba em improviso.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Scrum prático fora de TI por Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrumban vs. Scrum: quando a tua equipa precisa dos dois modelos ao mesmo tempo">
+  <meta name="twitter:description" content="Comparação híbrida para Marketing Ops, RH, Compras e Operações com simulador interativo de capacidade e verificação real de IA.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/methods-series.css?v=20261217a">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrumban vs. Scrum: quando a tua equipa precisa dos dois modelos ao mesmo tempo",
+    "description": "Parte 3 da série de 7 artigos fora de TI: como o Scrumban junta ponto de reposição, planeamento em 3 baldes e pistas separadas para equilibrar projetos e urgências diárias.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/pt/#book",
+      "name": "The Number on the Wall: Romance empresarial sobre Scrum fora de TI",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "O livro",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Notícias",
+        "item": "https://carloslucas.de/pt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Scrumban vs. Scrum (Parte 3/7)",
+        "item": "https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/#lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/pt/">O livro</a> / <a href="/pt/scrum-news/">Notícias</a> / <span>Métodos fora de TI (Parte 3/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="Série de 7 partes Métodos fora de TI">
+          <a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/" class="ms-day-chip">Parte 1 &middot; Mercado e Certificações</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" class="ms-day-chip">Parte 2 &middot; Kanban</a>
+          <span class="ms-day-chip is-active" aria-current="page">Parte 3 &middot; Scrumban</span>
+          <span class="ms-day-chip">Parte 4 &middot; Shape Up</span>
+          <span class="ms-day-chip">Parte 5 &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">Parte 6 &middot; Escala</span>
+          <span class="ms-day-chip">Parte 7 &middot; Matriz</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Sobre esta série de 7 partes:</strong> Comparamos métodos de trabalho populares com o Scrum de forma objetiva &ndash; escritos para equipas fora de TI na era da Inteligência Artificial. Depois da análise ao mercado (<a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/">Parte 1</a>) e do duelo entre <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/">Kanban e Scrum (Parte 2)</a>, olhamos hoje para o dia a dia das equipas mistas: o Scrumban.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Parte 3 de 7 &middot; Comparação híbrida</span>
+          <h1>Scrumban vs. Scrum: quando a tua equipa precisa dos dois modelos ao mesmo tempo</h1>
+          <p class="article-lead">
+            Nos manuais escolhe-se de forma limpa entre Sprints fixos de duas semanas e fluxo contínuo. No escritório real, a mesma manhã de segunda-feira junta uma campanha trimestral exigente e dez pedidos urgentes imprevistos em cima das mesmas pessoas.
+          </p>
+          <p class="article-meta">Por Carlos Lucas &middot; 18 de dezembro de 2026 &middot; 6 min de leitura &middot; 5 gráficos interativos</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Em muitas áreas de negócio colidem todas as semanas duas exigências opostas que nem o Scrum puro nem um quadro simples de três colunas resolvem sozinhos:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Marketing Operations</span>
+            <p>A página do novo lançamento tem de estar no ar dentro de seis semanas, mas já na terça-feira à tarde caem oito pedidos urgentes de vendas e imprensa.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Compras e Fornecedores</span>
+            <p>Negociações anuais pedem preparação cuidada por etapas, enquanto falhas logísticas obrigam a responder no próprio dia.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">RH e Operações Internas</span>
+            <p>O ciclo salarial segue datas fechadas, porém adendas contratuais, baixas médicas e aprovações urgentes não esperam pelo fim de um Sprint.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 1 &middot; Realidade híbrida e força das regras</span>
+          <h2>Porque 9 % escolhem Scrumban no mundo &ndash; e fora de TI se mistura ainda mais</h2>
+          <p class="ms-lead-copy">Corey Ladas formulou o Scrumban em 2008 e detalhou-o no seu livro de 2009 como ponte de transição do Scrum para sistemas Pull de origem Lean. Fora do software, tornou-se um modelo autónomo para equipas que conciliam projetos planeados com fluxo operacional constante.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Mistura real de modelos de entrega</span>
+                <span class="ms-chart-source">State of Agile e AgileSherpas</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1a" aria-label="Gráfico de barras: 63 por cento Scrum, 61 por cento Kanban, 61 por cento híbrido ou Scrumban em marketing, 9 por cento Scrumban como método principal"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">O que muda quando há estrutura firme</span>
+                <span class="ms-chart-source">Relatórios AgileSherpas (2026, n=430)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1b" aria-label="Comparação entre adoção completa e parcial quanto a recusar pedidos fora de plano, fiabilidade perante outras áreas e tempo estratégico com IA"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Enquadramento:</strong> Segundo os inquéritos <em>State of Agile (Digital.ai)</em>, cerca de <strong>9 %</strong> das equipas ágeis seguem o <strong>Scrumban</strong> como abordagem principal (ao lado de <strong>63 %</strong> com Scrum e <strong>61 %</strong> com adoção de Kanban nas empresas). Nas direções de negócio a mistura sobe bastante: no <em>5th State of Agile Marketing</em>, <strong>61 %</strong> adotaram soluções híbridas ou Scrumban. Os dados da <em>AgileSherpas</em> explicam também porque meias medidas falham: equipas com estrutura completa travam pedidos intrusivos com muito mais segurança (<strong>82 % contra 52 %</strong>), são vistas como mais fiáveis por outros departamentos (<strong>80 % contra 66 %</strong>) e libertam bem mais tempo estratégico com Inteligência Artificial (<strong>35 % contra 14 %</strong>).</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 2 &middot; Simulador de capacidade e Order Point</span>
+          <h2>As três peças do Scrumban: pistas, ponto de reposição e planeamento em 3 baldes</h2>
+          <p class="ms-lead-copy">O Scrumban não duplica reuniões: substitui o calendário rígido por um ponto de reposição acionado pela procura (<strong>Order Point</strong>), três horizontes escalonados (<strong>Buckets</strong>) e pistas separadas com tetos próprios. Testa o impacto numa equipa de 6 pessoas em Marketing e Operações:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Escolher modo operativo Scrumban">
+                <button type="button" class="ms-tab-btn" id="sb-mode-chaos" data-sb-mode="chaos" aria-pressed="false">Tudo misturado no quadro</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-7030" data-sb-mode="7030" aria-pressed="true">Pistas 70/30 + Order Point</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-5050" data-sb-mode="5050" aria-pressed="false">50/50 em pico sazonal</button>
+              </div>
+              <span class="ms-chart-source">Exemplo prático: 6 pessoas &middot; Marketing e Ops</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c3_2" aria-label="Simulador interativo de divisão semanal de capacidade em pistas e disparo do ponto de reposição Order Point"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="sb-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Proteção do projeto</span>
+                <div class="ms-kpi-val" id="sb-k1-val">70 % pista fixa</div>
+                <div class="ms-kpi-sub" id="sb-k1-sub">Os marcos de lançamento avançam protegidos sob WIP 3 junto à operação diária.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Ritmo de planeamento</span>
+                <div class="ms-kpi-val" id="sb-k2-val">Order Point &le; 3</div>
+                <div class="ms-kpi-sub" id="sb-k2-sub">A reposição só dispara quando a coluna Ready desce até 3 cartões.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Efeito no escritório</span>
+                <div class="ms-kpi-val" id="sb-k3-val">Entrega previsível</div>
+                <div class="ms-kpi-sub" id="sb-k3-sub">As urgências ficam contidas em WIP 2 sem parar as entregas estratégicas.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Como funciona o planeamento em 3 baldes (Bucket-Size Planning de Corey Ladas):</strong> Em vez de detalhar 200 tarefas com meses de antecedência, o trabalho divide-se por três patamares de tempo. O <strong>balde de 1 ano</strong> guarda metas estratégicas, o <strong>balde de 6 meses</strong> define marcos e parceiros, e apenas o <strong>balde de 3 meses</strong> desce a pacotes concretos prontos a entrar no quadro. Quando a coluna <em>Ready</em> baixa para <strong>3 cartões ou menos</strong>, dispara-se uma sessão curta de 30 minutos para reabastecer.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>«O Scrumban não salva nenhuma equipa da falta de disciplina. Cortar Sprints fixos enquanto se apagam os limites de trabalho em curso não cria um método híbrido: apenas dá um nome novo ao caos de sempre.»</p>
+          <span>Frase-chave &middot; Dia 3 de 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 3 &middot; Fluxo comparado</span>
+          <h2>Como o Scrumban separa projetos e corrente diária &ndash; e quando o Scrum resiste melhor</h2>
+          <p class="ms-lead-copy">Ao seguir os cartões no quadro percebe-se logo a diferença: o Scrumban alimenta uma fila Ready limitada a partir dos três baldes e separa a execução em duas pistas protegidas. O Scrum clássico confia num bloco fechado de duas semanas.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Alternar esquema de fluxo">
+                <button type="button" class="ms-tab-btn" id="sb-flow-scrumban" aria-pressed="true">Scrumban: 3 baldes + Order Point + 2 pistas</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-flow-scrum" aria-pressed="false">Scrum rígido sob urgências diárias</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-flow-pause" aria-pressed="false">Pausa</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_3" aria-label="Fluxo animado comparando Scrumban com funil de 3 baldes, Order Point e duas pistas frente a Scrum interrompido por urgências"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Critério</th>
+                  <th>Scrumban (Híbrido)</th>
+                  <th>Scrum (Cadência)</th>
+                  <th>Kanban (Fluxo)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Gatilho de planeamento</td>
+                  <td>Order Point sob procura (ex. Ready &le; 3)</td>
+                  <td>Calendário fixo no arranque de cada Sprint (1&ndash;4 sem.)</td>
+                  <td>Reposição contínua quando abre vaga WIP</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Ritmo vs. fluxo</td>
+                  <td>Fluxo Pull com momentos ligeiros de revisão</td>
+                  <td>Caixa temporal fixa que protege uma meta comum</td>
+                  <td>Fluxo Pull puro sem Sprints obrigatórios</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Papéis e reuniões</td>
+                  <td>Daily curta; Retrospetiva e Review por ritmo ou sinal</td>
+                  <td>Product Owner, Scrum Master, Equipa e 4 eventos</td>
+                  <td>Mantém funções atuais; foco nas políticas do quadro</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Pedidos urgentes</td>
+                  <td>Pista própria com teto WIP separado dos projetos</td>
+                  <td>Aguardam no Backlog ou partem o Sprint em curso</td>
+                  <td>Avançam por prioridade mal surge vaga livre</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Horizonte longo</td>
+                  <td>Planeamento em 3 baldes (1 ano &rarr; 6 meses &rarr; 3 meses)</td>
+                  <td>Objetivo de produto e Backlog refinado de forma contínua</td>
+                  <td>Fila curta imediata antes da primeira coluna</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Maior risco no escritório</td>
+                  <td>Sem guia canónico facilita escolher só partes cómodas</td>
+                  <td>Impraticável se imprevistos ultrapassam ~40 % da carga</td>
+                  <td>Sem tetos WIP vira lista colorida de tarefas presas</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Melhor encaixe fora de TI</td>
+                  <td>Equipas mistas (Marketing Ops, RH Ops, Operações + projetos)</td>
+                  <td>Campanhas fechadas, lançamentos e iniciativas com metas</td>
+                  <td>Operação contínua de pedidos, contratos e triagem</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Ponto fraco real:</strong> Ao contrário do Scrum, o Scrumban não possui um guia oficial único com regras mínimas invioláveis. Sob pressão de prazos, essa liberdade leva equipas a abandonar primeiro a Retrospetiva e logo a seguir os limites WIP &ndash; regressando ao improviso diário.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Caso prático fora de TI</span>
+          <h2>Equipa de 6 pessoas em Marketing e Operações: duas pistas em funcionamento</h2>
+          <p class="ms-lead-copy">Uma equipa de seis elementos assegura em simultâneo o lançamento europeu de outono e pedidos diários da força comercial, parceiros de retalho e imprensa. Depois de dois Sprints quebrarem logo na quarta-feira de manhã, a coordenação divide as duas frentes no quadro:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Pista 1 &middot; 70 % Projetos de Lançamento (WIP 3)</span>
+              <h3>Marcos protegidos sem cancelamentos</h3>
+              <p>Páginas locais, materiais de parceiros e webinars seguem na pista superior com limite de três pacotes paralelos. Mesmo em dias exigentes nas vendas, quatro em cada seis dias de esforço mantêm-se protegidos para o lançamento.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Pista 2 &middot; 30 % Urgências e Operação (WIP 2)</span>
+              <h3>Resposta veloz com teto claro</h3>
+              <p>Pedidos de imprensa e propostas comerciais urgentes entram na pista inferior limitada a dois cartões ativos. Se chega um terceiro pedido crítico, a liderança troca um cartão existente em vez de acumular tudo em cima da equipa.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Erro típico n.º 1</span>
+              <h3>Escolher só o cómodo sem Retro nem WIP</h3>
+              <p>Quando se eliminam os Sprints e se esquecem ao mesmo tempo tetos por coluna e retrospetivas quinzenais, formam-se filas invisíveis antes do Jurídico e da direção.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Erro típico n.º 2</span>
+              <h3>Deixar a pista urgente engolir o quadro</h3>
+              <p>Se as chefias classificam pedidos de rotina como «urgentes», a pista inferior passa a consumir 60 % das horas e as entregas estratégicas ficam bloqueadas.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 4 &middot; Verificação real de IA</span>
+          <h2>Onde o ChatGPT, Gemini, Claude e Grok ajudam &ndash; e onde enganam o Order Point</h2>
+          <p class="ms-lead-copy">A Inteligência Artificial muda o Scrumban em dois pontos precisos: ordena pedidos recebidos em segundos e enche os baldes de planeamento com dezenas de ideias. Sem filtro humano à entrada, essa rapidez dispara falsos alarmes de reposição.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Cenários de IA no Scrumban">
+                <button type="button" class="ms-tab-btn" id="sb-ai-trigger" aria-pressed="true">Armadilha do trigger: IA enche Ready</button>
+                <button type="button" class="ms-tab-btn" id="sb-ai-cherry" aria-pressed="false">Regras soltas sem limites</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-ai-guard" aria-pressed="false">Scrumban + filtro de governação</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-ai-pause" aria-pressed="false">Pausa</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_4" aria-label="Análise animada de como rascunhos de IA distorcem o Order Point no Scrumban face a regras humanas claras"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; O que a IA poupa</span>
+              <div class="ms-kpi-val">Triagem inicial e baldes</div>
+              <div class="ms-kpi-sub">Ferramentas como o ChatGPT, Gemini, Claude ou Grok agrupam pedidos recebidos por tema, resumem metas a 6 meses e preparam primeiras respostas.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Novo bloqueio IA</span>
+              <div class="ms-kpi-val">Gatilhos falsos e falta de regras</div>
+              <div class="ms-kpi-sub">Tarefas geradas em massa distorcem o Order Point &ndash; e a ausência de diretrizes claras de IA lidera agora os entraves no <em>AgileSherpas 2026</em>.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Fica nas pessoas</span>
+              <div class="ms-kpi-val">Divisão de pistas e dizer «não»</div>
+              <div class="ms-kpi-sub">Definir o rácio 70/30 ou 50/50, distinguir urgência real de pressão política e assumir conformidade legal e de marca.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Regra de governação para o dia a dia:</strong> O estudo <em>AgileSherpas 2026</em> associa a utilização de IA em equipas estruturadas a mais tempo estratégico (<strong>35 % contra 14 %</strong>) e maior colaboração entre áreas (<strong>31 % contra 15 %</strong>), mas destaca também a falta de regras internas definidas como barreira principal. O Scrumban só ganha tração com Inteligência Artificial quando existe validação humana firme antes da entrada na coluna <em>Ready</em>.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Amanhã na Parte 4 de 7 &middot; Alternativa radical ao Backlog</span>
+          <h3>Shape Up vs. Scrum: o que muda quando trocas listas infinitas por apostas de 6 semanas?</h3>
+          <p>Tanto o Scrum como o Scrumban ainda mantêm Backlogs que em muitos departamentos acumulam centenas de tarefas antigas. Na quarta parte analisamos o método Shape Up da Basecamp: o que acontece quando se elimina o Backlog clássico, se limita o risco em apostas fixas de 6 semanas (<em>Appetite</em>) e se reservam duas semanas seguidas de Cooldown.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/" class="hub-chip">Parte 1: Mercado 2026</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" class="hub-chip">Parte 2: Kanban vs. Scrum</a>
+          <a href="/scrum-tools/kanban-board/#lang=pt" class="hub-chip">Quadro Kanban (sem registo)</a>
+          <a href="/scrum-tools/daily-timer/#lang=pt" class="hub-chip">Cronómetro Daily 15 min</a>
+          <a href="/pt/scrum-claro/" class="hub-chip">Os 20 termos sem jargão</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Descobre o Scrum fora de TI através de uma história</h3>
+              <p>Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa de peças sobressalentes em Hamburgo descobre o que muda quando caem os relatórios pintados de verde e a verdade passa finalmente para a parede.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=pt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Capa mole na Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=pt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle e Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Ler Capítulo 1 grátis (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/pt/" class="cta-btn-primary">Conhecer The Number on the Wall</a>
+                <a href="/pt/#scrum-cheatsheet" class="cta-btn-secondary">Folha resumo gratuita de 1 página</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegação da série">
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/">&larr; Parte 2: Kanban vs. Scrum</a>
+          <a href="/pt/scrum-news/">Todas as notícias e guias &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/#lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/scrum-claro/">Scrum sem jargão</a>
+          <a href="/imprint">Ficha legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>Primeira edição em inglês ativa. Edições em português, alemão, espanhol e lituano previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day3-data">{
+    "pauseLabel": "Pausa",
+    "startLabel": "Iniciar",
+    "c3_1a": [
+      { "label": "Scrum ao nível da equipa", "src": "17th State of Agile (Digital.ai)", "val": 63, "fmt": "63 %", "tone": "navy" },
+      { "label": "Kanban nas organizações", "src": "15th State of Agile (Digital.ai)", "val": 61, "fmt": "61 %", "tone": "navyLight" },
+      { "label": "Híbrido / Scrumban em marketing", "src": "5th State of Agile Marketing", "val": 61, "fmt": "61 %", "tone": "red" },
+      { "label": "Scrumban como modelo principal", "src": "State of Agile (Digital.ai)", "val": 9, "fmt": "9 %", "tone": "gold" }
+    ],
+    "c3_1b": {
+      "legFull": "Estrutura completa",
+      "legPartial": "Parcial / Ad hoc",
+      "rows": [
+        { "label": "Travam pedidos fora do plano", "full": 82, "partial": 52, "fFull": "82 %", "fPartial": "52 %" },
+        { "label": "Fiabilidade vista por outras áreas", "full": 80, "partial": 66, "fFull": "80 %", "fPartial": "66 %" },
+        { "label": "Mais tempo estratégico com IA", "full": 35, "partial": 14, "fFull": "35 %", "fPartial": "14 %" }
+      ],
+      "calloutTitle": "Sem guia fixo surge relaxamento",
+      "calloutBody": "Cortar Retros e WIP = puro teatro."
+    },
+    "c3_2": {
+      "topTitle": "Divisão semanal (Exemplo: 6 pessoas)",
+      "topNote": "Marketing e Customer Ops",
+      "orderTitle": "Reserva Ready e ponto de reposição",
+      "triggerTag": "Order Point <= 3 -> Reabastecer"
+    },
+    "simModes": {
+      "chaos": {
+        "leftTitle": "Capacidade semanal sem pistas separadas",
+        "projPct": 35,
+        "expPct": 35,
+        "wastePct": 30,
+        "legProj": "35 % Projetos (sempre interrompidos)",
+        "legExp": "35 % Urgências e pedidos sem filtro",
+        "legWaste": "30 % Desgaste por trocas de contexto",
+        "laneRuleTitle": "Zero isolamento entre frentes",
+        "laneRuleSub": "Qualquer urgência interrompe o trabalho planeado.",
+        "readyCards": 6,
+        "orderHead": "Ready saturado de forma contínua (6+ cartões)",
+        "orderLine": "Sem gatilho: a equipa discute prioridades todos os dias.",
+        "kpis": [
+          ["35 % tempo de projeto", "Cerca de 30 % da semana perde-se a alternar de contexto."],
+          ["Sem Order Point", "A fila cheia impede decisões serenas de prioridade."],
+          ["Atraso silencioso", "As metas da campanha derrapam semana após semana."]
+        ]
+      },
+      "7030": {
+        "leftTitle": "Capacidade semanal com pistas 70 / 30",
+        "projPct": 70,
+        "expPct": 30,
+        "wastePct": 0,
+        "legProj": "70 % Pista Projetos (Lançamento · WIP 3)",
+        "legExp": "30 % Pista Urgências e Ops (WIP 2)",
+        "legWaste": "",
+        "laneRuleTitle": "Isolamento firme ativo",
+        "laneRuleSub": "Pedidos urgentes nunca invadem a pista superior.",
+        "readyCards": 3,
+        "orderHead": "Order Point atingido (3 / 6 cartões)",
+        "orderLine": "Sinal ativo: repor em 30 min do balde de 3 meses.",
+        "kpis": [
+          ["70 % pista fixa", "Os marcos de lançamento avançam protegidos sob WIP 3 junto à operação diária."],
+          ["Order Point <= 3", "A reposição só dispara quando a coluna Ready desce até 3 cartões."],
+          ["Entrega previsível", "As urgências ficam contidas em WIP 2 sem parar as entregas estratégicas."]
+        ]
+      },
+      "5050": {
+        "leftTitle": "Pico sazonal: divisão temporária 50 / 50",
+        "projPct": 50,
+        "expPct": 50,
+        "wastePct": 0,
+        "legProj": "50 % Pista Projetos (Base · WIP 2)",
+        "legExp": "50 % Pista Suporte (Feira / Pico · WIP 3)",
+        "legWaste": "",
+        "laneRuleTitle": "Reajuste explícito por 2 semanas",
+        "laneRuleSub": "A proporção muda de forma transparente sem sobrecarregar.",
+        "readyCards": 2,
+        "orderHead": "Order Point ativo (2 / 6 cartões)",
+        "orderLine": "Entram pacotes menores puxados do balde de 3 meses.",
+        "kpis": [
+          ["Equilíbrio 50 / 50", "Metade da capacidade absorve picos sem esgotar a equipa."],
+          ["Order Point <= 3", "A reposição acompanha de imediato o ritmo ajustado de projetos."],
+          ["Transparência total", "Novas datas de lançamento combinam-se às claras logo no início."]
+        ]
+      }
+    },
+    "c3_3": {
+      "scrumban": {
+        "col1Title": "Plano em 3 baldes",
+        "col1Sub": "Macro até pronto",
+        "b1": "Balde 1 ano",
+        "b1Sub": "Metas anuais",
+        "b2": "Balde 6 meses",
+        "b2Sub": "Marcos e requisitos",
+        "b3": "Balde 3 meses",
+        "b3Sub": "Pacotes concretos",
+        "col2Title": "Reserva Ready",
+        "col2Sub": "Order Point",
+        "r1": "Plano launch",
+        "r2": "Triagem IA",
+        "r3": "Assinatura #3",
+        "aiBadge": "IA",
+        "triggerPill": "Trigger <= 3",
+        "triggerAct": "Repor 30 min",
+        "col3Title": "Em curso (2 pistas)",
+        "col3Sub": "Fluxo protegido",
+        "lane1Title": "Pista Projetos (70 %)",
+        "lane1Limit": "WIP 3",
+        "p1": "Páginas",
+        "p2": "Kit rede",
+        "p3": "Webinar",
+        "lane2Title": "Pista Urgências (30 %)",
+        "lane2Limit": "WIP 2",
+        "e1": "Imprensa",
+        "e2": "Proposta",
+        "col4Title": "Feito",
+        "col4Sub": "Entregue",
+        "d1": "Launch ✓",
+        "d2": "Resposta ✓",
+        "d3": "Kit no ar ✓",
+        "footNote": "O Scrumban junta reposição pela procura (Order Point) a duas pistas protegidas por tetos WIP."
+      },
+      "scrum": {
+        "col1Title": "Product Backlog",
+        "col1Sub": "Planeado até sexta",
+        "backlogItem": "Projeto",
+        "boxTag": "CAIXA RÍGIDA",
+        "boxTitle": "Sprint de 2 semanas sem pista de suporte",
+        "boxSub": "Entregas planeadas chocam de frente com imprevistos diários.",
+        "intruder": "Urgência quebra o âmbito!",
+        "sprintTask": "Pacote planeado",
+        "warnTitle": "Meta quebrada na terça-feira",
+        "warnBody": "O lançamento trava e o Sprint é refeito a meio do ciclo.",
+        "col3Title": "Sprint Review",
+        "col3Sub": "Atrasada",
+        "outHalf": "Meio feito",
+        "outWait": "Adiado",
+        "footNote": "Sob forte pressão diária, um Sprint fechado sem pista urgente quebra quase todas as semanas."
+      }
+    },
+    "c3_4": {
+      "srcTag": "1. ENTRADA",
+      "srcTitle": "Equipa + Assistente IA",
+      "srcWarn1": "ChatGPT / Gemini / Claude",
+      "srcWarn2": "Enchem baldes e fila",
+      "srcSafe1": "Rascunhos triados",
+      "srcSafe2": "Validados à entrada",
+      "trMidTag": "2. ARMADILHA TRIGGER",
+      "trMidTitle": "Order Point enganado",
+      "trMid1": "IA despeja 40 ideias em Ready",
+      "trMid2": "Faltam diretrizes claras de IA",
+      "trOutTitle": "Falsa prioridade",
+      "trOut1": "Ambas as pistas entopem",
+      "trOut2": "Aprova-se ruído sem filtro",
+      "chMidTag": "2. CORTAR REGRAS",
+      "chMidTitle": "Normas esquecidas",
+      "chMid1": "Sem Retrospetivas",
+      "chMid2": "Tetos WIP apagados",
+      "chOutTitle": "Caos reativo",
+      "chOut1": "Operação engole tudo",
+      "chOut2": "Zero melhoria conjunta",
+      "gdMidTag": "2. FILTRO + ORDER POINT",
+      "gdMidTitle": "Regras claras de IA",
+      "gd1": "Equipa protege o 70 / 30",
+      "gd2": "Excesso fica no balde 3M",
+      "gdOutTitle": "Ritmo fiável",
+      "gdOut1": "Governação assegurada",
+      "gdOut2": "Fluxo sereno nas pistas",
+      "outTag": "3. RESULTADO",
+      "footTrigger": "Sem filtro humano à entrada, a Inteligência Artificial inunda Ready e falseia o Order Point.",
+      "footCherry": "Suprimir limites WIP e Retrospetivas reduz o Scrumban a apagar fogos diários.",
+      "footGuard": "Só triagem humana, tetos por pista e regras claras transformam a IA em ganho sólido."
+    }
+  }</script>
+  <script src="/assets/methods-day3-charts.js?v=20261218a" defer></script>
+  <script src="/assets/article-share.js?v=20261216a" defer></script>
+</body>
+</html>

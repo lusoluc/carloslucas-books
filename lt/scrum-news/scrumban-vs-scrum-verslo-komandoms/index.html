@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu | Carlos Lucas</title>
+  <meta name="description" content="3 dalis iš 7 ne IT metodų serijos: kaip Scrumban sujungia Order Point užsakymo tašką, 3 kibirų planavimą ir atskiras juostas planiniams projektams bei kasdieniams gaisrams.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-18">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrumban-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/scrumban-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">
+  <meta property="og:title" content="Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu">
+  <meta property="og:description" content="Kodėl 61 % rinkodaros komandų renkasi hibridinius metodus, kaip veikia Order Point ir 3 kibirų planavimas bei kada Scrumban virsta chaosu.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: praktinis Scrum už IT ribų, autorius Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu">
+  <meta name="twitter:description" content="Hibridinė analizė Marketing Ops, personalui, pirkimams ir operacijoms su interaktyviu pajėgumų simuliatoriumi ir DI patikra.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/methods-series.css?v=20261217a">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu",
+    "description": "3 dalis iš 7 ne IT metodų serijos: kaip Scrumban sujungia Order Point užsakymo tašką, 3 kibirų planavimą ir atskiras juostas planiniams projektams bei kasdieniams gaisrams.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/lt/#book",
+      "name": "The Number on the Wall: verslo romanas apie Scrum už IT ribų",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Scrumban vs. Scrum (3/7 dalis)",
+        "item": "https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/#lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <span>Metodai už IT ribų (3/7 dalis)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7 dalių serija Metodai už IT ribų">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="ms-day-chip">1 dalis &middot; Rinka ir sertifikatai</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="ms-day-chip">2 dalis &middot; Kanban</a>
+          <span class="ms-day-chip is-active" aria-current="page">3 dalis &middot; Scrumban</span>
+          <span class="ms-day-chip">4 dalis &middot; Shape Up</span>
+          <span class="ms-day-chip">5 dalis &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">6 dalis &middot; Skalavimas</span>
+          <span class="ms-day-chip">7 dalis &middot; Matrica</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Apie šią 7 dalių seriją:</strong> Objektyviai lyginame populiarius darbo metodus su Scrum &ndash; specialiai ne IT skyriams dirbtinio intelekto amžiuje. Po darbo rinkos apžvalgos (<a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalis</a>) ir <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">Kanban prieš Scrum dvikovos (2 dalis)</a> šiandien nagrinėjame realų mišrių komandų kasdienį įrankį: Scrumban.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">3 dalis iš 7 &middot; Hibridinė analizė</span>
+          <h1>Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu</h1>
+          <p class="article-lead">
+            Vadovėliuose lengva rinktis tarp fiksuotų dviejų savaičių Sprintų ir nuolatinio srauto. Tikrame biure tą patį pirmadienio rytą ant vieno stalo susiduria ir didelis ketvirčio projektas, ir dešimt nenuspėjamų skubių užklausų.
+          </p>
+          <p class="article-meta">Autorius Carlos Lucas &middot; 2026 m. gruodžio 18 d. &middot; 6 min. skaitymo &middot; 5 interaktyvūs grafikai</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Daugelyje verslo skyrių kiekvieną savaitę susikerta du prieštaringi poreikiai, kurių nei grynas Scrum, nei paprasta trijų stulpelių lenta vieni neišsprendžia:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Marketing Operations</span>
+            <p>Naujo produkto puslapis turi startuoti lygiai po šešių savaičių, bet iki antradienio pietų jau guli aštuoni skubūs pardavimų ir spaudos prašymai.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Pirkimai ir tiekėjai</span>
+            <p>Metinės derybos reikalauja ramaus pasiruošimo etapais, o tiekimo sutrikimai verčia reaguoti tą pačią popietę.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Personalas ir operacijos</span>
+            <p>Atlyginimų peržiūra turi griežtus terminus, tačiau sutarčių priedai, pavadavimai dėl ligos ir skubūs parašai nelaukia Sprinto pabaigos.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">1 grafikas &middot; Hibridinė realybė ir taisyklių nauda</span>
+          <h2>Kodėl 9 % pasaulyje taiko Scrumban &ndash; ir versle derina dar dažniau</h2>
+          <p class="ms-lead-copy">Corey Ladas 2008 m. suformulavo ir 2009 m. knygoje aprašė Scrumban kaip pereinamąjį tiltą iš Scrum į Lean tipo Pull sistemą. Už IT ribų tai tapo savarankišku modeliu komandoms, jungiančioms planinius projektus su nuolatiniu paslaugų srautu.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Hibridinių metodų dalis praktikoje</span>
+                <span class="ms-chart-source">State of Agile ir AgileSherpas</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1a" aria-label="Stulpelinė diagrama: 63 procentai Scrum, 61 procentas Kanban, 61 procentas hibridinis ar Scrumban rinkodaroje, 9 procentai Scrumban kaip pagrindinis būdas"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Ką duoda nuosekli struktūra biure</span>
+                <span class="ms-chart-source">AgileSherpas tyrimai (2026, n=430)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1b" aria-label="Pilnos ir dalinės Agile struktūros palyginimas pagal atsparumą neplanuotiems darbams, patikimumą ir strateginį laiką su DI"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Kontekstas:</strong> Pagal <em>State of Agile (Digital.ai)</em> apklausas, apie <strong>9 %</strong> Agile komandų renkasi <strong>Scrumban</strong> kaip pagrindinį darbo modelį (šalia <strong>63 %</strong> naudojančių Scrum ir <strong>61 %</strong> diegiančių Kanban). Verslo skyriuose mišinys dar ryškesnis: <em>5th State of Agile Marketing</em> ataskaitoje net <strong>61 %</strong> taikė hibridinius arba Scrumban sprendimus. Tuo metu <em>AgileSherpas</em> duomenys paaiškina, kodėl pusinės priemonės stringančios: pilnai struktūruotos komandos gerokai drąsiau atmeta tikslus griaunančius skubius darbus (<strong>82 % prieš 52 %</strong>), kaimyninių skyrių vertinamos kaip patikimesnės (<strong>80 % prieš 66 %</strong>) ir su Dirbtiniu intelektu laimi daugiau strateginio laiko (<strong>35 % prieš 14 %</strong>).</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">2 grafikas &middot; Pajėgumų simuliatorius ir Order Point</span>
+          <h2>Trys Scrumban mechanizmai: juostos, užsakymo taškas ir 3 kibirai</h2>
+          <p class="ms-lead-copy">Scrumban nedubliuoja susirinkimų: griežtą kalendorinį planavimą keičia poreikio signalas (<strong>Order Point</strong>), trys laiko horizontai (<strong>Buckets</strong>) ir atskirtos darbo juostos. Išbandykite poveikį 6 žmonių rinkodaros ir operacijų skyriuje:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Pasirinkti Scrumban veikimo režimą">
+                <button type="button" class="ms-tab-btn" id="sb-mode-chaos" data-sb-mode="chaos" aria-pressed="false">Viskas bendrame katile</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-7030" data-sb-mode="7030" aria-pressed="true">70/30 juostos + Order Point</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-5050" data-sb-mode="5050" aria-pressed="false">50/50 piko metu</button>
+              </div>
+              <span class="ms-chart-source">Pavyzdys: 6 specialistai &middot; Marketing ir Ops</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c3_2" aria-label="Interaktyvus savaitinio pajėgumo paskirstymo juostose ir Order Point signalo simuliatorius"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="sb-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Projektų apsauga</span>
+                <div class="ms-kpi-val" id="sb-k1-val">70 % fiksuota juosta</div>
+                <div class="ms-kpi-sub" id="sb-k1-sub">Ketvirčio starto etapai saugiai juda su WIP 3 šalia kasdienių darbų.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Planavimo ritmas</span>
+                <div class="ms-kpi-val" id="sb-k2-val">Order Point &le; 3</div>
+                <div class="ms-kpi-sub" id="sb-k2-sub">Papildymas įsijungia tik tada, kai Ready stulpelyje lieka 3 kortelės.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Poveikis skyriui</span>
+                <div class="ms-kpi-val" id="sb-k3-val">Ramus pristatymas</div>
+                <div class="ms-kpi-sub" id="sb-k3-sub">Skubūs prašymai telpa WIP 2 ribose nenutraukdami planinių kampanijų.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Kaip veikia 3 kibirų planavimas (Corey Ladas Bucket-Size Planning):</strong> Užuot smulkiai aprašius 200 užduočių pusmečiui į priekį, darbai rūšiuojami į tris lygius. <strong>1 metų kibire</strong> guli strateginiai tikslai, <strong>6 mėnesių kibire</strong> &ndash; pagrindiniai etapai ir partneriai, ir tik <strong>3 mėnesių kibire</strong> rengiami konkretūs darbo paketai. Kai <em>Ready</em> stulpelis pavyzdyje nukrenta iki <strong>3 kortelių</strong>, įsijungia 30 minučių papildymo sesija.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>„Scrumban neišgelbės komandos nuo disciplinos stokos. Panaikinti fiksuotus Sprintus ir kartu išmesti darbų ribas nereiškia turėti hibridinio metodo &ndash; tai reiškia seną chaosą po nauja iškaba.“</p>
+          <span>Pagrindinė mintis &middot; 3 diena iš 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">3 grafikas &middot; Darbo srautų palyginimas</span>
+          <h2>Kaip Scrumban atskiria planus nuo skubos &ndash; ir kada Scrum tvirtesnis</h2>
+          <p class="ms-lead-copy">Stebint kortelių judėjimą skirtumas išryškėja iš karto: Scrumban iš trijų kibirų pildo ribotą Ready eilę ir padalina vykdymą į dvi atskiras juostas. Klasikinis Scrum tuo tarpu remiasi uždaru dviejų savaičių pažadu.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Perjungti srauto schemą">
+                <button type="button" class="ms-tab-btn" id="sb-flow-scrumban" aria-pressed="true">Scrumban: 3 kibirai + Order Point + 2 juostos</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-flow-scrum" aria-pressed="false">Standus Scrum esant gaisrams</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-flow-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_3" aria-label="Animuota schema, lyginanti Scrumban 3 kibirų piltuvą, Order Point ir dvi juostas su skubos suardomu Scrum Sprintu"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Kriterijus</th>
+                  <th>Scrumban (Hibridas)</th>
+                  <th>Scrum (Ritmas)</th>
+                  <th>Kanban (Srautas)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Planavimo signalas</td>
+                  <td>Order Point pagal poreikį (pvz., Ready &le; 3)</td>
+                  <td>Fiksuota data kiekvieno Sprinto pradžioje (1&ndash;4 sav.)</td>
+                  <td>Nuolatinis papildymas atsilaisvinus WIP vietai</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Ritmas prieš srautą</td>
+                  <td>Pull srautas su lengvomis periodinėmis peržiūromis</td>
+                  <td>Griežtas laiko langas bendram Sprinto tikslui</td>
+                  <td>Grynas Pull srautas be privalomų Sprintų</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Rolės ir susitikimai</td>
+                  <td>Trumpas Daily; Retro ir Review pagal ritmą arba poreikį</td>
+                  <td>Product Owner, Scrum Master, Komanda ir 4 įvykiai</td>
+                  <td>Išlieka esamos pareigos; dėmesys lentos taisyklėms</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Skubūs prašymai</td>
+                  <td>Atskira skubos juosta su savu WIP limitu šalia projektų</td>
+                  <td>Laukia Backlog sąraše arba nutraukia Sprintą</td>
+                  <td>Juda pagal prioritetą atsilaisvinus vietai</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Ilgalaikis horizontas</td>
+                  <td>3 kibirų planavimas (1 m. &rarr; 6 mėn. &rarr; 3 mėn.)</td>
+                  <td>Produkto tikslas ir nuolat tvarkomas Backlog</td>
+                  <td>Dažniausiai trumpa įvesties eilė prieš lentą</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Didžiausia rizika biure</td>
+                  <td>Oficialaus vadovo nebuvimas gundo praleisti taisykles</td>
+                  <td>Netinka, kai neplanuoti gaisrai viršija ~40 % darbo</td>
+                  <td>Be WIP limitų lenta virsta spalvotu darbų sandėliu</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Kur tinka geriausiai</td>
+                  <td>Mišrūs skyriai (Marketing Ops, HR Ops, Servisas + projektai)</td>
+                  <td>Tiksliniai projektai, kampanijos ir pokyčių diegimas</td>
+                  <td>Nuolatinis paraiškų, sutarčių ir užklausų apdorojimas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Sąžiningas trūkumas:</strong> Skirtingai nei Scrum, Scrumban neturi oficialaus gido su privalomu taisyklių minimumu. Spaudžiant terminams, ši laisvė paskatina komandas pirmiausia išmesti Retrospektyvas, o po savaitės &ndash; ir WIP ribas, tyliai sugrįžtant prie chaoso.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praktinis pavyzdys ne IT srityje</span>
+          <h2>6 žmonių Marketingo ir operacijų skyrius: dvi juostos ant vienos lentos</h2>
+          <p class="ms-lead-copy">Šešių žmonių komanda vienu metu ruošia rudens produkto pristatymą keliose šalyse ir atsakinėja į kasdienes pardavimų, prekybos partnerių bei spaudos užklausas. Kai du uždari Sprintai sugriuvo dar iki trečiadienio, vadovė padalina darbą į dvi aiškias juostas:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">1 juosta &middot; 70 % Pristatymo projektai (WIP 3)</span>
+              <h3>Apsaugoti etapai be nutraukimų</h3>
+              <p>Regioniniai puslapiai, partnerių rinkiniai ir internetiniai seminarai juda viršutine juosta su trijų paketų riba. Net padaugėjus skubių pardavimų užklausų, keturios iš šešių darbo dienų lieka projektui.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">2 juosta &middot; 30 % Skubos ir kasdienė veikla (WIP 2)</span>
+              <h3>Greitas atsakas su aiškiomis lubomis</h3>
+              <p>Žiniasklaidos komentarai ir skubūs pasiūlymai krenta į apatinę juostą su dviem vienu metu atviromis kortelėmis. Atsiradus trečiai skubiai užduočiai, vadovas pirmiausia iškeičia senesnę užuot krovęs ant viršaus.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Klaida Nr. 1</span>
+              <h3>Pasiimti tik patogias dalis be Retro ir WIP</h3>
+              <p>Atsisakius Sprintų ir kartu nutylėjus darbų ribas bei dvisavaitinius aptarimus, prieš teisės ir vadovų patikrą tyliai susidaro kamščiai.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Klaida Nr. 2</span>
+              <h3>Leisti skubos juostai praryti visą lentą</h3>
+              <p>Jei vadovai įprastas užduotis žymi kaip „skubias“, apatinė juosta išsiplečia iki 60 % darbo laiko, o strateginės iniciatyvos tyliai sustoja.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">4 grafikas &middot; DI realybės patikra</span>
+          <h2>Kur ChatGPT, Gemini, Claude ir Grok padeda &ndash; ir kada išderina Order Point</h2>
+          <p class="ms-lead-copy">Dirbtinis intelektas keičia Scrumban dviejose vietose: žaibiškai sugrupuoja gaunamus pranešimus ir per kelias sekundes pripildo planavimo kibirus naujais pasiūlymais. Be aiškios žmogaus kontrolės toks greitis sukelia klaidingus papildymo signalus.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="DI apkrovos scenarijai Scrumban modelyje">
+                <button type="button" class="ms-tab-btn" id="sb-ai-trigger" aria-pressed="true">Signalo spąstai: DI užkemša Ready</button>
+                <button type="button" class="ms-tab-btn" id="sb-ai-cherry" aria-pressed="false">Apkarpytos taisyklės be ribų</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-ai-guard" aria-pressed="false">Scrumban + valdysenos vartai</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-ai-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_4" aria-label="Animuota analizė: kaip DI srautas iškraipo Scrumban Order Point tašką prieš aiškią žmogaus valdyseną"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; Ką perima DI</span>
+              <div class="ms-kpi-val">Įvesties triažas ir kibirai</div>
+              <div class="ms-kpi-sub">Tokie įrankiai kaip ChatGPT, Gemini, Claude ar Grok sugrupuoja klientų laiškus, sutraukia 6 mėnesių tikslus ir paruošia pirmus atsakymus.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Nauja DI trintis</span>
+              <div class="ms-kpi-val">Netikri signalai ir politikos stygius</div>
+              <div class="ms-kpi-sub">Automatiškai kuriamos kortelės iškreipia Order Point &ndash; o aiškių DI taisyklių trūkumas pagal <em>AgileSherpas 2026</em> tapo kliūtimi Nr. 1.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Lieka žmogui</span>
+              <div class="ms-kpi-val">Juostų santykis ir tvirtas „ne“</div>
+              <div class="ms-kpi-sub">Nustatyti 70/30 ar 50/50 proporciją, atskirti tikrą skubą nuo vidinio spaudimo ir atsakyti už duomenų apsaugą bei prekės ženklą.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Praktinė valdysenos taisyklė:</strong> <em>AgileSherpas 2026</em> ataskaitoje struktūruotų komandų darbas su DI siejamas su didesniu strateginiu laiku (<strong>35 % prieš 14 %</strong>) ir stipresniu bendradarbiavimu tarp skyrių (<strong>31 % prieš 15 %</strong>), tačiau kaip pagrindinis barjeras įvardijamas vidinių taisyklių trūkumas. Dirbtinis intelektas padeda Scrumban tik tuomet, kai prieš patekdama į <em>Ready</em> stulpelį kiekviena užduotis pereina žmogaus atranką.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Rytoj 4 dalyje iš 7 &middot; Radikali alternatyva Backlogui</span>
+          <h3>Shape Up vs. Scrum: kas keičiasi, kai amžinus sąrašus pakeičia 6 savaičių statymai?</h3>
+          <p>Tiek Scrum, tiek Scrumban vis dar remiasi Backlog sąrašais, kurie daugelyje skyrių tyliai išsipučia iki šimtų senų kortelių. Ketvirtoje dalyje patikrinsime Basecamp sukurtą Shape Up: kas vyksta visiškai atsisakius tradicinio Backlogo, apribojus riziką fiksuotais 6 savaičių <em>Appetite</em> ciklais ir įtraukus dvi Cooldown savaites.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="hub-chip">1 dalis: Darbo rinka 2026</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="hub-chip">2 dalis: Kanban vs. Scrum</a>
+          <a href="/scrum-tools/kanban-board/#lang=lt" class="hub-chip">Kanban lenta (be registracijos)</a>
+          <a href="/scrum-tools/daily-timer/#lang=lt" class="hub-chip">15 min. Daily laikmatis</a>
+          <a href="/lt/scrum-paprastai/" class="hub-chip">Visi 20 terminų paprastai</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Pamatyk Scrum už IT ribų per tikrovišką istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) atsarginių dalių komanda Hamburge atranda, kas pasikeičia, kai pagražintos žalios darbų eigos ataskaitos dingsta ir ant sienos pagaliau atsiranda aiškumas.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=lt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Popierinė knyga Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=lt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ir Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Skaityti 1 skyrių nemokamai (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Apie The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Serijos navigacija">
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">&larr; 2 dalis: Kanban vs. Scrum</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/#lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day3-data">{
+    "pauseLabel": "Pauzė",
+    "startLabel": "Pradėti",
+    "c3_1a": [
+      { "label": "Scrum komandų lygiu", "src": "17th State of Agile (Digital.ai)", "val": 63, "fmt": "63 %", "tone": "navy" },
+      { "label": "Kanban organizacijose", "src": "15th State of Agile (Digital.ai)", "val": 61, "fmt": "61 %", "tone": "navyLight" },
+      { "label": "Hibridinis / Scrumban rinkodaroje", "src": "5th State of Agile Marketing", "val": 61, "fmt": "61 %", "tone": "red" },
+      { "label": "Scrumban kaip pagrindinis metodas", "src": "State of Agile (Digital.ai)", "val": 9, "fmt": "9 %", "tone": "gold" }
+    ],
+    "c3_1b": {
+      "legFull": "Pilna struktūra",
+      "legPartial": "Dalinė / Ad hoc",
+      "rows": [
+        { "label": "Sustabdo neplanuotas užklausas", "full": 82, "partial": 52, "fFull": "82 %", "fPartial": "52 %" },
+        { "label": "Patikimi kitiems skyriams", "full": 80, "partial": 66, "fFull": "80 %", "fPartial": "66 %" },
+        { "label": "Daugiau strateginio laiko su DI", "full": 35, "partial": 14, "fFull": "35 %", "fPartial": "14 %" }
+      ],
+      "calloutTitle": "Be aiškaus gido gresia laisvamanybė",
+      "calloutBody": "Išmetus Retro ir WIP = tuščias teatras."
+    },
+    "c3_2": {
+      "topTitle": "Savaitinis pajėgumas (Pavyzdys: 6 žmonės)",
+      "topNote": "Marketing ir Customer Ops",
+      "orderTitle": "Ready atsarga ir užsakymo taškas",
+      "triggerTag": "Order Point <= 3 -> Papildyti"
+    },
+    "simModes": {
+      "chaos": {
+        "leftTitle": "Savaitinis pajėgumas be atskirų juostų",
+        "projPct": 35,
+        "expPct": 35,
+        "wastePct": 30,
+        "legProj": "35 % Projektai (nuolat pertraukiami)",
+        "legExp": "35 % Nepatikrintos skubos ir gaisrai",
+        "legWaste": "30 % Praradimai dėl konteksto keitimo",
+        "laneRuleTitle": "Jokio juostų atskyrimo",
+        "laneRuleSub": "Kiekvienas skubus prašymas suardo susikaupimą.",
+        "readyCards": 6,
+        "orderHead": "Ready nuolat perpildytas (6+ kortelės)",
+        "orderLine": "Nėra signalo: prioritetai perkalbami kasdien.",
+        "kpis": [
+          ["35 % laiko projektams", "Apie 30 % savaitės ištirpsta šokinėjant tarp temų."],
+          ["Nėra Order Point", "Perpildyta eilė trukdo ramiai atsirinkti darbus."],
+          ["Tylus vėlavimas", "Kampanijos terminai kas savaitę slenka atgal."]
+        ]
+      },
+      "7030": {
+        "leftTitle": "Savaitinis pajėgumas su 70 / 30 juostomis",
+        "projPct": 70,
+        "expPct": 30,
+        "wastePct": 0,
+        "legProj": "70 % Projektų juosta (Startas · WIP 3)",
+        "legExp": "30 % Skubos ir Ops juosta (WIP 2)",
+        "legWaste": "",
+        "laneRuleTitle": "Griežta juostų izoliacija aktyvi",
+        "laneRuleSub": "Skubūs darbai niekada neužima projektų juostos.",
+        "readyCards": 3,
+        "orderHead": "Order Point pasiektas (3 / 6 kortelės)",
+        "orderLine": "Signalas veikia: 30 min. papildymas iš 3 mėn. kibiro.",
+        "kpis": [
+          ["70 % fiksuota juosta", "Ketvirčio starto etapai saugiai juda su WIP 3 šalia kasdienių darbų."],
+          ["Order Point <= 3", "Papildymas įsijungia tik tada, kai Ready stulpelyje lieka 3 kortelės."],
+          ["Ramus pristatymas", "Skubūs prašymai telpa WIP 2 ribose nenutraukdami planinių kampanijų."]
+        ]
+      },
+      "5050": {
+        "leftTitle": "Sezono pikas: laikinas 50 / 50 padalijimas",
+        "projPct": 50,
+        "expPct": 50,
+        "wastePct": 0,
+        "legProj": "50 % Projektų juosta (Pagrindas · WIP 2)",
+        "legExp": "50 % Palaikymo juosta (Paroda / Pikas · WIP 3)",
+        "legWaste": "",
+        "laneRuleTitle": "Sąmoningas perbalansavimas 2 savaitėms",
+        "laneRuleSub": "Santykis keičiamas atvirai vietoje perkrovos.",
+        "readyCards": 2,
+        "orderHead": "Order Point aktyvus (2 / 6 kortelės)",
+        "orderLine": "Traukiami siauresni paketai iš 3 mėn. kibiro.",
+        "kpis": [
+          ["50 / 50 balansas", "Pusė pajėgumų sugeria piką be komandos perdegimo."],
+          ["Order Point <= 3", "Papildymo tempas pats prisitaiko prie lėtesnių projektų."],
+          ["Jokių iliuzijų", "Nauji starto terminai suderinami atvirai iš anksto."]
+        ]
+      }
+    },
+    "c3_3": {
+      "scrumban": {
+        "col1Title": "3 kibirų planas",
+        "col1Sub": "Nuo plataus iki aiškaus",
+        "b1": "1 metų kibiras",
+        "b1Sub": "Metiniai tikslai",
+        "b2": "6 mėn. kibiras",
+        "b2Sub": "Etapai ir partneriai",
+        "b3": "3 mėn. kibiras",
+        "b3Sub": "Paruošti paketai",
+        "col2Title": "Ready atsarga",
+        "col2Sub": "Order Point",
+        "r1": "Starto planas",
+        "r2": "DI triažas",
+        "r3": "Parašas #3",
+        "aiBadge": "DI",
+        "triggerPill": "Trigger <= 3",
+        "triggerAct": "30 min. papildymas",
+        "col3Title": "Darbe (2 juostos)",
+        "col3Sub": "Apsaugota perskyra",
+        "lane1Title": "Projektų juosta (70 %)",
+        "lane1Limit": "WIP 3",
+        "p1": "Puslapis",
+        "p2": "Rinkinys",
+        "p3": "Seminaras",
+        "lane2Title": "Skubos juosta (30 %)",
+        "lane2Limit": "WIP 2",
+        "e1": "Spauda",
+        "e2": "Pasiūlymas",
+        "col4Title": "Baigta",
+        "col4Sub": "Pristatyta",
+        "d1": "Startas ✓",
+        "d2": "Atsakas ✓",
+        "d3": "Gyvai ✓",
+        "footNote": "Scrumban sujungia poreikiu paremtą papildymą (Order Point) su dviem WIP ribomis apsaugotomis juostomis."
+      },
+      "scrum": {
+        "col1Title": "Product Backlog",
+        "col1Sub": "Suplanuota penktadieniui",
+        "backlogItem": "Projektas",
+        "boxTag": "STANDUS LANGAS",
+        "boxTitle": "2 savaičių Sprintas be skubos juostos",
+        "boxSub": "Planiniai darbai kaktomuša susiduria su kasdieniais gaisrais.",
+        "intruder": "Skubus gaisras laužo apimtį!",
+        "sprintTask": "Planuotas etapas",
+        "warnTitle": "Tikslas sugriūva antradienį",
+        "warnBody": "Pristatymas sustoja, o Sprintas perdaromas savaitės viduryje.",
+        "col3Title": "Sprint Review",
+        "col3Sub": "Vėluoja",
+        "outHalf": "Nepabaigta",
+        "outWait": "Atidėta",
+        "footNote": "Esant nuolatiniam skubių darbų srautui, standus Sprintas be skubos juostos lūžta beveik kas savaitę."
+      }
+    },
+    "c3_4": {
+      "srcTag": "1. ĮVESTIS",
+      "srcTitle": "Komanda + DI įrankis",
+      "srcWarn1": "ChatGPT / Gemini / Claude",
+      "srcWarn2": "Užlieja kibirus ir eilę",
+      "srcSafe1": "Atrinkti juodraščiai",
+      "srcSafe2": "Patikrinta prie vartų",
+      "trMidTag": "2. SIGNALO SPĄSTAI",
+      "trMidTitle": "Order Point sutriko",
+      "trMid1": "DI įmeta 40 idėjų į Ready",
+      "trMid2": "Trūksta vidinių DI taisyklių",
+      "trOutTitle": "Netikras prioritetas",
+      "trOut1": "Abiejose juostose spūstys",
+      "trOut2": "Tvirtinama be atrankos",
+      "chMidTag": "2. TAISYKLIŲ APKARPYMAS",
+      "chMidTitle": "Taisyklės išmestos",
+      "chMid1": "Nebėra Retrospektyvų",
+      "chMid2": "Ištrintos WIP ribos",
+      "chOutTitle": "Reaktyvus chaosas",
+      "chOut1": "Kasdienybė suryja viską",
+      "chOut2": "Nėra bendro mokymosi",
+      "gdMidTag": "2. VARTAI + ORDER POINT",
+      "gdMidTitle": "Aiškios DI ribos",
+      "gd1": "Žmonės saugo 70 / 30",
+      "gd2": "Perteklius lieka 3M kibire",
+      "gdOutTitle": "Patikimas ritmas",
+      "gdOut1": "Laikomasi taisyklių",
+      "gdOut2": "Ramus darbas juostose",
+      "outTag": "3. REZULTATAS",
+      "footTrigger": "Be žmogaus filtro Dirbtinis intelektas užlieja Ready stulpelį ir iškraipo Order Point signalus.",
+      "footCherry": "Atsisakius WIP ribų ir Retrospektyvų, Scrumban grįžta į nuolatinį gaisrų gesinimą.",
+      "footGuard": "Tik žmogaus atranka, juostų ribos ir aiškios DI taisyklės išlaiko greitį bei kokybę."
+    }
+  }</script>
+  <script src="/assets/methods-day3-charts.js?v=20261218a" defer></script>
+  <script src="/assets/article-share.js?v=20261216a" defer></script>
+</body>
+</html>

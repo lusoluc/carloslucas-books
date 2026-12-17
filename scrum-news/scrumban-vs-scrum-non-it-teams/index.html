@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrumban vs. Scrum: What When One Non-IT Team Needs Both at Once? | Carlos Lucas</title>
+  <meta name="description" content="Part 3 of the 7-part non-IT methods series: how Scrumban combines Order Points, 3-Bucket planning and swimlanes to balance projects and daily work, plus its honest weaknesses.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-18">
+  <link rel="canonical" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/scrumban-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/scrumban-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/">
+  <meta property="og:title" content="Scrumban vs. Scrum: What When One Non-IT Team Needs Both at Once?">
+  <meta property="og:description" content="Why 61 % in marketing mix methods, how Order Points and 3-Bucket planning prevent double bureaucracy, and when Scrumban slips into cherry-picking.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrumban vs. Scrum: What When One Non-IT Team Needs Both at Once?">
+  <meta name="twitter:description" content="Hybrid head-to-head for Marketing Ops, HR, Procurement &amp; Customer Ops with an interactive capacity simulator and AI reality check.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261216a">
+  <link rel="stylesheet" href="/assets/methods-series.css?v=20261217a">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scrumban vs. Scrum: What When One Non-IT Team Needs Both at Once?",
+    "description": "Part 3 of the 7-part non-IT methods series: how Scrumban combines Order Points, 3-Bucket planning and swimlanes to balance projects and daily work, plus its honest weaknesses.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Scrumban vs. Scrum (Part 3/7)",
+        "item": "https://carloslucas.de/scrum-news/scrumban-vs-scrum-non-it-teams/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <span>Methods Beyond IT (Part 3/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7-part series Methods Beyond IT">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="ms-day-chip">Part 1 &middot; Job Market &amp; Certs</a>
+          <a href="/scrum-news/kanban-vs-scrum-non-it-teams/" class="ms-day-chip">Part 2 &middot; Kanban</a>
+          <span class="ms-day-chip is-active" aria-current="page">Part 3 &middot; Scrumban</span>
+          <span class="ms-day-chip">Part 4 &middot; Shape Up</span>
+          <span class="ms-day-chip">Part 5 &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">Part 6 &middot; Scaling</span>
+          <span class="ms-day-chip">Part 7 &middot; Matrix</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>About this 7-part series:</strong> We compare popular ways of working objectively against Scrum &ndash; written for non-IT departments navigating the era of Artificial Intelligence. Building on labour-market data (<a href="/scrum-news/project-management-job-market-certifications-ai-2026/">Part 1</a>) and our <a href="/scrum-news/kanban-vs-scrum-non-it-teams/">Kanban vs. Scrum duel (Part 2)</a>, today turns to how real mixed teams survive: Scrumban.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Part 3 of 7 &middot; Hybrid Comparison</span>
+          <h1>Scrumban vs. Scrum: What When One Non-IT Team Needs Both at Once?</h1>
+          <p class="article-lead">
+            In textbooks, departments choose cleanly between fixed two-week Sprints and continuous flow. In real offices, the same Monday morning pairs a major quarterly launch with ten unpredictable ad-hoc requests landing on the exact same team.
+          </p>
+          <p class="article-meta">By Carlos Lucas &middot; 18 December 2026 &middot; 6 min read &middot; 5 interactive charts</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Across non-IT operations, two conflicting pressures hit on the exact same day &ndash; a mix neither pure Scrum nor a plain three-column board handles cleanly alone:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Marketing Operations</span>
+            <p>A multi-market product microsite has to launch in six weeks, yet by Tuesday lunchtime eight urgent sales-enablement and press tweaks arrive unannounced.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Procurement &amp; Suppliers</span>
+            <p>Annual supplier negotiations require calm preparation blocks, while freight disruptions demand same-afternoon contingency fixes.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">HR &amp; People Operations</span>
+            <p>Compensation cycles run to strict deadlines, yet contract amendments, sickness cover, and urgent sign-offs refuse to wait for a Sprint boundary.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 1 &middot; Hybrid Reality &amp; Structure Payoff</span>
+          <h2>Why 9 % Follow Scrumban Globally &ndash; and Non-IT Teams Mix Even More</h2>
+          <p class="ms-lead-copy">Corey Ladas outlined Scrumban in 2008 and expanded it in his 2009 book as a transition path from Scrum toward Lean pull systems. Outside software, however, it became a practical long-term model for teams balancing planned initiatives alongside steady operational demand.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Hybrid vs. Pure Delivery Mix</span>
+                <span class="ms-chart-source">State of Agile &amp; AgileSherpas</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1a" aria-label="Bar chart: 63 percent Scrum, 61 percent Kanban, 61 percent Hybrid or Scrumban in marketing, 9 percent Scrumban as primary team approach"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Why Structure Outperforms Ad-Hoc Compromises</span>
+                <span class="ms-chart-source">AgileSherpas Reports (2026, n=430)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c3_1b" aria-label="Comparison between full and partial Agile adoption on pushing back against unplanned work, perceived reliability, and strategic time with AI"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Context:</strong> According to Digital.ai's <em>State of Agile</em> surveys, around <strong>9 %</strong> of agile teams adopt <strong>Scrumban</strong> as their primary team delivery framework (alongside <strong>63 %</strong> using Scrum and <strong>61 %</strong> using Kanban across organisations). In business functions, mixing runs even higher: the <em>5th State of Agile Marketing Report</em> saw <strong>61 %</strong> pick Hybrid or Scrumban setups. Crucially, <em>AgileSherpas</em> findings show why clear rules still separate calm execution from noise: fully structured teams are far more confident pushing back on disruptive unplanned requests (<strong>82 % vs. 52 %</strong>), earn higher reliability ratings from peer departments (<strong>80 % vs. 66 %</strong>), and gain substantially more time for strategic work alongside AI tools (<strong>35 % vs. 14 %</strong>).</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 2 &middot; Capacity Simulator &amp; Order Point</span>
+          <h2>The Three Core Tools of Scrumban: Swimlanes, Order Point &amp; 3-Bucket Planning</h2>
+          <p class="ms-lead-copy">Scrumban avoids duplicating meetings by replacing fixed calendar planning with a demand-triggered <strong>Order Point</strong>, three rolling time horizons (<strong>Buckets</strong>), and explicit lane caps. Test the difference on a six-person Marketing &amp; Customer Ops team:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Select Scrumban operating mode">
+                <button type="button" class="ms-tab-btn" id="sb-mode-chaos" data-sb-mode="chaos" aria-pressed="false">Unfiltered Mix</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-7030" data-sb-mode="7030" aria-pressed="true">70/30 Swimlanes + Order Point</button>
+                <button type="button" class="ms-tab-btn" id="sb-mode-5050" data-sb-mode="5050" aria-pressed="false">50/50 Seasonal Peak</button>
+              </div>
+              <span class="ms-chart-source">Worked Example: 6 Staff &middot; Marketing &amp; Ops</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c3_2" aria-label="Interactive capacity split simulator comparing unfiltered task mix against 70/30 and 50/50 Scrumban swimlanes and Order Point triggers"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="sb-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Project Shield</span>
+                <div class="ms-kpi-val" id="sb-k1-val">70 % Fixed Lane</div>
+                <div class="ms-kpi-sub" id="sb-k1-sub">Quarterly launch milestones stay protected under WIP 3 beside daily operations.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Planning Rhythm</span>
+                <div class="ms-kpi-val" id="sb-k2-val">Order Point &le; 3</div>
+                <div class="ms-kpi-sub" id="sb-k2-sub">Replenishment fires only once the Ready column dips down to 3 cards.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Office Effect</span>
+                <div class="ms-kpi-val" id="sb-k3-val">Predictable Flow</div>
+                <div class="ms-kpi-sub" id="sb-k3-sub">Urgent tickets stay contained in WIP 2 without derailing launch dates.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>How Corey Ladas's 3-Bucket Planning works in practice:</strong> Rather than grooming 200 tiny tickets months ahead, Scrumban sorts work into three time buckets. The <strong>1-Year Bucket</strong> holds strategic themes, the <strong>6-Month Bucket</strong> holds concrete milestones and partners, and only the <strong>3-Month Bucket</strong> breaks down ready-to-pull work packages. Whenever the <em>Ready</em> column hits the threshold (in this worked example, <strong>3 cards or fewer</strong>), the Order Point triggers a brisk 30-minute replenishment check.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;Scrumban will not rescue a team from weak discipline. Dropping fixed Sprints whilst quietly deleting work-in-progress caps does not give you a hybrid method &ndash; it just gives old office chaos a fresher label.&rdquo;</p>
+          <span>Pull Quote &middot; Day 3 of 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 3 &middot; Workflow Matchup</span>
+          <h2>Separating Planned Milestones From Daily Fires &ndash; and When Scrum Holds Firmer</h2>
+          <p class="ms-lead-copy">Watching tasks move across the board makes the boundary clear: Scrumban feeds a capped Ready buffer from three time buckets and splits active execution into two protected lanes. Pure Scrum relies on a single closed two-week commitment box instead.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Toggle workflow diagram">
+                <button type="button" class="ms-tab-btn" id="sb-flow-scrumban" aria-pressed="true">Scrumban: 3 Buckets + Order Point + 2 Lanes</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-flow-scrum" aria-pressed="false">Pure Scrum Under Mid-Week Interrupts</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-flow-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_3" aria-label="Animated workflow comparing Scrumban 3-bucket funnel, Order Point trigger and dual swimlanes against pure Scrum broken by unplanned interrupts"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>Scrumban (Hybrid)</th>
+                  <th>Scrum (Cadence)</th>
+                  <th>Kanban (Flow)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Planning trigger</td>
+                  <td>Demand-driven Order Point (e.g. Ready &le; 3)</td>
+                  <td>Calendar rhythm at every Sprint boundary (1&ndash;4 weeks)</td>
+                  <td>Continuous replenishment whenever WIP slots open</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Cadence vs. flow</td>
+                  <td>Pull flow paired with lightweight review rhythms</td>
+                  <td>Time-boxed Sprint shielding a shared Sprint Goal</td>
+                  <td>Pure pull flow without mandated Sprints</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Roles &amp; meetings</td>
+                  <td>Short Daily; Retro and Review scheduled as needed</td>
+                  <td>Explicit Product Owner, Scrum Master, Developers &amp; 4 events</td>
+                  <td>Existing job titles remain; focus stays on flow policies</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Handling urgent fires</td>
+                  <td>Dedicated urgent swimlane with strict WIP limit</td>
+                  <td>Queued in Backlog or forces formal Sprint cancellation</td>
+                  <td>Pulled next by class of service once WIP allows</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Long-term horizon</td>
+                  <td>Bucket-Size Planning (1-Year &rarr; 6-Month &rarr; 3-Month)</td>
+                  <td>Product Goal plus continuously refined Backlog</td>
+                  <td>Mostly short intake queue ahead of the active board</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Biggest office risk</td>
+                  <td>No single official guide invites rule cherry-picking</td>
+                  <td>Unworkable when unplanned fires exceed ~40 % of effort</td>
+                  <td>Boards without WIP caps turn into colourful to-do heaps</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Best non-IT fit</td>
+                  <td>Mixed functions (Marketing Ops, HR Ops, Client Ops + projects)</td>
+                  <td>Cross-functional campaigns, rollouts &amp; change launches</td>
+                  <td>Steady-state ticket, contract, and intake processing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>The honest trade-off:</strong> Unlike Scrum, Scrumban has no canonical guide defining non-negotiable minimum rules. Under deadline pressure, that flexibility tempts teams into dropping Retrospectives first and WIP limits a week later &ndash; quietly slipping back into unmeasured firefighting.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Real Non-IT Case</span>
+          <h2>Six-Person Marketing &amp; Customer Ops Team: Putting Two Lanes to Work</h2>
+          <p class="ms-lead-copy">One six-person department delivers an autumn multi-country product launch whilst fielding daily requests from regional sales reps, retail partners, and trade press. After two rigid Sprints broke by Wednesday morning, the lead sets up two visible swimlanes:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Lane 1 &middot; 70 % Launch Projects (WIP 3)</span>
+              <h3>Protected Milestones Without Resets</h3>
+              <p>Regional landing pages, partner kits, and launch webinars run across the upper lane capped at three active packages. Even when sales needs urgent collateral, roughly four of every six team-days stay locked onto launch commitments.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Lane 2 &middot; 30 % Urgent &amp; Daily Ops (WIP 2)</span>
+              <h3>Fast Response With a Firm Ceiling</h3>
+              <p>Press quotes and urgent bid packs take the lower lane capped at two concurrent tickets. If a third urgent ticket demands immediate action, leadership explicitly pauses or swaps one active ticket instead of cramming both onto the same plate.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Classic Mistake #1</span>
+              <h3>Cherry-Picking Without Retros or WIP Caps</h3>
+              <p>Teams that drop Sprint Planning yet quietly skip both Retrospectives and column limits watch drafts stack up unseen in front of Legal and senior sign-offs.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Classic Mistake #2</span>
+              <h3>Letting the Urgent Lane Swallow the Board</h3>
+              <p>Whenever managers stamp routine updates as "urgent", the lower lane swells to 60 % of weekly effort and strategic launch work starves silently.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Chart 4 &middot; AI Reality Check</span>
+          <h2>Where ChatGPT, Gemini, Claude &amp; Grok Help Scrumban &ndash; and Break Order Points</h2>
+          <p class="ms-lead-copy">Artificial Intelligence affects Scrumban in two distinct places: drafting routine replies at speed and populating planning buckets with endless candidate tasks. Without clear human intake rules, that velocity trips your replenishment trigger prematurely.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="AI pressure scenarios in Scrumban">
+                <button type="button" class="ms-tab-btn" id="sb-ai-trigger" aria-pressed="true">Trigger Trap: AI Floods Ready</button>
+                <button type="button" class="ms-tab-btn" id="sb-ai-cherry" aria-pressed="false">Cherry-Picked Rules Fail</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sb-ai-guard" aria-pressed="false">Scrumban + Governance Gate</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sb-ai-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c3_4" aria-label="Animated AI check showing artificial Order Point flooding and cherry-picking chaos versus human governance gates"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; What AI Removes</span>
+              <div class="ms-kpi-val">Intake Triage &amp; Buckets</div>
+              <div class="ms-kpi-sub">Tools such as ChatGPT, Gemini, Claude or Grok cluster incoming support notes, summarise 6-month goals, and draft routine partner replies in seconds.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; New AI Friction</span>
+              <div class="ms-kpi-val">False Triggers &amp; Policy Gaps</div>
+              <div class="ms-kpi-sub">Auto-generated backlog items distort Order Points &ndash; and missing AI governance policies now rank as a leading barrier in <em>AgileSherpas 2026</em>.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Must Stay Human</span>
+              <div class="ms-kpi-val">Lane Ratio &amp; Saying No</div>
+              <div class="ms-kpi-sub">Choosing 70/30 vs. 50/50 capacity, separating real urgency from internal noise, and owning data-privacy and brand sign-offs.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Practical governance rule for AI tools:</strong> Whilst <em>AgileSherpas' 9th Annual State of Agile Marketing Report (2026)</em> links AI use in structured teams to <strong>35 % vs. 14 %</strong> more strategic work time and <strong>31 % vs. 15 %</strong> stronger collaboration, it also flags lack of clear internal AI policies as the top blocker among Agile teams. Scrumban stays fast with Artificial Intelligence only when a human filter validates cards before they enter the Ready buffer.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Next in Part 4 of 7 &middot; A Radical Alternative</span>
+          <h3>Shape Up vs. Scrum: Can Fixed 6-Week Bets Replace Endless Backlogs Outside IT?</h3>
+          <p>Both Scrum and Scrumban still maintain backlogs that quietly balloon into hundreds of items across busy office departments. In Part 4 we examine Basecamp's Shape Up: what changes when your team bans classic backlogs altogether, caps risk with fixed 6-week <em>Appetite</em> bets, and builds in two consecutive Cooldown weeks.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="hub-chip">Part 1: 2026 Job Market &amp; Certs</a>
+          <a href="/scrum-news/kanban-vs-scrum-non-it-teams/" class="hub-chip">Part 2: Kanban vs. Scrum</a>
+          <a href="/scrum-tools/kanban-board/" class="hub-chip">Free Kanban Board Tool</a>
+          <a href="/scrum-tools/daily-timer/" class="hub-chip">15-Minute Daily Timer</a>
+          <a href="/scrum-plain-english/" class="hub-chip">Scrum in Plain English</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum beyond IT as a story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), a spare parts team in Hamburg discovers what changes when polite green progress reports drop away and honest numbers finally go up on the wall.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+                <a href="/go/kindle?src=article&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
+              </div>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Article navigation">
+          <a href="/scrum-news/kanban-vs-scrum-non-it-teams/">&larr; Part 2: Kanban vs. Scrum</a>
+          <a href="/scrum-news/">All News &amp; Field Blueprints &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licences</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/scrumban-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>English First Edition live. German, Spanish, Portuguese, and Lithuanian editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day3-data">{
+    "pauseLabel": "Pause",
+    "startLabel": "Start",
+    "c3_1a": [
+      { "label": "Scrum at team level", "src": "17th State of Agile (Digital.ai)", "val": 63, "fmt": "63 %", "tone": "navy" },
+      { "label": "Kanban across organisations", "src": "15th State of Agile (Digital.ai)", "val": 61, "fmt": "61 %", "tone": "navyLight" },
+      { "label": "Hybrid / Scrumban in marketing", "src": "5th State of Agile Marketing", "val": 61, "fmt": "61 %", "tone": "red" },
+      { "label": "Scrumban as primary team approach", "src": "State of Agile (Digital.ai)", "val": 9, "fmt": "9 %", "tone": "gold" }
+    ],
+    "c3_1b": {
+      "legFull": "Full Structure",
+      "legPartial": "Partial / Ad-hoc",
+      "rows": [
+        { "label": "Push back on disruptive ad-hoc requests", "full": 82, "partial": 52, "fFull": "82 %", "fPartial": "52 %" },
+        { "label": "Rated reliable by peer departments", "full": 80, "partial": 66, "fFull": "80 %", "fPartial": "66 %" },
+        { "label": "More time for strategy with AI", "full": 35, "partial": 14, "fFull": "35 %", "fPartial": "14 %" }
+      ],
+      "calloutTitle": "No official rulebook invites drift",
+      "calloutBody": "Skip Retros & WIP caps = pure theatre."
+    },
+    "c3_2": {
+      "topTitle": "Weekly Capacity Split (Worked Example: 6 Staff)",
+      "topNote": "Marketing & Customer Ops",
+      "orderTitle": "Ready Buffer & Replenishment Order Point",
+      "triggerTag": "Order Point <= 3 -> Replenish"
+    },
+    "simModes": {
+      "chaos": {
+        "leftTitle": "Weekly Capacity Without Protected Lanes",
+        "projPct": 35,
+        "expPct": 35,
+        "wastePct": 30,
+        "legProj": "35 % Planned projects (constantly interrupted)",
+        "legExp": "35 % Unfiltered pings & fires",
+        "legWaste": "30 % Lost to context switching",
+        "laneRuleTitle": "Zero lane boundaries",
+        "laneRuleSub": "Every urgent request breaks ongoing focus.",
+        "readyCards": 6,
+        "orderHead": "Ready Permanently Overflowing (6+ cards)",
+        "orderLine": "No trigger: team renegotiates priorities daily.",
+        "kpis": [
+          ["35 % Project Time", "30 % of weekly effort drains away into constant context switching."],
+          ["No Order Point", "Swollen intake queue blocks clear priority choices."],
+          ["Hidden Slippage", "Launch dates slide quietly behind daily urgent fixes."]
+        ]
+      },
+      "7030": {
+        "leftTitle": "Weekly Capacity With 70 / 30 Swimlanes",
+        "projPct": 70,
+        "expPct": 30,
+        "wastePct": 0,
+        "legProj": "70 % Project Lane (Quarterly Launch · WIP 3)",
+        "legExp": "30 % Urgent & Daily Ops Lane (WIP 2)",
+        "legWaste": "",
+        "laneRuleTitle": "Firm swimlane isolation active",
+        "laneRuleSub": "Ad-hoc requests never raid the upper launch lane.",
+        "readyCards": 3,
+        "orderHead": "Order Point Triggered (3 / 6 cards)",
+        "orderLine": "Pull fresh slices from the 3-Month Bucket in 30 min.",
+        "kpis": [
+          ["70 % Fixed Lane", "Quarterly launch milestones stay protected under WIP 3 beside daily operations."],
+          ["Order Point <= 3", "Replenishment fires only once the Ready column dips down to 3 cards."],
+          ["Predictable Flow", "Urgent tickets stay contained in WIP 2 without derailing launch dates."]
+        ]
+      },
+      "5050": {
+        "leftTitle": "Seasonal Peak: Temporary 50 / 50 Split",
+        "projPct": 50,
+        "expPct": 50,
+        "wastePct": 0,
+        "legProj": "50 % Project Lane (Core deliverables · WIP 2)",
+        "legExp": "50 % Peak Ops Lane (Trade show / Season · WIP 3)",
+        "legWaste": "",
+        "laneRuleTitle": "Deliberate two-week rebalance",
+        "laneRuleSub": "Leadership shifts the ratio openly instead of overloading.",
+        "readyCards": 2,
+        "orderHead": "Order Point Active (2 / 6 cards)",
+        "orderLine": "Team pulls narrower packages from the 3-Month Bucket.",
+        "kpis": [
+          ["50 / 50 Balance", "Half the team absorbs seasonal service spikes without burn-out."],
+          ["Order Point <= 3", "Refill cadence matches reduced launch bandwidth automatically."],
+          ["Zero Illusions", "Adjusted launch timing is visible up front rather than hidden."]
+        ]
+      }
+    },
+    "c3_3": {
+      "scrumban": {
+        "col1Title": "3-Bucket Plan",
+        "col1Sub": "Coarse to ready",
+        "b1": "1-Year Bucket",
+        "b1Sub": "Strategic themes",
+        "b2": "6-Month Bucket",
+        "b2Sub": "Milestones & specs",
+        "b3": "3-Month Bucket",
+        "b3Sub": "Actionable slices",
+        "col2Title": "Ready Buffer",
+        "col2Sub": "Order Point",
+        "r1": "Launch spec",
+        "r2": "AI Triage",
+        "r3": "Sign-off #3",
+        "aiBadge": "AI",
+        "triggerPill": "Trigger <= 3 hits",
+        "triggerAct": "30-min replenish",
+        "col3Title": "In Work (2 Swimlanes)",
+        "col3Sub": "Protected split",
+        "lane1Title": "Project Lane (70 %)",
+        "lane1Limit": "WIP 3",
+        "p1": "Web pages",
+        "p2": "Partner kit",
+        "p3": "Webinar",
+        "lane2Title": "Urgent & Ops Lane (30 %)",
+        "lane2Limit": "WIP 2",
+        "e1": "Press quote",
+        "e2": "Bid pack",
+        "col4Title": "Done",
+        "col4Sub": "Delivered",
+        "d1": "Launch ✓",
+        "d2": "Reply ✓",
+        "d3": "Kit live ✓",
+        "footNote": "Scrumban pairs demand-based Order Point replenishment with two separate WIP-capped lanes."
+      },
+      "scrum": {
+        "col1Title": "Product Backlog",
+        "col1Sub": "Planned until Friday",
+        "backlogItem": "Project",
+        "boxTag": "RIGID TIMEBOX",
+        "boxTitle": "2-Week Sprint With Zero Ops Lane",
+        "boxSub": "Planned deliverables collide head-on with daily escalations.",
+        "intruder": "Urgent fire breaks Sprint scope!",
+        "sprintTask": "Planned launch slice",
+        "warnTitle": "Goal broken by Tuesday",
+        "warnBody": "Launch work stalls whilst the Sprint is torn apart mid-week.",
+        "col3Title": "Sprint Review",
+        "col3Sub": "Slipped",
+        "outHalf": "Half finished",
+        "outWait": "Pushed back",
+        "footNote": "Under heavy daily interrupts, a rigid Sprint with no urgent lane fractures almost weekly."
+      }
+    },
+    "c3_4": {
+      "srcTag": "1. INTAKE",
+      "srcTitle": "Team + AI Assistant",
+      "srcWarn1": "ChatGPT / Gemini / Claude",
+      "srcWarn2": "Flood buckets & cards",
+      "srcSafe1": "Structured drafts",
+      "srcSafe2": "Screened at intake",
+      "trMidTag": "2. TRIGGER TRAP",
+      "trMidTitle": "Order Point Misfires",
+      "trMid1": "AI drops 40 ideas in Ready",
+      "trMid2": "Missing AI policy guardrails",
+      "trOutTitle": "False Priorities",
+      "trOut1": "Both lanes congested",
+      "trOut2": "People rubber-stamp noise",
+      "chMidTag": "2. CHERRY-PICKING",
+      "chMidTitle": "Quietly Dropped Rules",
+      "chMid1": "Retrospectives skipped",
+      "chMid2": "WIP caps erased",
+      "chOutTitle": "Unstructured Chaos",
+      "chOut1": "Ops crowds out strategy",
+      "chOut2": "No steady team learning",
+      "gdMidTag": "2. GATE + ORDER POINT",
+      "gdMidTitle": "Clear AI Guardrails",
+      "gd1": "Humans guard 70 / 30 split",
+      "gd2": "Extras stay in 3M Bucket",
+      "gdOutTitle": "Reliable Cadence",
+      "gdOut1": "Policy compliance holds",
+      "gdOut2": "Calm flow across lanes",
+      "outTag": "3. OUTCOME",
+      "footTrigger": "Without a human intake gate, Artificial Intelligence floods the Ready queue and breaks replenishment signals.",
+      "footCherry": "Dropping WIP limits and Retrospectives turns Scrumban back into reactive firefighting.",
+      "footGuard": "Human triage, lane limits, and clear AI policies keep hybrid delivery fast and trustworthy."
+    }
+  }</script>
+  <script src="/assets/methods-day3-charts.js?v=20261218a" defer></script>
+  <script src="/assets/article-share.js?v=20261216a" defer></script>
+</body>
+</html>
