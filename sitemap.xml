@@ -74,7 +74,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -1679,7 +1679,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1690,7 +1690,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1701,7 +1701,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1712,7 +1712,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5518,6 +5518,61 @@
     <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/scrum-sertifikatu-teikeju-palyginimas-pasaulyje/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scrum-certification-providers-compared-worldwide/" />
     <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" />
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" />
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" />
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" />
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" />
+    <xhtml:link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/" />
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

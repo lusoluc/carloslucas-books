@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Up vs. Scrum: Was bringen feste 6-Wochen-Wetten ohne endloses Backlog? | Carlos Lucas</title>
+  <meta name="description" content="Teil 4 der 7-teiligen Non-IT-Methodenserie: Wie Basecamps Shape Up zentrale Backlogs durch 6-Wochen-Appetite, Hill Charts, Circuit Breaker und Cooldown ersetzt – und wo es kippt.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-23">
+  <link rel="canonical" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/">
+  <meta property="og:title" content="Shape Up vs. Scrum: Feste 6-Wochen-Wetten statt endloser Aufgabenliste">
+  <meta property="og:description" content="Feste Zeit, variabler Umfang, kein Backlog: So funktioniert Shape Up in Fachabteilungen – mit PMI-Daten zu Scope Creep, interaktivem Hill Chart und KI-Reality-Check.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: Praktisches Scrum außerhalb der IT von Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shape Up vs. Scrum: Feste 6-Wochen-Wetten statt endloser Aufgabenliste">
+  <meta name="twitter:description" content="Shape Up vs. Scrum für Marketing, HR, Einkauf &amp; Operations inkl. interaktivem Hill Chart Simulator und KI-Reality-Check.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Shape Up vs. Scrum: Was bringen feste 6-Wochen-Wetten ohne endloses Backlog?",
+    "description": "Teil 4 der 7-teiligen Non-IT-Methodenserie: Wie Basecamps Shape Up zentrale Backlogs durch 6-Wochen-Appetite, Hill Charts, Circuit Breaker und Cooldown ersetzt – und wo es kippt.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "de",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Das Buch",
+        "item": "https://carloslucas.de/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Shape Up vs. Scrum (Teil 4/7)",
+        "item": "https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/de/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/de/" title="The Number on the Wall: Business-Roman über Scrum außerhalb der IT">Das Buch</a>
+          <a href="/scrum-tools/#lang=de" title="Kostenlose Scrum-Tools für Teams außerhalb der IT">Tools</a>
+          <a href="/de/scrum-news/" aria-current="page" title="Scrum-News und Praxisleitfäden">News</a>
+          <a href="/de/scrum-zertifikate/">Zertifikate</a>
+          <a href="/de/#scrum-cheatsheet" class="nav-cta" title="Kostenloses 1-Seiten-Scrum-Cheat-Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Sprachauswahl">
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <span class="lang-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/de/">Das Buch</a> / <a href="/de/scrum-news/">News</a> / <span>Methoden-Vergleich (Teil 4/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7-teilige Serie Methoden außerhalb der IT">
+          <a href="/de/scrum-news/projektmanagement-jobmarkt-zertifikate-ki-2026/" class="ms-day-chip">Tag 1 &middot; Jobmarkt &amp; Zertifikate</a>
+          <a href="/de/scrum-news/kanban-vs-scrum-fachabteilungen/" class="ms-day-chip">Tag 2 &middot; Kanban</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" class="ms-day-chip">Tag 3 &middot; Scrumban</a>
+          <span class="ms-day-chip is-active" aria-current="page">Tag 4 &middot; Shape Up</span>
+          <span class="ms-day-chip">Tag 5 &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">Tag 6 &middot; Skalierung</span>
+          <span class="ms-day-chip">Tag 7 &middot; Matrix</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Über diese 7-teilige Serie:</strong> Wir vergleichen populäre Arbeitsmethoden nüchtern mit Scrum &ndash; für Fachabteilungen außerhalb der IT im Zeitalter der Künstlichen Intelligenz. Nach den Marktdaten (<a href="/de/scrum-news/projektmanagement-jobmarkt-zertifikate-ki-2026/">Teil 1</a>), <a href="/de/scrum-news/kanban-vs-scrum-fachabteilungen/">Kanban vs. Scrum (Teil 2)</a> und <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/">Scrumban (Teil 3)</a> testen wir heute eine radikale Absage an endlose Aufgabenlisten: Shape Up.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Teil 4 von 7 &middot; Radikale Backlog-Alternative</span>
+          <h1>Shape Up vs. Scrum: Was bringen feste 6-Wochen-Wetten ohne endloses Backlog?</h1>
+          <p class="article-lead">
+            Sowohl Scrum als auch Scrumban pflegen Backlogs, die in vielen Fachabteilungen still auf über 200 Karten anwachsen. Basecamps Shape Up schafft das dauerhafte Backlog komplett ab und arbeitet mit festen 6-Wochen-Wetten samt eingebautem Not-Aus.
+          </p>
+          <p class="article-meta">Von Carlos Lucas &middot; 23. Dezember 2026 &middot; 6 Min. Lesezeit &middot; 5 interaktive Grafiken</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">An vielen Montagmorgen außerhalb der IT ist das größte Problem nicht das falsche Kanban-Tool, sondern ein überfülltes Backlog voller alter Zusagen, die niemand mehr zu streichen wagt:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Marketing &amp; Marke</span>
+            <p>Im Quartals-Backlog liegen 240 Wünsche von Vertrieb, Produkt und Geschäftsführung. Jede Planung verkommt zur einstündigen Aufräumaktion über neun Monate alte Tickets.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">HR &amp; People Ops</span>
+            <p>Ein neues Onboarding-Programm zieht sich von sechs Wochen auf vier Monate, weil jede Abteilung unterwegs noch ein weiteres Pflichtmodul hineinpackt.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Einkauf &amp; Recht</span>
+            <p>Drei Ausschreibungen stehen seit Wochen auf „80 % fertig“. Niemand spricht aus, dass sich in den letzten 20 % noch ungeklärte Vertragsklauseln verstecken.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Grafik 1 &middot; Scope Creep &amp; Zyklus-Rhythmus</span>
+          <h2>Warum 52 % der Projekte ausufern &ndash; und wie ein 6 + 2-Takt dagegenhält</h2>
+          <p class="ms-lead-copy">Ryan Singer entwickelte Shape Up bei Basecamp, um endlosen Zwei-Wochen-Sprints und zähen Refinement-Marathons zu entkommen. Das Grundprinzip dreht klassische Schätzungen um: Die Zeit (der <strong>Appetite</strong>) steht fest, der Umfang bleibt flexibel. Internationale Daten des <em>PMI Pulse of the Profession</em> zeigen, wie teuer schleichende Ausweitungen wirklich sind.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Scope Creep vs. konsequente Steuerung</span>
+                <span class="ms-chart-source">PMI Pulse of the Profession (2018–2025)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c4_1a" aria-label="Balkengrafik der PMI-Zahlen: 52 Prozent Scope Creep 2018, 28 Prozent bei disziplinierten Organisationen 2023, 72 Prozent Zielerreichung 2023, 83 Prozent Zielerreichung mit hohem Geschäftsverständnis 2025"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">8-Wochen-Rhythmus im Direktvergleich</span>
+                <span class="ms-chart-source">Basecamp Shape Up vs. 2-W.-Scrum</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c4_1b" aria-label="Taktvergleich zwischen einer 6-Wochen-Wette plus 2 Wochen Cooldown in Shape Up und vier aufeinanderfolgenden Zwei-Wochen-Sprints in Scrum"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Einordnung der Marktdaten:</strong> Laut <em>PMI Pulse of the Profession 2018</em> litten <strong>52 %</strong> aller abgeschlossenen Projekte unter schleichender Umfangsausweitung (fünf Jahre zuvor waren es <strong>43 %</strong>). In Organisationen mit starker Methodendisziplin und Power Skills (<em>PMI 2023, n = 3.492</em>) sank dieser Wert auf <strong>28 %</strong>, während <strong>72 %</strong> ihre ursprünglichen Ziele erreichten. Im Bericht <em>2025</em> lagen Projektleitungen mit hohem Geschäftsverständnis bei <strong>83 %</strong> Zielerreichung gegenüber <strong>78 %</strong> im Schnitt. Shape Up setzt hier strukturell an: Statt „wie lange dauert das?“ lautet die Leitfrage vorab, ob sich ein Problem als <strong>2-Wochen-Small-Batch</strong> oder <strong>6-Wochen-Big-Batch</strong> lohnt &ndash; gefolgt von <strong>2 ruhigen Cooldown-Wochen</strong>.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Grafik 2 &middot; Interaktiver Hill Chart &amp; Appetite-Simulator</span>
+          <h2>Hill Chart statt geschönter „80 % fertig“-Balken</h2>
+          <p class="ms-lead-copy">Ein flacher Prozentbalken verrät nicht, ob echte Risiken schon gelöst sind oder noch verborgen liegen. Shape Up bildet jedes Teilpaket auf einem Hügel ab: <strong>Bergauf</strong> klärt das Team offene Fragen, <strong>bergab</strong> wird planbar umgesetzt. Klicke dich durch die Wochen unseres veranschaulichten Praxismodells (3-Personen-Team: B2B-Partner-Onboarding-Portal):</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Zykluswoche im Hill Chart wählen">
+                <button type="button" class="ms-tab-btn" id="su-mode-w2" data-su-mode="w2" aria-pressed="false">Woche 2 · Bergauf</button>
+                <button type="button" class="ms-tab-btn" id="su-mode-w4" data-su-mode="w4" aria-pressed="true">Woche 4 · Am Gipfel</button>
+                <button type="button" class="ms-tab-btn" id="su-mode-w6" data-su-mode="w6" aria-pressed="false">Woche 6 · Circuit Breaker</button>
+              </div>
+              <span class="ms-chart-source">Rechenbeispiel: 3 Personen · 6-Wochen-Appetite</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c4_2" aria-label="Interaktiver Basecamp Hill Chart mit drei Teilpaketen zwischen Bergauf-Unklarheiten und Bergab-Umsetzung samt Appetite- und Circuit-Breaker-Status"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="su-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Position am Hügel</span>
+                <div class="ms-kpi-val" id="su-k1-val">1 / 3 über Gipfel</div>
+                <div class="ms-kpi-sub" id="su-k1-sub">Partner-Kits laufen bergab, während Preisrechner und Recht noch offene Fragen klären.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Appetite &amp; Umfang</span>
+                <div class="ms-kpi-val" id="su-k2-val">Woche 4 von 6</div>
+                <div class="ms-kpi-sub" id="su-k2-sub">Noch zwei Wochen: Das Team streicht Extras im Preisrechner, um den Termin zu schützen.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Circuit Breaker</span>
+                <div class="ms-kpi-val" id="su-k3-val">Wette auf Kurs</div>
+                <div class="ms-kpi-sub" id="su-k3-sub">Grünes Signal, falls die Rechtsprüfung diese Woche steht; sonst wird Umfang gekürzt.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>So greift der Scope Hammer:</strong> Nach der Zusage am <em>Betting Table</em> verlängert niemand die sechs Wochen automatisch. Bleibt ein Punkt nach Woche vier links vom Gipfel hängen, setzt das Team den <em>Scope Hammer</em> an: Optionale Wünsche fliegen raus, damit ein sauberer Kern pünktlich fertig wird. Hinweis: Das Partner-Onboarding-Beispiel ist ein frei gewähltes Praxismodell und keine Zahl aus den zitierten PMI-Studien.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;Ein Backlog mit 200 Karten ist selten ein Zeichen strategischer Stärke. Meistens ist es nur ein höflicher Abstellraum für Entscheidungen, zu denen niemand Nein sagen wollte.&rdquo;</p>
+          <span>Kernsatz &middot; Tag 4 der Serie</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Grafik 3 &middot; Methoden-Vergleich im Ablauf</span>
+          <h2>Zwei parallele Spuren statt zentraler Aufgabenliste</h2>
+          <p class="ms-lead-copy">Shape Up trennt das grobe Vorformen (<strong>Shaping</strong> mit Skizzen, Stolperfallen und klaren Ausschlüssen) strikt von der Umsetzung (sechs ruhige Wochen für ein autonomes Team). Nicht gewählte Vorschläge wandern auf keine Liste, sondern fallen einfach weg. Vergleiche diesen Fluss direkt mit Zwei-Wochen-Scrum:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Animierten Ablauf umschalten">
+                <button type="button" class="ms-tab-btn" id="su-flow-shapeup" aria-pressed="true">Shape Up: 2 Spuren ohne Backlog</button>
+                <button type="button" class="ms-tab-btn navy-active" id="su-flow-scrum" aria-pressed="false">Scrum: Backlog + 2-W.-Sprints</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="su-flow-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c4_3" aria-label="Animiertes Flussdiagramm: Shape Up mit Shaping, Betting Table, 6-Wochen-Zyklus, Circuit Breaker und Cooldown gegen Scrum mit Product Backlog und Zwei-Wochen-Sprints"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Kriterium</th>
+                  <th>Shape Up (Basecamp)</th>
+                  <th>Scrum (Takt)</th>
+                  <th>Scrumban (Hybrid)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Zykluslänge</td>
+                  <td>6 Wochen Umsetzung + 2 Wochen Cooldown (8 W.)</td>
+                  <td>Feste Sprints von 1&ndash;4 Wochen (meist 2 W.)</td>
+                  <td>Laufender Fluss + Order-Point-Nachschub</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Umgang mit Backlog</td>
+                  <td>Kein zentrales Backlog; Abgelehntes fällt weg</td>
+                  <td>Laufend gepflegtes Product Backlog</td>
+                  <td>3-Eimer-Horizont + begrenzte Ready-Spalte</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Planungs-Einheit</td>
+                  <td>Vorgeformter Pitch + fester Appetite (2 o. 6 W.)</td>
+                  <td>Schätzbare Einträge zum Sprint-Ziel</td>
+                  <td>Schmale bereite Karten nach Bedarf</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Fortschritts-Signal</td>
+                  <td>Hill Chart (Bergauf vs. Bergab)</td>
+                  <td>Sprint-Ziel &amp; Ergebnis im Review</td>
+                  <td>Durchlaufzeit, Durchsatz &amp; WIP-Fluss</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Regel bei Verzug</td>
+                  <td>Circuit Breaker stoppt standardmäßig (kein Anhang)</td>
+                  <td>Unerledigtes geht zurück ins Backlog</td>
+                  <td>Karte bleibt in Spur; Ursache in Retro</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Tägliche Meetings</td>
+                  <td>Kein Daily Standup; Team schneidet selbst</td>
+                  <td>15-Min.-Daily + 3 weitere Pflicht-Events</td>
+                  <td>Kurzes Daily; Retro/Review nach Takt</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Beste Wahl außerhalb IT</td>
+                  <td>Fokussierte Launch-Wetten (2&ndash;3 feste Köpfe)</td>
+                  <td>Veränderungsprojekte mit engem Feedback</td>
+                  <td>Mischteams mit viel Eil- &amp; Tagesgeschäft</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Ehrliche Schwachstelle:</strong> Selbst der Anhang des Basecamp-Buchs (<em>Adjust to Your Size</em>) räumt ein, dass kleine 2- bis 3-Personen-Teams mit viel Alltagsbetrieb kaum paralleles Shaping oder sechs störungsfreie Wochen am Stück durchhalten. Fehlt dieser Schutz, läuft Shape Up im Fachbereich rasch ins Leere.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praxisbeispiel außerhalb der IT</span>
+          <h2>B2B-Partner-Onboarding mit 3 Personen: Wo Shape Up trägt &ndash; und wo es stolpert</h2>
+          <p class="ms-lead-copy">Ein dreiköpfiges Team aus Marketing, Vertriebs-Operations und Einkauf/Recht schleppte den Relaunch eines Partner-Onboarding-Portals acht zähe Sprints lang vor sich her. Der Wechsel auf eine einzige feste <strong>6-Wochen-Big-Batch-Wette</strong> zeigte sowohl die Stärke als auch zwei typische Bürofallen:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Scope S1 &amp; S2 &middot; Vorgeformter Pitch</span>
+              <h3>6 Wochen Appetite, klare No-Gos</h3>
+              <p>Selbstbedienungs-Antrag, standardisierte Geheimhaltungs-Checkliste und einfache dreistufige Preisstaffel. Bewusst gestrichen: ERP-Sonderanbindung, Mehrwährungsfaktura und Sonderportale.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Autonomie &middot; Cooldown-Reset</span>
+              <h3>Kein Daily, zwei geschützte Pufferwochen</h3>
+              <p>Statt morgendlicher Statusrunden setzte das Trio dienstags drei Punkte auf dem gemeinsamen Hill Chart um. Im 2-wöchigen Cooldown liefen kleine Korrekturen und die Vorbereitung der nächsten Wette.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Typische Falle #1</span>
+              <h3>Leitung kapert das Cooldown</h3>
+              <p>Sobald Führungskräfte „noch kurz eine Präsentation“ oder kleine Nebenprojekte in die zwei Pufferwochen schieben, entfällt das Shaping &ndash; und der nächste Zyklus startet blind.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Typische Falle #2</span>
+              <h3>Sechs Wochen Abschottung im Tagesbetrieb</h3>
+              <p>Abteilungen mit gesetzlichen Fristen, Pressekrisen oder täglichen Kundenbränden können kein Team sechs Wochen abschotten, ohne dass eine zweite Spur das Tagesgeschäft auffängt.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Grafik 4 &middot; KI-Reality-Check</span>
+          <h2>Wo ChatGPT, Gemini, Claude &amp; Grok das Shaping beschleunigen &ndash; und die Autonomie gefährden</h2>
+          <p class="ms-lead-copy">Künstliche Intelligenz trifft Shape Up genau an jener Grenze, die Ryan Singer bewusst schützt: dem Übergang zwischen grober Vorarbeit und eigenverantwortlicher Umsetzung. Falsch genutzt entstehen zu starre Pflichtenhefte &ndash; oder ein stilles Schatten-Backlog.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="KI-Szenario in Shape Up wählen">
+                <button type="button" class="ms-tab-btn" id="su-ai-overshape" aria-pressed="true">Over-Shaping-Falle</button>
+                <button type="button" class="ms-tab-btn" id="su-ai-backlog" aria-pressed="false">Schatten-Backlog kehrt zurück</button>
+                <button type="button" class="ms-tab-btn navy-active" id="su-ai-guard" aria-pressed="false">Menschlicher Betting Table + KI</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="su-ai-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c4_4" aria-label="Animierte KI-Analyse: Over-Shaping-Falle, Schatten-Backlog und geschützter Betting Table in Shape Up"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; KI nimmt Reibung ab</span>
+              <div class="ms-kpi-val">Schnellere Recherche &amp; Skizzen</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude oder Grok vergleichen Wettbewerbsabläufe, spüren offene Randfälle auf und fassen rohe Pitches in Minuten statt Tagen zusammen.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Neues KI-Problem</span>
+              <div class="ms-kpi-val">Over-Shaping &amp; Schattenlisten</div>
+              <div class="ms-kpi-sub">Hochglanz-Entwürfe und zwölfseitige Spezifikationen rauben dem Team den Spielraum für einfachere Wege, während spontanes Brainstorming heimlich ein neues Ideen-Archiv füllt.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Bleibt beim Menschen</span>
+              <div class="ms-kpi-val">Appetite &amp; Circuit Breaker</div>
+              <div class="ms-kpi-sub">Wie viele Wochen ein Problem wert ist, welche Entwürfe offen gestrichen werden, wo der Scope Hammer fällt und wann Woche sechs hart stoppt, bleibt Führungsentscheidung.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Pragmatische KI-Regel für Shape Up:</strong> Nutze KI-Assistenten beim Shaping als kritischen Fragensteller für Risiken und Gegenbeispiele &ndash; und beende die Vorarbeit nach einer groben Ein-Seiten-Skizze. Wer dem Team an Tag eins eine KI-generierte Liste mit 40 Einzeltickets hinlegt, führt genau jene Kleinststeuerung wieder ein, die Shape Up eigentlich abschaffen wollte.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Morgen in Teil 5 von 7 &middot; Governance trifft Agilität</span>
+          <h3>PRINCE2 Agile vs. Scrum: Wie regulierte Fachbereiche Audits bestehen, ohne Projekte einzufrieren</h3>
+          <p>Shape Up blüht bei kleinen Teams mit viel Vertrauen und kurzen Wegen. Doch Banken, Behörden, Pharma und Industrie brauchen weiterhin Lenkungsausschüsse, Stage-Gates und formale Freigaben. In Teil 5 prüfen wir, wie PRINCE2 Agile klassische Steuerung und <em>Management by Exception</em> mit Sprint-Arbeit verbindet.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/de/scrum-news/projektmanagement-jobmarkt-zertifikate-ki-2026/" class="hub-chip">Teil 1: Jobmarkt &amp; Zertifikate 2026</a>
+          <a href="/de/scrum-news/kanban-vs-scrum-fachabteilungen/" class="hub-chip">Teil 2: Kanban vs. Scrum</a>
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/" class="hub-chip">Teil 3: Scrumban vs. Scrum</a>
+          <a href="/scrum-tools/kanban-board/#lang=de" class="hub-chip">Kanban-Board-Tool (ohne Login)</a>
+          <a href="/de/scrum-klartext/" class="hub-chip">Alle 20 Begriffe im Klartext</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Scrum außerhalb der IT als Geschichte erleben</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) entdeckt ein Hamburger Ersatzteil-Team, was sich verändert, wenn geschönte grüne Statusberichte fallen und endlich Klarheit an der Wand hängt.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=de" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Taschenbuch auf Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=de" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle &amp; Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Kapitel 1 gratis lesen (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/de/" class="cta-btn-primary">Zu The Number on the Wall</a>
+                <a href="/de/#scrum-cheatsheet" class="cta-btn-secondary">Kostenloses 1-Seiten-Cheat-Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Artikel-Navigation">
+          <a href="/de/scrum-news/scrumban-vs-scrum-fachabteilungen/">&larr; Teil 3: Scrumban vs. Scrum</a>
+          <a href="/de/scrum-news/">Alle News &amp; Praxisleitfäden &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/de/">Das Buch</a>
+          <a href="/scrum-tools/#lang=de">Tools</a>
+          <a href="/de/scrum-news/">News</a>
+          <a href="/de/scrum-zertifikate/">Scrum-Zertifikate</a>
+          <a href="/de/scrum-klartext/">Scrum im Klartext</a>
+          <a href="/imprint">Impressum</a>
+          <a href="/imprint#trademarks">Marken &amp; Lizenzen</a>
+          <a href="/privacy">Datenschutz</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Sprachauswahl">
+          <span>Sprache:</span>
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <span class="edition-current" aria-current="page">DE</span>
+          <a href="/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>Englische Erstausgabe aktiv. Deutsche, spanische, portugiesische und litauische Ausgaben geplant.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day4-data">{
+  "pauseLabel": "Pause",
+  "startLabel": "Start",
+  "c4_1a": [
+    {
+      "label": "Scope Creep in Projekten",
+      "src": "PMI Pulse of the Profession (2018)",
+      "val": 52,
+      "fmt": "52 %",
+      "tone": "red"
+    },
+    {
+      "label": "Scope Creep (hohe Disziplin)",
+      "src": "PMI Pulse (2023, n=3.492)",
+      "val": 28,
+      "fmt": "28 %",
+      "tone": "green"
+    },
+    {
+      "label": "Zielerreichung (starke Power Skills)",
+      "src": "PMI Pulse (2023, n=3.492)",
+      "val": 72,
+      "fmt": "72 %",
+      "tone": "navyLight"
+    },
+    {
+      "label": "Zielerreichung (hoher Business Acumen)",
+      "src": "PMI Pulse of the Profession (2025)",
+      "val": 83,
+      "fmt": "83 %",
+      "tone": "navy"
+    }
+  ],
+  "c4_1b": {
+    "suTitle": "Shape Up: 6 W. Wette + 2 W. Cooldown",
+    "suBet": "6 Wochen geschützte Wette",
+    "suCool": "2W Cool",
+    "wPrefix": "W",
+    "scTitle": "Scrum: 4 × 2-Wochen-Sprints",
+    "spPrefix": "S",
+    "legEvents": "Planning / Review / Retro am Sprint-Rand",
+    "calloutTitle": "Feste Zeit, variabler Umfang",
+    "calloutBody": "Extras kürzen, statt Fristen zu dehnen."
+  },
+  "c4_2": {
+    "topTitle": "B2B-Partner-Onboarding-Portal (Hill Chart)",
+    "uphillLabel": "BERGAUF: UNKLARHEITEN",
+    "downhillLabel": "BERGAB: UMSETZUNG",
+    "rightTag": "APPETITE & CIRCUIT BREAKER"
+  },
+  "simModes": {
+    "w2": {
+      "weekBadge": "Woche 2 von 6 · Frühe Klärung",
+      "isAlert": false,
+      "usedPct": 33,
+      "meterLabel": "2 / 6 Wochen genutzt (33 %)",
+      "verdict": "Normal: Unklarheiten zuerst klären",
+      "bullets": [
+        "Kein tägliches Status-Daily",
+        "Stolperfallen früh sichtbar",
+        "Umfang noch flexibel"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.14,
+          "shortLabel": "S1 Antrag",
+          "status": "Bergauf",
+          "alert": false
+        },
+        {
+          "code": "S2",
+          "t": 0.24,
+          "shortLabel": "S2 Preise",
+          "status": "Bergauf",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.36,
+          "shortLabel": "S3 Kits",
+          "status": "Vor Gipfel",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "0 / 3 über Gipfel",
+          "Alle drei Pakete stehen bewusst noch bergauf, während Recht und Preisstaffeln geklärt werden."
+        ],
+        [
+          "Woche 2 von 6",
+          "Noch vier Wochen übrig: keine Zeit verloren an starre Tickets vor der eigentlichen Klärung."
+        ],
+        [
+          "Normales Risiko",
+          "Noch kein roter Alarm, denn offene Fragen gehören nach vorn und nicht in Woche fünf."
+        ]
+      ]
+    },
+    "w4": {
+      "weekBadge": "Woche 4 von 6 · Halbzeit-Check",
+      "isAlert": false,
+      "usedPct": 67,
+      "meterLabel": "4 / 6 Wochen genutzt (67 %)",
+      "verdict": "Jetzt Scope Hammer nutzen",
+      "bullets": [
+        "S3 läuft stabil bergab",
+        "S2 streicht Sonderstaffel",
+        "S1 Rechtsprüfung beobachten"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.42,
+          "shortLabel": "S1 Antrag",
+          "status": "Stockt",
+          "alert": true
+        },
+        {
+          "code": "S2",
+          "t": 0.61,
+          "shortLabel": "S2 Preise",
+          "status": "Bergab",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.78,
+          "shortLabel": "S3 Kits",
+          "status": "Bergab",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "1 / 3 über Gipfel",
+          "Partner-Kits laufen bergab, während Preisrechner und Recht noch offene Fragen klären."
+        ],
+        [
+          "Woche 4 von 6",
+          "Noch zwei Wochen: Das Team streicht Extras im Preisrechner, um den Termin zu schützen."
+        ],
+        [
+          "Wette auf Kurs",
+          "Grünes Signal, falls die Rechtsprüfung diese Woche steht; sonst wird Umfang gekürzt."
+        ]
+      ]
+    },
+    "w6": {
+      "weekBadge": "Woche 6 von 6 · Frist erreicht",
+      "isAlert": true,
+      "usedPct": 100,
+      "meterLabel": "6 / 6 Wochen genutzt (100 %)",
+      "verdict": "Circuit Breaker: Liefern oder Stopp",
+      "bullets": [
+        "Keine stille Verlängerung",
+        "Offene Extras abschneiden",
+        "Nur bei Priorität neu formen"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.46,
+          "shortLabel": "S1 Antrag",
+          "status": "Hängt!",
+          "alert": true
+        },
+        {
+          "code": "S2",
+          "t": 0.9,
+          "shortLabel": "S2 Preise",
+          "status": "Fertig",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.95,
+          "shortLabel": "S3 Kits",
+          "status": "Fertig",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "2 / 3 geliefert",
+          "Preisrechner und Partner-Kits stehen; S1 hing an einer ungelösten Rechtsvorgabe fest."
+        ],
+        [
+          "6-Wochen-Deckel erreicht",
+          "Keine Verlängerung auf Verdacht: Statt Zombie-Projekt folgt geplanter Cooldown."
+        ],
+        [
+          "Circuit Breaker AKTIV",
+          "Nur der fertige Kern geht live; S1 muss komplett neu vorgeformt werden."
+        ]
+      ]
+    }
+  },
+  "c4_3": {
+    "shapeup": {
+      "header": "Shape Up: Zwei parallele Spuren (ohne zentrales Backlog)",
+      "t1Tag": "SPUR 1",
+      "shapeTitle": "Shaping",
+      "shapeSub": "Grober Pitch & No-Gos",
+      "betTag": "ENTSCHEIDUNG",
+      "betTitle": "Betting Table",
+      "betSub": "6-Wochen-Wetten wählen",
+      "buildTag": "SPUR 2",
+      "buildTitle": "6-Wochen-Zyklus",
+      "buildSub": "Geschützte Autonomie",
+      "coolTag": "PUFFER",
+      "coolTitle": "2W Cooldown",
+      "coolSub": "Pflege & neue Pitches",
+      "dropTitle": "Nicht gewählt = weg",
+      "dropSub": "Kein Zombie-Backlog",
+      "cbTitle": "Circuit Breaker",
+      "cbSub": "Verfehlt = Standard-Stopp",
+      "nextCycle": "-> Nächster 8W-Takt",
+      "foot": "Kein Dauer-Backlog: sechs Wochen ruhiger Fokus und danach zwei Wochen bewusster Reset."
+    },
+    "scrum": {
+      "header": "Scrum: Lebendes Backlog + iterative 2-Wochen-Sprints",
+      "blTag": "ZENTRALLISTE",
+      "blTitle": "Product Backlog",
+      "blItems": [
+        "Ziel #1 (verfeinert)",
+        "Anfrage #42",
+        "Wunsch #88",
+        "Alt-Idee #173"
+      ],
+      "spTag": "FESTER TAKT",
+      "spTitle": "2-Wochen-Sprint",
+      "events": [
+        "Sprint Planning",
+        "Daily Scrum (15 Min.)",
+        "Sprint Review",
+        "Retrospektive"
+      ],
+      "incTag": "ITERATIVER WERT",
+      "incTitle": "Nutzbares Ergebnis",
+      "incSub1": "Schnelles Feedback",
+      "incSub2": "Neu ordnen alle 2 Wochen",
+      "incSub3": "Risiko: Backlog-Wachstum",
+      "foot": "Scrum überzeugt mit schnellem Feedback, verlangt aber klare PO-Disziplin gegen volle Listen."
+    }
+  },
+  "c4_4": {
+    "headOvershape": "Falle 1: Over-Shaping erstickt Eigenverantwortung vor Tag 1",
+    "headBacklog": "Falle 2: KI baut still ein Schatten-Backlog neu auf",
+    "headGuard": "Sauberes Modell: KI hilft im Shaping, Menschen entscheiden die Wette",
+    "inTag": "1. KI-ASSISTENT",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Recherche & Zusammenfassung",
+    "in2": "Randfälle aufspüren",
+    "osMidTag": "2. OVER-SHAPING",
+    "osMidTitle": "12-Seiten-Pflichtenheft",
+    "os1": "Zu frühe Hochglanz-Mockups",
+    "os2": "Team tippt nur noch ab",
+    "osOutTitle": "Verdeckte Stolperfallen",
+    "osOut1": "Spielraum bricht weg",
+    "osOut2": "Böse Überraschung Woche 5",
+    "blMidTag": "2. MASSEN-OUTPUT",
+    "blMidTitle": "100 ungeprüfte Pitches",
+    "bl1": "Ideen kosten keine Mühe",
+    "bl2": "Gespeichert „für später“",
+    "blOutTitle": "Schatten-Backlog",
+    "blOut1": "Betting Table blockiert",
+    "blOut2": "Zurück im Triage-Alltag",
+    "gdMidTag": "2. MENSCH-GATE",
+    "gdMidTitle": "Grobe 1-Seiten-Skizze",
+    "gd1": "Mensch setzt 6W-Appetite",
+    "gd2": "Rest wird ehrlich verworfen",
+    "gdOutTitle": "Saubere 6W-Wette",
+    "gdOut1": "Eigenständige Umsetzung",
+    "gdOut2": "Circuit Breaker wirkt",
+    "outTag": "3. WIRKUNG",
+    "footOvershape": "Zu viel KI-Feinschliff beim Shaping raubt Verantwortung und verdeckt echte Risiken.",
+    "footBacklog": "Billige KI-Entwürfe verwandeln ein backlog-freies Modell schnell zurück ins 200-Karten-Archiv.",
+    "footGuard": "Nutze KI für grobe Vorarbeit, während Menschen Appetite, Kürzungen und den Stopp verantworten."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day4-charts.js?v=20261223a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>

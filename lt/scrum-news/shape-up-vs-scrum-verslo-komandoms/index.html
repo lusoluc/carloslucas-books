@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Up vs. Scrum: ar 6 savaičių statymai pakeičia amžiną Backlogą? | Carlos Lucas</title>
+  <meta name="description" content="4 dalis iš 7 ne IT metodų serijoje: kaip Basecamp sukurtas Shape Up pakeičia centrinį Backlogą fiksuotais 6 savaičių Appetite ciklais, Hill Chart ir Circuit Breaker stabdžiu.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-23">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/shape-up-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/shape-up-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">
+  <meta property="og:title" content="Shape Up vs. Scrum: 6 savaičių statymai vietoj begalinio sąrašo">
+  <meta property="og:description" content="Fiksuotas laikas, lanksti apimtis ir jokio centrinio Backlogo: Shape Up ne IT komandoms su PMI duomenimis, interaktyviu Hill Chart ir DI realybės patikra.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: verslo romanas apie Scrum už IT ribų, autorius Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shape Up vs. Scrum: 6 savaičių statymai vietoj begalinio sąrašo">
+  <meta name="twitter:description" content="Shape Up vs. Scrum rinkodaros, personalo, pirkimų ir operacijų skyriams su interaktyviu Hill Chart grafiku.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Shape Up vs. Scrum: kas keičiasi, kai amžinus sąrašus pakeičia 6 savaičių statymai?",
+    "description": "4 dalis iš 7 ne IT metodų serijoje: kaip Basecamp sukurtas Shape Up pakeičia centrinį Backlogą fiksuotais 6 savaičių Appetite ciklais, Hill Chart ir Circuit Breaker stabdžiu.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/lt/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Shape Up vs. Scrum (4/7 dalis)",
+        "item": "https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/#lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Sertifikatai</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <span>Metodai už IT ribų (4/7 dalis)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7 dalių serija Metodai už IT ribų">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="ms-day-chip">1 dalis &middot; Rinka ir sertifikatai</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="ms-day-chip">2 dalis &middot; Kanban</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="ms-day-chip">3 dalis &middot; Scrumban</a>
+          <span class="ms-day-chip is-active" aria-current="page">4 dalis &middot; Shape Up</span>
+          <span class="ms-day-chip">5 dalis &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">6 dalis &middot; Skalavimas</span>
+          <span class="ms-day-chip">7 dalis &middot; Matrica</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Apie šią 7 dalių seriją:</strong> Objektyviai lyginame populiarius darbo metodus su Scrum &ndash; specialiai ne IT skyriams dirbtinio intelekto amžiuje. Po darbo rinkos apžvalgos (<a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalis</a>), <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">Kanban vs. Scrum (2 dalis)</a> ir <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">Scrumban (3 dalis)</a> šiandien tikriname radikalų sprendimą be amžinų sąrašų: Shape Up.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">4 dalis iš 7 &middot; Radikali alternatyva Backlogui</span>
+          <h1>Shape Up vs. Scrum: kas keičiasi, kai amžinus sąrašus pakeičia 6 savaičių statymai?</h1>
+          <p class="article-lead">
+            Tiek Scrum, tiek Scrumban remiasi Backlog sąrašais, kurie daugelyje skyrių tyliai išsipučia virš 200 senų kortelių. Basecamp sukurtas Shape Up visiškai atsisako centrinio sąrašo ir dirba fiksuotais 6 savaičių statymais su automatiniu stabdžiu.
+          </p>
+          <p class="article-meta">Autorius: Carlos Lucas &middot; 2026 m. gruodžio 23 d. &middot; 6 min. skaitymo &middot; 5 interaktyvūs grafikai</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Daugelyje verslo skyrių pirmadienio ryto bėda nėra netinkama lipnių lapelių spalva. Tikroji problema yra išsipūtęs pažadų sąrašas, kurio niekas nedrįsta ištrinti:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Rinkodara ir prekės ženklas</span>
+            <p>Ketvirčio sąraše guli 240 pardavimų, produkto ir vadovybės prašymų. Kiekvienas planavimas virsta valanda diskusijų apie prieš devynis mėnesius sukurtas korteles.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Personalas (HR)</span>
+            <p>Nauja darbuotojų įvedimo programa išsitempia nuo šešių savaičių iki keturių mėnesių, nes kiekvienas padalinys pakeliui prideda dar po vieną privalomą skaidrę.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Pirkimai ir teisė</span>
+            <p>Trys konkursai savaites stovi ties „80 % paruošta“. Niekas nepasako garsiai, kad paskutiniai 20 % slepia neišspręstas sutarčių sąlygas.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">1 grafikas &middot; Apimties išsipūtimas ir ciklo ritmas</span>
+          <h2>Kodėl 52 % projektų išsiplečia &ndash; ir kaip tam priešinasi 6 + 2 ritmas</h2>
+          <p class="ms-lead-copy">Ryan Singer aprašė Shape Up dirbdamas Basecamp, kad išvengtų nesibaigiančių dviejų savaičių Sprintų ir varginančių tikslinimo posėdžių. Pagrindinė taisyklė apverčia įprastą planavimą: fiksuojamas laikas (<strong>Appetite</strong>), o apimtis lieka lanksti. <em>PMI Pulse of the Profession</em> duomenys parodo, kiek kainuoja nevaldoma apimtis.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Apimties išsipūtimas vs. disciplina</span>
+                <span class="ms-chart-source">PMI Pulse of the Profession (2018–2025)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c4_1a" aria-label="PMI stulpelinė diagrama: 52 procentai nevaldomos apimties 2018 metais, 28 procentai disciplinuotose organizacijose 2023 metais, 72 procentai pasiektų tikslų 2023 metais ir 83 procentai su stipriu verslo supratimu 2025 metais"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">8 savaičių ritmo palyginimas</span>
+                <span class="ms-chart-source">Basecamp Shape Up vs. 2 sav. Scrum</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c4_1b" aria-label="Palyginimas tarp vieno 6 savaičių statymo ir 2 savaičių Cooldown pertraukos Shape Up metode bei keturių 2 savaičių Scrum Sprintų"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Duomenų reikšmė:</strong> Pagal <em>PMI Pulse of the Profession 2018</em>, net <strong>52 %</strong> užbaigtų projektų patyrė neplanuotą apimties išsipūtimą (palyginti su <strong>43 %</strong> prieš penkerius metus). Organizacijose su stipria disciplina ir vadybos įgūdžiais (<em>PMI 2023, n = 3 492</em>) šis rodiklis krito iki <strong>28 %</strong>, o <strong>72 %</strong> pasiekė tikslus. <em>2025 m.</em> ataskaitoje stiprų verslo supratimą turintys vadovai pasiekė <strong>83 %</strong> (bendras vidurkis <strong>78 %</strong>). Shape Up problemą sprendžia iš anksto: nusprendžiama, ar užduotis verta <strong>2 savaičių (Small Batch)</strong>, ar <strong>6 savaičių (Big Batch)</strong>, po kurių visada seka <strong>2 Cooldown savaitės</strong>.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">2 grafikas &middot; Interaktyvus Hill Chart ir Appetite simuliatorius</span>
+          <h2>Hill Chart kalva vietoj apgaulingos „80 % baigta“ juostos</h2>
+          <p class="ms-lead-copy">Plokščia procentų juosta neparodo skirtumo tarp paprasto darbo ir neišspręstos rizikos. Shape Up kiekvieną dalį dėlioja ant kalvos: <strong>kilimas</strong> reiškia neaiškumų tyrimą, <strong>leidimasis</strong> &ndash; sklandų įgyvendinimą. Perjunk savaites mūsų praktiniame pavyzdyje (3 žmonių komanda: B2B partnerių registracijos portalas):</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Pasirinkti ciklo savaitę Hill Chart grafike">
+                <button type="button" class="ms-tab-btn" id="su-mode-w2" data-su-mode="w2" aria-pressed="false">2 savaitė · Kilimas</button>
+                <button type="button" class="ms-tab-btn" id="su-mode-w4" data-su-mode="w4" aria-pressed="true">4 savaitė · Ties viršūne</button>
+                <button type="button" class="ms-tab-btn" id="su-mode-w6" data-su-mode="w6" aria-pressed="false">6 savaitė · Circuit Breaker</button>
+              </div>
+              <span class="ms-chart-source">Praktinis modelis: 3 žmonės · 6 sav. Appetite</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c4_2" aria-label="Interaktyvus Basecamp Hill Chart su trimis dalimis tarp kilimo ir leidimosi bei Appetite ir Circuit Breaker skydu"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="su-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Pozicija ant kalvos</span>
+                <div class="ms-kpi-val" id="su-k1-val">1 / 3 per viršūnę</div>
+                <div class="ms-kpi-sub" id="su-k1-sub">Partnerių rinkiniai jau leidžiasi, o kainų skaičiuoklė ir teisė dar aiškinamos.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Appetite ir apimtis</span>
+                <div class="ms-kpi-val" id="su-k2-val">4 savaitė iš 6</div>
+                <div class="ms-kpi-sub" id="su-k2-sub">Liko dvi savaitės: komanda karpo papildomas pakopas, kad išlaikytų datą.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Circuit Breaker</span>
+                <div class="ms-kpi-val" id="su-k3-val">Statymas kelyje</div>
+                <div class="ms-kpi-sub" id="su-k3-sub">Žalias signalas, jei teisė uždaro šią savaitę; kitaip apimtis trumpinama.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Kaip veikia Scope Hammer:</strong> Priėmus sprendimą prie <em>Betting Table</em>, šešių savaičių terminas savaime nepratęsiamas. Jei po ketvirtos savaitės taškas vis dar stringa kairėje pusėje, komanda apkarpo papildomus norus ir pristato tvirtą branduolį laiku. Pastaba: partnerių portalas yra iliustracinis pavyzdys, atskirtas nuo PMI tyrimo skaičių.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;200 kortelių Backlogas retai reiškia strateginį užmojį. Dažniausiai tai mandagus sandėlis sprendimams, kuriems niekas nenorėjo pasakyti „ne“.&rdquo;</p>
+          <span>Pagrindinė mintis &middot; 4 dalis iš 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">3 grafikas &middot; Darbo srautas ir palyginimo lentelė</span>
+          <h2>Dvi lygiagrečios juostos vietoj centrinio sąrašo</h2>
+          <p class="ms-lead-copy">Shape Up griežtai atskiria pirminį paruošimą (<strong>Shaping</strong> su grubiais eskizais, spąstais ir aiškiais ribojimais) nuo darbo (šešios ramios savaitės savarankiškai komandai). Nepasirinkti pasiūlymai nesikaupia eilėje: jie tiesiog atkrinta. Palygink tai su Scrum:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Perjungti animuotą srautą">
+                <button type="button" class="ms-tab-btn" id="su-flow-shapeup" aria-pressed="true">Shape Up: 2 juostos be Backlogo</button>
+                <button type="button" class="ms-tab-btn navy-active" id="su-flow-scrum" aria-pressed="false">Scrum: Backlog + 2 sav. Sprintai</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="su-flow-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c4_3" aria-label="Animuota srauto diagrama: Shape Up Shaping, Betting Table, 6 savaičių ciklas, Circuit Breaker ir Cooldown prieš Scrum Backlogą ir Sprintus"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Kriterijus</th>
+                  <th>Shape Up (Basecamp)</th>
+                  <th>Scrum (Ritmas)</th>
+                  <th>Scrumban (Hibridas)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Ciklo trukmė</td>
+                  <td>6 sav. darbas + 2 sav. Cooldown (8 sav.)</td>
+                  <td>Fiksuoti 1&ndash;4 sav. Sprintai (dažniausia 2)</td>
+                  <td>Nuolatinė tėkmė + Order Point</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Backlogo valdymas</td>
+                  <td>Jokio centrinio sąrašo; kas atmesta, dingsta</td>
+                  <td>Gyvas, rikiuojamas Product Backlog</td>
+                  <td>3 kibirai + ribota Ready eilė</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Planavimo vienetas</td>
+                  <td>Paruoštas Pitch + fiksuotas Appetite</td>
+                  <td>Įvertintos užduotys Sprinto tikslui</td>
+                  <td>Mažos paruoštos kortelės pagal poreikį</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Pažangos ženklas</td>
+                  <td>Hill Chart (kilimas vs. leidimasis)</td>
+                  <td>Sprinto tikslas ir rezultatas Review</td>
+                  <td>Ciklo laikas ir WIP srautas</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Vėlavimo taisyklė</td>
+                  <td>Circuit Breaker automatiškai sustabdo</td>
+                  <td>Nebaigta grįžta į Backlogą</td>
+                  <td>Lieka juostoje; priežastis per Retro</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Kasdieniai susitikimai</td>
+                  <td>Jokio Daily; komanda planuoja pati</td>
+                  <td>15 min. Daily + 3 formalūs renginiai</td>
+                  <td>Trumpas Daily; Retro/Review pagal ritmą</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Geriausia ne IT sritis</td>
+                  <td>Aiškūs projektų statymai (2&ndash;3 žmonės)</td>
+                  <td>Pokyčių projektai su greitu grįžtamuoju ryšiu</td>
+                  <td>Mišrūs skyriai su skubiomis užklausomis</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Sąžiningas ribojimas:</strong> Net Basecamp priedas (<em>Adjust to Your Size</em>) pripažįsta, kad 2&ndash;3 žmonių komandoms su kasdiene rutina sunku atskirti paruošimą nuo įgyvendinimo ar apsaugoti šešias savaites be trikdžių.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praktinis pavyzdys už IT ribų</span>
+          <h2>B2B partnerių portalas su 3 žmonėmis: kur Shape Up spindi, o kur stringa</h2>
+          <p class="ms-lead-copy">Trijų specialistų grupė (rinkodara, pardavimų operacijos, pirkimai/teisė) aštuonis Sprintus tempė partnerių portalo atnaujinimą. Perėjimas prie vieno fiksuoto <strong>6 savaičių statymo (Big Batch)</strong> išryškino ir privalumus, ir dvi dažnas biuro klaidas:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">S1 ir S2 dalys &middot; Paruoštas Pitch</span>
+              <h3>6 sav. Appetite, aiškios ribos</h3>
+              <p>Savitarnos paraiška, paprastas NDA sąrašas ir bazinė trijų pakopų kainų lentelė. Iš anksto išbraukta: ERP integracija, kelių valiutų sąskaitos ir atskiri portalai.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Savarankiškumas &middot; Cooldown</span>
+              <h3>Jokio Daily, dvi ramybės savaitės</h3>
+              <p>Vietoj rytinių atsiskaitymų trijulė antradieniais pastumdydavo tris taškus Hill Chart grafike. Per Cooldown sutvarkė smulkmenas ir paruošė kitą pasiūlymą.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Dažna klaida #1</span>
+              <h3>Vadovai užpildo Cooldown</h3>
+              <p>Kai vadovybė į dvi pertraukos savaites įmeta „dar vieną greitą skaidrę“, žūsta Shaping etapas ir kitas ciklas prasideda aklai.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Dažna klaida #2</span>
+              <h3>Šešios savaitės izoliacijos rutinoje</h3>
+              <p>Skyriai su įstatyminiais terminais, viešosios komunikacijos krizėmis ar klientų skubiais prašymais negali uždaryti komandos be atskiros juostos kasdienybei.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">4 grafikas &middot; DI realybės patikra</span>
+          <h2>Kur ChatGPT, Gemini, Claude ir Grok pagreitina Shaping &ndash; ir kur griauna autonomiją</h2>
+          <p class="ms-lead-copy">Dirbtinis intelektas paliečia Shape Up ten, kur Ryan Singer labiausiai saugo ribą: tarp grubaus paruošimo ir komandos savarankiškumo. Be aiškių taisyklių jis pagamina per standžias specifikacijas arba atkuria slaptą Backlogą.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Pasirinkti DI scenarijų Shape Up metode">
+                <button type="button" class="ms-tab-btn" id="su-ai-overshape" aria-pressed="true">Over-Shaping spąstai</button>
+                <button type="button" class="ms-tab-btn" id="su-ai-backlog" aria-pressed="false">Grįžta slaptas Backlogas</button>
+                <button type="button" class="ms-tab-btn navy-active" id="su-ai-guard" aria-pressed="false">Žmonių Betting Table + DI</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="su-ai-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c4_4" aria-label="Animuota DI analizė Shape Up metode: per didelis detalizavimas, šešėlinis Backlogas ir žmogaus valdomas Betting Table"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; DI mažina trintį</span>
+              <div class="ms-kpi-val">Greitesnė analizė ir eskizai</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude ar Grok per minutes palygina konkurentų procesus, išryškina paslėptas rizikas ir parengia pirmines Pitch santraukas.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Nauja DI problema</span>
+              <div class="ms-kpi-val">Over-Shaping ir šešėliniai sąrašai</div>
+              <div class="ms-kpi-sub">Dvylikos puslapių specifikacijos ir išbaigti maketai atima iš komandos laisvę rasti paprastesnį kelią, o greitos idėjos tyliai užkemša naują archyvą.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Lieka žmogui</span>
+              <div class="ms-kpi-val">Appetite ir Circuit Breaker</div>
+              <div class="ms-kpi-sub">Kiek savaičių verta problema, ką atvirai atmesti, kur trumpinti apimtį ir kada šeštą savaitę griežtai sustoti &ndash; sprendžia vadovybė.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Aiški DI taisyklė Shape Up komandai:</strong> Naudok dirbtinį intelektą paruošimo etape rizikoms ir pavyzdžiams patikrinti, bet sustok ties vieno puslapio eskizu. Pirmą dieną pateikus komandai 40 DI sugeneruotų užduočių, grįžta smulkmeniška kontrolė.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Rytoj 5 dalyje iš 7 &middot; Valdymas ir lankstumas</span>
+          <h3>PRINCE2 Agile vs. Scrum: kaip išlaikyti auditus nesustabdant darbų?</h3>
+          <p>Shape Up puikiai veikia mažose komandose su tiesioginiu pasitikėjimu. Vis dėlto bankams, valstybės įstaigoms, farmai ir pramonei vis dar reikia valdymo komitetų ir oficialių patvirtinimų. 5 dalyje nagrinėsime, kaip PRINCE2 Agile jungia klasikinę priežiūrą ir <em>Management by Exception</em> su Sprintais.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="hub-chip">1 dalis: Darbo rinka 2026</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="hub-chip">2 dalis: Kanban vs. Scrum</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="hub-chip">3 dalis: Scrumban vs. Scrum</a>
+          <a href="/scrum-tools/kanban-board/#lang=lt" class="hub-chip">Kanban lenta (be registracijos)</a>
+          <a href="/lt/scrum-paprastai/" class="hub-chip">Visi 20 terminų paprastai</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų per tikrovišką istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių dalių komanda pamato, kas pasikeičia, kai dingsta pagražintos žalios ataskaitos ir ant sienos iškyla tikrieji strigimai.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=lt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Popierinė knyga Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=lt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ir Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Skaityti 1 skyrių nemokamai (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Eiti į The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Serijos navigacija">
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">&larr; 3 dalis: Scrumban vs. Scrum</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/#lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Scrum sertifikatai</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/shape-up-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/shape-up-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day4-data">{
+  "pauseLabel": "Pauzė",
+  "startLabel": "Pradėti",
+  "c4_1a": [
+    {
+      "label": "Apimties išsipūtimas projektuose",
+      "src": "PMI Pulse of the Profession (2018)",
+      "val": 52,
+      "fmt": "52 %",
+      "tone": "red"
+    },
+    {
+      "label": "Apimties išsipūtimas (stipri disciplina)",
+      "src": "PMI Pulse (2023, n=3 492)",
+      "val": 28,
+      "fmt": "28 %",
+      "tone": "green"
+    },
+    {
+      "label": "Pasiekti tikslai (stiprūs įgūdžiai)",
+      "src": "PMI Pulse (2023, n=3 492)",
+      "val": 72,
+      "fmt": "72 %",
+      "tone": "navyLight"
+    },
+    {
+      "label": "Pasiekti tikslai (verslo supratimas)",
+      "src": "PMI Pulse of the Profession (2025)",
+      "val": 83,
+      "fmt": "83 %",
+      "tone": "navy"
+    }
+  ],
+  "c4_1b": {
+    "suTitle": "Shape Up: 6 sav. + 2 sav. Cooldown",
+    "suBet": "Apsaugotas 6 sav. statymas",
+    "suCool": "2s Cool",
+    "wPrefix": "S",
+    "scTitle": "Scrum: 4 × 2 savaičių Sprintai",
+    "spPrefix": "S",
+    "legEvents": "Planning / Review / Retro ribose",
+    "calloutTitle": "Fiksuotas laikas, lanksti apimtis",
+    "calloutBody": "Mažink priedus vietoj termino tempimo."
+  },
+  "c4_2": {
+    "topTitle": "B2B partnerių portalas (Hill Chart)",
+    "uphillLabel": "KILIMAS: NEAIŠKUMAI",
+    "downhillLabel": "LEIDIMASIS: VYKDYMAS",
+    "rightTag": "APPETITE IR CIRCUIT BREAKER"
+  },
+  "simModes": {
+    "w2": {
+      "weekBadge": "2 savaitė iš 6 · Pradinis tyrimas",
+      "isAlert": false,
+      "usedPct": 33,
+      "meterLabel": "2 / 6 savaičių panaudota (33 %)",
+      "verdict": "Normalu: pirmiau išspręsk neaiškumus",
+      "bullets": [
+        "Jokio kontrolės Daily",
+        "Rizikos matomos anksti",
+        "Apimtis dar lanksti"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.14,
+          "shortLabel": "S1 Paraiška",
+          "status": "Kilimas",
+          "alert": false
+        },
+        {
+          "code": "S2",
+          "t": 0.24,
+          "shortLabel": "S2 Kainos",
+          "status": "Kilimas",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.36,
+          "shortLabel": "S3 Rinkiniai",
+          "status": "Prie viršūnės",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "0 / 3 per viršūnę",
+          "Visos trys dalys tyčia dar kyla, kol tikrinami teisiniai ir kainodaros niuansai."
+        ],
+        [
+          "2 savaitė iš 6",
+          "Liko keturios savaitės: negaištamas laikas griežtoms kortelėms prieš aiškumą."
+        ],
+        [
+          "Normali rizika",
+          "Raudono pavojaus nėra: rizikas geriau aptikti dabar nei penktą savaitę."
+        ]
+      ]
+    },
+    "w4": {
+      "weekBadge": "4 savaitė iš 6 · Pusiaukelė",
+      "isAlert": false,
+      "usedPct": 67,
+      "meterLabel": "4 / 6 savaičių panaudota (67 %)",
+      "verdict": "Dabar trumpink papildomą apimtį",
+      "bullets": [
+        "S3 stabiliai leidžiasi",
+        "S2 išmeta priedus",
+        "Stebėti S1 teisę"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.42,
+          "shortLabel": "S1 Paraiška",
+          "status": "Stringa",
+          "alert": true
+        },
+        {
+          "code": "S2",
+          "t": 0.61,
+          "shortLabel": "S2 Kainos",
+          "status": "Leidimasis",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.78,
+          "shortLabel": "S3 Rinkiniai",
+          "status": "Leidimasis",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "1 / 3 per viršūnę",
+          "Partnerių rinkiniai jau leidžiasi, o kainų skaičiuoklė ir teisė dar aiškinamos."
+        ],
+        [
+          "4 savaitė iš 6",
+          "Liko dvi savaitės: komanda karpo papildomas pakopas, kad išlaikytų datą."
+        ],
+        [
+          "Statymas kelyje",
+          "Žalias signalas, jei teisė uždaro šią savaitę; kitaip apimtis trumpinama."
+        ]
+      ]
+    },
+    "w6": {
+      "weekBadge": "6 savaitė iš 6 · Termino riba",
+      "isAlert": true,
+      "usedPct": 100,
+      "meterLabel": "6 / 6 savaičių panaudota (100 %)",
+      "verdict": "Circuit Breaker: pristatyti arba stop",
+      "bullets": [
+        "Jokio savaiminio pratęsimo",
+        "Nebaigti priedai nukertami",
+        "Perdaryti tik jei būtina"
+      ],
+      "scopes": [
+        {
+          "code": "S1",
+          "t": 0.46,
+          "shortLabel": "S1 Paraiška",
+          "status": "Sustota!",
+          "alert": true
+        },
+        {
+          "code": "S2",
+          "t": 0.9,
+          "shortLabel": "S2 Kainos",
+          "status": "Paruošta",
+          "alert": false
+        },
+        {
+          "code": "S3",
+          "t": 0.95,
+          "shortLabel": "S3 Rinkiniai",
+          "status": "Paruošta",
+          "alert": false
+        }
+      ],
+      "kpis": [
+        [
+          "2 / 3 pristatyta",
+          "Kainų dalis ir rinkiniai paruošti; S1 sustojo ties neišspręstu teisės klausimu."
+        ],
+        [
+          "Pasiekta 6 sav. riba",
+          "Jokio tylaus pratęsimo: prasideda Cooldown vietoj amžino projekto tempimo."
+        ],
+        [
+          "Circuit Breaker VEIKIA",
+          "Išeina tik užbaigtas branduolys; S1 reikia ruošti iš naujo kitam ciklui."
+        ]
+      ]
+    }
+  },
+  "c4_3": {
+    "shapeup": {
+      "header": "Shape Up: dvi lygiagrečios juostos (be centrinio Backlogo)",
+      "t1Tag": "1 JUOSTA",
+      "shapeTitle": "Shaping",
+      "shapeSub": "Trumpas Pitch ir ribos",
+      "betTag": "SPRENDIMAS",
+      "betTitle": "Betting Table",
+      "betSub": "Rinktis 6 sav. statymus",
+      "buildTag": "2 JUOSTA",
+      "buildTitle": "6 sav. ciklas",
+      "buildSub": "Saugoma autonomija",
+      "coolTag": "PERTRAUKA",
+      "coolTitle": "2 sav. Cooldown",
+      "coolSub": "Tvarkymas ir nauji Pitch",
+      "dropTitle": "Nepasirinkta = atkrinta",
+      "dropSub": "Be seno sąrašo",
+      "cbTitle": "Circuit Breaker",
+      "cbSub": "Nepavyko = sustabdoma",
+      "nextCycle": "-> Kitas ciklas",
+      "foot": "Jokio nuolatinio sąrašo: šešios savaitės ramaus darbo ir dvi savaitės poilsiui bei paruošimui."
+    },
+    "scrum": {
+      "header": "Scrum: gyvas Backlog + 2 savaičių Sprintai",
+      "blTag": "CENTRINIS SĄRAŠAS",
+      "blTitle": "Product Backlog",
+      "blItems": [
+        "Tikslas #1 (paruoštas)",
+        "Prašymas #42",
+        "Vadovybės #88",
+        "Sena idėja #173"
+      ],
+      "spTag": "FIKSUOTAS RITMAS",
+      "spTitle": "2 savaičių Sprintas",
+      "events": [
+        "Sprint Planning",
+        "Daily Scrum (15 min.)",
+        "Sprint Review",
+        "Retrospektyva"
+      ],
+      "incTag": "GREITA VERTĖ",
+      "incTitle": "Naudingas rezultatas",
+      "incSub1": "Greitas grįžtamasis ryšys",
+      "incSub2": "Rikiuoti kas 2 sav.",
+      "incSub3": "Rizika: išpūstas Backlog",
+      "foot": "Scrum stiprus greitoje patikroje, bet reikalauja griežtos Product Owner disciplinos."
+    }
+  },
+  "c4_4": {
+    "headOvershape": "1 spąstai: Over-Shaping atima autonomiją pirmą dieną",
+    "headBacklog": "2 spąstai: DI tyliai sukuria naują šešėlinį Backlogą",
+    "headGuard": "Sveikas modelis: DI padeda Shaping, žmonės sprendžia statymą",
+    "inTag": "1. DI ASISTENTAS",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Tyrimas ir santraukos",
+    "in2": "Kraštinių atvejų paieška",
+    "osMidTag": "2. OVER-SHAPING",
+    "osMidTitle": "12 psl. standi schema",
+    "os1": "Per ankstyvi maketai",
+    "os2": "Komanda tik vykdo",
+    "osOutTitle": "Paslėptos rizikos",
+    "osOut1": "Krenta savarankiškumas",
+    "osOut2": "Staigmena 5 savaitę",
+    "blMidTag": "2. LENGVAS SRAUTAS",
+    "blMidTitle": "100 neatfiltruotų idėjų",
+    "bl1": "Idėjos nieko nekainuoja",
+    "bl2": "Saugoma „gal prireiks“",
+    "blOutTitle": "Šešėlinis Backlogas",
+    "blOut1": "Betting Table stringa",
+    "blOut2": "Vėl begalinė rūšiavimo rutina",
+    "gdMidTag": "2. ŽMOGAUS FILTRAS",
+    "gdMidTitle": "Paprastas 1 psl. Pitch",
+    "gd1": "Žmonės fiksuoja Appetite",
+    "gd2": "Kitos idėjos atmetamos",
+    "gdOutTitle": "Švarus 6 sav. statymas",
+    "gdOut1": "Savarankiškas darbas",
+    "gdOut2": "Veikiantis Circuit Breaker",
+    "outTag": "3. REZULTATAS",
+    "footOvershape": "Per didelis DI išgludinimas paruošime atima atsakomybę ir paslepia realias kliūtis.",
+    "footBacklog": "Pigūs DI juodraščiai sistemą be sąrašo greitai paverčia 200 idėjų archyvu.",
+    "footGuard": "Palik DI grubiam eskizui, o Appetite, karpymą ir stabdį valdo žmonės."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day4-charts.js?v=20261223a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>
