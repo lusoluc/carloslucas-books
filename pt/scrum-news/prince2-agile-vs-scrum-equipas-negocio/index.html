@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRINCE2 Agile vs. Scrum: passar auditorias sem congelar entregas | Carlos Lucas</title>
+  <meta name="description" content="Parte 5 da série de 7 partes fora de TI: como o PRINCE2 Agile (incl. Versão 2) envolve o Scrum com Stage-Gates, hexágono Fix/Flex, Agilometer e gestão por exceção.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-23">
+  <link rel="canonical" href="https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/prince2-agile-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/prince2-agile-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/">
+  <meta property="og:title" content="PRINCE2 Agile vs. Scrum: governação sem travar equipas">
+  <meta property="og:description" content="Em vez de ignorar comités e auditorias, o PRINCE2 Agile cria uma moldura clara em torno do Scrum: dados híbridos, hexágono Fix/Flex, Agilometer interativo e teste de IA.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: romance empresarial sobre Scrum fora de TI de Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PRINCE2 Agile vs. Scrum: governação sem travar equipas">
+  <meta name="twitter:description" content="PRINCE2 Agile vs. Scrum para banca, setor público, farmacêutica e indústria com Agilometer interativo.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "PRINCE2 Agile vs. Scrum: como passar auditorias sem congelar as entregas?",
+    "description": "Parte 5 da série de 7 partes fora de TI: como o PRINCE2 Agile (incl. Versão 2) envolve o Scrum com Stage-Gates, hexágono Fix/Flex, Agilometer e gestão por exceção.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "pt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/pt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/pt/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "O livro",
+        "item": "https://carloslucas.de/pt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Notícias",
+        "item": "https://carloslucas.de/pt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PRINCE2 Agile vs. Scrum (Parte 5/7)",
+        "item": "https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/pt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="/pt/" title="The Number on the Wall: Romance empresarial sobre Scrum fora de TI">O livro</a>
+          <a href="/scrum-tools/#lang=pt" title="Ferramentas gratuitas de Scrum fora de TI">Ferramentas</a>
+          <a href="/pt/scrum-news/" aria-current="page" title="Notícias e guias práticos de Scrum">Notícias</a>
+          <a href="/pt/certificacoes-scrum/">Certificações</a>
+          <a href="/pt/#scrum-cheatsheet" class="nav-cta" title="Folha resumo gratuita de Scrum numa página">Folha resumo</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Seletor de idioma">
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <span class="lang-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/pt/">O livro</a> / <a href="/pt/scrum-news/">Notícias</a> / <span>Métodos fora de TI (Parte 5/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="Série de 7 partes Métodos fora de TI">
+          <a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/" class="ms-day-chip">Parte 1 &middot; Mercado e Certificações</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" class="ms-day-chip">Parte 2 &middot; Kanban</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" class="ms-day-chip">Parte 3 &middot; Scrumban</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" class="ms-day-chip">Parte 4 &middot; Shape Up</a>
+          <span class="ms-day-chip is-active" aria-current="page">Parte 5 &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">Parte 6 &middot; Escala</span>
+          <span class="ms-day-chip">Parte 7 &middot; Matriz</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Sobre esta série de 7 partes:</strong> Comparamos métodos de trabalho populares com o Scrum de forma objetiva &ndash; escritos para equipas fora de TI na era da Inteligência Artificial. Depois dos dados de mercado (<a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/">Parte 1</a>), do <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/">Kanban (Parte 2)</a>, do <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/">Scrumban (Parte 3)</a> e do <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/">Shape Up (Parte 4)</a>, analisamos hoje como áreas reguladas juntam auditorias e Sprints: o PRINCE2 Agile.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Parte 5 de 7 &middot; Governação e agilidade</span>
+          <h1>PRINCE2 Agile vs. Scrum: como passar auditorias sem congelar as entregas?</h1>
+          <p class="article-lead">
+            O Scrum puro pressupõe decisões diretas e aprovações leves. Na banca, administração pública, farmacêutica e indústria, os comités de direção e auditorias continuam lá. O PRINCE2 Agile envolve o Scrum numa moldura clara de governação.
+          </p>
+          <p class="article-meta">Por Carlos Lucas &middot; 23 de dezembro de 2026 &middot; 6 min de leitura &middot; 5 gráficos interativos</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Fora das startups de software, a agilidade raramente falha dentro da equipa. Trava exatamente onde o Sprint encontra orçamentos fechados e comités de conformidade:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Banca e Conformidade</span>
+            <p>Uma equipa multidisciplinar termina o novo fluxo de verificação no Sprint três e espera depois cinco semanas pela assinatura de um processo de 28 páginas.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Setor Público</span>
+            <p>Os orçamentos anuais e a contratação pública fixam verba e prazo à partida. Chamar-lhe «ágil» sem margem legal no âmbito apenas cria atrito.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Farmacêutica e Indústria</span>
+            <p>Os auditores exigem rastreabilidade rigorosa e padrões mínimos de qualidade. Muitas equipas abandonam o Scrum ou mantêm duplo registo em duas ferramentas.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 1 &middot; Adoção híbrida e o hexágono Fix/Flex</span>
+          <h2>Porque recorrem 48 % ao modelo híbrido &ndash; e o que o hexágono fixa ou liberta</h2>
+          <p class="ms-lead-copy">Criado em 2015 pela AXELOS e atualizado pela PeopleCert como <strong>PRINCE2 Agile (Versão 2)</strong> em linha com o PRINCE2 (Versão 7) &ndash; terminando os exames da Versão 1 a 31 de dezembro de 2026 &ndash;, este modelo não substitui o Scrum. Envolve um projeto temporário com governação rigorosa enquanto a equipa entrega em ciclos curtos.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Crescimento de modelos híbridos</span>
+                <span class="ms-chart-source">Digital.ai State of Agile e PMI Pulse</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c5_1a" aria-label="Gráfico de barras: 48 por cento modelo híbrido no 18th State of Agile 2025, 42 por cento em 2024, 31,5 por cento uso frequente no PMI Pulse 2024 e 13 por cento integração profunda em 2025"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">O hexágono Fix/Flex</span>
+                <span class="ms-chart-source">PRINCE2 Agile (6 variáveis)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c5_1b" aria-label="Hexágono com as seis variáveis: tempo e custo fixos, âmbito flexível com MoSCoW, qualidade base protegida, risco e benefícios por tolerâncias"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Leitura dos números:</strong> No <em>18th State of Agile Report (Digital.ai, 2025)</em>, <strong>48 %</strong> das organizações usam modelos mistos ou híbridos (face a <strong>42 %</strong> na edição anterior), embora só <strong>13 %</strong> os tenham enraizados em negócio e tecnologia. Já o <em>PMI Pulse of the Profession 2024</em> (<code>n = 2.588</code>) registou <strong>31,5 %</strong> de uso híbrido frequente (+<strong>57 %</strong> face aos <strong>20 %</strong> de 2020, com desempenho médio de <strong>73,8 %</strong>). O hexágono apoia cinco alvos claros: cumprir prazos, proteger a qualidade base, acolher mudanças, manter equipas estáveis e aceitar que nem todo o detalhe é essencial.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 2 &middot; Agilometer interativo e simulador de tolerância</span>
+          <h2>Seis cursores no Agilometer em vez de impor «ágil: sim ou não»</h2>
+          <p class="ms-lead-copy">Antes de arrancar uma fase, o gestor de projeto e as partes interessadas avaliam seis fatores de <strong>1</strong> (risco elevado) a <strong>5</strong> (ótimo). Regra essencial: <strong>nunca faças a média</strong>. Um valor baixo isola um risco concreto que importa mitigar antes de começar. Testa três contextos reais:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Escolher contexto no Agilometer">
+                <button type="button" class="ms-tab-btn" id="p2-mode-strict" data-p2-mode="strict" aria-pressed="false">Auditoria rigorosa</button>
+                <button type="button" class="ms-tab-btn" id="p2-mode-balanced" data-p2-mode="balanced" aria-pressed="true">Rollout regulado (equilíbrio)</button>
+                <button type="button" class="ms-tab-btn" id="p2-mode-pure" data-p2-mode="pure" aria-pressed="false">Piloto interno leve</button>
+              </div>
+              <span class="ms-chart-source">6 cursores oficiais (1–5) · sem média</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c5_2" aria-label="Agilometer interativo do PRINCE2 Agile com seis cursores de 1 a 5 e painel MoSCoW"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="p2-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Risco mais baixo</span>
+                <div class="ms-kpi-val" id="p2-k1-val">1–2 cursores em 3</div>
+                <div class="ms-kpi-sub" id="p2-k1-sub">Colaboração e flexibilidade médias: mitiga com revisões claras antes de escalar.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Regra MoSCoW</span>
+                <div class="ms-kpi-val" id="p2-k2-val">60 % Must / 40 % Flex</div>
+                <div class="ms-kpi-sub" id="p2-k2-sub">Obrigatório legal fica fixo no pacote; Should/Could ajustam-se para proteger o orçamento.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Combinação indicada</span>
+                <div class="ms-kpi-val" id="p2-k3-val">Stage-Gates + Scrum</div>
+                <div class="ms-kpi-sub" id="p2-k3-sub">O comité avalia apenas fechos de fase; a equipa autogere-se dentro das tolerâncias.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Cinco comportamentos oficiais:</strong> O PRINCE2 Agile valoriza <em>transparência</em>, <em>colaboração</em>, <em>comunicação rica</em>, <em>auto-organização</em> e <em>exploração</em>. Um 5 em comunicação não anula um 2 em flexibilidade do âmbito: se as chefias exigem prazo e âmbito fixos a 100 %, há um risco contratual sério.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;O PRINCE2 Agile perde sentido no instante em que um comité tranca tempo, orçamento E cada funcionalidade ao detalhe: isso não é governação híbrida, é burocracia a dobrar.&rdquo;</p>
+          <span>Ideia-chave &middot; Parte 5 de 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 3 &middot; Arquitetura da governação à entrega</span>
+          <h2>Três camadas claras em vez de um Product Owner espremido entre comités</h2>
+          <p class="ms-lead-copy">Em vez de deixar o Product Owner a negociar sozinho com compras, jurídico e finanças a meio do Sprint, o PRINCE2 Agile divide três papéis: <strong>Dirigir</strong> define tolerâncias e fases, <strong>Gerir</strong> traduz em pacotes claros e <strong>Entregar</strong> avança em Sprints quinzenais.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Alternar animação de governação">
+                <button type="button" class="ms-tab-btn" id="p2-flow-p2a" aria-pressed="true">PRINCE2 Agile: ponte de 3 camadas</button>
+                <button type="button" class="ms-tab-btn navy-active" id="p2-flow-scrum" aria-pressed="false">Scrum puro sem governação</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="p2-flow-pause" aria-pressed="false">Pausa</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c5_3" aria-label="Diagrama animado comparando as três camadas do PRINCE2 Agile com Scrum puro sob comités desalinhados"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Critério</th>
+                  <th>PRINCE2 Agile</th>
+                  <th>Scrum (Puro)</th>
+                  <th>Shape Up (Basecamp)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Objetivo principal</td>
+                  <td>Governação para projetos regulados</td>
+                  <td>Entrega empírica e aprendizagem rápida</td>
+                  <td>Apostas focadas sem Backlog</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Âmbito vs. tempo</td>
+                  <td>Tempo e custo fixos; âmbito MoSCoW</td>
+                  <td>Meta do produto; Backlog flexível</td>
+                  <td>Appetite (2/6 sem.) fixo; âmbito variável</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Supervisão sénior</td>
+                  <td>Comité, Stage-Gates e exceções</td>
+                  <td>Feedback na Sprint Review</td>
+                  <td>Betting Table a cada 8 semanas</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Diagnóstico de risco</td>
+                  <td>Agilometer (6 cursores sem média)</td>
+                  <td>Transparência em cada evento</td>
+                  <td>Hill Chart (subida vs. descida)</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Regra de derrapagem</td>
+                  <td>Relatório de exceção se falhar margem</td>
+                  <td>Pendente regressa ao Backlog</td>
+                  <td>Circuit Breaker trava na semana 6</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Mapa de papéis</td>
+                  <td>PM liga comité e PO / equipa</td>
+                  <td>Apenas PO, Scrum Master e equipa</td>
+                  <td>Shaper, trio autónomo, Betting Table</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Operação diária (BAU)</td>
+                  <td>Só projetos; desadequado para rotina</td>
+                  <td>Compatível com fluxo WIP (Scrumban)</td>
+                  <td>Pede blocos protegidos</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Fronteira clara:</strong> O guia oficial limita o PRINCE2 Agile a <strong>projetos temporários</strong>. Enfiar trabalho contínuo (salários ou pedidos diários de clientes) em Stage-Gates atrasa apenas a rotina.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Exemplo prático fora de TI</span>
+          <h2>Rollout de conformidade financeira: fase de 8 semanas, orçamento fixo e quatro Sprints</h2>
+          <p class="ms-lead-copy">Exemplo ilustrativo (<em>Processo digital de auditoria e reporte</em>, independente dos estudos citados): uma etapa de 8 semanas com <strong>120.000 &euro;</strong> fixos entrega um pacote delimitado a uma equipa Scrum de cinco pessoas (Conformidade, Operações, Jurídico, Compras e Comunicação):</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Comité e PM &middot; Pacote</span>
+              <h3>60 % Must fixo, 40 % flexível</h3>
+              <p>Sem 300 páginas de especificações: o comité fixa uma tolerância com requisitos legais fechados (teto 120.000 &euro;, 60 % Must) e 40 % Should/Could negociáveis.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Entrega &middot; 4 × Sprints 2 sem.</span>
+              <h3>Gestão por exceção</h3>
+              <p>A equipa conclui quatro Sprints sem apresentações semanais de 30 diapositivos. Enquanto custo, prazo e qualidade se mantêm na tolerância, o comité avalia o fecho de etapa.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Armadilha típica #1</span>
+              <h3>Wagile e duplo registo</h3>
+              <p>Quando a direção exige âmbito fixo a 100 %, prazo rígido e relatórios semanais clássicos além do Daily Scrum, o esforço duplica e a agilidade desaparece.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Armadilha típica #2</span>
+              <h3>Rotina diária em Stage-Gates</h3>
+              <p>Obrigar tarefas permanentes como o fecho contabilístico mensal ou reclamações correntes a passar por dossiers formais de projeto cria apenas atraso.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Gráfico 4 &middot; Análise realista da IA</span>
+          <h2>Onde ChatGPT, Gemini, Claude e Grok apoiam auditorias &ndash; e criam falsa segurança</h2>
+          <p class="ms-lead-copy">A Inteligência Artificial empurra equipas reguladas para dois extremos: produzir relatórios de 40 páginas que ninguém lê ou citar normas inventadas numa auditoria formal.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Escolher cenário de IA no PRINCE2 Agile">
+                <button type="button" class="ms-tab-btn" id="p2-ai-alibi" aria-pressed="true">Burocracia IA de fachada</button>
+                <button type="button" class="ms-tab-btn" id="p2-ai-audit" aria-pressed="false">Citações sem verificar</button>
+                <button type="button" class="ms-tab-btn navy-active" id="p2-ai-guard" aria-pressed="false">Gate humano + IA</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="p2-ai-pause" aria-pressed="false">Pausa</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c5_4" aria-label="Análise animada da IA no PRINCE2 Agile: relatórios inchados, citações por confirmar e controlo humano"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; A IA tira atrito</span>
+              <div class="ms-kpi-val">Resumos curtos de fase</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude ou Grok resumem notas de Review numa só folha, esboçam listas MoSCoW e detetam falhas no registo de riscos.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Novo problema IA</span>
+              <div class="ms-kpi-val">Dossiers longos e erros</div>
+              <div class="ms-kpi-sub">Relatórios de 40 páginas feitos em segundos cansam o comité, enquanto referências legais inventadas chumbam logo em auditoria.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Fica nos humanos</span>
+              <div class="ms-kpi-val">Assinatura e tolerâncias</div>
+              <div class="ms-kpi-sub">Fixar apetite de risco, aprovar Stage-Gates, confirmar leis na fonte oficial e ativar alertas de exceção continua a ser responsabilidade humana.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Regra prática para áreas reguladas:</strong> Usa a IA para <em>encurtar</em> documentos, nunca para os engordar. Antes de entregar qualquer prova a um auditor ou comité, alguém responsável deve confirmar cada norma no diploma original.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Amanhã na Parte 6 de 7 &middot; Coordenar várias áreas</span>
+          <h3>Modelos de escala vs. Scrum: SAFe, LeSS, Nexus e Scrum@Scale fora de TI</h3>
+          <p>Uma equipa num Stage-Gate é fácil de gerir. O que acontece quando 8 a 15 áreas partilham um grande lançamento anual? Na Parte 6 comparamos SAFe, LeSS, Nexus e Scrum@Scale com rigor: que coordenação compensa e onde começa o excesso de reuniões.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/pt/scrum-news/mercado-trabalho-gestao-projetos-certificacoes-ia-2026/" class="hub-chip">Parte 1: Mercado 2026</a>
+          <a href="/pt/scrum-news/kanban-vs-scrum-equipas-negocio/" class="hub-chip">Parte 2: Kanban vs. Scrum</a>
+          <a href="/pt/scrum-news/scrumban-vs-scrum-equipas-negocio/" class="hub-chip">Parte 3: Scrumban vs. Scrum</a>
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/" class="hub-chip">Parte 4: Shape Up vs. Scrum</a>
+          <a href="/pt/certificacoes-scrum/" class="hub-chip">Comparar 177 entidades</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Viver o Scrum fora de TI através de uma história</h3>
+              <p>Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa de peças em Hamburgo descobre o que muda quando caem os relatórios verdes maquilhados e os bloqueios vão para a parede.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=pt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Capa mole na Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=pt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle e Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Ler capítulo 1 grátis (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/pt/" class="cta-btn-primary">Ver The Number on the Wall</a>
+                <a href="/pt/#scrum-cheatsheet" class="cta-btn-secondary">Folha resumo de 1 página</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Navegação da série">
+          <a href="/pt/scrum-news/shape-up-vs-scrum-equipas-negocio/">&larr; Parte 4: Shape Up vs. Scrum</a>
+          <a href="/pt/scrum-news/">Todas as notícias e guias &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/pt/">O livro</a>
+          <a href="/scrum-tools/#lang=pt">Ferramentas</a>
+          <a href="/pt/scrum-news/">Notícias</a>
+          <a href="/pt/certificacoes-scrum/">Certificações Scrum</a>
+          <a href="/pt/scrum-claro/">Scrum sem jargão</a>
+          <a href="/imprint">Ficha legal</a>
+          <a href="/imprint#trademarks">Marcas e licenças</a>
+          <a href="/privacy">Privacidade</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Seletor de idioma">
+          <span>Idioma:</span>
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <span class="edition-current" aria-current="page">PT</span>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>Primeira edição em inglês ativa. Edições em português, alemão, espanhol e lituano previstas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day5-data">{
+  "pauseLabel": "Pausa",
+  "startLabel": "Iniciar",
+  "c5_1a": [
+    {
+      "label": "Modelo misto / híbrido",
+      "src": "18th State of Agile (2025)",
+      "val": 48,
+      "fmt": "48 %",
+      "tone": "navy"
+    },
+    {
+      "label": "Híbrido incl. tradicional",
+      "src": "17th State of Agile (2024)",
+      "val": 42,
+      "fmt": "42 %",
+      "tone": "navyLight"
+    },
+    {
+      "label": "Uso híbrido frequente",
+      "src": "PMI Pulse (2024, n=2.588)",
+      "val": 31.5,
+      "fmt": "31,5 %",
+      "tone": "gold"
+    },
+    {
+      "label": "Enraizado em toda a org.",
+      "src": "18th State of Agile (2025)",
+      "val": 13,
+      "fmt": "13 %",
+      "tone": "red"
+    }
+  ],
+  "c5_1b": {
+    "centerTop": "PRINCE2",
+    "centerBot": "AGILE",
+    "timeLbl": "Tempo",
+    "costLbl": "Custo",
+    "scopeLbl": "Âmbito",
+    "qualLbl": "Qualidade",
+    "riskLbl": "Risco",
+    "benLbl": "Benefício",
+    "fixTag": "FIXO",
+    "flexTag": "FLEX",
+    "protTag": "PROTEGE",
+    "tolTag": "TOL",
+    "calloutTitle": "Tempo e custo fixos, âmbito flex",
+    "calloutBody": "Usar MoSCoW antes de romper margens."
+  },
+  "c5_2": {
+    "topTitle": "Avaliação Agilometer (6 cursores)",
+    "slidersHead": "6 CURSORES (1–5)",
+    "sliderLabels": [
+      "1. Flexibilidade âmbito",
+      "2. Nível colaboração",
+      "3. Comunicação fácil",
+      "4. Entrega iterativa",
+      "5. Ambiente favorável",
+      "6. Aceitação ágil"
+    ],
+    "noAvgNote": "Regra: nunca faças média. Mitiga os valores baixos.",
+    "rightTag": "AJUSTE E TOLERÂNCIA"
+  },
+  "simModes": {
+    "strict": {
+      "badge": "Auditoria rigorosa · Alto risco",
+      "isAlert": true,
+      "sliders": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "mustPct": 85,
+      "moscowLbl": "85 % Must fixo / 15 % Flex",
+      "bullets": [
+        "4 valores baixos -> mitigar",
+        "Aprovações formais fixas",
+        "Fases curtas de 4 sem."
+      ],
+      "verdict": "Stage-Gates firmes + Scrum",
+      "kpis": [
+        [
+          "4 valores em 2",
+          "Baixa flexibilidade e comunicação pedem aprovações claras antes de cada Sprint."
+        ],
+        [
+          "85 % Must / 15 % Flex",
+          "Margem reduzida no essencial: assegura verba para mudanças logo à partida."
+        ],
+        [
+          "Gates rigorosos",
+          "Evita Scrum puro: usa fases curtas de 4 semanas com provas de auditoria."
+        ]
+      ]
+    },
+    "balanced": {
+      "badge": "Rollout regulado · Equilíbrio",
+      "isAlert": false,
+      "sliders": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "mustPct": 60,
+      "moscowLbl": "60 % Must fixo / 40 % Flex",
+      "bullets": [
+        "Boa base iterativa",
+        "Comité revê Stage-Gates",
+        "Reforçar comunicação (3)"
+      ],
+      "verdict": "Ponto ideal PRINCE2 Agile",
+      "kpis": [
+        [
+          "1–2 cursores em 3",
+          "Colaboração e flexibilidade médias: mitiga com revisões claras antes de escalar."
+        ],
+        [
+          "60 % Must / 40 % Flex",
+          "Obrigatório legal fica fixo no pacote; Should/Could ajustam-se para proteger o orçamento."
+        ],
+        [
+          "Stage-Gates + Scrum",
+          "O comité avalia apenas fechos de fase; a equipa atua livremente dentro das tolerâncias."
+        ]
+      ]
+    },
+    "pure": {
+      "badge": "Piloto interno · Alta maturidade",
+      "isAlert": false,
+      "sliders": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        5
+      ],
+      "mustPct": 35,
+      "moscowLbl": "35 % Must fixo / 65 % Flex",
+      "bullets": [
+        "Modelos mínimos",
+        "Feedback direto",
+        "Dispensa comités pesados"
+      ],
+      "verdict": "Scrum leve / Shape Up",
+      "kpis": [
+        [
+          "Todos em 4–5",
+          "Acesso direto e maturidade afastam quase todos os travões de governação."
+        ],
+        [
+          "35 % Must / 65 % Flex",
+          "Larga folga no âmbito para afinar valor em cada iteração curta."
+        ],
+        [
+          "Mais leve que P2A",
+          "Escolhe Scrum puro ou Shape Up antes de somar camadas PRINCE2."
+        ]
+      ]
+    }
+  },
+  "c5_3": {
+    "p2a": {
+      "header": "PRINCE2 Agile: ponte de 3 camadas (governação envolve Scrum)",
+      "t1Tag": "1. DIRIGIR (GOVERNAÇÃO)",
+      "t1Title": "Comité de projeto (Stage-Gates)",
+      "t1Sub": "Orçamento, margens e alertas",
+      "t2Tag": "2. GERIR (PONTE)",
+      "t2Title": "Gestor de projeto (Pacotes)",
+      "t2Sub": "MoSCoW e reportes curtos",
+      "t3Tag": "3. ENTREGAR (ÁGIL)",
+      "t3Title": "Equipa Scrum (Entregas auditáveis)",
+      "foot": "Gestão por exceção: o comité só intervém ao quebrar tolerância, nunca no Daily."
+    },
+    "scrum": {
+      "header": "Scrum puro sem ponte de governação em meio regulado",
+      "b1Tag": "COMITÉ EXTERNO",
+      "b1Title": "Auditoria e direção",
+      "b1Line1": "Pede âmbito 100 % fechado",
+      "b1Line2": "Aprovação trimestral",
+      "b1Line3": "Trava o lançamento",
+      "b2Tag": "SEM PONTE",
+      "b2Title": "PO esgotado",
+      "b2Line1": "Traduz dois mundos sozinho",
+      "b2Line2": "Duplo reporte semanal",
+      "b2Line3": "Escala cada atraso",
+      "b3Tag": "NÍVEL EQUIPA",
+      "b3Title": "Sprint de 2 semanas",
+      "b3Line1": "Entrega a cada 14 dias",
+      "b3Line2": "Espera luz verde legal",
+      "b3Line3": "Parado no gate",
+      "foot": "Sem tolerâncias nem papéis claros, os comités congelam a equipa ágil a meio do Sprint."
+    }
+  },
+  "c5_4": {
+    "headAlibi": "Armadilha 1: a IA gera relatórios de 40 páginas que ninguém lê",
+    "headAudit": "Armadilha 2: citações de IA por validar chumbam na auditoria",
+    "headGuard": "Gate seguro: a IA encurta, responsáveis humanos assinam",
+    "inTag": "1. ASSISTENTE IA",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Resumir riscos e avanços",
+    "in2": "Condensar notas de Sprint",
+    "alMidTag": "2. EXCESSO DE TEXTO",
+    "alMidTitle": "Dossier fachada (40 pág.)",
+    "al1": "Criado em 60 segundos",
+    "al2": "Esconde alertas reais",
+    "alOutTitle": "Comité cego",
+    "alOut1": "Zero rapidez a decidir",
+    "alOut2": "Escalada chega tarde",
+    "auMidTag": "2. SEM VALIDAÇÃO",
+    "auMidTitle": "Normas inventadas",
+    "au1": "Referências falsas",
+    "au2": "Texto legal por conferir",
+    "auOutTitle": "Falha em auditoria",
+    "auOut1": "Paragem e retrabalho",
+    "auOut2": "Quebra de confiança",
+    "gdMidTag": "2. FILTRO HUMANO",
+    "gdMidTitle": "Resumo de 1 página",
+    "gd1": "PM confirma fonte oficial",
+    "gd2": "Margens visíveis ao comité",
+    "gdOutTitle": "Fase auditável",
+    "gdOut1": "Decisão rápida go/no-go",
+    "gdOut2": "Rasto legal limpo",
+    "outTag": "3. RESULTADO",
+    "footAlibi": "Mais páginas geradas por IA escondem sinais de exceção em vez de acelerar decisões.",
+    "footAudit": "Nunca juntes normas de IA por validar num processo de auditoria ou Stage-Gate.",
+    "footGuard": "Usa a IA para encurtar relatórios enquanto humanos assinam tolerâncias e conformidade."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day5-charts.js?v=20261223b" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>

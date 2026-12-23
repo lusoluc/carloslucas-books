@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRINCE2 Agile vs. Scrum: išlaikyti auditus nesustabdant darbų | Carlos Lucas</title>
+  <meta name="description" content="5 dalis iš 7 ne IT metodų serijoje: kaip PRINCE2 Agile (įskaitant 2 versiją) apgaubia Scrum Stage-Gate etapais, Fix/Flex šešiakampiu, Agilometer ir valdymu pagal išimtis.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-23">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/prince2-agile-vs-scrum-non-it-teams/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/prince2-agile-vs-scrum-non-it-teams/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">
+  <meta property="og:title" content="PRINCE2 Agile vs. Scrum: priežiūra be darbų įšaldymo">
+  <meta property="og:description" content="Užuot ignoravus valdymo komitetus, PRINCE2 Agile sujungia aiškią kontrolę ir Scrum: hibridiniai duomenys, Fix/Flex šešiakampis, interaktyvus Agilometer ir DI patikra.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: verslo romanas apie Scrum už IT ribų, autorius Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PRINCE2 Agile vs. Scrum: priežiūra be darbų įšaldymo">
+  <meta name="twitter:description" content="PRINCE2 Agile vs. Scrum bankams, viešajam sektoriui, farmai ir pramonei su interaktyviu Agilometer.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "PRINCE2 Agile vs. Scrum: kaip reguliuojami skyriai išlaiko auditus nesustabdant darbų?",
+    "description": "5 dalis iš 7 ne IT metodų serijoje: kaip PRINCE2 Agile (įskaitant 2 versiją) apgaubia Scrum Stage-Gate etapais, Fix/Flex šešiakampiu, Agilometer ir valdymu pagal išimtis.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/lt/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PRINCE2 Agile vs. Scrum (5/7 dalis)",
+        "item": "https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/#lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Sertifikatai</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <span>Metodai už IT ribų (5/7 dalis)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7 dalių serija Metodai už IT ribų">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="ms-day-chip">1 dalis &middot; Rinka ir sertifikatai</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="ms-day-chip">2 dalis &middot; Kanban</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="ms-day-chip">3 dalis &middot; Scrumban</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="ms-day-chip">4 dalis &middot; Shape Up</a>
+          <span class="ms-day-chip is-active" aria-current="page">5 dalis &middot; PRINCE2 Agile</span>
+          <span class="ms-day-chip">6 dalis &middot; Skalavimas</span>
+          <span class="ms-day-chip">7 dalis &middot; Matrica</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Apie šią 7 dalių seriją:</strong> Objektyviai lyginame populiarius darbo metodus su Scrum &ndash; specialiai ne IT skyriams dirbtinio intelekto amžiuje. Po darbo rinkos apžvalgos (<a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalis</a>), <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">Kanban (2 dalis)</a>, <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">Scrumban (3 dalis)</a> ir <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">Shape Up (4 dalis)</a> šiandien nagrinėjame, kaip reguliuojami skyriai derina auditus ir Sprintus: PRINCE2 Agile.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">5 dalis iš 7 &middot; Valdymas ir lankstumas</span>
+          <h1>PRINCE2 Agile vs. Scrum: kaip reguliuojami skyriai išlaiko auditus nesustabdant darbų?</h1>
+          <p class="article-lead">
+            Grynas Scrum remiasi greitais sprendimais ir paprastais patvirtinimais. Bankuose, viešajame sektoriuje, farmoje ir pramonėje valdymo komitetai bei auditai niekur nedingsta. PRINCE2 Agile sukuria aiškų priežiūros rėmą aplink Scrum.
+          </p>
+          <p class="article-meta">Autorius: Carlos Lucas &middot; 2026 m. gruodžio 23 d. &middot; 6 min. skaitymo &middot; 5 interaktyvūs grafikai</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Už programavimo startuolių ribų lankstūs metodai retai stringa pačioje komandoje. Jie sustoja ties riba, kur Sprinto darbas susiduria su biudžetais ir auditais:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Bankai ir atitiktis</span>
+            <p>Mišri komanda baigia naują tikrinimo procesą per trečią Sprintą, o paskui penkias savaites laukia parašo ant 28 puslapių pakeitimo formos.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Viešasis sektorius</span>
+            <p>Metiniai biudžetai ir viešieji pirkimai iš anksto fiksuoja pinigus bei datas. Vadinti projektą „agile“ be teisinės apimties laisvės kelia tik trintį.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Farma ir pramonė</span>
+            <p>Auditoriai reikalauja atsekamumo ir griežtų kokybės ribų. Komandos dažnai atsisako Scrum arba veda dvigubą apskaitą dviejose sistemose.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">1 grafikas &middot; Hibridinė rinka ir Fix/Flex šešiakampis</span>
+          <h2>Kodėl 48 % dirba hibridiškai &ndash; ir ką šešiakampis fiksuoja ar lanksčiai keičia</h2>
+          <p class="ms-lead-copy">2015 m. AXELOS pristatyta ir PeopleCert atnaujinta <strong>PRINCE2 Agile (2 versija)</strong>, suderinta su PRINCE2 (7 versija) &ndash; pirmosios versijos egzaminams baigiantis 2026 m. gruodžio 31 d. &ndash;, nekeičia Scrum. Ji apgaubia laikiną projektą aiškia kontrole, o komanda viduje dirba trumpais ciklais.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Hibridinių modelių augimas</span>
+                <span class="ms-chart-source">Digital.ai State of Agile ir PMI Pulse</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c5_1a" aria-label="Stulpelinė diagrama: 48 procentai hibridinių modelių 18th State of Agile 2025, 42 procentai 2024, 31,5 procento dažnas hibridinis naudojimas PMI Pulse 2024 ir 13 procentų giliai įdiegtas 2025"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Fix/Flex šešiakampis</span>
+                <span class="ms-chart-source">PRINCE2 Agile (6 rodikliai)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c5_1b" aria-label="Šešiakampė diagrama: laikas ir kaina fiksuoti, apimtis lanksti per MoSCoW, kokybės branduolys saugomas, rizika ir nauda pagal tolerancijas"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Duomenų reikšmė:</strong> Pagal <em>18th State of Agile Report (Digital.ai, 2025)</em>, net <strong>48 %</strong> organizacijų jungia lanksčius ir tradicinius metodus (2024 m. &ndash; <strong>42 %</strong>), tačiau tik <strong>13 %</strong> teigia, kad jie giliai įleido šaknis versle ir technologijose. <em>PMI Pulse of the Profession 2024</em> (<code>n = 2 588</code>) rodo <strong>31,5 %</strong> dažną hibridinį taikymą (+<strong>57 %</strong> nuo <strong>20 %</strong> 2020 m.; vidutinis projekto rezultatyvumas <strong>73,8 %</strong>). Šešiakampis padeda siekti penkių tikslų: laikytis terminų, saugoti kokybę, priimti pokyčius, išlaikyti komandas ir atsisakyti pertekliaus.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">2 grafikas &middot; Interaktyvus Agilometer ir tolerancijų simuliatorius</span>
+          <h2>Šeši Agilometer slankikliai vietoj aklo „agile: taip ar ne“</h2>
+          <p class="ms-lead-copy">Prieš etapą projekto vadovas su suinteresuotosiomis šalimis įvertina šešis veiksnius nuo <strong>1</strong> (aukšta rizika) iki <strong>5</strong> (labai palanku). Svarbiausia taisyklė: <strong>niekada neskaičiuok vidurkio</strong>. Žemas vienas rodiklis parodo riziką, kurią reikia sušvelninti. Išbandyk tris aplinkas:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Pasirinkti aplinką Agilometer grafike">
+                <button type="button" class="ms-tab-btn" id="p2-mode-strict" data-p2-mode="strict" aria-pressed="false">Griežtas auditas</button>
+                <button type="button" class="ms-tab-btn" id="p2-mode-balanced" data-p2-mode="balanced" aria-pressed="true">Reguliuojamas projektas</button>
+                <button type="button" class="ms-tab-btn" id="p2-mode-pure" data-p2-mode="pure" aria-pressed="false">Lengvas vidinis pilotas</button>
+              </div>
+              <span class="ms-chart-source">6 oficialūs slankikliai (1–5) · be vidurkio</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c5_2" aria-label="Interaktyvus PRINCE2 Agile Agilometer su šešiais slankikliais nuo 1 iki 5 ir MoSCoW skydu"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="p2-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Žemiausia rizika</span>
+                <div class="ms-kpi-val" id="p2-k1-val">1–2 slankikliai ties 3</div>
+                <div class="ms-kpi-sub" id="p2-k1-sub">Vidutinė komunikacija ir lankstumas: sustiprink peržiūras prieš plečiant Sprintus.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">MoSCoW taisyklė</span>
+                <div class="ms-kpi-val" id="p2-k2-val">60 % Must / 40 % Flex</div>
+                <div class="ms-kpi-sub" id="p2-k2-sub">Teisinė dalis lieka fiksuota pakete; Should/Could koreguojami biudžetui išlaikyti.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Rekomenduojamas derinys</span>
+                <div class="ms-kpi-val" id="p2-k3-val">Stage-Gates + Scrum</div>
+                <div class="ms-kpi-sub" id="p2-k3-sub">Komitetas tikrina tik etapų sandūras; komanda veikia pati tolerancijų ribose.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Penkios elgsenos ir taisyklė:</strong> PRINCE2 Agile pabrėžia <em>skaidrumą</em>, <em>bendradarbiavimą</em>, <em>turtingą komunikaciją</em>, <em>savitvarką</em> ir <em>tyrimą</em>. Penketukas komunikacijoje nekompensuoja dvejeto apimties lankstume: jei vadovybė reikalauja 100 % fiksuotos apimties ir datos, tai jau sutartinė rizika.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;PRINCE2 Agile praranda prasmę tą akimirką, kai komitetas iš anksto užrakina laiką, biudžetą IR kiekvieną smulkmeną: tai ne hibridinė kontrolė, o dviguba biurokratija.&rdquo;</p>
+          <span>Pagrindinė mintis &middot; 5 dalis iš 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">3 grafikas &middot; Nuo valdymo prie pristatymo</span>
+          <h2>Trys aiškūs lygmenys vietoj tarp komitetų įsprausto Product Owner</h2>
+          <p class="ms-lead-copy">Užuot palikus Product Owner vienam kovoti su pirkimais, teise ir finansais vidury Sprinto, PRINCE2 Agile atskiria tris grandis: <strong>Valdymas</strong> nustato ribas ir etapus, <strong>Vadyba</strong> suformuoja paketus, o <strong>Pristatymas</strong> vyksta dviejų savaičių Sprintais.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Perjungti valdymo animaciją">
+                <button type="button" class="ms-tab-btn" id="p2-flow-p2a" aria-pressed="true">PRINCE2 Agile: 3 lygių tiltas</button>
+                <button type="button" class="ms-tab-btn navy-active" id="p2-flow-scrum" aria-pressed="false">Grynas Scrum be priežiūros</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="p2-flow-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c5_3" aria-label="Animuota diagrama, lyginanti trijų lygių PRINCE2 Agile su grynu Scrum tarp nesuderintų komitetų"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Kriterijus</th>
+                  <th>PRINCE2 Agile</th>
+                  <th>Scrum (Grynas)</th>
+                  <th>Shape Up (Basecamp)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Pagrindinė paskirtis</td>
+                  <td>Valdymo rėmas reguliuojamiems projektams</td>
+                  <td>Empirinis darbas ir greitas mokymasis</td>
+                  <td>Fokusuoti statymai be Backlogo</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Apimtis vs. laikas</td>
+                  <td>Laikas ir kaina fiksuoti; MoSCoW</td>
+                  <td>Produkto tikslas; lankstus Backlog</td>
+                  <td>Appetite (2/6 sav.) fiksuotas; apimtis kinta</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Vadovų priežiūra</td>
+                  <td>Komitetas, Stage-Gates ir išimtys</td>
+                  <td>Grįžtamasis ryšys per Review</td>
+                  <td>Betting Table kas 8 savaites</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Rizikos diagnozė</td>
+                  <td>Agilometer (6 slankikliai be vidurkio)</td>
+                  <td>Skaidrumas kasdieniuose renginiuose</td>
+                  <td>Hill Chart (kilimas vs. leidimasis)</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Vėlavimo taisyklė</td>
+                  <td>Išimties ataskaita viršijus ribą</td>
+                  <td>Nebaigta grįžta į Backlogą</td>
+                  <td>Circuit Breaker stabdo 6 savaitę</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Rolių susiejimas</td>
+                  <td>PM jungia komitetą ir PO / komandą</td>
+                  <td>Tik PO, Scrum Master ir komanda</td>
+                  <td>Shaper, savarankiška trijulė, komitetas</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Kasdienė rutina (BAU)</td>
+                  <td>Tik projektams; netinka rutinai</td>
+                  <td>Derinama su WIP (Scrumban)</td>
+                  <td>Reikia saugomų darbo blokų</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Aiški riba:</strong> Oficialus vadovas skiria PRINCE2 Agile tik <strong>laikiniems projektams</strong>. Nuolatinę rutiną (atlyginimus ar kasdienes klientų užklausas) kišti į Stage-Gate patikras reiškia tik stabdyti darbą.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praktinis pavyzdys už IT ribų</span>
+          <h2>Finansų atitikties projektas: 8 savaičių etapas, fiksuotas biudžetas ir keturi Sprintai</h2>
+          <p class="ms-lead-copy">Iliustracinis modelis (<em>Skaitmeninis audito ir ataskaitų procesas</em>, atskirtas nuo tyrimų statistikos): 8 savaičių etapas su fiksuotu <strong>120 000 &euro;</strong> biudžetu perduoda paketą penkių specialistų komandai (Atitiktis, Operacijos, Teisė, Pirkimai, Komunikacija):</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Komitetas ir PM &middot; Paketas</span>
+              <h3>60 % Must fiksuota, 40 % lanksti</h3>
+              <p>Vietoj 300 psl. dokumentų komitetas patvirtina vieną ribą: teisiniai reikalavimai (120 000 &euro; lubos, 60 % Must) nekinta, o 40 % Should/Could šablonų derinama per MoSCoW.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Pristatymas &middot; 4 × 2 sav. Sprintai</span>
+              <h3>Valdymas pagal išimtis</h3>
+              <p>Komanda įvykdo keturis Sprintus be savaitinių 30 skaidrių prezentacijų. Kol laikas, biudžetas ir kokybė lieka ribose, komitetas vertina tik etapo pabaigą.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Dažna klaida #1</span>
+              <h3>Wagile ir dviguba apskaita</h3>
+              <p>Kai vadovybė reikalauja 100 % fiksuotos apimties, datos ir klasikinių savaitinių ataskaitų šalia Daily Scrum, sąnaudos dvigubėja, o lankstumas žlunga.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Dažna klaida #2</span>
+              <h3>Rutina įsprausta į Stage-Gates</h3>
+              <p>Mėnesinio uždarymo ar klientų skundų procesus perkėlus į projektų formuluotes, atsiranda tik nereikalingas popierizmas.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">4 grafikas &middot; DI realybės patikra</span>
+          <h2>Kur ChatGPT, Gemini, Claude ir Grok padeda auditui &ndash; ir kur kuria netikrą saugumą</h2>
+          <p class="ms-lead-copy">Dirbtinis intelektas stumia reguliuojamus skyrius į du kraštutinumus: 40 puslapių ataskaitas, kurių niekas neskaito, arba nepatikrintas teisės citatas audito aplanke.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Pasirinkti DI scenarijų PRINCE2 Agile metode">
+                <button type="button" class="ms-tab-btn" id="p2-ai-alibi" aria-pressed="true">DI tuščios ataskaitos</button>
+                <button type="button" class="ms-tab-btn" id="p2-ai-audit" aria-pressed="false">Nepatikrintos citatos</button>
+                <button type="button" class="ms-tab-btn navy-active" id="p2-ai-guard" aria-pressed="false">Žmogaus gate + DI</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="p2-ai-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c5_4" aria-label="Animuota DI analizė PRINCE2 Agile metode: per didelės ataskaitos, klaidingos citatos ir žmogaus patikra"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; DI mažina trintį</span>
+              <div class="ms-kpi-val">Trumpos etapo santraukos</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude ar Grok sutraukia Review pastabas į vieną puslapį, paruošia MoSCoW sąrašus ir parodo rizikų spragas.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Nauja DI problema</span>
+              <div class="ms-kpi-val">Popierizmas ir haliucinacijos</div>
+              <div class="ms-kpi-sub">Per minutę sugeneruotos 40 psl. ataskaitos vargina komitetą, o išgalvotos teisės normos iškart sugriauna atitikties auditą.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Lieka žmogui</span>
+              <div class="ms-kpi-val">Parašas ir tolerancijos</div>
+              <div class="ms-kpi-sub">Nustatyti rizikos ribas, pasirašyti Stage-Gate etapus, patikrinti tikrus įstatymus ir skelbti išimtis privalo atsakingi žmonės.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Praktinė DI taisyklė reguliuojamai komandai:</strong> Naudok DI ataskaitoms <em>trumpinti</em>, ne pūsti. Prieš perduodant dokumentą auditoriui ar komitetui, atsakingas žmogus privalo patikrinti kiekvieną nuorodą originaliame teisės akte.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Rytoj 6 dalyje iš 7 &middot; Kelių komandų derinimas</span>
+          <h3>Skalavimo sistemos vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale ne IT skyriams</h3>
+          <p>Vieną komandą Stage-Gate rėme suvaldyti paprasta. Kas nutinka, kai 8&ndash;15 skyrių dalijasi bendru metiniu paleidimu? 6 dalyje blaiviai palyginsime SAFe, LeSS, Nexus ir Scrum@Scale: kur koordinavimas atsiperka, o kur prasideda posėdžių perteklius.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="hub-chip">1 dalis: Darbo rinka 2026</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="hub-chip">2 dalis: Kanban vs. Scrum</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="hub-chip">3 dalis: Scrumban vs. Scrum</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="hub-chip">4 dalis: Shape Up vs. Scrum</a>
+          <a href="/lt/scrum-sertifikatai/" class="hub-chip">Palyginti 177 tiekėjus</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų per tikrovišką istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių dalių komanda pamato, kas pasikeičia, kai dingsta pagražintos žalios ataskaitos ir ant sienos iškyla tikrieji strigimai.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=lt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Popierinė knyga Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=lt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ir Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Skaityti 1 skyrių nemokamai (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Eiti į The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Serijos navigacija">
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">&larr; 4 dalis: Shape Up vs. Scrum</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/#lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Scrum sertifikatai</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" lang="en">EN</a>
+          <a href="/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/prince2-agile-vs-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/prince2-agile-vs-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day5-data">{
+  "pauseLabel": "Pauzė",
+  "startLabel": "Pradėti",
+  "c5_1a": [
+    {
+      "label": "Mišrus / hibridinis modelis",
+      "src": "18th State of Agile (2025)",
+      "val": 48,
+      "fmt": "48 %",
+      "tone": "navy"
+    },
+    {
+      "label": "Hibridinis su tradiciniu",
+      "src": "17th State of Agile (2024)",
+      "val": 42,
+      "fmt": "42 %",
+      "tone": "navyLight"
+    },
+    {
+      "label": "Dažnas hibridinis taikymas",
+      "src": "PMI Pulse (2024, n=2 588)",
+      "val": 31.5,
+      "fmt": "31,5 %",
+      "tone": "gold"
+    },
+    {
+      "label": "Giliai įdiegta visur",
+      "src": "18th State of Agile (2025)",
+      "val": 13,
+      "fmt": "13 %",
+      "tone": "red"
+    }
+  ],
+  "c5_1b": {
+    "centerTop": "PRINCE2",
+    "centerBot": "AGILE",
+    "timeLbl": "Laikas",
+    "costLbl": "Kaina",
+    "scopeLbl": "Apimtis",
+    "qualLbl": "Kokybė",
+    "riskLbl": "Rizika",
+    "benLbl": "Nauda",
+    "fixTag": "FIX",
+    "flexTag": "FLEX",
+    "protTag": "SAUGOTI",
+    "tolTag": "TOL",
+    "calloutTitle": "Laikas ir kaina fiksuoti",
+    "calloutBody": "Naudok MoSCoW prieš pažeidžiant ribas."
+  },
+  "c5_2": {
+    "topTitle": "Agilometer vertinimas (6 slankikliai)",
+    "slidersHead": "6 SLANKIKLIAI (1–5)",
+    "sliderLabels": [
+      "1. Apimties lankstumas",
+      "2. Bendradarbiavimas",
+      "3. Komunikacija",
+      "4. Iteracinis darbas",
+      "5. Palanki aplinka",
+      "6. Agile priėmimas"
+    ],
+    "noAvgNote": "Taisyklė: neskaičiuok vidurkio. Stiprink žemiausius.",
+    "rightTag": "DERINIMAS IR RIBOS"
+  },
+  "simModes": {
+    "strict": {
+      "badge": "Griežtas auditas · Didelė rizika",
+      "isAlert": true,
+      "sliders": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "mustPct": 85,
+      "moscowLbl": "85 % Must fiksuota / 15 % Flex",
+      "bullets": [
+        "4 žemi -> sušvelninti",
+        "Aiškūs parašų taškai",
+        "Trumpi 4 sav. etapai"
+      ],
+      "verdict": "Griežti Stage-Gates + Scrum",
+      "kpis": [
+        [
+          "4 rodikliai ties 2",
+          "Mažas lankstumas ir komunikacija reikalauja aiškių patvirtinimų prieš Sprintą."
+        ],
+        [
+          "85 % Must / 15 % Flex",
+          "Siaura laisvė privalomoje dalyje: biudžetą pokyčiams susitark iš anksto."
+        ],
+        [
+          "Griežti etapai",
+          "Grynas Scrum rizikingas: rinkis trumpus 4 savaičių etapus su audito pėdsaku."
+        ]
+      ]
+    },
+    "balanced": {
+      "badge": "Reguliuojamas etapas · Balansas",
+      "isAlert": false,
+      "sliders": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "mustPct": 60,
+      "moscowLbl": "60 % Must fiksuota / 40 % Flex",
+      "bullets": [
+        "Geras pasirengimas",
+        "Komitetas tikrina etapus",
+        "Stiprinti komunikaciją (3)"
+      ],
+      "verdict": "PRINCE2 Agile aukso vidurys",
+      "kpis": [
+        [
+          "1–2 slankikliai ties 3",
+          "Vidutinė komunikacija ir lankstumas: sustiprink peržiūras prieš plečiant Sprintus."
+        ],
+        [
+          "60 % Must / 40 % Flex",
+          "Teisinė dalis lieka fiksuota pakete; Should/Could koreguojami biudžetui išlaikyti."
+        ],
+        [
+          "Stage-Gates + Scrum",
+          "Komitetas tikrina tik etapų sandūras; komanda veikia pati tolerancijų ribose."
+        ]
+      ]
+    },
+    "pure": {
+      "badge": "Vidinis pilotas · Aukšta branda",
+      "isAlert": false,
+      "sliders": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        5
+      ],
+      "mustPct": 35,
+      "moscowLbl": "35 % Must fiksuota / 65 % Flex",
+      "bullets": [
+        "Minimalūs šablonai",
+        "Tiesioginis ryšys",
+        "Be sunkių komitetų"
+      ],
+      "verdict": "Lengvas Scrum / Shape Up",
+      "kpis": [
+        [
+          "Visi ties 4–5",
+          "Tiesioginė prieiga ir branda panaikina daugumą valdymo kliūčių."
+        ],
+        [
+          "35 % Must / 65 % Flex",
+          "Plati laisvė tobulinti vertę kiekvienoje trumpoje iteracijoje."
+        ],
+        [
+          "Lengviau nei P2A",
+          "Rinkis gryną Scrum arba Shape Up vietoj papildomų PRINCE2 sluoksnių."
+        ]
+      ]
+    }
+  },
+  "c5_3": {
+    "p2a": {
+      "header": "PRINCE2 Agile: 3 lygių tiltas (priežiūra apgaubia Scrum)",
+      "t1Tag": "1. VALDYMAS (GOVERNANCE)",
+      "t1Title": "Projekto komitetas (Stage-Gates)",
+      "t1Sub": "Biudžetas, ribos ir išimtys",
+      "t2Tag": "2. VADYBA (SĄSAJA)",
+      "t2Title": "Projekto vadovas (Paketai)",
+      "t2Sub": "MoSCoW ir trumpos ataskaitos",
+      "t3Tag": "3. PRISTATYMAS (AGILE)",
+      "t3Title": "Scrum komanda (Audituoti rezultatai)",
+      "foot": "Valdymas pagal išimtis: komitetas įsikiša tik pažeidus toleranciją, ne per Daily."
+    },
+    "scrum": {
+      "header": "Grynas Scrum be priežiūros tilto reguliuojamoje įmonėje",
+      "b1Tag": "IŠORINIS KOMITETAS",
+      "b1Title": "Auditas ir valdyba",
+      "b1Line1": "Prašo 100 % apimties",
+      "b1Line2": "Ketvirtiniai parašai",
+      "b1Line3": "Stabdo išleidimą",
+      "b2Tag": "NĖRA TILTO",
+      "b2Title": "Įspraustas PO",
+      "b2Line1": "Vienas jungia du pasaulius",
+      "b2Line2": "Dvigubos ataskaitos",
+      "b2Line3": "Eskaluoja vėlavimus",
+      "b3Tag": "KOMANDOS LYGIS",
+      "b3Title": "2 savaičių Sprintas",
+      "b3Line1": "Pristato kas 14 dienų",
+      "b3Line2": "Laukia teisės parašo",
+      "b3Line3": "Sustingsta ties gate",
+      "foot": "Be aiškių ribų ir rolių tilto komitetai sustabdo komandą vidury Sprinto."
+    }
+  },
+  "c5_4": {
+    "headAlibi": "1 spąstai: DI sukuria 40 psl. ataskaitų, kurių niekas neskaito",
+    "headAudit": "2 spąstai: nepatikrintos DI citatos sugriauna auditą",
+    "headGuard": "Sveikas gate: DI trumpina, žmonės pasirašo etapus",
+    "inTag": "1. DI ASISTENTAS",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Rizikų ir būklės santrauka",
+    "in2": "Sprinto pastabų glaudinimas",
+    "alMidTag": "2. PERTEKLINIS TEKSTAS",
+    "alMidTitle": "40 psl. tuščia ataskaita",
+    "al1": "Sukurta per 60 sek.",
+    "al2": "Paslepia tikras rizikas",
+    "alOutTitle": "Komitetas nematantis",
+    "alOut1": "Nulis sprendimų greičio",
+    "alOut2": "Per vėlyva eskalacija",
+    "auMidTag": "2. BE PATIKROS",
+    "auMidTitle": "Išgalvotos normos",
+    "au1": "Netikros nuorodos",
+    "au2": "Nepatikrinti aktai",
+    "auOutTitle": "Audito nesėkmė",
+    "auOut1": "Perdarymas ir stop",
+    "auOut2": "Prarastas pasitikėjimas",
+    "gdMidTag": "2. ŽMOGAUS FILTRAS",
+    "gdMidTitle": "1 psl. patikrintas paketas",
+    "gd1": "PM tikrina tikrą šaltinį",
+    "gd2": "Aiškios tolerancijos",
+    "gdOutTitle": "Auditui tinkamas etapas",
+    "gdOut1": "Greitas go/no-go",
+    "gdOut2": "Švarus teisinis pėdsakas",
+    "outTag": "3. REZULTATAS",
+    "footAlibi": "Ilgesnės DI ataskaitos paslepia išimčių signalus užuot greitinusios sprendimus.",
+    "footAudit": "Niekada nedėk nepatikrintų DI normų nuorodų į audito ar Stage-Gate paketą.",
+    "footGuard": "Naudok DI dokumentams trumpinti, o tolerancijas ir atitiktį pasirašo žmonės."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day5-charts.js?v=20261223b" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>
