@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scaling Frameworks vs. Scrum: SAFe, LeSS, Nexus &amp; Scrum@Scale Outside IT | Carlos Lucas</title>
+  <meta name="description" content="Part 6 of the 7-part non-IT methods series: Compare SAFe 6.0, LeSS, Nexus and Scrum@Scale honestly using State of Agile data, team-count simulator and AI dependency risks.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-24">
+  <link rel="canonical" href="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+  <meta property="og:title" content="Scaling Frameworks vs. Scrum: SAFe, LeSS, Nexus &amp; Scrum@Scale">
+  <meta property="og:description" content="When 6 to 15 departments share one launch: verified State of Agile scaling stats, team-count sweet spots, interactive overhead simulator and AI reality check.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: A Business Novel About Scrum Beyond IT by Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scaling Frameworks vs. Scrum: SAFe, LeSS, Nexus &amp; Scrum@Scale">
+  <meta name="twitter:description" content="SAFe 6.0 vs. LeSS vs. Nexus vs. Scrum@Scale for Marketing, Sales, Supply Chain, Legal &amp; Ops with interactive team simulator.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Scaling Frameworks vs. Scrum: SAFe, LeSS, Nexus & Scrum@Scale for Non-IT Departments",
+    "description": "Part 6 of the 7-part non-IT methods series: Compare SAFe 6.0, LeSS, Nexus and Scrum@Scale honestly using State of Agile data, team-count simulator and AI dependency risks.",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The Book",
+        "item": "https://carloslucas.de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://carloslucas.de/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Scaling Frameworks vs. Scrum (Part 6/7)",
+        "item": "https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" title="The Number on the Wall: A Business Novel About Scrum Beyond IT">The Book</a>
+          <a href="/scrum-tools/" title="Free Scrum tools for non-IT teams">Tools</a>
+          <a href="/scrum-news/" aria-current="page" title="Scrum Beyond IT news and field guides">News</a>
+          <a href="/scrum-certifications/">Certifications</a>
+          <a href="/#scrum-cheatsheet" class="nav-cta" title="Free One-Page Scrum Cheat Sheet">Cheat Sheet</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Language switcher">
+          <span class="lang-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/">The Book</a> / <a href="/scrum-news/">News</a> / <span>Methods Beyond IT (Part 6/7)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7-part series Methods Beyond IT">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="ms-day-chip">Part 1 &middot; Job Market &amp; Certs</a>
+          <a href="/scrum-news/kanban-vs-scrum-non-it-teams/" class="ms-day-chip">Part 2 &middot; Kanban</a>
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" class="ms-day-chip">Part 3 &middot; Scrumban</a>
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" class="ms-day-chip">Part 4 &middot; Shape Up</a>
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" class="ms-day-chip">Part 5 &middot; PRINCE2 Agile</a>
+          <span class="ms-day-chip is-active" aria-current="page">Part 6 &middot; Scaling</span>
+          <span class="ms-day-chip">Part 7 &middot; Matrix</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>About this 7-part series:</strong> We compare popular ways of working objectively against Scrum &ndash; written for non-IT departments navigating the era of Artificial Intelligence. Building on <a href="/scrum-news/project-management-job-market-certifications-ai-2026/">Part 1 (Market)</a>, <a href="/scrum-news/kanban-vs-scrum-non-it-teams/">Part 2 (Kanban)</a>, <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/">Part 3 (Scrumban)</a>, <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/">Part 4 (Shape Up)</a> and <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/">Part 5 (PRINCE2 Agile)</a>, today turns to coordinating many teams at once.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">Part 6 of 7 &middot; Multi-Team Scaling</span>
+          <h1>Scaling Frameworks vs. Scrum: SAFe, LeSS, Nexus &amp; Scrum@Scale for Non-IT Departments</h1>
+          <p class="article-lead">
+            One agile team delivers smoothly. The moment six or twelve business departments share a single annual launch, handoffs stall and calendars fill with alignment calls. Scaling frameworks try to solve that &ndash; yet adding the wrong layer quickly creates pure meeting theatre.
+          </p>
+          <p class="article-meta">By Carlos Lucas &middot; 24 December 2026 &middot; 7 min read &middot; 5 interactive visuals</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Outside software engineering, scaling friction hits whenever several specialist departments must land one customer outcome on the exact same date:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Product &amp; Trade-Show Launch</span>
+            <p>Marketing finishes the campaign two weeks early, Legal freezes brochures over one claim, and Supply Chain discovers packaging artwork never arrived.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Corporate Rebrand (7 Units)</span>
+            <p>Seven regional teams run independent sprints with seven different priorities. By quarter-end, every slide deck passes review yet the brand looks fractured.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Company-Wide Process Rollout</span>
+            <p>Finance, HR, Procurement and IT meet in three weekly steering calls &ndash; still, dependencies surface only four days before go-live.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Visual 1 &middot; Market Adoption &amp; Team-Count Sweet Spots</span>
+          <h2>Why SAFe leads at 44 % &ndash; and why 26 % build their own lightweight model</h2>
+          <p class="ms-lead-copy">Enterprise survey data shows a sharp split: big corporations reach for structured scaling models, whilst a quarter reject named frameworks altogether. Matching the framework to actual team count prevents paying enterprise overhead for a six-team launch.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Enterprise Scaling Benchmarks</span>
+                <span class="ms-chart-source">Digital.ai State of Agile Reports</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c6_1a" aria-label="Bar chart of State of Agile statistics: 44 percent SAFe in 18th edition 2025, 41 percent increased scaling investment in 2025, 26 percent homegrown framework in 2025, 19 percent Scrum@Scale or Scrum of Scrums in 17th edition"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Team-Count Sweet Spots</span>
+                <span class="ms-chart-source">Official Guides (1 to 15+ Teams)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c6_1b" aria-label="Horizontal span chart showing team-count ranges: Plain Scrum 1 to 2 teams, LeSS and Nexus 2 to 9 teams, Scrum@Scale 2 to 15 plus teams, SAFe ART 5 to 12 plus teams"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Reading the data:</strong> In the <em>18th State of Agile Report (Digital.ai, 2025)</em>, <strong>SAFe</strong> rebounded to <strong>44 %</strong> (up from <strong>26 %</strong> in the 17th edition), whilst <strong>41 %</strong> increased scaling investment (vs. <strong>24 %</strong> decreasing and <strong>27 %</strong> flat). Notably, <strong>26 %</strong> operate a custom or homegrown model instead of a boxed framework. In the <em>17th State of Agile Report</em>, <strong>Scrum@Scale / Scrum of Scrums</strong> stood at <strong>19 %</strong>. Most guides agree on one rule: below three teams, plain Scrum with a light weekly sync beats any scaling framework.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Visual 2 &middot; Interactive Team-Count &amp; Overhead Simulator</span>
+          <h2>How much coordination structure does your department count actually justify?</h2>
+          <p class="ms-lead-copy">Use our illustrative alignment model below to see how coordination overhead shifts as more departments share one outcome. Switch between <strong>3</strong>, <strong>6</strong> and <strong>12 teams</strong> (separate from the Digital.ai survey figures):</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Select number of collaborating teams">
+                <button type="button" class="ms-tab-btn" id="sc-mode-small" data-sc-mode="small" aria-pressed="false">3 Teams (~20 people)</button>
+                <button type="button" class="ms-tab-btn" id="sc-mode-mid" data-sc-mode="mid" aria-pressed="true">6 Teams (~42 people)</button>
+                <button type="button" class="ms-tab-btn" id="sc-mode-large" data-sc-mode="large" aria-pressed="false">12 Teams (~95 people)</button>
+              </div>
+              <span class="ms-chart-source">Illustrative model · alignment vs. overhead</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c6_2" aria-label="Interactive simulator comparing alignment fit and coordination overhead across Informal Sync, Nexus/LeSS, Scrum@Scale and SAFe ART for 3, 6 or 12 teams"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="sc-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Recommended Fit</span>
+                <div class="ms-kpi-val" id="sc-k1-val">Nexus or LeSS</div>
+                <div class="ms-kpi-sub" id="sc-k1-sub">One shared Backlog and one joint Sprint Review resolve dependencies cleanly for ~42 people.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Product Ownership</span>
+                <div class="ms-kpi-val" id="sc-k2-val">1 PO + Integration Team</div>
+                <div class="ms-kpi-sub" id="sc-k2-sub">Rotate 1–2 experienced voices into a thin sync team instead of adding new managers.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Key Overhead Warning</span>
+                <div class="ms-kpi-val" id="sc-k3-val">Avoid Full SAFe</div>
+                <div class="ms-kpi-sub" id="sc-k3-sub">At 6 teams, multi-day PI layers often consume more hours than the handoffs they remove.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Note on the model:</strong> The fit and overhead bars above illustrate relative coordination trade-offs based on each guide&#39;s intended team range (Nexus Guide: 3&ndash;9 teams; LeSS: 2&ndash;8; SAFe ART: 50&ndash;125 people), not survey scores. Remember LeSS&#39;s core warning: <em>descale first</em> by removing unnecessary handoffs before adding meetings.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;Scaling Scrum across six broken teams does not create six times the value. It simply produces six times as many status meetings about the same unresolved handoffs.&rdquo;</p>
+          <span>Key takeaway &middot; Part 6 of 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Visual 3 &middot; Architecture &amp; 4-Framework Comparison</span>
+          <h2>Minimalist integration (Nexus / LeSS) vs. full Agile Release Train (SAFe 6.0)</h2>
+          <p class="ms-lead-copy">The sharpest divide in scaling lies between keeping one shared backlog with thin cross-team events (<strong>Nexus</strong> and <strong>LeSS</strong>) versus installing dedicated programme roles and a fixed 8&ndash;12 week cadence (<strong>SAFe 6.0</strong>). Toggle the flow below and inspect all four frameworks side by side:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Toggle multi-team architecture animation">
+                <button type="button" class="ms-tab-btn" id="sc-flow-light" aria-pressed="true">Nexus / LeSS: 1 Backlog + Sync</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sc-flow-safe" aria-pressed="false">SAFe 6.0: ART + PI Planning</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sc-flow-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c6_3" aria-label="Animated architecture diagram comparing Nexus and LeSS one-backlog integration against SAFe 6.0 Agile Release Train and PI Planning iterations"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>SAFe 6.0</th>
+                  <th>LeSS</th>
+                  <th>Nexus</th>
+                  <th>Scrum@Scale</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Sweet Spot</td>
+                  <td>50&ndash;125+ (1+ ARTs)</td>
+                  <td>2&ndash;8 (Huge: 8+)</td>
+                  <td>3&ndash;9 Scrum teams</td>
+                  <td>2 teams upwards</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Core Cadence</td>
+                  <td>8&ndash;12w PI + 2-day Plan</td>
+                  <td>1 shared Sprint</td>
+                  <td>1 shared Sprint</td>
+                  <td>SoS &amp; MetaScrum</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Backlog / PO</td>
+                  <td>Multi-tier + PM/PO</td>
+                  <td>1 PO, 1 Backlog</td>
+                  <td>1 PO, 1 Backlog</td>
+                  <td>Scaled PO cycle</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Extra Layer</td>
+                  <td>RTE, Architects, LPM</td>
+                  <td>None (descale!)</td>
+                  <td>1 Integration Team</td>
+                  <td>SoS / EAT / EMS</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Non-IT Strength</td>
+                  <td>Large regulated orgs</td>
+                  <td>Simple single goal</td>
+                  <td>2021 Guide: generic</td>
+                  <td>Modular rollouts</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Main Risk</td>
+                  <td>Heavy process theatre</td>
+                  <td>Hard org redesign</td>
+                  <td>Needs solid Scrum</td>
+                  <td>Uneven maturity</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Complexity</td>
+                  <td>High</td>
+                  <td>Low rules / high change</td>
+                  <td>Low&ndash;Medium</td>
+                  <td>Medium (modular)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Notable non-IT detail:</strong> The <em>2021 Nexus Guide</em> (Ken Schwaber, Scrum.org) deliberately stripped out software-only phrasing so any 3&ndash;9 teams building one outcome can use it. By contrast, <em>SAFe 6.0</em> (2023) adds strong portfolio budgeting and Lean governance suited to enterprises of 50&ndash;125+ people per Agile Release Train.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Worked Example Outside IT</span>
+          <h2>Annual European Product &amp; Trade-Show Launch: 6 teams, ~42 people</h2>
+          <p class="ms-lead-copy">Picture six business teams sharing one hard exhibition date (Marketing, Sales Ops, Procurement, Supply Chain, Legal/Compliance and Customer Service). Instead of buying a heavy enterprise suite, they apply a lightweight <strong>Nexus / LeSS pattern</strong>:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">1 Backlog &middot; Cross-Team Sync</span>
+              <h3>One Launch Goal, Weekly Refinement</h3>
+              <p>All six teams pull from one shared launch backlog governed by a single commercial lead. A 30-minute weekly Cross-Team Refinement exposes missing packaging proofs and legal clauses two sprints early.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Joint Review &middot; No Extra Bosses</span>
+              <h3>One Integrated Demo Replaces Six</h3>
+              <p>Instead of six disconnected slide decks, stakeholders inspect one working launch kit every two weeks: stand layout, approved claims, dealer pricing and trained service FAQs together.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Common Failure Mode #1</span>
+              <h3>Broken Teams Multiplied by Six</h3>
+              <p>If two of the six teams still hide priorities in private spreadsheets, scaling merely amplifies confusion. Stabilise individual team basics before connecting them.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Common Failure Mode #2</span>
+              <h3>Silo-Scaling Without Descaling</h3>
+              <p>Keeping strict departmental handoffs intact whilst appointing three &lsquo;coordination managers&rsquo; adds status layers without actually speeding up decisions.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Visual 4 &middot; AI Reality Check</span>
+          <h2>Where ChatGPT, Gemini, Claude &amp; Grok speed up six teams &ndash; and trigger collisions</h2>
+          <p class="ms-lead-copy">When every department accelerates its own output with Artificial Intelligence, local speed outpaces cross-team alignment. Marketing can publish twenty assets in a day whilst Legal and Supply Chain still approve version one.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Select AI scaling scenario">
+                <button type="button" class="ms-tab-btn" id="sc-ai-collision" aria-pressed="true">Local AI = Collision</button>
+                <button type="button" class="ms-tab-btn" id="sc-ai-noise" aria-pressed="false">AI Summary Flood</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sc-ai-guard" aria-pressed="false">Shared Radar + Humans</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sc-ai-pause" aria-pressed="false">Pause</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c6_4" aria-label="Animated AI scaling analysis showing local speed collisions, summary floods, and a shared human-governed dependency radar"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; AI Saves Friction</span>
+              <div class="ms-kpi-val">Instant Dependency Scanning</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude or Grok cross-check sprint plans across six teams to flag clashing dates, duplicate work and missing approval owners before planning.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; New AI Problem</span>
+              <div class="ms-kpi-val">Collisions &amp; Summary Noise</div>
+              <div class="ms-kpi-sub">Faster local drafting creates mismatched versions faster than humans review them, whilst automated Slack/Teams digests bury real blockers under polite prose.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Stays Human</span>
+              <div class="ms-kpi-val">Trade-Offs &amp; Priority Calls</div>
+              <div class="ms-kpi-sub">Deciding which launch scope moves when Supply Chain slips, resolving cross-department conflicts and owning one shared priority stay leadership duties.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Practical AI rule at scale:</strong> Never let six teams prompt six separate AI summaries for executives. Feed cross-team plans through one shared dependency check, then gather human leads for 15 minutes solely on the red blockers.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Next in Part 7 of 7 &middot; Grand Finale</span>
+          <h3>The Non-IT Decision Matrix (incl. AI Factor): Choose Your Exact Method in 10 Minutes</h3>
+          <p>Over six days we tested Scrum against Kanban, Scrumban, Shape Up, PRINCE2 Agile and the four major scaling frameworks. Tomorrow&#39;s finale brings everything together into one printable decision matrix, an interactive 5-question selector and an honest checklist for Monday morning.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/scrum-news/project-management-job-market-certifications-ai-2026/" class="hub-chip">Part 1: 2026 Job Market &amp; Certs</a>
+          <a href="/scrum-news/kanban-vs-scrum-non-it-teams/" class="hub-chip">Part 2: Kanban vs. Scrum</a>
+          <a href="/scrum-news/scrumban-vs-scrum-non-it-teams/" class="hub-chip">Part 3: Scrumban vs. Scrum</a>
+          <a href="/scrum-news/shape-up-vs-scrum-non-it-teams/" class="hub-chip">Part 4: Shape Up vs. Scrum</a>
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/" class="hub-chip">Part 5: PRINCE2 Agile vs. Scrum</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Experience Scrum beyond IT as a story</h3>
+              <p>In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), a Hamburg spare-parts team discovers what changes when reassuring green status slides come down and real bottlenecks finally go on the wall.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon</a>
+                <a href="/go/kindle?src=article&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle &amp; Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 free</a>
+              </div>
+              <div class="cta-row">
+                <a href="/" class="cta-btn-primary">Explore The Number on the Wall</a>
+                <a href="/#scrum-cheatsheet" class="cta-btn-secondary">Free One-Page Cheat Sheet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Article navigation">
+          <a href="/scrum-news/prince2-agile-vs-scrum-non-it-teams/">&larr; Part 5: PRINCE2 Agile vs. Scrum</a>
+          <a href="/scrum-news/">All News &amp; Field Blueprints &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/">The Book</a>
+          <a href="/scrum-tools/">Tools</a>
+          <a href="/scrum-news/">News</a>
+          <a href="/scrum-certifications/">Scrum Certifications</a>
+          <a href="/scrum-plain-english/">Scrum in Plain English</a>
+          <a href="/imprint">Imprint</a>
+          <a href="/imprint#trademarks">Trademarks &amp; Licences</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Language switcher">
+          <span>Language:</span>
+          <span class="edition-current" aria-current="page">EN</span>
+          <a href="/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/" lang="pt">PT</a>
+          <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/" lang="lt">LT</a>
+        </div>
+        <span>English First Edition live. German, Spanish, Portuguese, and Lithuanian editions planned.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day6-data">{
+  "pauseLabel": "Pause",
+  "startLabel": "Start",
+  "c6_1a": [
+    {
+      "label": "SAFe (enterprise scale)",
+      "src": "18th State of Agile (2025)",
+      "val": 44,
+      "fmt": "44 %",
+      "tone": "navy"
+    },
+    {
+      "label": "Raised scaling investment",
+      "src": "18th State of Agile (2025)",
+      "val": 41,
+      "fmt": "41 %",
+      "tone": "green"
+    },
+    {
+      "label": "Homegrown / custom model",
+      "src": "18th State of Agile (2025)",
+      "val": 26,
+      "fmt": "26 %",
+      "tone": "gold"
+    },
+    {
+      "label": "Scrum@Scale / SoS",
+      "src": "17th State of Agile (Digital.ai)",
+      "val": 19,
+      "fmt": "19 %",
+      "tone": "navyLight"
+    }
+  ],
+  "c6_1b": {
+    "axisTitle": "Intended Team Count (1 to 15+ Teams)",
+    "ranges": [
+      {
+        "label": "Plain Scrum",
+        "min": 1,
+        "max": 2.5,
+        "tone": "green",
+        "rangeText": "1–2"
+      },
+      {
+        "label": "LeSS / Nexus",
+        "min": 2,
+        "max": 9,
+        "tone": "navy",
+        "rangeText": "2–9 teams"
+      },
+      {
+        "label": "Scrum@Scale",
+        "min": 2,
+        "max": 15,
+        "tone": "gold",
+        "rangeText": "2–15+ modular"
+      },
+      {
+        "label": "SAFe ART",
+        "min": 5,
+        "max": 15,
+        "tone": "red",
+        "rangeText": "5–12+ (50–125)"
+      }
+    ],
+    "calloutTitle": "Scale Only After Descaling",
+    "calloutBody": "Cut handoffs before adding meta-meetings."
+  },
+  "c6_2": {
+    "topTitle": "Scaling Fit vs. Coordination Overhead",
+    "legFit": "FIT VS. OVERHEAD",
+    "legGreen": "Fit",
+    "legRed": "Overhead",
+    "rightTag": "RECOMMENDED SETUP"
+  },
+  "simModes": {
+    "small": {
+      "badge": "3 Teams · ~20 people",
+      "recTitle": "Plain Scrum + Weekly Sync",
+      "recSub": "Minimal structure wins",
+      "bullets": [
+        "1 shared goal & board",
+        "15-min cross-team sync",
+        "No RTE or extra roles"
+      ],
+      "verdict": "Skip Heavy Frameworks",
+      "options": [
+        {
+          "name": "Plain Scrum + Sync",
+          "fit": 92,
+          "overhead": 12,
+          "best": true
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 78,
+          "overhead": 25,
+          "best": false
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 58,
+          "overhead": 38,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 30,
+          "overhead": 82,
+          "best": false
+        }
+      ],
+      "kpis": [
+        [
+          "Plain Scrum + Sync",
+          "Three teams stay aligned via one short weekly sync and one visible dependency board."
+        ],
+        [
+          "1 Single PO",
+          "One commercial lead can still hold the full picture without proxy roles."
+        ],
+        [
+          "SAFe Overkill",
+          "Installing PI Planning roles at ~20 people burns more time than the work itself."
+        ]
+      ]
+    },
+    "mid": {
+      "badge": "6 Teams · ~42 people",
+      "recTitle": "Nexus or Basic LeSS",
+      "recSub": "1 Backlog, thin sync team",
+      "bullets": [
+        "Weekly Cross-Team Ref.",
+        "1 joint Sprint Review",
+        "Shared Definition of Done"
+      ],
+      "verdict": "Best Fit: Nexus / LeSS",
+      "options": [
+        {
+          "name": "Plain Scrum + Sync",
+          "fit": 52,
+          "overhead": 48,
+          "best": false
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 90,
+          "overhead": 28,
+          "best": true
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 76,
+          "overhead": 40,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 54,
+          "overhead": 66,
+          "best": false
+        }
+      ],
+      "kpis": [
+        [
+          "Nexus or LeSS",
+          "One shared Backlog and one joint Sprint Review resolve dependencies cleanly for ~42 people."
+        ],
+        [
+          "1 PO + Integration Team",
+          "Rotate 1–2 experienced voices into a thin sync team instead of adding new managers."
+        ],
+        [
+          "Avoid Full SAFe",
+          "At 6 teams, multi-day PI layers often consume more hours than the handoffs they remove."
+        ]
+      ]
+    },
+    "large": {
+      "badge": "12 Teams · ~95 people",
+      "recTitle": "SAFe ART or LeSS Huge",
+      "recSub": "Synchronised PI cadence",
+      "bullets": [
+        "8–12w Planning Interval",
+        "2-day PI dependency map",
+        "Dedicated RTE / Areas"
+      ],
+      "verdict": "Structured Scale Pays Off",
+      "options": [
+        {
+          "name": "Plain Scrum + Sync",
+          "fit": 20,
+          "overhead": 88,
+          "best": false
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 50,
+          "overhead": 58,
+          "best": false
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 78,
+          "overhead": 46,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 88,
+          "overhead": 54,
+          "best": true
+        }
+      ],
+      "kpis": [
+        [
+          "SAFe / LeSS Huge",
+          "At ~95 people, explicit dependency mapping via PI Planning or Area POs prevents chaos."
+        ],
+        [
+          "Area POs / RTE",
+          "One person can no longer track 12 teams alone; split cleanly by customer value stream."
+        ],
+        [
+          "Watch Meeting Bloat",
+          "Keep PI events sharply focused on real blockers and cut redundant status layers."
+        ]
+      ]
+    }
+  },
+  "c6_3": {
+    "light": {
+      "header": "Nexus / LeSS Pattern: One Shared Backlog & Minimal Integration Layer",
+      "c1Tag": "SINGLE SOURCE",
+      "c1Title": "1 Product Backlog",
+      "c1Items": [
+        "1. Launch hero claim",
+        "2. Legal check",
+        "3. Dealer pricing",
+        "4. Service FAQ kit"
+      ],
+      "c2Tag": "PARALLEL TEAMS",
+      "teams": [
+        "Marketing Team",
+        "Sales & Legal",
+        "Supply & Service"
+      ],
+      "syncLbl": "NIT / Cross-Team Sync",
+      "c3Tag": "ONE OUTCOME",
+      "c3Title": "Integrated Launch",
+      "c3Lines": [
+        "✓ 1 joint Review",
+        "✓ Shared DoD",
+        "✓ Zero extra tier",
+        "No 6 slide decks"
+      ],
+      "foot": "Minimal overhead: all teams deliver into one shared increment with one joint Sprint Review."
+    },
+    "safe": {
+      "header": "SAFe 6.0 Pattern: Agile Release Train (50–125 People, 8–12w PI)",
+      "t1Tag": "PORTFOLIO & VALUE STREAM",
+      "t1Title": "Lean Portfolio Management",
+      "t1Sub": "Guardrails, funding & Epics",
+      "t2Tag": "AGILE RELEASE TRAIN (5–12 TEAMS)",
+      "t2Title": "2-Day PI Planning + RTE Sync",
+      "t2Sub": "Shared objectives & risk board",
+      "piItems": [
+        "Iter 1 (2w)",
+        "Iter 2 (2w)",
+        "Iter 3 (2w)",
+        "Iter 4 (2w)",
+        "IP / I&A"
+      ],
+      "foot": "Strong alignment for 50–125+ regulated staff, yet heavy overhead for small 3–6 team launches."
+    }
+  },
+  "c6_4": {
+    "headCollision": "Trap 1: Local AI speed triggers launch collisions across teams",
+    "headNoise": "Trap 2: Automated AI digests drown real blockers in noise",
+    "headGuard": "Healthy Scale: One shared dependency radar + human alignment",
+    "inTag": "1. AI ACROSS 6 TEAMS",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Fast drafting in silos",
+    "in2": "20x more local output",
+    "coMidTag": "2. NO SYNC GATE",
+    "coMidTitle": "Mismatched Versions",
+    "co1": "Ads ship before Legal",
+    "co2": "Pricing out of sync",
+    "coOutTitle": "Launch Collision",
+    "coOut1": "Emergency rework",
+    "coOut2": "Missed trade-show date",
+    "noMidTag": "2. DIGEST FLOOD",
+    "noMidTitle": "6 Auto-Summaries/Day",
+    "no1": "Long polite updates",
+    "no2": "Red risks buried deep",
+    "noOutTitle": "Leadership Blind",
+    "noOut1": "Nobody reads threads",
+    "noOut2": "Surprise in week 4",
+    "gdMidTag": "2. SHARED RADAR",
+    "gdMidTitle": "1 Cross-Team Check",
+    "gd1": "AI flags date clashes",
+    "gd2": "Leads meet 15 min",
+    "gdOutTitle": "Aligned Launch",
+    "gdOut1": "One priority order",
+    "gdOut2": "Fast human trade-offs",
+    "outTag": "3. OUTCOME",
+    "footCollision": "AI speeds up every silo independently, making cross-team synchronisation even more critical.",
+    "footNoise": "Six separate AI status summaries obscure the one dependency blocking the entire launch.",
+    "footGuard": "Use AI once to spot cross-team clashes, then let humans settle priorities together."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day6-charts.js?v=20261224a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>

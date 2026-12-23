@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skalavimo sistemos vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale | Carlos Lucas</title>
+  <meta name="description" content="6 dalis iš 7 ne IT metodų serijoje: palygink SAFe 6.0, LeSS, Nexus ir Scrum@Scale pagal State of Agile duomenis, komandų simuliatorių ir DI analizę.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-24">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">
+  <meta property="og:title" content="Skalavimas vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale">
+  <meta property="og:description" content="Kai 6–15 skyrių dalijasi vienu paleidimu: tikri State of Agile skaičiai, komandų ribos, interaktyvus simuliatorius ir DI realybės patikra.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: verslo romanas apie Scrum už IT ribų, autorius Carlos Lucas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skalavimas vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale">
+  <meta name="twitter:description" content="SAFe 6.0 vs. LeSS vs. Nexus vs. Scrum@Scale rinkodarai, pardavimams, pirkimams, teisei ir operacijoms.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Skalavimo sistemos vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale ne IT skyriams",
+    "description": "6 dalis iš 7 ne IT metodų serijoje: palygink SAFe 6.0, LeSS, Nexus ir Scrum@Scale pagal State of Agile duomenis, komandų simuliatorių ir DI analizę.",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/lt/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Skalavimas vs. Scrum (6/7 dalis)",
+        "item": "https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/#lang=lt" title="Nemokami naršyklės įrankiai komandoms be IT žargono">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Praktiniai gidai ir naujienos apie Scrum už IT ribų">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Sertifikatai</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama 1 puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/" lang="en">EN</a>
+          <a href="/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <span>Metodai už IT ribų (6/7 dalis)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7 dalių serija Metodai už IT ribų">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="ms-day-chip">1 dalis &middot; Rinka ir sertifikatai</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="ms-day-chip">2 dalis &middot; Kanban</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="ms-day-chip">3 dalis &middot; Scrumban</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="ms-day-chip">4 dalis &middot; Shape Up</a>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" class="ms-day-chip">5 dalis &middot; PRINCE2 Agile</a>
+          <span class="ms-day-chip is-active" aria-current="page">6 dalis &middot; Skalavimas</span>
+          <span class="ms-day-chip">7 dalis &middot; Matrica</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Apie šią 7 dalių seriją:</strong> Objektyviai lyginame populiarius darbo metodus su Scrum &ndash; specialiai ne IT skyriams dirbtinio intelekto amžiuje. Po <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalies (Rinka)</a>, <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">2 dalies (Kanban)</a>, <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">3 dalies (Scrumban)</a>, <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">4 dalies (Shape Up)</a> ir <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">5 dalies (PRINCE2 Agile)</a> šiandien deriname daug komandų.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">6 dalis iš 7 &middot; Kelių skyrių skalavimas</span>
+          <h1>Skalavimo sistemos vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale ne IT skyriams</h1>
+          <p class="article-lead">
+            Viena komanda dirba sklandžiai. Kai šeši ar dvylika skyrių dalijasi vienu metiniu paleidimu, perdavimai stringa, o kalendoriai prisipildo posėdžių. Blogas skalavimas tik padaugina koordinavimo teatrą.
+          </p>
+          <p class="article-meta">Autorius: Carlos Lucas &middot; 2026 m. gruodžio 24 d. &middot; 7 min. skaitymo &middot; 5 interaktyvūs grafikai</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Už programavimo ribų skalavimo trintis kyla tada, kai keli skyriai privalo pristatyti vieną rezultatą tą pačią dieną:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Produktas ir paroda</span>
+            <p>Rinkodara baigia dviem savaitėmis anksčiau, teisė sustabdo brošiūras dėl vienos frazės, o logistika pasigenda pakuotės maketų.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Prekės ženklas (7 padaliniai)</span>
+            <p>Septynios šalys dirba savo Sprintais su septyniais prioritetais. Ketvirčio pabaigoje medžiaga paruošta, bet žinutė išskaidyta.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Procesų diegimas</span>
+            <p>Finansai, HR, pirkimai ir IT susitinka tris kartus per savaitę, bet priklausomybės išlenda tik likus keturioms dienoms iki starto.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">1 grafikas &middot; Rinkos dalis ir tinkamas komandų skaičius</span>
+          <h2>Kodėl SAFe siekia 44 % &ndash; o 26 % renkasi savo paprastą modelį</h2>
+          <p class="ms-lead-copy">Tyrimai rodo aiškią skirtį: didelės korporacijos renkasi griežtas sistemas, o ketvirtadalis kuria savą lengvą modelį. Tinkamai pritaikius dydį išvengiama perteklinės biurokratijos.</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Skalavimo modelių dalis</span>
+                <span class="ms-chart-source">Digital.ai State of Agile ataskaitos</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c6_1a" aria-label="Diagrama: 44 procentai SAFe 2025 m., 41 procentas didesnės investicijos, 26 procentai savas modelis ir 19 procentų Scrum@Scale"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Tinkamas komandų skaičius</span>
+                <span class="ms-chart-source">Oficialūs gidai (1–15+ komandų)</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c6_1b" aria-label="Komandų ribos: grynas Scrum 1–2, LeSS ir Nexus 2–9, Scrum@Scale 2–15+, SAFe ART 5–12+"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Duomenų reikšmė:</strong> Pagal <em>18th State of Agile Report (Digital.ai, 2025)</em>, <strong>SAFe</strong> vėl pakilo iki <strong>44 %</strong> (po <strong>26 %</strong> ankstesnėje ataskaitoje), o <strong>41 %</strong> padidino skalavimo investicijas (<strong>24 %</strong> sumažino, <strong>27 %</strong> išlaikė). Net <strong>26 %</strong> naudoja vidinį modelį. <em>17th Report</em> duomenimis, <strong>Scrum@Scale / Scrum of Scrums</strong> siekė <strong>19 %</strong>. Mažiau nei trims komandoms paprastas Scrum su trumpa savaitine patikra lenkia sunkias sistemas.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">2 grafikas &middot; Interaktyvus dydžio ir sąnaudų simuliatorius</span>
+          <h2>Kiek struktūros iš tiesų pateisina tavo skyrių skaičius?</h2>
+          <p class="ms-lead-copy">Mūsų iliustracinis pavyzdys parodo, kaip keičiasi tinkamumas ir koordinavimo sąnaudos tarp <strong>3</strong>, <strong>6</strong> ir <strong>12 komandų</strong> (atskirta nuo Digital.ai skaičių):</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="tablist" aria-label="Pasirinkti komandų skaičių">
+                <button type="button" class="ms-tab-btn" id="sc-mode-small" data-sc-mode="small" aria-pressed="false">3 komandos (~20 žm.)</button>
+                <button type="button" class="ms-tab-btn" id="sc-mode-mid" data-sc-mode="mid" aria-pressed="true">6 komandos (~42 žm.)</button>
+                <button type="button" class="ms-tab-btn" id="sc-mode-large" data-sc-mode="large" aria-pressed="false">12 komandų (~95 žm.)</button>
+              </div>
+              <span class="ms-chart-source">Praktinis modelis · tinkamumas vs. kaina</span>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c6_2" aria-label="Interaktyvus simuliatorius, lyginantis tinkamumą ir koordinavimo sąnaudas 3, 6 ir 12 komandų atveju"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="sc-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Rekomenduojama</span>
+                <div class="ms-kpi-val" id="sc-k1-val">Nexus arba LeSS</div>
+                <div class="ms-kpi-sub" id="sc-k1-sub">Vienas bendras Backlogas ir viena bendra Review išsprendžia priklausomybes ~42 žmonėms.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Produkto valdymas</span>
+                <div class="ms-kpi-val" id="sc-k2-val">1 PO + lengva komanda</div>
+                <div class="ms-kpi-sub" id="sc-k2-sub">1–2 patyrę žmonės rotuoja integravimo komandoje be naujų vadovų sluoksnio.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Sąnaudų įspėjimas</span>
+                <div class="ms-kpi-val" id="sc-k3-val">Venk pilno SAFe</div>
+                <div class="ms-kpi-sub" id="sc-k3-sub">6 komandoms kelių dienų PI ceremonijos dažnai suryja daugiau laiko nei patys perdavimai.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Pastaba dėl modelio:</strong> Juostos rodo oficialų kiekvieno gido tikslinį dydį (Nexus: 3&ndash;9 komandos; LeSS: 2&ndash;8; SAFe ART: 50&ndash;125 žmonės), ne apklausos balus. Kaip sako LeSS: <em>pirmiausia supaprastink</em> prieš pridėdamas posėdžių.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;Skalavimas per šešias nesuderintas komandas nesukuria šešis kartus daugiau naudos. Jis tik sukuria šešis kartus daugiau susitikimų apie tuos pačius strigimus.&rdquo;</p>
+          <span>Pagrindinė mintis &middot; 6 dalis iš 7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">3 grafikas &middot; Architektūra ir 4 sistemų lentelė</span>
+          <h2>Minimali integracija (Nexus / LeSS) vs. Agile Release Train (SAFe 6.0)</h2>
+          <p class="ms-lead-copy">Pagrindinė skirtis yra tarp vieno Backlogo su lengvais renginiais (<strong>Nexus</strong> ir <strong>LeSS</strong>) bei atskirų programos rolių su 8&ndash;12 savaičių ritmu (<strong>SAFe 6.0</strong>). Perjunk animaciją ir palygink visus keturis modelius:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Perjungti skalavimo animaciją">
+                <button type="button" class="ms-tab-btn" id="sc-flow-light" aria-pressed="true">Nexus / LeSS: 1 Backlog + Sync</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sc-flow-safe" aria-pressed="false">SAFe 6.0: ART + PI Planning</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sc-flow-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c6_3" aria-label="Animuota diagrama, lyginanti Nexus/LeSS su SAFe 6.0 Agile Release Train ir PI Planning"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table">
+              <thead>
+                <tr>
+                  <th>Kriterijus</th>
+                  <th>SAFe 6.0</th>
+                  <th>LeSS</th>
+                  <th>Nexus</th>
+                  <th>Scrum@Scale</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Tikslinis dydis</td>
+                  <td>50&ndash;125+ (1+ ART)</td>
+                  <td>2&ndash;8 (Huge: 8+)</td>
+                  <td>3&ndash;9 komandos</td>
+                  <td>Nuo 2 komandų</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Pagrindinis ritmas</td>
+                  <td>PI 8&ndash;12 sav. + 2 d.</td>
+                  <td>1 bendras Sprintas</td>
+                  <td>1 bendras Sprintas</td>
+                  <td>SoS ir MetaScrum</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Backlog / PO</td>
+                  <td>Keli lygiai + PM</td>
+                  <td>1 PO, 1 Backlog</td>
+                  <td>1 PO, 1 Backlog</td>
+                  <td>Skaluotas PO ciklas</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Papildoma grandis</td>
+                  <td>RTE, architektai, LPM</td>
+                  <td>Jokios (mažinti)</td>
+                  <td>1 integravimo kom.</td>
+                  <td>SoS / EAT / EMS</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Stiprybė ne IT</td>
+                  <td>Didelės reguliuojamos</td>
+                  <td>Vienas bendras tikslas</td>
+                  <td>2021 gidas: neutralus</td>
+                  <td>Modulinė pradžia</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Pagrindinė rizika</td>
+                  <td>Per daug ritualų</td>
+                  <td>Sunkus pokytis</td>
+                  <td>Reikia brandaus Scrum</td>
+                  <td>Nevienoda branda</td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Sudėtingumas</td>
+                  <td>Didelis</td>
+                  <td>Mažai taisyklių</td>
+                  <td>Žemas&ndash;Vidutinis</td>
+                  <td>Vidutinis (modulinis)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Naudinga detalė ne IT sričiai:</strong> <em>2021 m. Nexus gidas</em> (Scrum.org) tyčia pašalino programavimo terminus, kad tiktų bet kurioms 3&ndash;9 komandoms. <em>SAFe 6.0</em> (2023) labiau atsiperka dideliuose portfeliuose su 50&ndash;125+ specialistų traukinyje.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praktinis pavyzdys už IT ribų</span>
+          <h2>Europos produkto ir parodos paleidimas: 6 komandos, ~42 žmonės</h2>
+          <p class="ms-lead-copy">Šeši skyriai dirba tam pačiam parodos terminui (Rinkodara, Pardavimų ops, Pirkimai, Logistika, Teisė ir Klientų aptarnavimas). Vietoj sunkios sistemos jie pritaiko lengvą <strong>Nexus / LeSS</strong> modelį:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">1 Backlog &middot; Savaitės Sync</span>
+              <h3>Vienas tikslas ir bendras tikslinimas</h3>
+              <p>Visos šešios komandos ima darbus iš vieno paleidimo Backlogo. 30 min. savaitės Cross-Team Refinement anksti išryškina trūkstamus leidimus ir pakuotės maketus.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">1 Review &middot; Be naujų viršininkų</span>
+              <h3>Viena bendra demonstracija</h3>
+              <p>Vietoj šešių atskirų skaidrių vadovybė kas dvi savaites mato visą paruoštą paketą: stendą, patvirtintus tekstus, kainyną ir aptarnavimo DUK.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">Dažna klaida #1</span>
+              <h3>Silpnos komandos × šeši</h3>
+              <p>Jei dvi komandos toliau slepia užduotis asmeninėse lentelėse, skalavimas tik padidina sumaištį. Pirmiau sutvirtink pagrindus.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">Dažna klaida #2</span>
+              <h3>Silosų dangstymas koordinatoriais</h3>
+              <p>Palikus griežtas skyrių sienas ir pasamdžius tris „koordinatorius“, atsiranda daugiau posėdžių, bet sprendimai nepagreitėja.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">4 grafikas &middot; DI realybės patikra</span>
+          <h2>Kur ChatGPT, Gemini, Claude ir Grok pagreitina šešias komandas &ndash; ir sukelia susidūrimus</h2>
+          <p class="ms-lead-copy">Kai kiekvienas skyrius atskirai spartina darbus dirbtiniu intelektu, vietinis greitis aplenkia bendrą derinimą. Rinkodara paruošia dvidešimt medžiagų per dieną, kol teisė dar tikrina pirmąją.</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Pasirinkti DI scenarijų skalavime">
+                <button type="button" class="ms-tab-btn" id="sc-ai-collision" aria-pressed="true">Vietinis DI = susidūrimas</button>
+                <button type="button" class="ms-tab-btn" id="sc-ai-noise" aria-pressed="false">DI santraukų perteklius</button>
+                <button type="button" class="ms-tab-btn navy-active" id="sc-ai-guard" aria-pressed="false">Bendras radaras + žmonės</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="sc-ai-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c6_4" aria-label="Animuota DI analizė šešioms komandoms: susidūrimai, santraukų lavina ir bendras radaras"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; DI mažina trintį</span>
+              <div class="ms-kpi-val">Ankstyva konfliktų patikra</div>
+              <div class="ms-kpi-sub">ChatGPT, Gemini, Claude ar Grok palygina šešių komandų planus ir iškart parodo datų sankirtas, dubliavimą bei trūkstamus derintojus.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Nauja DI problema</span>
+              <div class="ms-kpi-val">Susidūrimai ir triukšmas</div>
+              <div class="ms-kpi-sub">Greiti juodraščiai kuria skirtingas versijas greičiau nei jas galima patikrinti, o automatinės santraukos paslepia tikrus strigimus.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Lieka žmogui</span>
+              <div class="ms-kpi-val">Prioritetai ir kompromisai</div>
+              <div class="ms-kpi-sub">Ką nukelti vėluojant logistikai ir kaip spręsti skyrių konfliktus &ndash; privalo spręsti vadovai.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Praktinė DI taisyklė didesnėje grupėje:</strong> Neleisk šešioms komandoms siųsti šešių atskirų DI ataskaitų vadovybei. Patikrink planus viename bendrame radare ir skirk 15 minučių tik raudoniems konfliktams.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Rytoj 7 dalyje iš 7 &middot; Didysis finalas</span>
+          <h3>Ne IT sprendimų matrica (su DI veiksniu): pasirink metodą per 10 minučių</h3>
+          <p>Per šešias dalis palyginome Scrum su Kanban, Scrumban, Shape Up, PRINCE2 Agile ir keturiomis skalavimo sistemomis. Rytojaus finale viską sujungsime į vieną spausdinamą matricą, 5 klausimų pasirinkimo gidą ir pirmadienio ryto sąrašą.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="hub-chip">1 dalis: Darbo rinka 2026</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="hub-chip">2 dalis: Kanban vs. Scrum</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="hub-chip">3 dalis: Scrumban vs. Scrum</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="hub-chip">4 dalis: Shape Up vs. Scrum</a>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" class="hub-chip">5 dalis: PRINCE2 Agile vs. Scrum</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų per tikrovišką istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių dalių komanda pamato, kas pasikeičia, kai dingsta pagražintos žalios ataskaitos ir ant sienos iškyla tikrieji strigimai.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=lt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Popierinė knyga Amazon (EN)</a>
+                <a href="/go/kindle?src=article&amp;lang=lt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ir Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Skaityti 1 skyrių nemokamai (EN)</a>
+              </div>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Eiti į The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama 1 puslapio atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Serijos navigacija">
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">&larr; 5 dalis: PRINCE2 Agile vs. Scrum</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/#lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Scrum sertifikatai</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Rekvizitai</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/scaling-frameworks-safe-less-nexus-scrum-non-it/" lang="en">EN</a>
+          <a href="/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/" lang="de">DE</a>
+          <a href="/es/scrum-news/escalado-safe-less-nexus-scrum-equipos-negocio/" lang="es">ES</a>
+          <a href="/pt/scrum-news/escala-safe-less-nexus-scrum-equipas-negocio/" lang="pt">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day6-data">{
+  "pauseLabel": "Pauzė",
+  "startLabel": "Pradėti",
+  "c6_1a": [
+    {
+      "label": "SAFe (korporacijoms)",
+      "src": "18th State of Agile (2025)",
+      "val": 44,
+      "fmt": "44 %",
+      "tone": "navy"
+    },
+    {
+      "label": "Didesnis skalavimo biudžetas",
+      "src": "18th State of Agile (2025)",
+      "val": 41,
+      "fmt": "41 %",
+      "tone": "green"
+    },
+    {
+      "label": "Savas vidinis modelis",
+      "src": "18th State of Agile (2025)",
+      "val": 26,
+      "fmt": "26 %",
+      "tone": "gold"
+    },
+    {
+      "label": "Scrum@Scale / SoS",
+      "src": "17th State of Agile (Digital.ai)",
+      "val": 19,
+      "fmt": "19 %",
+      "tone": "navyLight"
+    }
+  ],
+  "c6_1b": {
+    "axisTitle": "Tikslinis komandų skaičius (1–15+)",
+    "ranges": [
+      {
+        "label": "Grynas Scrum",
+        "min": 1,
+        "max": 2.5,
+        "tone": "green",
+        "rangeText": "1–2"
+      },
+      {
+        "label": "LeSS / Nexus",
+        "min": 2,
+        "max": 9,
+        "tone": "navy",
+        "rangeText": "2–9 kom."
+      },
+      {
+        "label": "Scrum@Scale",
+        "min": 2,
+        "max": 15,
+        "tone": "gold",
+        "rangeText": "2–15+ mod."
+      },
+      {
+        "label": "SAFe ART",
+        "min": 5,
+        "max": 15,
+        "tone": "red",
+        "rangeText": "5–12+ (50–125)"
+      }
+    ],
+    "calloutTitle": "Pirma supaprastink, tik tada skaluok",
+    "calloutBody": "Mažink perdavimus vietoj naujų posėdžių."
+  },
+  "c6_2": {
+    "topTitle": "Tinkamumas vs. koordinavimo sąnaudos",
+    "legFit": "TINKAMUMAS VS. KAINA",
+    "legGreen": "Tinka",
+    "legRed": "Kaina",
+    "rightTag": "REKOMENDACIJA"
+  },
+  "simModes": {
+    "small": {
+      "badge": "3 komandos · ~20 žmonių",
+      "recTitle": "Grynas Scrum + Sync",
+      "recSub": "Laimi paprastumas",
+      "bullets": [
+        "1 bendras tikslas ir lenta",
+        "15 min. savaitės Sync",
+        "Be papildomų RTE rolių"
+      ],
+      "verdict": "Be sunkių sistemų",
+      "options": [
+        {
+          "name": "Grynas Scrum + Sync",
+          "fit": 92,
+          "overhead": 12,
+          "best": true
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 78,
+          "overhead": 25,
+          "best": false
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 58,
+          "overhead": 38,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 30,
+          "overhead": 82,
+          "best": false
+        }
+      ],
+      "kpis": [
+        [
+          "Grynas Scrum + Sync",
+          "Tris komandas lengvai sujungia vienas trumpas savaitės susitikimas ir matoma lenta."
+        ],
+        [
+          "1 vienintelis PO",
+          "Vienas žmogus lengvai aprėpia ~20 specialistų be tarpinių rolių."
+        ],
+        [
+          "SAFe perteklius",
+          "PI Planning rolės 20 žmonių grupei kainuoja daugiau laiko nei darbas."
+        ]
+      ]
+    },
+    "mid": {
+      "badge": "6 komandos · ~42 žmonės",
+      "recTitle": "Nexus arba Basic LeSS",
+      "recSub": "1 Backlog, lengvas Sync",
+      "bullets": [
+        "Savaitės Cross-Team Ref.",
+        "1 bendra Review",
+        "Bendra DoD"
+      ],
+      "verdict": "Optimalu: Nexus / LeSS",
+      "options": [
+        {
+          "name": "Grynas Scrum + Sync",
+          "fit": 52,
+          "overhead": 48,
+          "best": false
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 90,
+          "overhead": 28,
+          "best": true
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 76,
+          "overhead": 40,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 54,
+          "overhead": 66,
+          "best": false
+        }
+      ],
+      "kpis": [
+        [
+          "Nexus arba LeSS",
+          "Vienas bendras Backlogas ir viena bendra Review išsprendžia priklausomybes ~42 žmonėms."
+        ],
+        [
+          "1 PO + lengva komanda",
+          "1–2 patyrę žmonės rotuoja integravimo komandoje be naujų vadovų sluoksnio."
+        ],
+        [
+          "Venk pilno SAFe",
+          "6 komandoms kelių dienų PI ceremonijos dažnai suryja daugiau laiko nei patys perdavimai."
+        ]
+      ]
+    },
+    "large": {
+      "badge": "12 komandų · ~95 žmonės",
+      "recTitle": "SAFe ART arba LeSS Huge",
+      "recSub": "Sinchroniškas PI ritmas",
+      "bullets": [
+        "8–12 sav. PI intervalas",
+        "2 d. priklausomybių žemėlapis",
+        "Aiškūs RTE / Areas"
+      ],
+      "verdict": "Struktūruota skalė padeda",
+      "options": [
+        {
+          "name": "Grynas Scrum + Sync",
+          "fit": 20,
+          "overhead": 88,
+          "best": false
+        },
+        {
+          "name": "Nexus / Basic LeSS",
+          "fit": 50,
+          "overhead": 58,
+          "best": false
+        },
+        {
+          "name": "Scrum@Scale",
+          "fit": 78,
+          "overhead": 46,
+          "best": false
+        },
+        {
+          "name": "SAFe 6.0 ART",
+          "fit": 88,
+          "overhead": 54,
+          "best": true
+        }
+      ],
+      "kpis": [
+        [
+          "SAFe / LeSS Huge",
+          "~95 žmonių grupėje priklausomybių žemėlapis per PI Planning apsaugo nuo chaoso."
+        ],
+        [
+          "Area POs / RTE",
+          "Vienas PO nebesuvaldys 12 komandų; dalink pagal klientų vertės srautą."
+        ],
+        [
+          "Stebėk posėdžius",
+          "Laikyk PI renginius ties tikrais strigimais ir išbrauk perteklines ataskaitas."
+        ]
+      ]
+    }
+  },
+  "c6_3": {
+    "light": {
+      "header": "Nexus / LeSS modelis: vienas Backlog ir minimali integracija",
+      "c1Tag": "VIENAS ŠALTINIS",
+      "c1Title": "1 Product Backlog",
+      "c1Items": [
+        "1. Parodos žinutė",
+        "2. Teisinė patikra",
+        "3. Partnerių kainos",
+        "4. Aptarnavimo DUK"
+      ],
+      "c2Tag": "KOMANDOS",
+      "teams": [
+        "Rinkodara",
+        "Pardavimai ir teisė",
+        "Logistika ir palaikymas"
+      ],
+      "syncLbl": "NIT / Cross-Team Sync",
+      "c3Tag": "VIENAS REZULTATAS",
+      "c3Title": "Bendras paleidimas",
+      "c3Lines": [
+        "✓ 1 bendra Review",
+        "✓ Bendra DoD",
+        "✓ Be papildomo lygio",
+        "Be 6 atskirų skaidrių"
+      ],
+      "foot": "Mažos sąnaudos: visos komandos kuria vieną bendrą rezultatą vienoje Review."
+    },
+    "safe": {
+      "header": "SAFe 6.0 modelis: Agile Release Train (50–125 žm., PI 8–12 sav.)",
+      "t1Tag": "PORTFELIS IR VERTĖ",
+      "t1Title": "Lean Portfolio Management",
+      "t1Sub": "Ribos, biudžetas ir Epikai",
+      "t2Tag": "AGILE RELEASE TRAIN (5–12 KOMANDŲ)",
+      "t2Title": "2 d. PI Planning + RTE Sync",
+      "t2Sub": "Bendri tikslai ir rizikos",
+      "piItems": [
+        "Iter 1 (2s)",
+        "Iter 2 (2s)",
+        "Iter 3 (2s)",
+        "Iter 4 (2s)",
+        "IP / I&A"
+      ],
+      "foot": "Stipru 50–125+ reguliuojamų žmonių grupėje; per sunku 3–6 komandų paleidimui."
+    }
+  },
+  "c6_4": {
+    "headCollision": "1 spąstai: vietinis DI greitis sukelia paleidimo susidūrimus",
+    "headNoise": "2 spąstai: DI santraukos paslepia tikrus strigimus",
+    "headGuard": "Sveika skalė: bendras priklausomybių radaras + žmonių sprendimas",
+    "inTag": "1. DI 6 KOMANDOSE",
+    "inTitle": "ChatGPT / Gemini / Claude / Grok",
+    "in1": "Greitas kūrimas silosuose",
+    "in2": "20x didesnis kiekis",
+    "coMidTag": "2. BE SYNC",
+    "coMidTitle": "Nesuderintos versijos",
+    "co1": "Reklama prieš teisę",
+    "co2": "Skirtingos kainos",
+    "coOutTitle": "Susidūrimas",
+    "coOut1": "Skubus perdarymas",
+    "coOut2": "Parodos data pavojuje",
+    "noMidTag": "2. LAVINA",
+    "noMidTitle": "6 santraukos / d.",
+    "no1": "Ilgi mandagūs tekstai",
+    "no2": "Rizikos paslėptos",
+    "noOutTitle": "Vadovybė akla",
+    "noOut1": "Niekas neskaito",
+    "noOut2": "Staigmena 4 savaitę",
+    "gdMidTag": "2. BENDRAS RADARAS",
+    "gdMidTitle": "1 bendra patikra",
+    "gd1": "DI randa konfliktus",
+    "gd2": "Vadovai derina 15 min.",
+    "gdOutTitle": "Suderintas startas",
+    "gdOut1": "Vienas prioritetas",
+    "gdOut2": "Greiti sprendimai",
+    "outTag": "3. REZULTATAS",
+    "footCollision": "DI pagreitina kiekvieną skyrių atskirai, todėl derinimas tampa dar svarbesnis.",
+    "footNoise": "Šešios atskiros DI santraukos paslepia tą vieną bendrą kliūtį.",
+    "footGuard": "Naudok DI vieną kartą konfliktams rasti, o prioritetus sprendžia žmonės kartu."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day6-charts.js?v=20261224a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>
