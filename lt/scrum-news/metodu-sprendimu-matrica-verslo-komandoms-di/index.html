@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metodų sprendimų matrica verslo komandoms (su DI veiksniu) | Carlos Lucas</title>
+  <meta name="description" content="7 dalių serijos finalas: palygink Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile ir skalavimo sistemas vienoje spausdinamoje matricoje su interaktyviu 5 klausimų įrankiu.">
+  <meta name="author" content="Carlos Lucas">
+  <meta name="date" content="2026-12-25">
+  <link rel="canonical" href="https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/">
+  <link rel="alternate" hreflang="en" href="https://carloslucas.de/scrum-news/non-it-method-decision-matrix-ai/">
+  <link rel="alternate" hreflang="de" href="https://carloslucas.de/de/scrum-news/methoden-entscheidungsmatrix-fachabteilungen-ki/">
+  <link rel="alternate" hreflang="es" href="https://carloslucas.de/es/scrum-news/matriz-decision-metodos-equipos-negocio-ia/">
+  <link rel="alternate" hreflang="pt" href="https://carloslucas.de/pt/scrum-news/matriz-decisao-metodos-equipas-negocio-ia/">
+  <link rel="alternate" hreflang="lt" href="https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/">
+  <link rel="alternate" hreflang="x-default" href="https://carloslucas.de/scrum-news/non-it-method-decision-matrix-ai/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Carlos Lucas">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:url" content="https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/">
+  <meta property="og:title" content="Metodų sprendimų matrica verslo komandoms (su DI)">
+  <meta property="og:description" content="Interaktyvus 5 klausimų parinkiklis, patikrinti State of Agile ir PMI duomenys, spausdinama 6 eilučių matrica, pirmadienio planas ir DI taisyklės.">
+  <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <meta property="og:image:alt" content="The Number on the Wall: verslo romanas apie Scrum už IT ribų">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Metodų sprendimų matrica verslo komandoms (su DI)">
+  <meta name="twitter:description" content="Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile ar skalavimas? Pasirink tinkamą metodą per 10 minučių be konsultantų žargono.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261225a">
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Metodų sprendimų matrica ne IT komandoms (su DI veiksniu): pasirink per 10 minučių",
+    "description": "7 dalių serijos finalas: palygink Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile ir skalavimo sistemas vienoje spausdinamoje matricoje su interaktyviu 5 klausimų įrankiu.",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "inLanguage": "lt",
+    "author": {
+      "@type": "Person",
+      "@id": "https://carloslucas.de/#author",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carlos Lucas",
+      "url": "https://carloslucas.de/lt/"
+    },
+    "mainEntityOfPage": "https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/",
+    "image": "https://carloslucas.de/assets/og-the-number-on-the-wall.jpg",
+    "about": {
+      "@type": "Book",
+      "@id": "https://carloslucas.de/lt/#book",
+      "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+      "isbn": "9798146680767"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Knyga",
+        "item": "https://carloslucas.de/lt/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Naujienos",
+        "item": "https://carloslucas.de/lt/scrum-news/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Metodų sprendimų matrica (7/7 dalis)",
+        "item": "https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-article">
+  <a href="#main-content" class="skip-link">Pereiti prie pagrindinio turinio</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/lt/" class="brand">Carlos Lucas</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Pagrindinė navigacija">
+          <a href="/lt/" title="The Number on the Wall: verslo romanas apie Scrum už IT ribų">Knyga</a>
+          <a href="/scrum-tools/#lang=lt" title="Nemokami Scrum įrankiai verslo komandoms">Įrankiai</a>
+          <a href="/lt/scrum-news/" aria-current="page" title="Scrum naujienos ir praktiniai gidai">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Sertifikatai</a>
+          <a href="/lt/#scrum-cheatsheet" class="nav-cta" title="Nemokama vieno puslapio Scrum atmintinė">Atmintinė</a>
+        </nav>
+        <div class="header-lang" role="navigation" aria-label="Kalbos pasirinkimas">
+          <a href="/scrum-news/non-it-method-decision-matrix-ai/" lang="en">EN</a>
+          <a href="/de/scrum-news/methoden-entscheidungsmatrix-fachabteilungen-ki/" lang="de">DE</a>
+          <a href="/es/scrum-news/matriz-decision-metodos-equipos-negocio-ia/" lang="es">ES</a>
+          <a href="/pt/scrum-news/matriz-decisao-metodos-equipas-negocio-ia/" lang="pt">PT</a>
+          <span class="lang-current" aria-current="page">LT</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <article class="doc-sheet article-sheet ms-article">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/lt/">Knyga</a> / <a href="/lt/scrum-news/">Naujienos</a> / <span>Metodai už IT ribų (7/7 dalis)</span>
+        </nav>
+
+        <nav class="ms-series-bar" aria-label="7 dalių serija Metodai už IT ribų">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="ms-day-chip">1 dalis &middot; Rinka ir sert.</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="ms-day-chip">2 dalis &middot; Kanban</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="ms-day-chip">3 dalis &middot; Scrumban</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="ms-day-chip">4 dalis &middot; Shape Up</a>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" class="ms-day-chip">5 dalis &middot; PRINCE2 Agile</a>
+          <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/" class="ms-day-chip">6 dalis &middot; Skalavimas</a>
+          <span class="ms-day-chip is-active" aria-current="page">7 dalis &middot; Matrica</span>
+        </nav>
+
+        <div class="ms-series-note">
+          <strong>Didysis finalas (7 dalis iš 7):</strong> Septyniuose straipsniuose sąžiningai lyginome populiarius metodus su Scrum rinkodarai, HR, pirkimams, teisei, finansams ir operacijoms dirbtinio intelekto amžiuje. Visas dalis rasi čia: <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalis (Rinka)</a>, <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">2 dalis (Kanban)</a>, <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">3 dalis (Scrumban)</a>, <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">4 dalis (Shape Up)</a>, <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">5 dalis (PRINCE2 Agile)</a> ir <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">6 dalis (Skalavimas)</a>.
+        </div>
+
+        <header class="article-header">
+          <span class="eyebrow">7 dalis iš 7 &middot; Didysis finalas ir sprendimų matrica</span>
+          <h1>Metodų sprendimų matrica ne IT komandoms (su DI veiksniu): pasirink per 10 minučių</h1>
+          <p class="article-lead">
+            Komandos retai pasirenka netinkamą metodą dėl tingumo. Dažniausiai tiesiog perimama etiketė iš konferencijos ar kaimyninio skyriaus, o pirmadieniais visi vėl skęsta statuso skambučiuose. Ši dalis sujungia šešis palyginimus į aiškų dešimties minučių sprendimą.
+          </p>
+          <p class="article-meta">Autorius Carlos Lucas &middot; 2026 m. gruodžio 25 d. &middot; 8 min. skaitymo &middot; Interaktyvus įrankis ir matrica</p>
+        </header>
+
+        <!-- AUDIO-PODCAST-SLOT -->
+
+        <p class="ms-hook-intro">Prieš siųsdamasis dar vieną lentos šabloną ar pirkdamas brangius kursus, pažiūrėk, kurie iš šių trijų spąstų tau pažįstami:</p>
+
+        <div class="ms-hook-grid">
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Metodų keitimas kas ketvirtį</span>
+            <p>Pirmą ketvirtį skelbiamas Scrum, kitą Kanban, vėliau SAFe. Skaidrėse keičiasi pavadinimai, o tie patys vėluojantys perdavimai lieka pašte.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">Aklas IT ritualų kopijavimas</span>
+            <p>Pirkimų skyrius 45 minutes kasdien skaito užduočių numerius, o skubūs tiekėjų klausimai toliau ateina telefonu ketvirtą valandą.</p>
+          </div>
+          <div class="ms-hook-card">
+            <span class="ms-hook-role">DI kaltinimas dėl chaoso</span>
+            <p>Su ChatGPT ar Claude per dešimt minučių sugeneruojama trisdešimt idėjų, bet niekas nenusprendė, ką atmesti prieš įkeliant į lentą.</p>
+          </div>
+        </div>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">1 grafikas &middot; Visos serijos duomenų santrauka</span>
+          <h2>Kodėl 48 % jau derina kelis modelius vietoj vieno vadovėlio</h2>
+          <p class="ms-lead-copy">Per visą seriją nagrinėtos rinkos ataskaitos rodo aiškią kryptį: griežtų vieno modelio schemų mažėja, o praktiškų mišinių daugėja:</p>
+
+          <div class="ms-grid-2">
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Patikrinti rinkos rodikliai</span>
+                <span class="ms-chart-source">Digital.ai ir PMI ataskaitos</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c7_1a" aria-label="Stulpelinė diagrama: 63 procentai Scrum komandoje, 61 procentas Kanban, 48 procentai hibridiniai modeliai, 31,5 procento dažnas hibridinis naudojimas"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="ms-chart-panel">
+              <div class="ms-chart-head">
+                <span class="ms-chart-title">Ne IT skyrių žemėlapis (2&times;2)</span>
+                <span class="ms-chart-source">Šeši metodai viename plane</span>
+              </div>
+              <div class="ms-canvas-scroll">
+                <div class="ms-canvas-stage">
+                  <canvas id="c7_1b" aria-label="Dviejų ašių matrica, lyginanti šešis metodus pagal ad-hoc trukdžius bei kontrolės ar komandų dydį"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Tyrimų skaičiai iš 1&ndash;6 dalių:</strong> <em>17th State of Agile (Digital.ai)</em> rodo <strong>63 % Scrum</strong> komandos lygiu; <em>15-asis leidimas</em> fiksuoja <strong>61 % Kanban</strong>. <em>18th State of Agile (2025)</em> nurodo <strong>48 % hibridinių modelių</strong>, <strong>44 % SAFe</strong> ir <strong>26 % savų modelių</strong>. <em>PMI Pulse of the Profession 2024</em> (n = 2 588) fiksuoja <strong>31,5 % dažno hibridinio naudojimo</strong> (+57 % nuo 2020 m.), o <em>PMI Pulse 2018 vs. 2023</em> (n = 3 492) rodo apimties išsiplėtimą (<em>scope creep</em>) mažėjantį nuo <strong>52 % iki 28 %</strong>. <em>AgileSherpas 9th Report (2026, n = 430)</em> rodo: brandžios rinkodaros komandos dažniau atmeta trukdantį darbą (<strong>82 % vs. 52 %</strong>) ir sutaupo strateginio laiko su DI (<strong>35 % vs. 14 %</strong>).</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">2 grafikas &middot; Interaktyvus 5 klausimų parinkiklis</span>
+          <h2>Penki sąžiningi klausimai apie tai, kaip darbas ateina realybėje</h2>
+          <p class="ms-lead-copy">Pasirink tai, kas vyko per paskutines keturias savaites, o ne idealioje schemoje. Reitingas atsinaujina iškart:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-finder-grid">
+              <div class="ms-finder-row">
+                <span class="ms-finder-q">1. Pagrindinis srautas</span>
+                <div class="ms-finder-opts" role="group" aria-label="1. Pagrindinis srautas">
+                  <button type="button" class="ms-tab-btn" data-q="q1" data-val="project" aria-pressed="false">Kampanijos / Projektai</button>
+                  <button type="button" class="ms-tab-btn" data-q="q1" data-val="stream" aria-pressed="false">Nuolatiniai darbai</button>
+                  <button type="button" class="ms-tab-btn" data-q="q1" data-val="mix" aria-pressed="true">Mišinys 50/50</button>
+                </div>
+              </div>
+              <div class="ms-finder-row">
+                <span class="ms-finder-q">2. Skubūs trukdžiai</span>
+                <div class="ms-finder-opts" role="group" aria-label="2. Skubūs trukdžiai">
+                  <button type="button" class="ms-tab-btn" data-q="q2" data-val="low" aria-pressed="false">Reti (< 15 %)</button>
+                  <button type="button" class="ms-tab-btn" data-q="q2" data-val="mid" aria-pressed="true">Dažni (15–40 %)</button>
+                  <button type="button" class="ms-tab-btn" data-q="q2" data-val="high" aria-pressed="false">Kasdieniai (> 40 %)</button>
+                </div>
+              </div>
+              <div class="ms-finder-row">
+                <span class="ms-finder-q">3. Auditai ir patikra</span>
+                <div class="ms-finder-opts" role="group" aria-label="3. Auditai ir patikra">
+                  <button type="button" class="ms-tab-btn" data-q="q3" data-val="none" aria-pressed="false">Minimali</button>
+                  <button type="button" class="ms-tab-btn" data-q="q3" data-val="light" aria-pressed="true">Vidinė patikra</button>
+                  <button type="button" class="ms-tab-btn" data-q="q3" data-val="strict" aria-pressed="false">Griežta / Reguliuota</button>
+                </div>
+              </div>
+              <div class="ms-finder-row">
+                <span class="ms-finder-q">4. Komandos 1 tikslui</span>
+                <div class="ms-finder-opts" role="group" aria-label="4. Komandos 1 tikslui">
+                  <button type="button" class="ms-tab-btn" data-q="q4" data-val="1" aria-pressed="true">1–2 komandos</button>
+                  <button type="button" class="ms-tab-btn" data-q="q4" data-val="mid" aria-pressed="false">3–9 komandos</button>
+                  <button type="button" class="ms-tab-btn" data-q="q4" data-val="large" aria-pressed="false">10+ komandų</button>
+                </div>
+              </div>
+              <div class="ms-finder-row">
+                <span class="ms-finder-q">5. Didžiausias DI spaudimas</span>
+                <div class="ms-finder-opts" role="group" aria-label="5. Didžiausias DI spaudimas">
+                  <button type="button" class="ms-tab-btn" data-q="q5" data-val="drafts" aria-pressed="true">Greiti juodraščiai</button>
+                  <button type="button" class="ms-tab-btn" data-q="q5" data-val="backlog" aria-pressed="false">Backlog perteklius</button>
+                  <button type="button" class="ms-tab-btn" data-q="q5" data-val="audit" aria-pressed="false">Įrodymai ir faktai</button>
+                  <button type="button" class="ms-tab-btn" data-q="q5" data-val="sync" aria-pressed="false">Komandų sankirtos</button>
+                </div>
+              </div>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-540">
+                <canvas id="c7_2" aria-label="Interaktyvus šešių metodų reitingas: Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile ir skalavimas"></canvas>
+              </div>
+            </div>
+            <div class="ms-kpi-3" id="mx-kpis">
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Geriausias pasirinkimas</span>
+                <div class="ms-kpi-val" id="mx-k1-val">Scrumban (95%)</div>
+                <div class="ms-kpi-sub" id="mx-k1-sub">Geriausias tiltas, kai projektai ir skubios kasdienės užklausos dalijasi viena lenta.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Alternatyva</span>
+                <div class="ms-kpi-val" id="mx-k2-val">Scrum (82%)</div>
+                <div class="ms-kpi-sub" id="mx-k2-sub">Sprintai veikia puikiai, jei prioritetai saugomi iki Review.</div>
+              </div>
+              <div class="ms-kpi-card">
+                <span class="ms-kpi-label">Pagrindinė DI taisyklė</span>
+                <div class="ms-kpi-val" id="mx-k3-val">Patikrink prieš siųsdamas</div>
+                <div class="ms-kpi-sub" id="mx-k3-sub">DI pagreitina juodraštį; faktai, tonas ir patvirtinimas lieka žmogui.</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Pastaba dėl skaičiavimo:</strong> Procentai aukščiau yra <em>iliustracinis svorių modelis</em>, sukurtas pagal 2&ndash;6 dalių palyginimus, o ne apklausos rezultatai. Priimk rezultatą kaip keturių savaičių bandymą.</p>
+        </section>
+
+        <blockquote class="ms-pull-quote">
+          <p>&ldquo;Metodas nėra trofėjus ant sienos. Tai paprastas susitarimas, kas palauks, kas pradedama dabar ir kas turi teisę laiku pasakyti ne.&rdquo;</p>
+          <span>Pagrindinė mintis &middot; Finalas 7/7</span>
+        </blockquote>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">3 grafikas &middot; 10 min. kelias ir spausdinama matrica</span>
+          <h2>Vienas lapas kitam vadovybės susitikimui</h2>
+          <p class="ms-lead-copy">Perjunk tarp vienos komandos (1&ndash;2 komandos) ir bendro kelių skyrių projekto (3&ndash;15+ komandų). Žemiau rasi spausdinamą 6 eilučių matricą su nuorodomis į kiekvieną dalį:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Perjungti pasirinkimo kelią">
+                <button type="button" class="ms-tab-btn" id="mx-flow-single" aria-pressed="true">1–2 komandų kelias</button>
+                <button type="button" class="ms-tab-btn navy-active" id="mx-flow-multi" aria-pressed="false">3–15+ komandų kelias</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="mx-flow-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c7_3" aria-label="Animuota keturių žingsnių sprendimo diagrama"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-print-bar">
+            <span class="ms-print-note">Spausdinimo rodinys pritaikytas A4 lapui (automatiškai paslepia meniu ir valdiklius).</span>
+            <button type="button" class="ms-print-btn" id="mx-print-btn">Spausdinti matricą / PDF</button>
+          </div>
+
+          <div class="ms-table-wrap">
+            <table class="ms-table is-matrix">
+              <thead>
+                <tr>
+                  <th>Metodas</th>
+                  <th>Geriausiai tinka</th>
+                  <th>Vengti, kai</th>
+                  <th>Ritmas ir taisyklė</th>
+                  <th>DI rizika</th>
+                  <th>Dalis</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ms-td-name">Scrum</td>
+                  <td>Kampanijos, paleidimai ir aiškūs tikslai su saugomu laiku</td>
+                  <td>Kasdieniai gaisrai > 40 % laužo savaitę</td>
+                  <td>1–4 sav. Sprint, Review ir Retro; saugoti tikslą</td>
+                  <td>Neperžiūrėtos DI idėjos užkemša Backlog</td>
+                  <td><a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">2 dalis &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Kanban</td>
+                  <td>Atranka, teisė, pirkimai ir nuolatinis aptarnavimas</td>
+                  <td>Bendra data reikalauja vieno sinchroninio paleidimo</td>
+                  <td>Nuolatinis srautas su griežtais WIP limitais</td>
+                  <td>Kamščiai pasislepia po greitais juodraščiais</td>
+                  <td><a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/">2 dalis &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Scrumban</td>
+                  <td>50/50 mišinys: projektai ir skubios kasdienės užklausos</td>
+                  <td>Vadovybė nenori riboti lygiagretaus darbo</td>
+                  <td>Pull + WIP + Review ir Retro kas 2 sav.</td>
+                  <td>Nejučia išsipučia apimtis kaip „mažas darbelis“</td>
+                  <td><a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/">3 dalis &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Shape Up</td>
+                  <td>Rebrandingai, metinės koncepcijos su fiksuotu laiku</td>
+                  <td>Reikia kasdienių derinimų ar pagalbos eilių</td>
+                  <td>6 sav. darbas + 2 sav. cooldown; lanksti apimtis</td>
+                  <td>Gražios DI skaidrės slepia neaiškias rizikas</td>
+                  <td><a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/">4 dalis &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">PRINCE2 Agile</td>
+                  <td>Viešasis sektorius, finansai, pirkimų konkursai, auditai</td>
+                  <td>Maža komanda nereikalauja formalių etapų vartų</td>
+                  <td>Etapų vartai + tolerancijos + agile darbas</td>
+                  <td>Nepatikrintas DI tekstas teršia ataskaitas</td>
+                  <td><a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/">5 dalis &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="ms-td-name">Skalavimas (Nexus / LeSS / SAFe)</td>
+                  <td>3–15+ komandų vienam bendram paleidimui</td>
+                  <td>Mažiau nei 3 komandos arba silpni pagrindai</td>
+                  <td>1 Backlog (Nexus/LeSS) arba 8–12 sav. ART (SAFe)</td>
+                  <td>Šešios DI santraukos paslepia vieną tikrą klaidą</td>
+                  <td><a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">6 dalis &rarr;</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="ms-caption"><strong>Be pagražinimų:</strong> Kiekviena eilutė parodo ir savo kainą. Be aiškių lygiagretaus darbo ribų bei laiko sprendimams net geriausias metodas virsta skaidrių pildymu.</p>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">Praktinis startas &middot; Pirmadienio rytas</span>
+          <h2>4 žingsnių pilotas prieš perkant įrankius ar kursus</h2>
+          <p class="ms-lead-copy">Neskelbk didelės transformacijos. Išbandyk pasirinktą metodą keturias savaites vienam tikram darbo srautui:</p>
+
+          <div class="ms-roles-4">
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">1 žingsnis &middot; 1 diena (30 min.)</span>
+              <h3>Viena lenta ir vienas šeimininkas</h3>
+              <p>Sudėk visus aktyvius įsipareigojimus į vieną matomą lentą be privačių lentelių. Sutark, kas sprendžia eilės tvarką, kai susiduria dvi skubos.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">2 žingsnis &middot; 1 savaitė</span>
+              <h3>Apribok lygiagretų darbą</h3>
+              <p>Suskaičiuok atviras užduotis vienam žmogui ir dviem savaitėms sumažink ribą per pusę. Mažiau pradėtų darbų baigiasi greičiau.</p>
+            </div>
+            <div class="ms-role-card">
+              <span class="ms-role-badge">3 žingsnis &middot; 2–4 savaitė</span>
+              <h3>Tikras rezultatas vietoj sąrašų</h3>
+              <p>Neskaityk punktų balsu. 20 minučių atverk tikrą juodraštį, tiekėjų lentelę ar kampanijos maketą ir aptark konkrečiai.</p>
+            </div>
+            <div class="ms-role-card is-agile">
+              <span class="ms-role-badge">4 žingsnis &middot; 4 savaitės pabaiga</span>
+              <h3>Blaiviai įvertink ir pakoreguok</h3>
+              <p>Užtenka dviejų klausimų: ar mažiau darbų laukė patvirtinimų? Ar sutrumpėjo susitikimai? Pakeisk vieną taisyklę antram mėnesiui.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="ms-section">
+          <span class="ms-section-tag">4 grafikas &middot; DI ir žmogaus kontrolė</span>
+          <h2>Kaip naudoti ChatGPT, Gemini, Claude ir Grok be informacinio triukšmo</h2>
+          <p class="ms-lead-copy">Dirbtinis intelektas padidina tai, kas jau vyksta komandoje. Tvarkingai komandai jis sutaupo laukimo; chaotiškai komandai per naktį sukuria dar daugiau nebaigtų užduočių:</p>
+
+          <div class="ms-chart-panel">
+            <div class="ms-controls-bar">
+              <div class="ms-tab-row" role="group" aria-label="Pasirinkti DI scenarijų">
+                <button type="button" class="ms-tab-btn" id="mx-ai-flood" aria-pressed="true">Promptų srautas</button>
+                <button type="button" class="ms-tab-btn" id="mx-ai-theatre" aria-pressed="false">Mandagios santraukos</button>
+                <button type="button" class="ms-tab-btn navy-active" id="mx-ai-guard" aria-pressed="false">Filtras + radaras</button>
+              </div>
+              <button type="button" class="ms-tab-btn" id="mx-ai-pause" aria-pressed="false">Pauzė</button>
+            </div>
+            <div class="ms-canvas-scroll">
+              <div class="ms-canvas-stage min-640">
+                <canvas id="c7_4" aria-label="Animuotas palyginimas tarp promptų srauto, gražių DI santraukų ir žmogaus filtro"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-kpi-3">
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">1 &middot; DI mažina trintį</span>
+              <div class="ms-kpi-val">Paruošimas ir patikra</div>
+              <div class="ms-kpi-sub">Naudok Gemini, ChatGPT, Claude ar Grok pirminiems tekstams, užklausų grupavimui ir datų konfliktams surasti dar prieš susitikimą.</div>
+            </div>
+            <div class="ms-kpi-card is-red">
+              <span class="ms-kpi-label">2 &middot; Nauja problema</span>
+              <div class="ms-kpi-val">Kiekis be atrankos</div>
+              <div class="ms-kpi-sub">Sklandus tekstas atrodo baigtas net tada, kai dar trūksta biudžeto sutikimo, šaltinių ar teisinės patikros.</div>
+            </div>
+            <div class="ms-kpi-card">
+              <span class="ms-kpi-label">3 &middot; Lieka žmogui</span>
+              <div class="ms-kpi-val">Prioritetai, rizika ir „ne“</div>
+              <div class="ms-kpi-sub">Joks modelis neatsako už praleistą parodą, atrankos sprendimą ar auditą. Galutinė atsakomybė lieka tau.</div>
+            </div>
+          </div>
+
+          <p class="ms-caption"><strong>Viena paprasta taisyklė:</strong> DI niekada nekrauna kortelių tiesiai į aktyvią lentą. Žmogus atrenka penkis siūlymus iki vienos aiškios užduoties.</p>
+        </section>
+
+        <aside class="ms-cliffhanger">
+          <span class="ms-cliffhanger-tag">Serija baigta &middot; Visos 7 dalys paskelbtos</span>
+          <h3>Pasiruošęs ramesniems pirmadieniams savo skyriuje?</h3>
+          <p>Visos septynios serijos dalys jau paruoštos. Išsisaugok <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/">1 dalį (2026 m. rinka ir sertifikatai)</a>, išbandyk nemokamas skaičiuokles <a href="/scrum-tools/#lang=lt">Scrum įrankiuose</a> arba palygink mokymų teikėjus <a href="/lt/scrum-sertifikatai/">Sertifikatų centre</a>.</p>
+        </aside>
+
+        <div class="hub-chip-row">
+          <a href="/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/" class="hub-chip">1 dalis: Rinka ir sert. 2026</a>
+          <a href="/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/" class="hub-chip">2 dalis: Kanban vs. Scrum</a>
+          <a href="/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/" class="hub-chip">3 dalis: Scrumban vs. Scrum</a>
+          <a href="/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/" class="hub-chip">4 dalis: Shape Up vs. Scrum</a>
+          <a href="/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/" class="hub-chip">5 dalis: PRINCE2 Agile vs. Scrum</a>
+          <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/" class="hub-chip">6 dalis: Skalavimo sistemos</a>
+        </div>
+
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>Patirk Scrum už IT ribų per istoriją</h3>
+              <p>Knygoje <em>The Number on the Wall</em> (ISBN 9798146680767) Hamburgo atsarginių dalių komanda pamato, kas pasikeičia nuėmus ramias žalias skaidres ir ant sienos iškėlus tikrus trukdžius.</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang=lt" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Popierinė knyga Amazon</a>
+                <a href="/go/kindle?src=article&amp;lang=lt" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ir Kindle Unlimited</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">Skaityti 1 skyrių nemokamai</a>
+              </div>
+              <div class="cta-row">
+                <a href="/lt/" class="cta-btn-primary">Sužinok apie The Number on the Wall</a>
+                <a href="/lt/#scrum-cheatsheet" class="cta-btn-secondary">Nemokama atmintinė</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="article-footer-nav" aria-label="Straipsnio navigacija">
+          <a href="/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/">&larr; 6 dalis: Skalavimo sistemos</a>
+          <a href="/lt/scrum-news/">Visos naujienos ir gidai &rarr;</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Carlos Lucas</span>
+        <div class="footer-links">
+          <a href="/lt/">Knyga</a>
+          <a href="/scrum-tools/#lang=lt">Įrankiai</a>
+          <a href="/lt/scrum-news/">Naujienos</a>
+          <a href="/lt/scrum-sertifikatai/">Scrum sertifikatai</a>
+          <a href="/lt/scrum-paprastai/">Scrum paprastai</a>
+          <a href="/imprint">Teisinė informacija</a>
+          <a href="/imprint#trademarks">Prekių ženklai ir licencijos</a>
+          <a href="/privacy">Privatumas</a>
+          <a href="https://www.linkedin.com/in/it-for-humans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://open.spotify.com/artist/0n5fZ8BYZffnaL8Ug45Vjm" target="_blank" rel="noopener noreferrer">CINZA (Spotify)</a>
+        </div>
+      </div>
+      <div class="footer-editions">
+        <div class="edition-links" role="navigation" aria-label="Kalbos pasirinkimas">
+          <span>Kalba:</span>
+          <a href="/scrum-news/non-it-method-decision-matrix-ai/" lang="en">EN</a>
+          <a href="/de/scrum-news/methoden-entscheidungsmatrix-fachabteilungen-ki/" lang="de">DE</a>
+          <a href="/es/scrum-news/matriz-decision-metodos-equipos-negocio-ia/" lang="es">ES</a>
+          <a href="/pt/scrum-news/matriz-decisao-metodos-equipas-negocio-ia/" lang="pt">PT</a>
+          <span class="edition-current" aria-current="page">LT</span>
+        </div>
+        <span>Aktyvus pirmasis leidimas anglų kalba. Planuojami leidimai vokiečių, ispanų, portugalų ir lietuvių kalbomis.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="ms-day7-data">{
+  "pauseLabel": "Pauzė",
+  "startLabel": "Pradėti",
+  "c7_1a": [
+    {
+      "label": "Scrum (komandos lygis)",
+      "src": "17th State of Agile (Digital.ai)",
+      "val": 63,
+      "fmt": "63 %",
+      "tone": "green"
+    },
+    {
+      "label": "Kanban (organizacijoje)",
+      "src": "15th State of Agile (Digital.ai)",
+      "val": 61,
+      "fmt": "61 %",
+      "tone": "navy"
+    },
+    {
+      "label": "Hibridiniai modeliai",
+      "src": "18th State of Agile (2025)",
+      "val": 48,
+      "fmt": "48 %",
+      "tone": "gold"
+    },
+    {
+      "label": "Dažnas hibridinis darbas",
+      "src": "PMI Pulse 2024 (n = 2 588)",
+      "val": 31.5,
+      "fmt": "31,5 %",
+      "tone": "navyLight"
+    }
+  ],
+  "c7_1b": {
+    "xLow": "Mažai ad-hoc",
+    "xHigh": "Daug ad-hoc",
+    "yAxis": "Kontrolė / Mastas",
+    "pP2": "PRINCE2 Agile",
+    "pScale": "Nexus / SAFe",
+    "pScrum": "Scrum",
+    "pShape": "Shape Up",
+    "pScrumban": "Scrumban",
+    "pKanban": "Kanban",
+    "calloutTitle": "Vieno nugalėtojo nėra",
+    "calloutBody": "Pirmiausia srautas, rizika ir dydis."
+  },
+  "c7_2": {
+    "topTitle": "Tinkamumo balas (iliustracinis)",
+    "matchPrefix": "Top: ",
+    "boardHead": "6 METODŲ REITINGAS",
+    "rightTag": "SIŪLOMAS STARTAS",
+    "altPrefix": "Alternatyva: ",
+    "aiTag": "DI TAISYKLĖ",
+    "verdictFallback": "4 sav. pilotas"
+  },
+  "methods": {
+    "scrum": {
+      "name": "Scrum",
+      "note": "Sprintai veikia puikiai, jei prioritetai saugomi iki Review.",
+      "badge": "2 sav. Sprint bandymas"
+    },
+    "kanban": {
+      "name": "Kanban",
+      "note": "Srautas su WIP ribomis suvaldo pilnas skubos eiles.",
+      "badge": "Pirma WIP limitas"
+    },
+    "scrumban": {
+      "name": "Scrumban",
+      "note": "Geriausias tiltas, kai projektai ir skubios užklausos dalijasi lenta.",
+      "badge": "Pull + Review"
+    },
+    "shapeup": {
+      "name": "Shape Up",
+      "note": "6 savaičių ciklas tinka aiškiems kūrybiniams tikslams.",
+      "badge": "Išgryninti prieš"
+    },
+    "prince2": {
+      "name": "PRINCE2 Agile",
+      "note": "Etapų vartai ir tolerancijos apsaugo reguliuotus auditus.",
+      "badge": "Saugoti įrodymus"
+    },
+    "scaling": {
+      "name": "Nexus / LeSS / SAFe",
+      "note": "Sujungia 3-15+ komandų vienu Backlog arba ART ritmu.",
+      "badge": "Pirma supaprastinti"
+    }
+  },
+  "aiRules": {
+    "drafts": {
+      "title": "Patikrink prieš siųsdamas",
+      "short": "Žmogus tikrina faktus",
+      "sub": "DI pagreitina juodraštį; faktai, tonas ir patvirtinimas lieka žmogui."
+    },
+    "backlog": {
+      "title": "Filtras prieš lentą",
+      "short": "5 idėjos -> 1 darbas",
+      "sub": "Nekrauk DI sąrašų tiesiai į aktyvų Backlog."
+    },
+    "audit": {
+      "title": "Patikrink šaltinius",
+      "short": "Faktai rankiniu būdu",
+      "sub": "Pažymėk DI tekstą ir sutikrink kiekvieną audito skaičių."
+    },
+    "sync": {
+      "title": "Vienas bendras radaras",
+      "short": "Tik raudonos kliūtys",
+      "sub": "Vienas patikrinimas vietoj šešių atskirų suvestinių."
+    }
+  },
+  "c7_3": {
+    "single": {
+      "header": "Kelias A: 1-2 komandos (vienas skyrius)",
+      "steps": [
+        {
+          "tag": "1 ŽINGSNIS",
+          "q": "Tik srautas?",
+          "sub": "Kasdienės užduotys",
+          "out": "Kanban",
+          "outSub": "Srautas + WIP",
+          "outTone": "gold"
+        },
+        {
+          "tag": "2 ŽINGSNIS",
+          "q": "50/50 mišinys?",
+          "sub": "Projektai + ops",
+          "out": "Scrumban",
+          "outSub": "Pull + Review 2s",
+          "outTone": "navy"
+        },
+        {
+          "tag": "3 ŽINGSNIS",
+          "q": "Auditas?",
+          "sub": "Viešas / teisė",
+          "out": "PRINCE2 Agile",
+          "outSub": "Etapų vartai",
+          "outTone": "red"
+        },
+        {
+          "tag": "4 ŽINGSNIS",
+          "q": "Aiškus tikslas?",
+          "sub": "Kampanija",
+          "out": "Scrum / Shape Up",
+          "outSub": "2s arba 6s ciklas",
+          "outTone": "green"
+        }
+      ],
+      "foot": "Pradėk nuo lengviausių taisyklių, kurios išsprendžia didžiausią savaitės stabdį."
+    },
+    "multi": {
+      "header": "Kelias B: 3-15+ komandų (bendras tikslas)",
+      "steps": [
+        {
+          "tag": "1 ŽINGSNIS",
+          "q": "Supaprastinti?",
+          "sub": "Mažinti perdavimus",
+          "out": "Pagrindai",
+          "outSub": "1 tikslas skyriui",
+          "outTone": "gold"
+        },
+        {
+          "tag": "2 ŽINGSNIS",
+          "q": "3-9 komandos?",
+          "sub": "Vienas produktas",
+          "out": "Nexus / LeSS",
+          "outSub": "1 bendras Backlog",
+          "outTone": "green"
+        },
+        {
+          "tag": "3 ŽINGSNIS",
+          "q": "Modulinis?",
+          "sub": "Skirtinga branda",
+          "out": "Scrum@Scale",
+          "outSub": "SoS + MetaScrum",
+          "outTone": "navy"
+        },
+        {
+          "tag": "4 ŽINGSNIS",
+          "q": "50-125+ žm.?",
+          "sub": "Portfelis LPM",
+          "out": "SAFe 6.0 ART",
+          "outSub": "8-12s PI ritmas",
+          "outTone": "red"
+        }
+      ],
+      "foot": "Nedėk papildomų valdymo sluoksnių ant komandų, kurių pagrindai dar silpni."
+    }
+  },
+  "c7_4": {
+    "headFlood": "SCENARIJUS A: NEFILTRUOTAS PROMPTŲ SRAUTAS",
+    "headTheatre": "SCENARIJUS B: GRAŽIŲ DI SANTRAUKŲ TEATRAS",
+    "headGuard": "SCENARIJUS C: ŽMOGAUS FILTRAS + RADARAS",
+    "inTag": "1. DI GREITIS",
+    "inTitle": "Juodraščiai iškart",
+    "in1": "ChatGPT, Gemini, Claude",
+    "in2": "30 idėjų per promptą",
+    "flMidTag": "2. BE FILTRO",
+    "flMidTitle": "Backlog perpildytas",
+    "fl1": "Žalios idėjos krenta",
+    "fl2": "WIP riba lūžta iškart",
+    "flOutTitle": "Lėtesnis darbas",
+    "flOut1": "Komanda skęsta triukšme",
+    "flOut2": "Tikslas nukeliamas",
+    "thMidTag": "2. AUTO-SANTRAUKOS",
+    "thMidTitle": "Žalio teksto siena",
+    "th1": "Mandagūs sakiniai slepia",
+    "th2": "teisės / tiekimo rizikas",
+    "thOutTitle": "Vėlyvas signalas",
+    "thOut1": "Staigmena prieš startą",
+    "thOut2": "Nėra aiškaus šeimininko",
+    "gdMidTag": "2. FILTRAS",
+    "gdMidTitle": "Redaktorius + radaras",
+    "gd1": "5 idėjos -> 1 užduotis",
+    "gd2": "1 kliūčių sąrašas",
+    "gdOutTitle": "Ramus darbas",
+    "gdOut1": "Mažiau pasiruošimo",
+    "gdOut2": "Aiški atsakomybė",
+    "outTag": "3. REZULTATAS",
+    "footFlood": "Greitis be atrankos tik greičiau kaupia nebaigtus darbus.",
+    "footTheatre": "Automatinė santrauka niekada nepakeičia realaus darbo peržiūros.",
+    "footGuard": "DI paruošia ir įspėja; prioritetus visada renkasi žmonės."
+  }
+}</script>
+  <script src="/assets/canvas-core.js?v=20261217b" defer></script>
+  <script src="/assets/methods-day7-charts.js?v=20261225a" defer></script>
+  <script src="/assets/article-share.js?v=20261217b" defer></script>
+</body>
+</html>

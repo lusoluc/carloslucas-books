@@ -506,6 +506,85 @@ a.ms-day-chip:hover {
   color: var(--white);
 }
 
+/* Interactive 5-Question Method Finder (Part 7/7) */
+.ms-finder-grid {
+  display: grid;
+  gap: 0.58rem;
+  margin-bottom: 0.85rem;
+}
+
+.ms-finder-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
+  gap: 0.55rem 0.85rem;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 0.52rem 0.72rem;
+}
+
+.ms-finder-q {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  line-height: 1.3;
+}
+
+.ms-finder-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.ms-print-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin: 0.95rem 0 0.45rem;
+}
+
+.ms-print-note {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.ms-print-btn {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.38rem 0.82rem;
+  border: 1px solid var(--brand-navy);
+  border-radius: 3px;
+  background: var(--brand-navy);
+  color: var(--white);
+  cursor: pointer;
+}
+
+.ms-print-btn:hover {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.ms-table.is-matrix {
+  min-width: 660px;
+}
+
+.ms-table.is-matrix a {
+  color: var(--brand-navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.ms-table.is-matrix a:hover {
+  color: var(--accent-red);
+}
+
 @media (max-width: 740px) {
   .ms-hook-grid,
   .ms-grid-2,
@@ -514,4 +593,43 @@ a.ms-day-chip:hover {
   .ms-stat-banner-3 {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .ms-finder-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .breadcrumb-trail,
+  .ms-series-bar,
+  .ms-controls-bar,
+  .ms-finder-grid,
+  .ms-print-bar,
+  .hub-chip-row,
+  .book-closing,
+  .article-footer-nav,
+  .cl-share-trigger {
+    display: none !important;
+  }
+
+  body,
+  .doc-sheet {
+    background: #FFFFFF !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .ms-table-wrap {
+    overflow: visible !important;
+  }
+
+  .ms-table {
+    min-width: 0 !important;
+    font-size: 9pt !important;
+  }
+}
+
