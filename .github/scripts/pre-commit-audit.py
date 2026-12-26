@@ -17,6 +17,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from minify_css import check_all as check_css_min_drifts  # type: ignore
 from sync_chrome import check_page as check_chrome_page  # type: ignore
+from check_ui_copy import run_all_checks as check_ui_copy_all  # type: ignore
 
 ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://carloslucas.de"
@@ -119,6 +120,13 @@ FORBIDDEN_AI_CLICHES_RE = re.compile(
     rf"|miršta\s+pirma"
     rf"|nuolat\s+kintančiame\s+pasaulyje"
     rf"|svarbu\s+pažymėti,\s+kad"
+    rf"|ruhige[nsr]?\s+(?:updates?|schritte[n]?)"
+    rf"|low[\s-]noise\s+updates?"
+    rf"|in\s+3\s+calm\s+steps"
+    rf"|macht\s+sinn"
+    rf"|avisos?\s+sin\s+ruido"
+    rf"|avisos?\s+sem\s+ruído"
+    rf"|inklusive\s+dem\b"
     rf")",
     re.I,
 )
@@ -345,6 +353,9 @@ def main() -> int:
                 f"CSS_CORE_BUDGET_EXCEEDED: assets/style.min.css is {core_bytes} B "
                 f"(exceeds {CORE_CSS_BUDGET_BYTES} B / 55 KB budget)."
             )
+
+    # 7. UI microcopy, anti-calque, formality & markup hygiene (Regel 3.11)
+    errors.extend(check_ui_copy_all(ROOT))
 
     # Report
     print(f"Pre-Commit Audit: {len(html_files)} HTML files | {len(indexable_urls)} indexable URLs | {len(errors)} errors | {len(warnings)} warnings")

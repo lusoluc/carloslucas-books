@@ -59,7 +59,7 @@ CHANNELS = {
         "hub_url": f"{DOMAIN}/pt/scrum-news/",
         "self_url": f"{DOMAIN}/pt/feed.xml",
         "lang": "pt-pt",
-        "title": "Scrum fora das TI – Notícias e Guias Práticos | Carlos Lucas",
+        "title": "Scrum fora de TI – Notícias e Guias Práticos | Carlos Lucas",
         "description": "Guias práticos, explicações em linguagem simples e ferramentas gratuitas para equipas que aplicam Scrum fora da engenharia de software.",
     },
     "lt": {

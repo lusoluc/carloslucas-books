@@ -19,7 +19,7 @@
       footerGlossary: 'Scrum in Plain English',
       footerGlossaryUrl: '/scrum-plain-english/',
       footerImprint: 'Imprint',
-      footerLicenses: 'Trademarks & Licenses',
+      footerLicenses: 'Trademarks & Licences',
       footerPrivacy: 'Privacy',
       footerNote: '100% local in your browser · Zero cookies · EN-GB / DE / ES-ES / PT-PT / LT',
       eyebrow: 'Scrum Beyond IT · Tool 11 · Private Video Studio',

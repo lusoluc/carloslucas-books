@@ -2680,7 +2680,7 @@ def build_lang_page(lang: str) -> str:
     }})();
   </script>
   <script src="/assets/article-share.js?v=20261225b" defer></script>
-  <script src="/assets/article-ux.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261226c" defer></script>
 </body>
 </html>
 """

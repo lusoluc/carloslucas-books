@@ -67,8 +67,8 @@ ARTICLES = {
         "s3_h2": "How to Send a 3-Provider Comparison Directly to HR or Your Manager",
         "s3_p1": "Selecting any two or three providers builds a side-by-side matrix inside a clean, cookie-free URL hash (#compare=...). Use the compact share icon in the comparison modal to forward the exact shortlist by email, WhatsApp, LinkedIn, or X to your team lead, works council, or caseworker.",
         "s3_p2": "Every listed review profile also applies strict reading discipline: scores show a clear check date (December 2026), surface platform integrity warnings transparently when reviews have been flagged, and never paste scraped third-party quotes or misleading star schemas into search results.",
-        "cta_hub": "Open 177-Provider Comparison Directory ->",
-        "cta_preset": "View Sample 3-Way Comparison ->",
+        "cta_hub": "Open 177-Provider Comparison Directory →",
+        "cta_preset": "View Sample 3-Way Comparison →",
         "cta_preset_hash": "#compare=scrum-org,scrum-alliance,qa-ltd",
         "country_links": [
             ("Germany Guide (AZAV)", "germany"),
@@ -116,8 +116,8 @@ ARTICLES = {
         "s3_h2": "Drei Anbieter markieren und per Klick an Chef, HR oder Jobcenter senden",
         "s3_p1": "Sobald du im Verzeichnis zwei oder drei Häuser auswählst, entsteht eine direkte Vergleichstabelle inklusive Straße, Telefonnummer, Link zur Website, Kosten und Bewertungsprofil. Über das kompakte Teilen-Icon im Vergleichsfenster kopierst du genau diese Auswahl als Link oder schickst sie direkt per WhatsApp, E-Mail, X oder LinkedIn weiter.",
         "s3_p2": "Genauso offen ordnen wir Bewertungen ein: Plattformen wie Trustpilot oder Google verlinken wir mit Stand Dezember 2026 und klaren Warnhinweisen, sobald ein Anbieter wegen Richtlinienverstößen gesperrt ist oder eine Konzerndomain Pkw-Prüfungen und Seminare vermischt.",
-        "cta_hub": "Alle 177 Anbieter im Vergleich öffnen ->",
-        "cta_preset": "Beispiel-Vergleich (Scrum.org vs. Scrum Alliance vs. WBS) ->",
+        "cta_hub": "Alle 177 Anbieter im Vergleich öffnen →",
+        "cta_preset": "Beispiel-Vergleich (Scrum.org vs. Scrum Alliance vs. WBS) →",
         "cta_preset_hash": "#compare=scrum-org,scrum-alliance,wbs-training",
         "country_links": [
             ("Deutschland (AZAV)", "deutschland"),
@@ -165,8 +165,8 @@ ARTICLES = {
         "s3_h2": "Compara hasta 3 proveedores y comparte el enlace exacto con RR. HH.",
         "s3_p1": "Marca dos o tres entidades para abrir la matriz lado a lado con dirección, teléfono, enlace oficial, precios, subvenciones y valoración crítica, y reenvía la selección con un clic mediante el icono compacto de compartir.",
         "s3_p2": "Cada perfil indica la fecha de revisión (diciembre de 2026) y advierte de forma transparente cuando una plataforma de opiniones ha restringido la puntuación por infracciones.",
-        "cta_hub": "Abrir comparador de 177 proveedores ->",
-        "cta_preset": "Ver comparativa ejemplo (Scrum.org vs. Netmind vs. Scrum Manager) ->",
+        "cta_hub": "Abrir comparador de 177 proveedores →",
+        "cta_preset": "Ver comparativa ejemplo (Scrum.org vs. Netmind vs. Scrum Manager) →",
         "cta_preset_hash": "#compare=scrum-org,netmind,scrum-manager",
         "country_links": [
             ("Guía España (FUNDAE)", "espana"),
@@ -207,15 +207,15 @@ ARTICLES = {
         },
         "s1_caption": "Comparar o horizonte a quatro anos mostra o impacto real das anuidades face às certificações vitalícias.",
         "s2_tag": "2. 17 guias por país e estudo com IA",
-        "s2_h2": "Incentivos estatais reais e preparação inteligente fora das TI",
+        "s2_h2": "Incentivos estatais reais e preparação inteligente fora de TI",
         "s2_p1": "Além de Portugal (entidades DGERT e incentivo IEFP Cheque-Formação + Digital até 750 EUR em casas como Rumos, Galileu, Flag ou Citeforma), reunimos guias dedicados para o Brasil, Angola (Luanda), Moçambique (Maputo), Espanha (FUNDAE), Alemanha (AZAV), Áustria, Suíça, Reino Unido, Irlanda, EUA, Canadá, Austrália, Nova Zelândia, Índia, Paquistão e Lituânia.",
         "s2_p2": "Quem estuda de forma autónoma recorre hoje a ferramentas de Inteligência Artificial como o ChatGPT, o Claude ou o Gemini para treinar cenários práticos, combinando esse treino com o nosso simulador gratuito de 50 armadilhas de exame.",
         "s3_tag": "3. Comparação partilhável lado a lado",
         "s3_h2": "Compara até 3 entidades e partilha a seleção direta com a tua chefia",
         "s3_p1": "Seleciona duas ou três entidades no diretório para abrir a matriz lado a lado com morada, telefone, ligação oficial, preços e avaliações, e reencaminha o endereço exato pelo ícone compacto de partilha.",
         "s3_p2": "Todas as avaliações apresentam a data de verificação (dezembro de 2026) e sinalizam abertamente eventuais avisos de integridade ou amostras reduzidas.",
-        "cta_hub": "Abrir diretório de 177 entidades ->",
-        "cta_preset": "Ver comparação exemplo (Scrum.org vs. Rumos vs. K21) ->",
+        "cta_hub": "Abrir diretório de 177 entidades →",
+        "cta_preset": "Ver comparação exemplo (Scrum.org vs. Rumos vs. K21) →",
         "cta_preset_hash": "#compare=scrum-org,rumos,k21",
         "country_links": [
             ("Guia Portugal (DGERT/IEFP)", "portugal"),
@@ -263,8 +263,8 @@ ARTICLES = {
         "s3_h2": "Palyginkite iki 3 teikėjų ir nusiųskite tikslią nuorodą vadovui",
         "s3_p1": "Pažymėję 2 arba 3 įstaigas kataloge, matysite jų adresus, telefonus, kainas, valstybės paramą ir atsiliepimus vienoje lentelėje, kurios tikslų adresą galite persiųsti per kompaktišką dalijimosi mygtuką.",
         "s3_p2": "Kiekviename profilyje pateikiama aiški patikros data (2026 m. gruodis) ir sąžiningi įspėjimai apie platformų apribojimus.",
-        "cta_hub": "Atidaryti 177 teikėjų palyginimą ->",
-        "cta_preset": "Pavyzdinis palyginimas (Scrum.org vs. CodeAcademy.lt vs. Scrum Alliance) ->",
+        "cta_hub": "Atidaryti 177 teikėjų palyginimą →",
+        "cta_preset": "Pavyzdinis palyginimas (Scrum.org vs. CodeAcademy.lt vs. Scrum Alliance) →",
         "cta_preset_hash": "#compare=scrum-org,codeacademy-lt,scrum-alliance",
         "country_links": [
             ("Lietuvos gidas (Kursuok/UŽT)", "lietuva"),
@@ -315,7 +315,7 @@ BOOK_CLOSING = {
         "sheet_cta": "Hoja resumen gratis",
     },
     "pt": {
-        "h3": "Compreende o Scrum fora das TI antes de pagares um curso caro",
+        "h3": "Compreende o Scrum fora de TI antes de pagares um curso caro",
         "p": "Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa real de peças em Hamburgo descobre o que muda quando os relatórios verdes dão lugar a números reais na parede.",
         "pb": "Capa mole na Amazon (EN)",
         "kd": "Kindle e Kindle Unlimited",
@@ -573,7 +573,7 @@ def build_article(lang: str) -> Path:
   <script src="/assets/canvas-core.js?v=20261217b" defer></script>
   <script src="/assets/cert-article-chart.js?v=20261217b" defer></script>
   <script src="/assets/article-share.js?v=20261225b" defer></script>
-  <script src="/assets/article-ux.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261226c" defer></script>
 </body>
 </html>"""
 

@@ -239,7 +239,7 @@
       cards: {
         matrix: {
           tag: 'Seletor 10 min \u00B7 Parte 7/7',
-          title: 'Matriz de decisão de métodos fora das TI (com fator IA)',
+          title: 'Matriz de decisão de métodos fora de TI (com fator IA)',
           desc: 'Responde a 5 perguntas práticas para escolher entre Scrum, Kanban, Scrumban, Shape Up ou PRINCE2 Agile.',
           href: '/pt/scrum-news/matriz-decisao-metodos-equipas-negocio-ia/'
         },
@@ -294,7 +294,7 @@
       midPb: 'Popierinė knyga Amazon',
       midKd: 'Kindle ir KU',
       nextTitle: 'Skaityti toliau',
-      nextStay: 'Sekite naujienas:',
+      nextStay: 'Sek naujienas:',
       nextRss: 'RSS srautas',
       nextSheet: 'Nemokama atmintinė',
       rssHref: '/lt/feed.xml',
@@ -311,26 +311,26 @@
         },
         kanban: {
           tag: 'Metodų serija \u00B7 2/7 dalis',
-          title: 'Kanban ar Scrum: ar jūsų komandai tikrai reikia sprintų?',
+          title: 'Kanban ar Scrum: ar tavo komandai tikrai reikia sprintų?',
           desc: 'Kada dviejų savaičių sprintai saugo dėmesį, o kada geriau veikia Kanban srautas su WIP ribomis.',
           href: '/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/'
         },
         remote: {
           tag: 'Nuotolinis darbas \u00B7 1/3 dalis',
           title: 'Žalias taškas, raudona spūstis: kodėl buvimo kontrolė neveikia',
-          desc: 'Pakeiskite pokalbių stebėjimą viena 4 stulpelių lenta, parodančia tikras kliūtis.',
+          desc: 'Pakeisk pokalbių stebėjimą viena 4 stulpelių lenta, parodančia tikras kliūtis.',
           href: '/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/'
         },
         mcp: {
           tag: 'DI ir nemokami įrankiai',
-          title: 'USB-C dirbtiniam intelektui: prijunkite Scrum įrankius per MCP',
-          desc: 'Sujunkite Claude, ChatGPT ar Cursor su tiksliais įrankiais, o vaizdą bei garsą palikite 100 % lokaliai.',
+          title: 'USB-C dirbtiniam intelektui: prijunk Scrum įrankius per MCP',
+          desc: 'Sujunk Claude, ChatGPT ar Cursor su tiksliais įrankiais, o vaizdą bei garsą palikite 100 % lokaliai.',
           href: '/lt/scrum-news/prijungti-di-prie-nemokamu-scrum-irankiu-mcp/'
         },
         meetings: {
           tag: 'Interaktyvi skaičiuoklė',
           title: 'Paslėpti laiko vagys susirinkimuose: kodėl chaosas kainuoja brangiau nei Scrum',
-          desc: 'Apskaičiuokite, kiek darbo valandų komanda praranda dėl vėlavimų ir konteksto keitimo.',
+          desc: 'Apskaičiuok, kiek darbo valandų komanda praranda dėl vėlavimų ir konteksto keitimo.',
           href: '/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/'
         },
         market: {

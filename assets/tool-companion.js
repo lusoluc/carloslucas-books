@@ -28,7 +28,7 @@
       fCerts: 'Scrum Certifications',
       fGlossary: 'Scrum in Plain English',
       fImprint: 'Imprint',
-      fLicenses: 'Trademarks & Licenses',
+      fLicenses: 'Trademarks & Licences',
       fPrivacy: 'Privacy',
       shareToggle: 'Share tool',
       shareAria: 'Share this tool with your team',
@@ -69,7 +69,7 @@
       shareToggle: 'Tool teilen',
       shareAria: 'Dieses Tool mit dem Team teilen',
       shareEyebrow: 'Mit dem Team teilen',
-      shareTitle: 'Hilfreich f\u00fcr Montagmorgen? Sende dieses kostenlose Tool ohne Cookies an Kolleginnen oder ins Team:',
+      shareTitle: 'Hilfreich f\u00fcr Montagmorgen? Teile dieses kostenlose Tool ohne Cookies mit Kolleginnen, Kollegen oder deinem Team:',
       shareHubTitle: 'Teile alle 11 kostenlosen, cookie-freien Scrum- & Praxis-Tools mit deinem Team:',
       learnEyebrow: 'Neu bei Scrum? Einordnung & n\u00e4chster Schritt',
       readGuide: 'Praxis-Leitfaden lesen',
@@ -282,14 +282,14 @@
         de: 'H\u00e4lt euer Daily fair bei 15 Minuten: kostenloser Daily-Timer mit Gr\u00fcn/Rot-Puffer und After-Daily-Parkplatz:',
         es: 'Mant\u00e9n la Daily en 15 minutos con este temporizador gratuito (margen verde/rojo y aparcamiento After-Daily):',
         pt: 'Mant\u00e9m a Daily nos 15 minutos com este temporizador gratuito (margem verde/vermelha e lista After-Daily):',
-        lt: 'I\u0161laikykite rytin\u012f Daily per 15 minu\u010di\u0173 su \u0161iuo nemokamu laikma\u010diu (tempo rezervas ir tem\u0173 s\u0105ra\u0161as po Daily):'
+        lt: 'I\u0161laikyk rytin\u012f Daily per 15 minu\u010di\u0173 su \u0161iuo nemokamu laikma\u010diu (tempo rezervas ir tem\u0173 s\u0105ra\u0161as po Daily):'
       },
       tip: {
         en: 'A Daily Scrum is a 15-minute peer planning huddle, not a status report to a manager. Focus on what is stuck today and move deep discussions to the After-Daily parking lot.',
         de: 'Das Daily Scrum ist eine 15-min\u00fctige Tagesplanung auf Augenh\u00f6he, kein Statusbericht an die Leitung. Fokussiert euch auf Engp\u00e4sse und parkt Detailfragen f\u00fcr das After-Daily.',
         es: 'La Daily Scrum es una coordinaci\u00f3n de 15 minutos entre compa\u00f1eros, no un informe de estado para el jefe. Enfocaos en lo bloqueado hoy y aparcad debates largos para despu\u00e9s.',
         pt: 'A Daily Scrum \u00e9 uma coordena\u00e7\u00e3o de 15 minutos entre colegas, n\u00e3o um relat\u00f3rio de estado para a chefia. Foquem-se no que est\u00e1 preso hoje e estacionem detalhes para o After-Daily.',
-        lt: 'Daily Scrum yra 15 minu\u010di\u0173 koleg\u0173 dienos planavimas, o ne statuso ataskaita vadovui. Sutelkite d\u0117mes\u012f \u012f \u012fstrigusius darbus, o ilgas diskusijas perkelkite po Daily.'
+        lt: 'Daily Scrum yra 15 minu\u010di\u0173 koleg\u0173 dienos planavimas, o ne statuso ataskaita vadovui. Sutelk d\u0117mes\u012f \u012f \u012fstrigusius darbus, o ilgas diskusijas perkelkite po Daily.'
       },
       guide: {
         en: '/scrum-news/15-minute-daily-without-status-theater/',
@@ -362,14 +362,14 @@
         de: 'Schluss mit z\u00e4hen Retros: kostenloses Beyond-IT Retrospektiven-Kartenset mit Phasen-Timer und Ma\u00dfnahmen-Kurzprotokoll:',
         es: 'Acaba con las retrospectivas repetitivas: baraja gratuita fuera de TI con temporizador y resumen de acciones en un clic:',
         pt: 'Chega de retrospetivas repetitivas: baralho gratuito fora de TI com temporizador e resumo de a\u00e7\u00f5es num clique:',
-        lt: 'Pavargote nuo nuobod\u017ei\u0173 retrospektyv\u0173? I\u0161bandykite nemokam\u0105 retrospektyvos korteli\u0173 kalad\u0119 su laikma\u010diu ir veiksm\u0173 santrauka:'
+        lt: 'Pavargai nuo nuobod\u017ei\u0173 retrospektyv\u0173? I\u0161bandyk nemokam\u0105 retrospektyvos korteli\u0173 kalad\u0119 su laikma\u010diu ir veiksm\u0173 santrauka:'
       },
       tip: {
         en: 'A Sprint Retrospective is a short team pause at the end of every Sprint to improve how you work together. Leave with 1 or 2 concrete changes, never a 15-item wish list.',
         de: 'Die Sprint-Retrospektive ist ein kurzer Boxenstopp am Sprint-Ende f\u00fcr eure Zusammenarbeit. Nehmt 1 bis 2 konkrete Verbesserungen mit, niemals eine 15-Punkte-Wunschliste.',
         es: 'La Retrospectiva de Sprint es una pausa breve al cerrar cada Sprint para mejorar c\u00f3mo trabaj\u00e1is juntos. Salid con 1 o 2 cambios concretos, nunca con una lista de 15 deseos.',
         pt: 'A Retrospetiva de Sprint \u00e9 uma pausa curta no fim de cada Sprint para melhorar a forma como trabalham juntos. Saiam com 1 ou 2 mudan\u00e7as concretas, nunca com 15 desejos.',
-        lt: 'Sprinto retrospektyva yra trumpas komandos sustojimas kiekvieno Sprinto pabaigoje, skirtas pagerinti bendr\u0105 darb\u0105. I\u0161eikite su 1-2 konkre\u010diais poky\u010diais.'
+        lt: 'Sprinto retrospektyva yra trumpas komandos sustojimas kiekvieno Sprinto pabaigoje, skirtas pagerinti bendr\u0105 darb\u0105. I\u0161eik su 1-2 konkre\u010diais poky\u010diais.'
       },
       guide: {
         en: '/scrum-news/retrospectives-beyond-what-went-well/',
@@ -402,7 +402,7 @@
         de: 'Prozessabl\u00e4ufe, Swimlanes, Wartezeiten sowie PlantUML & Mermaid zu 100 % lokal im Browser erstellen:',
         es: 'Crea flujos de proceso, carriles por rol, esperas y diagramas PlantUML/Mermaid 100 % en local en tu navegador:',
         pt: 'Cria fluxos de processo, pistas por papel, esperas e diagramas PlantUML/Mermaid 100 % localmente no navegador:',
-        lt: 'Brai\u017eykite komandos perdavimus, laukimo laikus ir PlantUML/Mermaid schemas 100 % vietoje nar\u0161ykl\u0117je:'
+        lt: 'Brai\u017eyk komandos perdavimus, laukimo laikus ir PlantUML/Mermaid schemas 100 % vietoje nar\u0161ykl\u0117je:'
       },
       tip: {
         en: 'New to process mapping? Start with "Activity (Process Flow)" and turn on Swimlanes to expose where work sits waiting between departments before your next Sprint Planning.',
@@ -449,7 +449,7 @@
         de: 'Nutze statische QR-Codes auf Workshop-Handouts, physischen Boards und Review-Postern, damit alle ohne Abo- oder Weiterleitungsfalle direkt zur Agenda gelangen.',
         es: 'Usa c\u00f3digos QR est\u00e1ticos en fichas de taller, tableros f\u00edsicos y carteles de Sprint Review para enlazar directo sin trampas de enlaces caducados.',
         pt: 'Usa c\u00f3digos QR est\u00e1ticos em fichas de workshop, quadros f\u00edsicos e cartazes de Sprint Review para abrir o destino direto sem armadilhas de subscri\u00e7\u00e3o.',
-        lt: 'Naudokite statinius QR kodus dirbtuvi\u0173 lapuose ir prie fizini\u0173 Scrum lent\u0173, kad kolegos i\u0161kart pasiekt\u0173 darbotvark\u0119 be pasibaigian\u010di\u0173 trump\u0173j\u0173 nuorod\u0173.'
+        lt: 'Naudok statinius QR kodus dirbtuvi\u0173 lapuose ir prie fizini\u0173 Scrum lent\u0173, kad kolegos i\u0161kart pasiekt\u0173 darbotvark\u0119 be pasibaigian\u010di\u0173 trump\u0173j\u0173 nuorod\u0173.'
       },
       guide: {
         en: '/scrum-news/safe-qr-codes-png-jpg-svg-without-traps/',
@@ -482,14 +482,14 @@
         de: 'Gro\u00dfe MP3-Dateien verkleinern oder Ton aus MP4-Aufnahmen ziehen, 100 % lokal im Browser ohne Server-Upload:',
         es: 'Reduce MP3 grandes o extrae el audio de v\u00eddeos MP4 al 100 % en local en tu navegador sin subir archivos:',
         pt: 'Reduz ficheiros MP3 grandes ou extrai o \u00e1udio de v\u00eddeos MP4 a 100 % localmente no navegador sem envios:',
-        lt: 'Suma\u017einkite MP3 arba i\u0161traukite gars\u0105 i\u0161 MP4 susitikim\u0173 \u012fra\u0161\u0173 100 % vietoje nar\u0161ykl\u0117je be \u012fk\u0117lim\u0173:'
+        lt: 'Suma\u017eink MP3 arba i\u0161trauk gars\u0105 i\u0161 MP4 susitikim\u0173 \u012fra\u0161\u0173 100 % vietoje nar\u0161ykl\u0117je be \u012fk\u0117lim\u0173:'
       },
       tip: {
         en: 'Turn a heavy 120 MB Sprint Review video recording into a lightweight 64 kbps Mono audio recap for absent colleagues without uploading company audio to third-party servers.',
-        de: 'Mach aus einer 120-MB-Sprint-Review-Aufnahme eine schlanke 64-kbps-Mono-Audiodatei f\u00fcr abwesende Kolleginnen, ganz ohne Upload auf fremde Server.',
+        de: 'Mach aus einer 120-MB-Sprint-Review-Aufnahme eine schlanke 64-kbps-Mono-Audiodatei f\u00fcr abwesende Teammitglieder, ganz ohne Upload auf fremde Server.',
         es: 'Convierte una grabaci\u00f3n pesada de Sprint Review en un audio ligero de 64 kbps Mono para quienes faltaron, sin subir nada a servidores externos.',
         pt: 'Transforma uma grava\u00e7\u00e3o pesada de Sprint Review num \u00e1udio leve de 64 kbps Mono para colegas ausentes, sem enviar ficheiros para servidores externos.',
-        lt: 'Paverskite sunk\u0173 Sprinto per\u017ei\u016bros vaizdo \u012fra\u0161\u0105 lengvu 64 kbps Mono garso failu kolegoms, ne\u012fkeldami \u012fmon\u0117s duomen\u0173 \u012f svetimus serverius.'
+        lt: 'Paversk sunk\u0173 Sprinto per\u017ei\u016bros vaizdo \u012fra\u0161\u0105 lengvu 64 kbps Mono garso failu kolegoms, ne\u012fkeldami \u012fmon\u0117s duomen\u0173 \u012f svetimus serverius.'
       },
       guide: {
         en: '/scrum-news/compress-mp3-convert-mp4-locally-in-browser/',
@@ -522,7 +522,7 @@
         de: 'Macht technische YAML-, Swagger- und OpenAPI-Dateien f\u00fcr Product Owner & Fachabteilungen sofort lesbar (100 % lokal):',
         es: 'Convierte archivos YAML, Swagger y OpenAPI en tablas claras para Product Owners y equipos de negocio (100 % local):',
         pt: 'Transforma ficheiros YAML, Swagger e OpenAPI em tabelas claras para Product Owners e equipas de neg\u00f3cio (100 % local):',
-        lt: 'Paverskite techninius YAML, Swagger ir OpenAPI failus ai\u0161kiomis lentel\u0117mis Product Owneriams ir verslo komandoms (100 % vietoje):'
+        lt: 'Paversk techninius YAML, Swagger ir OpenAPI failus ai\u0161kiomis lentel\u0117mis Product Owneriams ir verslo komandoms (100 % vietoje):'
       },
       tip: {
         en: 'Product Owners outside IT often receive raw OpenAPI specs from vendors. Inspect required fields here in plain language before Backlog Refinement so handoffs stop stalling.',
@@ -562,7 +562,7 @@
         de: 'Vertrauliche XML-Bestellungen & Rechnungen zu 100 % lokal im Browser gegen ein XSD-Schema pr\u00fcfen (ohne Upload):',
         es: 'Valida pedidos y facturas XML confidenciales frente a un esquema XSD 100 % en local en tu navegador (sin subidas):',
         pt: 'Valida encomendas e faturas XML confidenciais contra um esquema XSD 100 % localmente no navegador (sem envios):',
-        lt: 'Tikrinkite konfidencialius XML u\u017esakymus ir s\u0105skaitas pagal XSD schem\u0105 100 % vietoje nar\u0161ykl\u0117je (be \u012fk\u0117lim\u0173):'
+        lt: 'Tikrink konfidencialius XML u\u017esakymus ir s\u0105skaitas pagal XSD schem\u0105 100 % vietoje nar\u0161ykl\u0117je (be \u012fk\u0117lim\u0173):'
       },
       tip: {
         en: 'Catching missing required fields before sending an order or invoice is Definition of Done in action: it prevents multi-day supplier ping-pong without uploading company data.',
@@ -602,7 +602,7 @@
         de: 'Unscharfe Logos oder Whiteboard-Fotos zu 100 % lokal im Browser in scharfe SVG-Vektoren verwandeln (ohne Wasserzeichen):',
         es: 'Convierte logos borrosos o fotos de pizarra en vectores SVG n\u00edtidos 100 % en local en tu navegador (sin marcas de agua):',
         pt: 'Converte log\u00f3tipos desfocados ou fotos de quadro branco em vetores SVG n\u00edtidos 100 % no navegador (sem marcas de \u00e1gua):',
-        lt: 'Paverskite nery\u0161kius logotipus ar lentos nuotraukas ry\u0161kiais SVG vektoriais 100 % vietoje nar\u0161ykl\u0117je (be vandens \u017eenkl\u0173):'
+        lt: 'Paversk nery\u0161kius logotipus ar lentos nuotraukas ry\u0161kiais SVG vektoriais 100 % vietoje nar\u0161ykl\u0117je (be vandens \u017eenkl\u0173):'
       },
       tip: {
         en: 'Try the "Whiteboard / Sketch" preset on a phone photo of your team flipchart or Sprint Review drawing to turn uneven room lighting into a crisp slide graphic in seconds.',
@@ -642,14 +642,14 @@
         de: 'Videos schneiden, zusammenf\u00fcgen, aufhellen & Ton reinigen, 100 % lokal im Browser ohne Upload und ohne Wasserzeichen:',
         es: 'Recorta, une, mejora imagen y limpia audio de v\u00eddeos MP4/MOV/WebM 100 % en local en tu navegador (sin subidas ni marcas):',
         pt: 'Corta, junta, melhora imagem e limpa \u00e1udio em v\u00eddeos MP4/MOV/WebM 100 % localmente no navegador (sem envios nem marcas):',
-        lt: 'Karpykite, junkite, \u0161viesinkite ir valykite gars\u0105 MP4/MOV/WebM vaizdo \u012fra\u0161uose 100 % vietoje nar\u0161ykl\u0117je (be \u012fk\u0117lim\u0173):'
+        lt: 'Karpyk, junk, \u0161viesink ir valyk gars\u0105 MP4/MOV/WebM vaizdo \u012fra\u0161uose 100 % vietoje nar\u0161ykl\u0117je (be \u012fk\u0117lim\u0173):'
       },
       tip: {
         en: 'Record a crisp 2-minute Sprint Review demo, trim dead air right in your browser, and share it with stakeholders who missed the live session without uploading internal clips.',
         de: 'Schneide eine 2-Minuten-Sprint-Review-Demo ohne Pausen direkt im Browser zurecht und teile sie mit Stakeholdern, ohne interne Clips hochzuladen.',
         es: 'Recorta una demo de Sprint Review de 2 minutos directamente en tu navegador y comp\u00e1rtela con interesados ausentes sin subir v\u00eddeos internos.',
         pt: 'Corta uma demonstra\u00e7\u00e3o de Sprint Review de 2 minutos no navegador e partilha-a com interessados ausentes sem enviar v\u00eddeos internos para fora.',
-        lt: 'Apkarpykite 2 minu\u010di\u0173 Sprinto per\u017ei\u016bros demonstracij\u0105 tiesiai nar\u0161ykl\u0117je ir nusi\u0173skite kolegoms ne\u012fkeldami vidini\u0173 \u012fra\u0161\u0173 \u012f debes\u012f.'
+        lt: 'Apkarpyk 2 minu\u010di\u0173 Sprinto per\u017ei\u016bros demonstracij\u0105 tiesiai nar\u0161ykl\u0117je ir nusi\u0173sk kolegoms ne\u012fkeldamas vidini\u0173 \u012fra\u0161\u0173 \u012f debes\u012f.'
       },
       guide: {
         en: '/scrum-news/edit-restore-videos-locally-in-browser/',
