@@ -35,8 +35,10 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
   <link rel="stylesheet" href="/assets/legacy-articles.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
+
 <!-- Structured Data: Article + FAQPage -->
   <script type="application/ld+json">
   {
@@ -143,6 +145,10 @@
   <main id="main-content">
     <div class="container">
       <article class="doc-sheet article-sheet">
+
+        <nav class="breadcrumb-trail" aria-label="Percurso de navegação">
+          <a href="/pt/">O Livro</a> / <a href="/pt/scrum-news/">Notícias</a> / <span>Balanço de Scrum 2026</span>
+        </nav>
 
         <header class="article-header">
           <span class="eyebrow">Balanço anual 2026 · Análise global</span>
@@ -267,7 +273,7 @@
           </p>
           <ul>
             <li><strong>As pessoas poupam tempo, as organizações perdem-no:</strong> Em outubro de 2026, a Gartner revelou que <strong>62 %</strong> dos colaboradores pouparam tempo com ferramentas de IA, mas apenas <strong>7 %</strong> das organizações indicaram onde aplicar essas horas e só <strong>3 %</strong> superaram os objetivos de redução de custos (<a href="https://www.scrum.org/resources/blog/ai-saved-your-team-time-product-backlog-decides-where-it-goes" target="_blank" rel="noopener noreferrer">análise da Scrum.org sobre Gartner, out. 2026</a>).</li>
-            <li><strong>O receio não é o desemprego, é o trabalho superficial:</strong> O <a href="https://www.scrum.org/resources/blog/ai4agile-practitioners-report-2026" target="_blank" rel="noopener noreferrer">AI4Agile Practitioners Report 2026</a> (289 profissionais) mostra que <strong>83 %</strong> usam IA sobretudo para reduzir burocracia (<strong>73,7 %</strong> mais produtividade, <strong>71,6 %</strong> menor carga mental). Apenas <strong>7,6 %</strong> veem a IA como ameaça laboral séria, mas <strong>54,3 %</strong> apontam a *incerteza de integração* como maior barreira: existem ferramentas, falta encaixe no fluxo diário.</li>
+            <li><strong>O receio não é o desemprego, é o trabalho superficial:</strong> O <a href="https://www.scrum.org/resources/blog/ai4agile-practitioners-report-2026" target="_blank" rel="noopener noreferrer">AI4Agile Practitioners Report 2026</a> (289 profissionais) mostra que <strong>83 %</strong> usam IA sobretudo para reduzir burocracia (<strong>73,7 %</strong> mais produtividade, <strong>71,6 %</strong> menor carga mental). Apenas <strong>7,6 %</strong> veem a IA como ameaça laboral séria, mas <strong>54,3 %</strong> apontam a <em>incerteza de integração</em> como maior barreira: existem ferramentas, falta encaixe no fluxo diário.</li>
             <li><strong>A IA funciona como espelho e multiplicador:</strong> O <a href="https://echometerapp.com/en/scrum-statistics-2026/" target="_blank" rel="noopener noreferrer">DORA Report 2025</a> (quase 5.000 inquiridos, <strong>90 %</strong> de uso de IA, <strong>30 %</strong> com pouca confiança nos resultados) conclui que a IA acelera equipas coesas e expõe ainda mais as falhas de passagem em estruturas fragmentadas.</li>
           </ul>
           <p>
@@ -279,7 +285,7 @@
             Um dos sinais mais claros de 2026 veio do <a href="https://www.scrum.org/resources/2026-state-agility-procurement-and-supply" target="_blank" rel="noopener noreferrer">2026 Global State of Agility in Procurement and Supply Study</a> (Scrum.org e Lean-Agile Procurement Alliance). A conclusão acerta em cheio no quotidiano operacional: a tecnologia estagna enquanto compras, finanças, jurídico e cadeia de abastecimento continuarem fechados em silos sequenciais.
           </p>
           <p>
-            No mesmo sentido, uma <a href="https://www.ey.com/en_ch/insights/government-public-sector/integrating-agile-practices-into-procurement-processes" target="_blank" rel="noopener noreferrer">análise da EY sobre Agile Sourcing</a> mostrou equipas de compras públicas e farmacêuticas a trocar concursos rígidos de vários meses por ciclos curtos inspirados no Scrum. Também o <a href="https://www.scrumalliance.org/about/annual-report-2025" target="_blank" rel="noopener noreferrer">relatório anual da Scrum Alliance</a> destacou a procura crescente em *Agile for HR*, *Agile for Marketing*, *Agile in Sales* e saúde.
+            No mesmo sentido, uma <a href="https://www.ey.com/en_ch/insights/government-public-sector/integrating-agile-practices-into-procurement-processes" target="_blank" rel="noopener noreferrer">análise da EY sobre Agile Sourcing</a> mostrou equipas de compras públicas e farmacêuticas a trocar concursos rígidos de vários meses por ciclos curtos inspirados no Scrum. Também o <a href="https://www.scrumalliance.org/about/annual-report-2025" target="_blank" rel="noopener noreferrer">relatório anual da Scrum Alliance</a> destacou a procura crescente em <em>Agile for HR</em>, <em>Agile for Marketing</em>, <em>Agile in Sales</em> e saúde.
           </p>
 
           <h2>4. Quatro continentes, quatro realidades distintas em 2026</h2>
@@ -402,6 +408,11 @@
           <a href="/pt/scrum-news/" class="back-link">Voltar a Notícias e Guias Práticos</a>
         </aside>
 
+
+        <nav class="article-footer-nav" aria-label="Navegação do artigo">
+          <a href="/pt/scrum-news/">&larr; Todas as notícias e guias</a>
+          <a href="/pt/scrum-news/matriz-decisao-metodos-equipas-negocio-ia/">Seguinte: Matriz de decisão de métodos &rarr;</a>
+        </nav>
       </article>
     </div>
   </main>
@@ -488,6 +499,7 @@
       });
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>

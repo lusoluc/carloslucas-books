@@ -14,7 +14,12 @@
   <meta property="og:url" content="https://carloslucas.de/scrum-tools/yaml-reader/">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Business-Friendly YAML &amp; OpenAPI (Swagger) Reader | Carlos Lucas">
+  <meta name="twitter:description" content="Read OpenAPI/Swagger and general YAML files safely in your browser without server uploads, cookies, or technical jargon.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
   <script src="/assets/vendor/js-yaml.min.js"></script>
 
   <script type="application/ld+json">
@@ -1309,10 +1314,22 @@
       });
       document.getElementById('btn-copy-md').addEventListener('click', function () {
         var md = buildMarkdownSummary();
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(md);
-        var st = document.getElementById('yr-status');
-        st.textContent = uiDict[state.lang].copiedMd;
-        setTimeout(function () { st.textContent = ''; }, 2400);
+        function onDone() {
+          var st = document.getElementById('yr-status');
+          st.textContent = uiDict[state.lang].copiedMd;
+          setTimeout(function () { st.textContent = ''; }, 2400);
+        }
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(md, onDone);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(md).then(onDone, onDone);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = md; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta); onDone();
+        }
       });
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 
@@ -1329,5 +1346,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

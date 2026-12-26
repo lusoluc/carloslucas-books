@@ -16,9 +16,14 @@
   <meta property="og:description" content="Colour-coded drag-and-drop Kanban board with WIP limit alerts, non-IT templates, CSV export, and shareable links.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Daily &amp; Workshop Kanban Board | Carlos Lucas">
+  <meta name="twitter:description" content="Colour-coded drag-and-drop Kanban board with WIP limit alerts, non-IT templates, CSV export, and shareable links.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -326,6 +331,19 @@
       font-size: 0.8rem;
       font-weight: 700;
     }
+    .kb-edit-form {
+      display: grid;
+      gap: 0.4rem;
+    }
+    .kb-edit-form .kb-input {
+      font-size: 0.84rem;
+      padding: 0.34rem 0.5rem;
+    }
+    .kb-edit-btns {
+      display: flex;
+      gap: 0.35rem;
+      justify-content: flex-end;
+    }
   </style>
 </head>
 <body class="kb-wide">
@@ -380,16 +398,17 @@
               <option value="3" selected>3</option>
               <option value="4">4</option>
               <option value="5">5</option>
-              <option value="99">Off</option>
+              <option value="99" id="wip-off">Off</option>
             </select>
           </div>
 
           <div class="kb-group">
             <button type="button" class="kb-btn is-navy" id="btn-share">Copy Board Link</button>
+            <button type="button" class="kb-btn" id="btn-copy-text">Copy Text Summary</button>
             <button type="button" class="kb-btn" id="btn-csv">Export CSV</button>
             <button type="button" class="kb-btn" id="btn-toggle-import">Import Text / CSV</button>
             <button type="button" class="kb-btn" id="btn-print">Print</button>
-            <span class="kb-status-msg" id="kb-status"></span>
+            <span class="kb-status-msg" id="kb-status" role="status" aria-live="polite"></span>
           </div>
         </div>
 
@@ -431,6 +450,17 @@
             <div class="kb-list" id="list-done"></div>
           </div>
         </section>
+
+        <div class="tc-post-panel" id="kb-post-panel" hidden>
+          <p class="tc-post-title" id="kb-post-title">Board snapshot ready! Send this exact board to your team:</p>
+          <p class="tc-post-body" id="kb-post-body">Every button below shares your live board link directly. Want the full story behind this Spare Parts board? Read Chapter 1 free.</p>
+          <div class="tc-share-row" id="kb-post-share"></div>
+          <div class="closing-buy-row">
+            <a href="/sample/" class="closing-buy-btn is-ghost" id="kb-post-sample">Read Chapter 1 Free</a>
+            <a href="/go/paperback?src=kanban-board&amp;lang=en" class="closing-buy-btn" id="kb-post-pb" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+            <a href="/go/kindle?src=kanban-board&amp;lang=en" class="closing-buy-btn is-accent" id="kb-post-kd" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+          </div>
+        </div>
 
         <section class="trust-section" aria-labelledby="trust-heading">
           <h2 id="trust-heading">Why Start Here Before Buying Complex Software?</h2>
@@ -720,7 +750,96 @@
         }
       };
 
-      var state = { lang: 'en', wip: 3, pickColor: 'navy', cards: [], dragId: null, nextId: 1 };
+      var extraDict = {
+        en: {
+          wipOff: 'Off', btnCopyText: 'Copy Text Summary', copiedText: 'Text summary copied!',
+          ariaLeft: 'Move left', ariaRight: 'Move right', ariaColor: 'Cycle colour', ariaEdit: 'Edit card', ariaDel: 'Delete card',
+          save: 'Save', cancel: 'Cancel',
+          impOk: function (n) { return 'Imported ' + n + ' cards.'; },
+          impErr: 'No valid CSV lines found (expected Column;Title;Owner;Color or comma-separated).',
+          postTitle: 'Board snapshot ready! Send this exact board to your team:',
+          postBody: 'Every button below shares your live board link directly. Want the full story behind this Spare Parts board? Read Chapter 1 free.',
+          pb: 'Paperback on Amazon ($12.99)', kd: 'Kindle ($8.99) · Free with KU', sample: 'Read Chapter 1 Free',
+          shareSnapText: 'Here is our team Kanban board snapshot:',
+          boardLinkLbl: 'Board link:'
+        },
+        de: {
+          wipOff: 'Aus', btnCopyText: 'Text-Kurzstand kopieren', copiedText: 'Text-Kurzstand kopiert!',
+          ariaLeft: 'Nach links', ariaRight: 'Nach rechts', ariaColor: 'Farbe wechseln', ariaEdit: 'Karte bearbeiten', ariaDel: 'Karte löschen',
+          save: 'Speichern', cancel: 'Abbrechen',
+          impOk: function (n) { return n + ' Karten geladen.'; },
+          impErr: 'Keine gültigen CSV-Zeilen gefunden (Spalte;Titel;Person;Farbe oder Komma-getrennt).',
+          postTitle: 'Board-Stand bereit! Sende genau dieses Board direkt an dein Team:',
+          postBody: 'Jeder Button teilt deinen aktuellen Board-Link. Neugierig auf die Geschichte hinter dem Ersatzteil-Board? Lies Kapitel 1 gratis.',
+          pb: 'Taschenbuch auf Amazon (EN)', kd: 'Kindle & Kindle Unlimited (EN)', sample: 'Kapitel 1 gratis lesen (EN)',
+          shareSnapText: 'Hier ist der aktuelle Stand unseres Kanban-Boards:',
+          boardLinkLbl: 'Board-Link:'
+        },
+        es: {
+          wipOff: 'Desactivado', btnCopyText: 'Copiar resumen texto', copiedText: '¡Resumen copiado!',
+          ariaLeft: 'Mover a la izquierda', ariaRight: 'Mover a la derecha', ariaColor: 'Cambiar color', ariaEdit: 'Editar tarjeta', ariaDel: 'Eliminar tarjeta',
+          save: 'Guardar', cancel: 'Cancelar',
+          impOk: function (n) { return n + ' tarjetas importadas.'; },
+          impErr: 'No se encontraron líneas CSV válidas (Columna;Título;Responsable;Color o separado por comas).',
+          postTitle: '¡Tablero listo! Envía exactamente este tablero a tu equipo:',
+          postBody: 'Cada botón comparte tu enlace actual del tablero. ¿Quieres leer la historia detrás de este ejemplo? Lee el Capítulo 1 gratis.',
+          pb: 'Tapa blanda en Amazon (EN)', kd: 'Kindle y Kindle Unlimited (EN)', sample: 'Leer Capítulo 1 gratis (EN)',
+          shareSnapText: 'Aquí tienes el estado actual de nuestro tablero Kanban:',
+          boardLinkLbl: 'Enlace del tablero:'
+        },
+        pt: {
+          wipOff: 'Desativado', btnCopyText: 'Copiar resumo texto', copiedText: 'Resumo copiado!',
+          ariaLeft: 'Mover para a esquerda', ariaRight: 'Mover para a direita', ariaColor: 'Mudar cor', ariaEdit: 'Editar cartão', ariaDel: 'Apagar cartão',
+          save: 'Guardar', cancel: 'Cancelar',
+          impOk: function (n) { return n + ' cartões importados.'; },
+          impErr: 'Sem linhas CSV válidas (Coluna;Título;Responsável;Cor ou separado por vírgulas).',
+          postTitle: 'Quadro pronto! Envia este quadro exato à tua equipa:',
+          postBody: 'Cada botão partilha a ligação atual do teu quadro. Queres conhecer a história por trás deste exemplo? Lê o Capítulo 1 grátis.',
+          pb: 'Capa mole na Amazon (EN)', kd: 'Kindle e Kindle Unlimited (EN)', sample: 'Ler Capítulo 1 grátis (EN)',
+          shareSnapText: 'Aqui está o estado atual do nosso quadro Kanban:',
+          boardLinkLbl: 'Ligação do quadro:'
+        },
+        lt: {
+          wipOff: 'Išjungta', btnCopyText: 'Kopijuoti teksto santrauką', copiedText: 'Santrauka nukopijuota!',
+          ariaLeft: 'Perkelti kairėn', ariaRight: 'Perkelti dešinėn', ariaColor: 'Keisti spalvą', ariaEdit: 'Redaguoti kortelę', ariaDel: 'Ištrinti kortelę',
+          save: 'Išsaugoti', cancel: 'Atšaukti',
+          impOk: function (n) { return 'Įkelta kortelių: ' + n + '.'; },
+          impErr: 'Nerasta tinkamų CSV eilučių (Stulpelis;Pavadinimas;Atsakingas;Spalva arba atskirta kableliais).',
+          postTitle: 'Lentos vaizdas paruoštas! Nusiųsk šią lentą savo komandai:',
+          postBody: 'Kiekvienas mygtukas dalijasi tiesiogine šios lentos nuoroda. Nori perskaityti šios istorijos pradžią? Skaityk 1 skyrių nemokamai.',
+          pb: 'Popierinė knyga Amazon (EN)', kd: 'Kindle ir Kindle Unlimited (EN)', sample: 'Skaityti 1 skyrių nemokamai (EN)',
+          shareSnapText: 'Štai dabartinis mūsų komandos Kanban lentos vaizdas:',
+          boardLinkLbl: 'Lentos nuoroda:'
+        }
+      };
+
+      var state = { lang: 'en', wip: 3, pickColor: 'navy', cards: [], dragId: null, nextId: 1, editingId: null, touched: false, activeTpl: 'service' };
+      var statusTimer = null;
+
+      function showStatus(msg) {
+        var st = document.getElementById('kb-status');
+        st.textContent = msg;
+        if (statusTimer) clearTimeout(statusTimer);
+        statusTimer = setTimeout(function () { st.textContent = ''; }, 3000);
+      }
+
+      function copySafe(text, done) {
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(text, done);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
+      }
 
       function cloneCards(list) {
         return list.map(function (c) {
@@ -736,30 +855,65 @@
         return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
       }
 
+      function buildBoardShareUrl() {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
+        url.searchParams.set('b', encodeBoardToUrl());
+        return url.toString();
+      }
+
       function decodeBoardFromUrl(b64) {
-        var norm = b64.replace(/-/g, '+').replace(/_/g, '/');
-        var bin = atob(norm);
-        var bytes = new Uint8Array(bin.length);
-        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        var obj = JSON.parse(new TextDecoder().decode(bytes));
-        if (obj && Array.isArray(obj.c)) {
-          state.wip = parseInt(obj.w, 10) || 3;
-          document.getElementById('sel-wip').value = String(state.wip);
-          state.cards = obj.c.map(function (arr) {
-            return {
-              id: state.nextId++,
-              col: COLS.indexOf(arr[0]) !== -1 ? arr[0] : 'todo',
-              title: String(arr[1] || '').slice(0, 140),
-              owner: String(arr[2] || '').slice(0, 40),
-              color: COLORS.indexOf(arr[3]) !== -1 ? arr[3] : 'navy'
-            };
-          });
-          return true;
-        }
+        try {
+          var norm = b64.replace(/-/g, '+').replace(/_/g, '/');
+          var bin = atob(norm);
+          var bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          var obj = JSON.parse(new TextDecoder().decode(bytes));
+          if (obj && Array.isArray(obj.c)) {
+            state.wip = parseInt(obj.w, 10) || 3;
+            document.getElementById('sel-wip').value = String(state.wip);
+            state.cards = obj.c.map(function (arr) {
+              return {
+                id: state.nextId++,
+                col: COLS.indexOf(arr[0]) !== -1 ? arr[0] : 'todo',
+                title: String(arr[1] || '').slice(0, 140),
+                owner: String(arr[2] || '').slice(0, 40),
+                color: COLORS.indexOf(arr[3]) !== -1 ? arr[3] : 'navy'
+              };
+            });
+            state.touched = true;
+            return true;
+          }
+        } catch (e) {}
         return false;
       }
 
+      function syncPostPanel() {
+        var ex = extraDict[state.lang] || extraDict.en;
+        document.getElementById('kb-post-title').textContent = ex.postTitle;
+        document.getElementById('kb-post-body').textContent = ex.postBody;
+        document.getElementById('kb-post-sample').textContent = ex.sample;
+        document.getElementById('kb-post-pb').textContent = ex.pb;
+        document.getElementById('kb-post-pb').setAttribute('href', '/go/paperback?src=kanban-board&lang=' + state.lang);
+        document.getElementById('kb-post-kd').textContent = ex.kd;
+        document.getElementById('kb-post-kd').setAttribute('href', '/go/kindle?src=kanban-board&lang=' + state.lang);
+        if (window.clToolCompanion) {
+          window.clToolCompanion.renderSharePills(document.getElementById('kb-post-share'), {
+            lang: state.lang,
+            url: buildBoardShareUrl(),
+            text: ex.shareSnapText
+          });
+        }
+      }
+
+      function revealPostPanel() {
+        syncPostPanel();
+        document.getElementById('kb-post-panel').hidden = false;
+      }
+
       function renderBoard() {
+        var ex = extraDict[state.lang] || extraDict.en;
         COLS.forEach(function (col) {
           var listEl = document.getElementById('list-' + col);
           listEl.innerHTML = '';
@@ -776,10 +930,61 @@
           colCards.forEach(function (card) {
             var el = document.createElement('div');
             el.className = 'kb-card';
-            el.setAttribute('draggable', 'true');
             el.setAttribute('data-id', String(card.id));
             el.setAttribute('data-color', card.color);
 
+            if (state.editingId === card.id) {
+              el.setAttribute('draggable', 'false');
+              var form = document.createElement('form');
+              form.className = 'kb-edit-form';
+              var tInp = document.createElement('input');
+              tInp.type = 'text';
+              tInp.className = 'kb-input';
+              tInp.value = card.title;
+              tInp.maxLength = 140;
+              tInp.required = true;
+              var oInp = document.createElement('input');
+              oInp.type = 'text';
+              oInp.className = 'kb-input';
+              oInp.value = card.owner || '';
+              oInp.maxLength = 40;
+              oInp.placeholder = uiDict[state.lang].phOwner;
+              var bRow = document.createElement('div');
+              bRow.className = 'kb-edit-btns';
+              var cBtn = document.createElement('button');
+              cBtn.type = 'button';
+              cBtn.className = 'kb-mini-btn';
+              cBtn.textContent = ex.cancel;
+              cBtn.addEventListener('click', function () { state.editingId = null; renderBoard(); });
+              var sBtn = document.createElement('button');
+              sBtn.type = 'submit';
+              sBtn.className = 'kb-mini-btn';
+              sBtn.textContent = ex.save;
+              bRow.appendChild(cBtn);
+              bRow.appendChild(sBtn);
+              form.appendChild(tInp);
+              form.appendChild(oInp);
+              form.appendChild(bRow);
+              form.addEventListener('submit', function (ev) {
+                ev.preventDefault();
+                var nt = tInp.value.trim();
+                if (!nt) return;
+                card.title = nt;
+                card.owner = oInp.value.trim();
+                state.touched = true;
+                state.editingId = null;
+                renderBoard();
+              });
+              form.addEventListener('keydown', function (ev) {
+                if (ev.key === 'Escape') { state.editingId = null; renderBoard(); }
+              });
+              el.appendChild(form);
+              listEl.appendChild(el);
+              setTimeout(function () { tInp.focus(); }, 0);
+              return;
+            }
+
+            el.setAttribute('draggable', 'true');
             el.addEventListener('dragstart', function (e) {
               state.dragId = card.id;
               el.classList.add('is-dragging');
@@ -796,6 +1001,11 @@
             var titleDiv = document.createElement('div');
             titleDiv.className = 'kb-card-title';
             titleDiv.textContent = card.title;
+            titleDiv.title = ex.ariaEdit;
+            titleDiv.addEventListener('dblclick', function () {
+              state.editingId = card.id;
+              renderBoard();
+            });
             el.appendChild(titleDiv);
 
             var foot = document.createElement('div');
@@ -814,18 +1024,27 @@
               prevB.type = 'button';
               prevB.className = 'kb-mini-btn';
               prevB.textContent = '<';
-              prevB.setAttribute('aria-label', 'Move left');
-              prevB.addEventListener('click', function () { card.col = COLS[colIdx - 1]; renderBoard(); });
+              prevB.setAttribute('aria-label', ex.ariaLeft);
+              prevB.addEventListener('click', function () { card.col = COLS[colIdx - 1]; state.touched = true; renderBoard(); });
               acts.appendChild(prevB);
             }
+
+            var editB = document.createElement('button');
+            editB.type = 'button';
+            editB.className = 'kb-mini-btn';
+            editB.textContent = '✎';
+            editB.setAttribute('aria-label', ex.ariaEdit);
+            editB.addEventListener('click', function () { state.editingId = card.id; renderBoard(); });
+            acts.appendChild(editB);
 
             var colB = document.createElement('button');
             colB.type = 'button';
             colB.className = 'kb-mini-btn';
             colB.textContent = '●';
-            colB.setAttribute('aria-label', 'Cycle colour');
+            colB.setAttribute('aria-label', ex.ariaColor);
             colB.addEventListener('click', function () {
               card.color = COLORS[(COLORS.indexOf(card.color) + 1) % COLORS.length];
+              state.touched = true;
               renderBoard();
             });
             acts.appendChild(colB);
@@ -835,8 +1054,8 @@
               nextB.type = 'button';
               nextB.className = 'kb-mini-btn';
               nextB.textContent = '>';
-              nextB.setAttribute('aria-label', 'Move right');
-              nextB.addEventListener('click', function () { card.col = COLS[colIdx + 1]; renderBoard(); });
+              nextB.setAttribute('aria-label', ex.ariaRight);
+              nextB.addEventListener('click', function () { card.col = COLS[colIdx + 1]; state.touched = true; renderBoard(); });
               acts.appendChild(nextB);
             }
 
@@ -844,9 +1063,10 @@
             delB.type = 'button';
             delB.className = 'kb-mini-btn';
             delB.textContent = '×';
-            delB.setAttribute('aria-label', 'Delete card');
+            delB.setAttribute('aria-label', ex.ariaDel);
             delB.addEventListener('click', function () {
               state.cards = state.cards.filter(function (c) { return c.id !== card.id; });
+              state.touched = true;
               renderBoard();
             });
             acts.appendChild(delB);
@@ -874,6 +1094,7 @@
           var card = state.cards.find(function (c) { return c.id === id; });
           if (card && targetCol) {
             card.col = targetCol;
+            state.touched = true;
             renderBoard();
           }
         });
@@ -899,6 +1120,7 @@
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
+        var ex = extraDict[state.lang] || extraDict.en;
         document.documentElement.lang = t.htmlLang;
 
         document.querySelectorAll('.lang-pill').forEach(function (b) {
@@ -933,7 +1155,9 @@
         document.getElementById('tpl-hr').textContent = t.tplHr;
         document.getElementById('tpl-empty').textContent = t.tplEmpty;
         document.getElementById('lbl-wip').textContent = t.lblWip;
+        document.getElementById('wip-off').textContent = ex.wipOff;
         document.getElementById('btn-share').textContent = t.btnShare;
+        document.getElementById('btn-copy-text').textContent = ex.btnCopyText;
         document.getElementById('btn-csv').textContent = t.btnCsv;
         document.getElementById('btn-toggle-import').textContent = t.btnImp;
         document.getElementById('btn-print').textContent = t.btnPrint;
@@ -965,6 +1189,12 @@
         document.getElementById('bridge-sample').textContent = t.bridgeSample;
         document.getElementById('back-tools').textContent = t.backTools;
         document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
+
+        if (!state.touched && templates[state.activeTpl]) {
+          state.cards = cloneCards(templates[state.activeTpl][state.lang] || templates[state.activeTpl].en);
+        }
+        renderBoard();
+        if (!document.getElementById('kb-post-panel').hidden) syncPostPanel();
       }
 
       document.querySelectorAll('[data-pick]').forEach(function (btn) {
@@ -982,6 +1212,7 @@
         var owner = document.getElementById('in-card-owner').value.trim();
         if (!title) return;
         state.cards.unshift({ id: state.nextId++, col: 'todo', title: title, owner: owner, color: state.pickColor });
+        state.touched = true;
         document.getElementById('in-card-title').value = '';
         document.getElementById('in-card-owner').value = '';
         renderBoard();
@@ -989,6 +1220,9 @@
 
       document.getElementById('sel-template').addEventListener('change', function () {
         var key = this.value;
+        state.activeTpl = key;
+        state.touched = false;
+        state.editingId = null;
         state.cards = cloneCards(templates[key][state.lang] || templates[key].en);
         renderBoard();
       });
@@ -999,16 +1233,33 @@
       });
 
       document.getElementById('btn-share').addEventListener('click', function () {
-        var url = new URL(window.location.href);
-        url.searchParams.delete('lang');
-        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
-        url.searchParams.set('b', encodeBoardToUrl());
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url.toString());
-        }
-        var st = document.getElementById('kb-status');
-        st.textContent = uiDict[state.lang].copied;
-        setTimeout(function () { st.textContent = ''; }, 2400);
+        copySafe(buildBoardShareUrl(), function () {
+          showStatus(uiDict[state.lang].copied);
+          revealPostPanel();
+        });
+      });
+
+      document.getElementById('btn-copy-text').addEventListener('click', function () {
+        var t = uiDict[state.lang];
+        var ex = extraDict[state.lang] || extraDict.en;
+        var colLabels = { todo: t.colTodo, doing: t.colDoing, waiting: t.colWait, done: t.colDone };
+        var out = [t.title];
+        COLS.forEach(function (col) {
+          var items = state.cards.filter(function (c) { return c.col === col; });
+          out.push('\n[' + colLabels[col] + ' (' + items.length + ')]');
+          if (!items.length) {
+            out.push('-');
+          } else {
+            items.forEach(function (c) {
+              out.push('- ' + c.title + (c.owner ? ' (' + c.owner + ')' : ''));
+            });
+          }
+        });
+        out.push('\n' + ex.boardLinkLbl + ' ' + buildBoardShareUrl());
+        copySafe(out.join('\n'), function () {
+          showStatus(ex.copiedText);
+          revealPostPanel();
+        });
       });
 
       document.getElementById('btn-csv').addEventListener('click', function () {
@@ -1021,29 +1272,60 @@
         link.href = URL.createObjectURL(blob);
         link.download = 'kanban-board-carloslucas.csv';
         link.click();
+        revealPostPanel();
       });
 
       document.getElementById('btn-toggle-import').addEventListener('click', function () {
         document.getElementById('kb-import-box').classList.toggle('is-visible');
       });
 
+      function parseCsvRow(line, sep) {
+        var out = [];
+        var cur = '';
+        var inQ = false;
+        for (var i = 0; i < line.length; i++) {
+          var ch = line[i];
+          if (ch === '"') {
+            if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+            else inQ = !inQ;
+          } else if (ch === sep && !inQ) {
+            out.push(cur.trim());
+            cur = '';
+          } else {
+            cur += ch;
+          }
+        }
+        out.push(cur.trim());
+        return out;
+      }
+
       document.getElementById('btn-run-import').addEventListener('click', function () {
+        var ex = extraDict[state.lang] || extraDict.en;
         var raw = document.getElementById('kb-import-text').value.trim();
-        if (!raw) return;
+        if (!raw) { showStatus(ex.impErr); return; }
         var parsed = [];
         raw.split(/\r?\n/).forEach(function (line) {
-          var parts = line.split(';');
-          if (parts.length < 2 || parts[0].toLowerCase() === 'column') return;
-          var col = COLS.indexOf(parts[0].trim().toLowerCase()) !== -1 ? parts[0].trim().toLowerCase() : 'todo';
-          var title = (parts[1] || '').trim();
-          var owner = (parts[2] || '').trim();
+          if (!line.trim()) return;
+          var sep = line.indexOf(';') !== -1 ? ';' : ',';
+          var parts = parseCsvRow(line, sep);
+          if (parts.length < 2) return;
+          var first = parts[0].toLowerCase();
+          if (first === 'column' || first === 'spalte' || first === 'columna' || first === 'coluna' || first === 'stulpelis') return;
+          var col = COLS.indexOf(first) !== -1 ? first : 'todo';
+          var title = (parts[1] || '').trim().slice(0, 140);
+          var owner = (parts[2] || '').trim().slice(0, 40);
           var color = COLORS.indexOf((parts[3] || '').trim().toLowerCase()) !== -1 ? parts[3].trim().toLowerCase() : 'navy';
           if (title) parsed.push({ id: state.nextId++, col: col, title: title, owner: owner, color: color });
         });
         if (parsed.length > 0) {
           state.cards = parsed;
+          state.touched = true;
+          state.editingId = null;
           renderBoard();
           document.getElementById('kb-import-box').classList.remove('is-visible');
+          showStatus(ex.impOk(parsed.length));
+        } else {
+          showStatus(ex.impErr);
         }
       });
 
@@ -1060,19 +1342,18 @@
       var params = new URLSearchParams(window.location.search);
       var initLang = readRequestedLang();
       var resolvedLang = uiDict[initLang] ? initLang : 'en';
-      applyLang(resolvedLang);
-      if (params.has('lang')) syncLangUrl(resolvedLang);
-
       var bParam = params.get('b');
       if (!bParam || !decodeBoardFromUrl(bParam)) {
-        state.cards = cloneCards(templates.service[state.lang]);
+        state.cards = cloneCards(templates.service[resolvedLang] || templates.service.en);
       }
-      renderBoard();
+      applyLang(resolvedLang);
+      if (params.has('lang')) syncLangUrl(resolvedLang);
       window.addEventListener('hashchange', function () {
         var hl = readRequestedLang();
         if (hl && uiDict[hl]) applyLang(hl);
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

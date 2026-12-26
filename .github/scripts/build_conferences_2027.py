@@ -2306,8 +2306,9 @@ def build_lang_page(lang: str) -> str:
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
   <link rel="stylesheet" href="/assets/conferences-2027.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -2678,7 +2679,8 @@ def build_lang_page(lang: str) -> str:
       applyFilters();
     }})();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>
 """

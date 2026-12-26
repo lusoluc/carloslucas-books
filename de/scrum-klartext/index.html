@@ -30,8 +30,9 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
-  <link rel="stylesheet" href="/assets/klartext-hub.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/klartext-hub.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
 
   <script type="application/ld+json">[
   {
@@ -133,6 +134,10 @@
   <main id="main-content">
     <div class="container">
       <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/de/">Das Buch</a> / <a href="/de/scrum-news/">News</a> / <span>Scrum im Klartext</span>
+        </nav>
+
         <header class="article-header">
           <span class="eyebrow">Scrum außerhalb der IT · Klartext-Übersetzer</span>
           <h1>Scrum im Klartext: Ohne Software-Jargon auf den Punkt gebracht</h1>
@@ -143,7 +148,11 @@
         </header>
 
         <nav class="klartext-index-box" aria-label="Filter, Ansicht und A bis Z Sprungleiste">
-          <div class="klartext-index-label">Kategorie filtern oder alles aufklappen</div>
+                    <div class="klartext-search-row">
+            <input type="search" id="klartext-search" class="klartext-search-input" aria-label="Alle 20 Scrum-Begriffe, Beispiele oder Fallen durchsuchen" placeholder="Begriff, Beispiel oder Falle suchen (z. B. Daily, WIP, Blocker, Backlog)...">
+            <span class="klartext-search-count" id="klartext-search-count" data-fmt="{n} / 20 Begriffe">20 / 20 Begriffe</span>
+          </div>
+<div class="klartext-index-label">Kategorie filtern oder alles aufklappen</div>
           <div class="filter-toolbar">
             <div class="cat-filter-row" role="group" aria-label="Begriffe nach Kategorie filtern">
               <button type="button" class="cat-filter-btn" data-filter="all" aria-pressed="true">Alle (20)</button>
@@ -185,6 +194,10 @@
             <a href="#sprint-ziel" class="az-chip" title="Ziel / Sprint-Ziel">Z</a>
           </div>
         </nav>
+        <div class="klartext-search-empty" id="klartext-search-empty" role="status" aria-live="polite">
+          <span>Kein Scrum-Begriff passt zu deiner Suche.</span>
+          <button type="button" class="cat-filter-btn" id="klartext-search-reset">Suche zurücksetzen</button>
+        </div>
 
         <figure class="sketch-figure" id="hub-sketch">
           <div class="sketch-head">
@@ -1022,7 +1035,7 @@
         </details>
 
         <!-- 10 BEREICHE (HUB -> SPOKES) -->
-        <details class="spokes-section hub-section-fold" id="bereiche">
+        <details class="spokes-section hub-section-fold" id="bereiche" open>
           <summary class="hub-section-summary">
             <div class="hub-section-summary-main">
               <span class="eyebrow">Scrum in der Praxis · 10 Nicht-IT-Bereiche</span>
@@ -1074,7 +1087,10 @@
               <span class="spoke-status is-live">Jetzt lesen</span>
             </li>
           </ol>
+          </div>
+        </details>
 
+        <div class="book-closing">
           <div class="index-card">
             <div class="index-card-pin" aria-hidden="true"></div>
             <div class="index-card-inner">
@@ -1093,12 +1109,11 @@
               </div>
             </div>
           </div>
-          </div>
-        </details>
+        </div>
 
         <nav class="article-footer-nav" aria-label="Weiterführende Bereiche">
           <a href="/de/">&larr; Zum Buch <em>The Number on the Wall</em></a>
-          <a href="/scrum-tools/#lang=de">Alle 9 kostenlosen Scrum-Tools &rarr;</a>
+          <a href="/scrum-tools/#lang=de">Alle 11 kostenlosen Scrum-Tools &rarr;</a>
           <a href="/de/scrum-news/">Alle News &amp; Praxisleitfäden &rarr;</a>
         </nav>
       </article>
@@ -1197,6 +1212,7 @@
           return;
         }
         if (el.classList.contains('term-accordion')) {
+          if (searchInput && searchInput.value) { searchInput.value = ''; detailsList.forEach(function (d) { d.classList.remove('is-search-hidden'); }); if (searchEmpty) searchEmpty.classList.remove('is-visible'); }
           applyFilter('all');
           var parentFold = el.closest ? el.closest('.hub-section-fold') : null;
           if (parentFold) parentFold.setAttribute('open', '');
@@ -1227,6 +1243,7 @@
       }
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>

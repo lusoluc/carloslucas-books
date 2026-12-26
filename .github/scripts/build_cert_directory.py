@@ -14,14 +14,14 @@ from __future__ import annotations
 import json
 import re
 import sys
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://carloslucas.de"
 DATA_PATH = ROOT / "data" / "cert-providers.json"
-CSS_VER = "20261217c"
+CSS_VER = "20261225b"
 PUBLISH_DATE = "2026-12-17"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -77,7 +77,10 @@ def tel_href(phone: str) -> str:
 
 
 def host_from_url(url: str) -> str:
-    return urlparse(url).netloc.lower().lstrip("www.") or url
+    netloc = urlparse(url).netloc.lower()
+    if netloc.startswith("www."):
+        netloc = netloc[4:]
+    return netloc or url
 
 
 def country_names_map(lang: str) -> dict[str, str]:
@@ -143,6 +146,10 @@ def build_ui_config_json(lang: str) -> str:
             "criterion": u["criterion"],
             "remove": u["remove"],
             "shareAria": u["share_aria"],
+            "shareLabel": u["share_label"],
+            "shareCompareBtn": u["share_compare_btn"],
+            "copySummary": u["copy_summary"],
+            "summaryCopied": u["summary_copied"],
             "shareEmail": u["share_email"],
             "shareLink": u["share_link"],
             "shareCopied": u["share_copied"],
@@ -161,6 +168,7 @@ def render_head(
     og_type: str = "website",
 ) -> str:
     nl = NAV_LABELS[lang]
+    clean_desc = unescape(meta_desc)
     hreflangs = "\n".join(
         f'  <link rel="alternate" hreflang="{lc}" href="{escape(alt_urls[lc])}">'
         for lc in LANGS
@@ -172,7 +180,7 @@ def render_head(
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
-  <meta name="description" content="{escape(meta_desc)}">
+  <meta name="description" content="{escape(clean_desc)}">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="{PUBLISH_DATE}">
   <link rel="canonical" href="{escape(canonical)}">
@@ -183,7 +191,7 @@ def render_head(
   <meta property="og:locale" content="{nl['og_locale']}">
   <meta property="og:url" content="{escape(canonical)}">
   <meta property="og:title" content="{title}">
-  <meta property="og:description" content="{escape(meta_desc)}">
+  <meta property="og:description" content="{escape(clean_desc)}">
   <meta property="og:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -191,7 +199,7 @@ def render_head(
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
-  <meta name="twitter:description" content="{escape(meta_desc)}">
+  <meta name="twitter:description" content="{escape(clean_desc)}">
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -235,6 +243,38 @@ def render_header(lang: str, alt_paths: dict[str, str]) -> str:
       </div>
     </div>
   </header>"""
+
+
+def render_newcomer_callout(lang: str) -> str:
+    u = UI[lang]
+    nl = NAV_LABELS[lang]
+    return f"""        <div class="cd-newcomer-box">
+          <div class="cd-newcomer-copy">
+            <strong>{escape(u['newcomer_title'])}</strong>
+            <p>{escape(u['newcomer_body'])}</p>
+          </div>
+          <div class="cd-newcomer-actions">
+            <a href="{nl['plain_href']}" class="cd-btn-secondary">{escape(u['newcomer_glossary_cta'])}</a>
+            <a href="{u['quiz_href']}" class="cd-btn-primary">{escape(u['newcomer_quiz_cta'])}</a>
+          </div>
+        </div>"""
+
+
+def render_book_closing(lang: str) -> str:
+    u = UI[lang]
+    nl = NAV_LABELS[lang]
+    return f"""        <aside class="index-card book-closing" aria-labelledby="cd-book-closing-h2">
+          <div class="index-card-pin" aria-hidden="true"></div>
+          <span class="eyebrow">{escape(u['book_eyebrow'])}</span>
+          <h2 id="cd-book-closing-h2">{escape(u['book_heading'])}</h2>
+          <p>{escape(u['book_body'])}</p>
+          <div class="closing-buy-row">
+            <a href="/go/paperback?src=certs&amp;lang={lang}" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">{escape(u['book_paperback'])}</a>
+            <a href="/go/kindle?src=certs&amp;lang={lang}" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">{escape(u['book_kindle'])}</a>
+            <a href="/sample/" class="closing-buy-btn is-ghost">{escape(u['book_sample'])}</a>
+            <a href="{nl['cta_href']}" class="closing-buy-btn is-ghost">{escape(u['book_cheatsheet'])}</a>
+          </div>
+        </aside>"""
 
 
 def render_footer(lang: str, alt_paths: dict[str, str]) -> str:
@@ -284,6 +324,7 @@ def render_dock_and_modal(lang: str) -> str:
       <div class="cd-dock-items" id="cd-dock-items"></div>
       <div class="cd-dock-actions">
         <button type="button" class="cd-dock-btn" id="cd-dock-open" disabled>{escape(u['compare_now'])}</button>
+        <button type="button" class="cd-dock-btn is-share" id="cd-dock-share" disabled>{escape(u['share_compare_btn'])}</button>
         <button type="button" class="cd-dock-btn is-ghost" id="cd-dock-clear">{escape(u['compare_clear'])}</button>
       </div>
     </div>
@@ -531,7 +572,7 @@ def build_hub_page(lang: str, providers: list[dict]) -> Path:
           <h1>{u['hub_h1']}</h1>
           <p class="cd-lead">{escape(u['hub_lead'])}</p>
           <div class="cd-meta-row">
-            <span class="article-meta">Carlos Lucas &middot; {escape(nl['date_label'])} &middot; {total_n}</span>
+            <span class="article-meta">Carlos Lucas &middot; {escape(nl['date_label'])} &middot; {escape(u['meta_providers_tpl'].format(n=total_n))}</span>
           </div>
         </header>
 
@@ -558,6 +599,8 @@ def build_hub_page(lang: str, providers: list[dict]) -> Path:
               <span class="cd-stat-sub">{u['stat_funded_sub']}</span>
             </button>
           </div>
+
+{render_newcomer_callout(lang)}
 
           <section class="cd-section" aria-labelledby="cd-countries-h2">
             <div class="cd-section-head">
@@ -675,6 +718,8 @@ def build_hub_page(lang: str, providers: list[dict]) -> Path:
           </section>
         </div>
 
+{render_book_closing(lang)}
+
         <aside class="cd-fineprint">
           <p>{escape(u['disclaimer'])}</p>
         </aside>
@@ -740,7 +785,7 @@ def build_country_page(lang: str, country: dict, providers: list[dict]) -> Path:
             "@type": "CollectionPage",
             "@id": f"{canonical}#country-guide",
             "name": title.replace("&amp;", "&"),
-            "description": meta_desc,
+            "description": unescape(meta_desc),
             "url": canonical,
             "inLanguage": nl["jsonld_lang"],
             "dateModified": PUBLISH_DATE,
@@ -792,7 +837,7 @@ def build_country_page(lang: str, country: dict, providers: list[dict]) -> Path:
           </div>
           <p class="cd-lead">{escape(country['intro'][lang])}</p>
           <div class="cd-meta-row">
-            <span class="article-meta">Carlos Lucas &middot; {escape(nl['date_label'])} &middot; {len(local_providers)} + {len(global_providers)}</span>
+            <span class="article-meta">Carlos Lucas &middot; {escape(nl['date_label'])} &middot; {escape(u['meta_country_tpl'].format(**{'local': len(local_providers), 'global': len(global_providers)}))}</span>
           </div>
         </header>
 
@@ -801,6 +846,8 @@ def build_country_page(lang: str, country: dict, providers: list[dict]) -> Path:
             <h2>{country['funding_title'][lang]}</h2>
             <p>{escape(country['tip'][lang])}</p>
           </div>
+
+{render_newcomer_callout(lang)}
 
           <div class="cd-status-actions">
             <a href="{hub_path}" class="cd-btn-secondary">{u['country_back']}</a>
@@ -834,6 +881,8 @@ def build_country_page(lang: str, country: dict, providers: list[dict]) -> Path:
             </div>
           </section>
         </div>
+
+{render_book_closing(lang)}
 
         <aside class="cd-fineprint">
           <p>{escape(u['disclaimer'])}</p>
@@ -1044,6 +1093,8 @@ def build_flagship_profile_page(lang: str, p: dict, all_providers: list[dict]) -
           </div>
         </section>
 
+{render_newcomer_callout(lang)}
+
         <section class="cd-section" aria-labelledby="cd-certs-h2">
           <div class="cd-section-head">
             <h2 id="cd-certs-h2">{u['col_certs']}</h2>
@@ -1097,6 +1148,8 @@ def build_flagship_profile_page(lang: str, p: dict, all_providers: list[dict]) -
             {peer_chips}
           </div>
         </section>
+
+{render_book_closing(lang)}
 
         <aside class="cd-fineprint">
           <p>{escape(u['disclaimer'])}</p>

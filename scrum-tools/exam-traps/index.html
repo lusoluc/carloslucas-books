@@ -15,9 +15,14 @@
   <meta property="og:description" content="Test your Scrum instincts on 50 scenario questions without software jargon. Free, multilingual, zero cookies.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scrum Exam Traps Quiz (50 Scenarios) | Carlos Lucas">
+  <meta name="twitter:description" content="Test your Scrum instincts on 50 scenario questions without software jargon. Free, multilingual, zero cookies.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -313,10 +318,19 @@
               <button type="button" class="quiz-btn is-navy" id="ui-restart">New Shuffled Run</button>
             </div>
             <div class="quiz-share-row" id="quiz-share-row">
-              <span class="quiz-share-label" id="ui-share-label">Share your score:</span>
-              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcarloslucas.de%2Fscrum-tools%2Fexam-traps%2F" id="ui-share-linkedin" class="quiz-btn" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
+              <span class="quiz-share-label" id="ui-share-label">Challenge a colleague &amp; share your score:</span>
+              <button type="button" class="quiz-btn is-primary hidden" id="ui-share-native">Share...</button>
               <a href="https://wa.me/" id="ui-share-whatsapp" class="quiz-btn" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcarloslucas.de%2Fscrum-tools%2Fexam-traps%2F" id="ui-share-linkedin" class="quiz-btn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://x.com/intent/tweet" id="ui-share-x" class="quiz-btn" target="_blank" rel="noopener noreferrer">X</a>
+              <a href="mailto:" id="ui-share-email" class="quiz-btn">Email</a>
               <button type="button" class="quiz-btn" id="ui-share-copy">Copy score &amp; link</button>
+            </div>
+            <div class="quiz-share-row" id="quiz-learn-row">
+              <span class="quiz-share-label" id="ui-learn-label">Review weak spots:</span>
+              <a href="/scrum-plain-english/" id="ui-learn-gloss" class="quiz-btn">Scrum in Plain English</a>
+              <a href="/scrum-news/scrum-exam-traps-for-non-it-teams/" id="ui-learn-guide" class="quiz-btn">Exam Traps Guide</a>
+              <a href="/scrum-certifications/" id="ui-learn-certs" class="quiz-btn">Compare 177 Cert Providers</a>
             </div>
             <div class="quiz-book-cta" id="quiz-book-cta">
               <h3 id="quiz-cta-title">Take the Cheat Sheet &amp; the Story to Monday Morning</h3>
@@ -1221,7 +1235,42 @@
         idx: 0,
         score: 0,
         missed: [],
-        answered: false
+        answered: false,
+        optOrder: [],
+        selectedOrigIdx: null
+      };
+
+      var extraLang = {
+        en: {
+          shareNative: 'Share...', shareEmail: 'Email',
+          learnLbl: 'Review weak spots:', gloss: 'Scrum in Plain English', glossHref: '/scrum-plain-english/',
+          guide: 'Exam Traps Guide', guideHref: '/scrum-news/scrum-exam-traps-for-non-it-teams/',
+          certs: 'Compare 177 Cert Providers'
+        },
+        de: {
+          shareNative: 'Teilen...', shareEmail: 'E-Mail',
+          learnLbl: 'Lücken gezielt schließen:', gloss: 'Scrum im Klartext', glossHref: '/de/scrum-klartext/',
+          guide: 'Prüfungsfallen-Leitfaden', guideHref: '/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/',
+          certs: '177 Zertifikats-Anbieter'
+        },
+        es: {
+          shareNative: 'Compartir...', shareEmail: 'Correo',
+          learnLbl: 'Repasar puntos débiles:', gloss: 'Scrum en claro', glossHref: '/es/scrum-claro/',
+          guide: 'Guía de trampas Scrum', guideHref: '/es/scrum-news/trampas-examen-scrum-equipos-no-ti/',
+          certs: 'Comparar 177 proveedores'
+        },
+        pt: {
+          shareNative: 'Partilhar...', shareEmail: 'E-mail',
+          learnLbl: 'Rever pontos fracos:', gloss: 'Scrum em claro', glossHref: '/pt/scrum-claro/',
+          guide: 'Guia de armadilhas Scrum', guideHref: '/pt/scrum-news/armadilhas-exame-scrum-equipas-fora-ti/',
+          certs: 'Comparar 177 entidades'
+        },
+        lt: {
+          shareNative: 'Dalintis...', shareEmail: 'El. paštas',
+          learnLbl: 'Pasikartoti silpnas vietas:', gloss: 'Scrum paprastai', glossHref: '/lt/scrum-paprastai/',
+          guide: 'Egzamino spąstų gidas', guideHref: '/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/',
+          certs: 'Palyginti 177 teikėjus'
+        }
       };
 
       function shuffle(arr) {
@@ -1251,72 +1300,93 @@
         state.score = 0;
         state.missed = [];
         state.answered = false;
+        state.optOrder = [];
+        state.selectedOrigIdx = null;
         document.getElementById('quiz-play-view').classList.remove('hidden');
         document.getElementById('quiz-summary-view').classList.add('hidden');
         renderQuestion();
       }
 
-      function renderQuestion() {
+      function paintFeedback(item, localized) {
+        var t = uiDict[state.lang];
+        var fb = document.getElementById('ui-feedback');
+        var isRight = state.selectedOrigIdx === localized.a;
+        document.getElementById('ui-verdict').textContent = isRight ? t.correct : t.wrong;
+        fb.classList.toggle('is-wrong-box', !isRight);
+        document.getElementById('ui-exp').textContent = localized.exp;
+        document.getElementById('ui-why-label').textContent = t.whyLabel;
+        document.getElementById('ui-why').textContent = localized.why;
+        document.getElementById('ui-next-btn').textContent =
+          state.idx + 1 < state.queue.length ? t.next : t.finish;
+        fb.classList.remove('hidden');
+      }
+
+      function renderQuestion(preserveState) {
         var t = uiDict[state.lang];
         var item = state.queue[state.idx];
         var localized = item[state.lang] || item.en;
 
         document.getElementById('ui-progress').textContent = t.qOf(state.idx + 1, state.queue.length);
         document.getElementById('ui-score-live').textContent = t.scoreLive(state.score);
-        document.getElementById('ui-bar').style.width = Math.round(((state.idx) / state.queue.length) * 100) + '%';
+        var doneSteps = state.answered ? (state.idx + 1) : state.idx;
+        document.getElementById('ui-bar').style.width = Math.round((doneSteps / state.queue.length) * 100) + '%';
         document.getElementById('ui-question').textContent = localized.q;
 
         var fb = document.getElementById('ui-feedback');
-        fb.classList.add('hidden');
-        fb.classList.remove('is-wrong-box');
-        state.answered = false;
+        if (!preserveState) {
+          fb.classList.add('hidden');
+          fb.classList.remove('is-wrong-box');
+          state.answered = false;
+          state.selectedOrigIdx = null;
+          state.optOrder = shuffle(localized.opts.map(function (_, i) { return i; }));
+        }
 
         var optWrap = document.getElementById('ui-options');
         optWrap.innerHTML = '';
 
-        var indexedOpts = localized.opts.map(function (txt, originalIdx) {
-          return { txt: txt, isCorrect: originalIdx === localized.a };
-        });
-        var shuffledOpts = shuffle(indexedOpts);
-
-        shuffledOpts.forEach(function (opt) {
+        state.optOrder.forEach(function (origIdx) {
           var btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'opt-btn';
-          btn.textContent = opt.txt;
+          btn.textContent = localized.opts[origIdx];
+          if (state.answered) {
+            btn.disabled = true;
+            if (origIdx === localized.a) btn.classList.add('is-correct');
+            if (origIdx === state.selectedOrigIdx && origIdx !== localized.a) btn.classList.add('is-wrong');
+          }
           btn.addEventListener('click', function () {
             if (state.answered) return;
             state.answered = true;
+            state.selectedOrigIdx = origIdx;
+            var curLoc = item[state.lang] || item.en;
             var allBtns = optWrap.querySelectorAll('.opt-btn');
             allBtns.forEach(function (b, bIdx) {
               b.disabled = true;
-              if (shuffledOpts[bIdx].isCorrect) {
+              if (state.optOrder[bIdx] === curLoc.a) {
                 b.classList.add('is-correct');
               }
             });
-            if (opt.isCorrect) {
+            if (origIdx === curLoc.a) {
               state.score += 1;
-              document.getElementById('ui-verdict').textContent = t.correct;
-              fb.classList.remove('is-wrong-box');
             } else {
               btn.classList.add('is-wrong');
               state.missed.push(item);
-              document.getElementById('ui-verdict').textContent = t.wrong;
-              fb.classList.add('is-wrong-box');
             }
-            document.getElementById('ui-score-live').textContent = t.scoreLive(state.score);
-            document.getElementById('ui-exp').textContent = localized.exp;
-            document.getElementById('ui-why-label').textContent = t.whyLabel;
-            document.getElementById('ui-why').textContent = localized.why;
-            document.getElementById('ui-next-btn').textContent =
-              state.idx + 1 < state.queue.length ? t.next : t.finish;
-            fb.classList.remove('hidden');
+            document.getElementById('ui-score-live').textContent = uiDict[state.lang].scoreLive(state.score);
+            document.getElementById('ui-bar').style.width = Math.round(((state.idx + 1) / state.queue.length) * 100) + '%';
+            paintFeedback(item, curLoc);
           });
           optWrap.appendChild(btn);
         });
+
+        if (preserveState && state.answered) {
+          paintFeedback(item, localized);
+        }
       }
 
       var lastSharePayload = '';
+      var lastShareMsg = '';
+      var lastShareUrl = '';
       var copyTimer = null;
 
       function fallbackCopy(text, done) {
@@ -1353,10 +1423,16 @@
 
         var shareUrl = 'https://carloslucas.de' + toolHref('/scrum-tools/exam-traps/', state.lang);
         var shareMsg = t.shareText(state.score, total);
+        lastShareUrl = shareUrl;
+        lastShareMsg = shareMsg;
         lastSharePayload = shareMsg + ' ' + shareUrl;
         document.getElementById('ui-share-linkedin').setAttribute('href', 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl));
         document.getElementById('ui-share-whatsapp').setAttribute('href', 'https://wa.me/?text=' + encodeURIComponent(lastSharePayload));
+        document.getElementById('ui-share-x').setAttribute('href', 'https://x.com/intent/tweet?text=' + encodeURIComponent(shareMsg) + '&url=' + encodeURIComponent(shareUrl));
+        document.getElementById('ui-share-email').setAttribute('href', 'mailto:?subject=' + encodeURIComponent(t.title) + '&body=' + encodeURIComponent(lastSharePayload));
         document.getElementById('ui-share-copy').textContent = t.shareCopy;
+        var natBtn = document.getElementById('ui-share-native');
+        if (natBtn) natBtn.classList.toggle('hidden', typeof navigator.share !== 'function');
       }
 
       function toolHref(path, lang) {
@@ -1379,6 +1455,7 @@
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
+        var ex = extraLang[state.lang] || extraLang.en;
         document.documentElement.lang = t.htmlLang;
 
         document.querySelectorAll('.lang-pill').forEach(function (b) {
@@ -1420,9 +1497,19 @@
         document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
         document.getElementById('ui-share-label').textContent = t.shareLabel;
+        document.getElementById('ui-share-native').textContent = ex.shareNative;
         document.getElementById('ui-share-linkedin').textContent = t.shareLinkedin;
         document.getElementById('ui-share-whatsapp').textContent = t.shareWhatsapp;
+        document.getElementById('ui-share-email').textContent = ex.shareEmail;
         document.getElementById('ui-share-copy').textContent = t.shareCopy;
+
+        document.getElementById('ui-learn-label').textContent = ex.learnLbl;
+        document.getElementById('ui-learn-gloss').textContent = ex.gloss;
+        document.getElementById('ui-learn-gloss').setAttribute('href', ex.glossHref);
+        document.getElementById('ui-learn-guide').textContent = ex.guide;
+        document.getElementById('ui-learn-guide').setAttribute('href', ex.guideHref);
+        document.getElementById('ui-learn-certs').textContent = ex.certs;
+        if (certsMap[state.lang]) document.getElementById('ui-learn-certs').setAttribute('href', certsMap[state.lang][0]);
 
         document.getElementById('quiz-cta-title').textContent = t.quizCtaTitle;
         document.getElementById('quiz-cta-body').innerHTML = t.quizCtaBody;
@@ -1438,10 +1525,20 @@
           if (!document.getElementById('quiz-summary-view').classList.contains('hidden')) {
             showSummary();
           } else {
-            renderQuestion();
+            renderQuestion(true);
           }
         }
       }
+
+      document.getElementById('ui-share-native').addEventListener('click', function () {
+        if (typeof navigator.share === 'function') {
+          navigator.share({
+            title: uiDict[state.lang].title,
+            text: lastShareMsg,
+            url: lastShareUrl
+          }).catch(function () {});
+        }
+      });
 
       document.getElementById('ui-share-copy').addEventListener('click', function () {
         var btn = this;
@@ -1511,5 +1608,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

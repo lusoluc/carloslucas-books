@@ -278,9 +278,68 @@ ARTICLES = {
 }
 
 
+META_DESC = {
+    "en": "Compare 177 Scrum certification bodies and academies across 17 countries: free tracks, state vouchers (AZAV, FUNDAE, Skillnet), renewal traps, and 4-year costs.",
+    "de": "177 Scrum-Zertifizierungsstellen und Trainingshäuser in 17 Ländern im Vergleich: Gratis-Einstieg, Bildungsgutschein (AZAV), Folgekosten und Bewertungen.",
+    "es": "Compara 177 entidades y academias de certificación Scrum en 17 países: vías gratuitas, ayudas FUNDAE, costes de renovación a 4 años y perfiles de reseñas.",
+    "pt": "Compara 177 entidades e centros de certificação Scrum em 17 países: vias gratuitas, Cheque-Formação, custos de renovação a 4 anos e perfis de avaliações.",
+    "lt": "177 Scrum sertifikatų teikėjų palyginimas 17 šalių: nemokami keliai, Kursuok 500 € parama, 4 metų pratęsimo kainos ir atsiliepimų profiliai.",
+}
+
+BOOK_CLOSING = {
+    "en": {
+        "h3": "Understand Scrum Beyond IT Before Paying for a Course",
+        "p": "Before spending €1,400 on a weekend certificate, see how Scrum actually works in an ordinary Hamburg spare-parts team in <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767).",
+        "pb": "Paperback on Amazon ($12.99)",
+        "kd": "Kindle ($8.99) &middot; Free with KU",
+        "sample": "Read Chapter 1 Free",
+        "book_cta": "Explore The Number on the Wall",
+        "sheet_cta": "Free One-Page Cheat Sheet",
+    },
+    "de": {
+        "h3": "Scrum außerhalb der IT verstehen, bevor du 1.400 Euro für ein Seminar zahlst",
+        "p": "In <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) erlebt ein Hamburger Ersatzteil-Team im Alltag, wie Scrum wirklich wirkt, statt nur Prüfungsbegriffe auswendig zu lernen.",
+        "pb": "Taschenbuch auf Amazon (EN)",
+        "kd": "Kindle &amp; Kindle Unlimited",
+        "sample": "Kapitel 1 gratis lesen (EN)",
+        "book_cta": "Mehr über The Number on the Wall",
+        "sheet_cta": "Kostenloses 1-Seiten Cheat Sheet",
+    },
+    "es": {
+        "h3": "Entiende Scrum fuera de TI antes de pagar un curso caro",
+        "p": "En <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), un equipo real de recambios en Hamburgo descubre qué cambia al sustituir informes verdes por hechos en la pared.",
+        "pb": "Tapa blanda en Amazon (EN)",
+        "kd": "Kindle y Kindle Unlimited",
+        "sample": "Leer Capítulo 1 gratis (EN)",
+        "book_cta": "Explorar The Number on the Wall",
+        "sheet_cta": "Hoja resumen gratis",
+    },
+    "pt": {
+        "h3": "Compreende o Scrum fora das TI antes de pagares um curso caro",
+        "p": "Em <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767), uma equipa real de peças em Hamburgo descobre o que muda quando os relatórios verdes dão lugar a números reais na parede.",
+        "pb": "Capa mole na Amazon (EN)",
+        "kd": "Kindle e Kindle Unlimited",
+        "sample": "Ler Capítulo 1 grátis (EN)",
+        "book_cta": "Explorar The Number on the Wall",
+        "sheet_cta": "Folha resumo grátis",
+    },
+    "lt": {
+        "h3": "Supraskite Scrum už IT ribų prieš mokėdami už brangius kursus",
+        "p": "Knygoje <em>The Number on the Wall: A Business Novel About Scrum Beyond IT</em> (ISBN 9798146680767) Hamburgo atsarginių dalių komanda atranda, kas pasikeičia, kai gražias skaidres pakeičia tikri skaičiai ant sienos.",
+        "pb": "Popierinė knyga Amazon (EN)",
+        "kd": "Kindle ir Kindle Unlimited",
+        "sample": "Skaityti 1 skyrių nemokamai (EN)",
+        "book_cta": "Apie knygą The Number on the Wall",
+        "sheet_cta": "Nemokama 1 psl. atmintinė",
+    },
+}
+
+
 def build_article(lang: str) -> Path:
     a = ARTICLES[lang]
     nl = NAV_LABELS[lang]
+    bc = BOOK_CLOSING[lang]
+    meta_desc = META_DESC[lang]
     hub_path = HUB_PATHS[lang]
     rel = ARTICLE_SLUGS[lang]
     canonical = DOMAIN + rel
@@ -319,7 +378,7 @@ def build_article(lang: str) -> Path:
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": a["h1"],
-            "description": a["lead"],
+            "description": meta_desc,
             "datePublished": PUBLISH_DATE,
             "dateModified": PUBLISH_DATE,
             "inLanguage": nl["jsonld_lang"],
@@ -327,6 +386,12 @@ def build_article(lang: str) -> Path:
             "publisher": {"@type": "Person", "name": "Carlos Lucas", "url": DOMAIN + nl["home_href"]},
             "mainEntityOfPage": canonical,
             "image": f"{DOMAIN}/assets/og-the-number-on-the-wall.jpg",
+            "about": {
+                "@type": "Book",
+                "@id": f"{DOMAIN}/#book",
+                "name": "The Number on the Wall: A Business Novel About Scrum Beyond IT",
+                "isbn": "9798146680767",
+            },
         },
         {
             "@context": "https://schema.org",
@@ -345,7 +410,7 @@ def build_article(lang: str) -> Path:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{a['title']}</title>
-  <meta name="description" content="{escape(a['lead'])}">
+  <meta name="description" content="{escape(meta_desc)}">
   <meta name="author" content="Carlos Lucas">
   <meta name="date" content="{PUBLISH_DATE}">
   <link rel="canonical" href="{canonical}">
@@ -356,7 +421,7 @@ def build_article(lang: str) -> Path:
   <meta property="og:locale" content="{nl['og_locale']}">
   <meta property="og:url" content="{canonical}">
   <meta property="og:title" content="{escape(a['h1'])}">
-  <meta property="og:description" content="{escape(a['lead'])}">
+  <meta property="og:description" content="{escape(meta_desc)}">
   <meta property="og:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -364,12 +429,13 @@ def build_article(lang: str) -> Path:
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{escape(a['h1'])}">
-  <meta name="twitter:description" content="{escape(a['lead'])}">
+  <meta name="twitter:description" content="{escape(meta_desc)}">
   <meta name="twitter:image" content="{DOMAIN}/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
-  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/methods-series.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
 
   <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -449,6 +515,25 @@ def build_article(lang: str) -> Path:
           {country_chips}
         </div>
 
+        <div class="book-closing">
+          <div class="index-card">
+            <div class="index-card-pin" aria-hidden="true"></div>
+            <div class="index-card-inner">
+              <h3>{escape(bc['h3'])}</h3>
+              <p>{bc['p']}</p>
+              <div class="closing-buy-row">
+                <a href="/go/paperback?src=article&amp;lang={lang}" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">{bc['pb']}</a>
+                <a href="/go/kindle?src=article&amp;lang={lang}" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">{bc['kd']}</a>
+                <a href="/sample/" class="closing-buy-btn is-ghost">{bc['sample']}</a>
+              </div>
+              <div class="cta-row">
+                <a href="{nl['home_href']}" class="cta-btn-primary">{escape(bc['book_cta'])}</a>
+                <a href="{nl['cta_href']}" class="cta-btn-secondary">{escape(bc['sheet_cta'])}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <nav class="article-footer-nav" aria-label="Article navigation">
           <a href="{nl['news_href']}">&larr; {escape(nl['nav_news'])}</a>
           <a href="{hub_path}">{escape(nl['nav_certs'])} &rarr;</a>
@@ -487,7 +572,8 @@ def build_article(lang: str) -> Path:
   <script type="application/json" id="cd-article-chart-data">{json.dumps(a['chart'], ensure_ascii=False)}</script>
   <script src="/assets/canvas-core.js?v=20261217b" defer></script>
   <script src="/assets/cert-article-chart.js?v=20261217b" defer></script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>"""
 

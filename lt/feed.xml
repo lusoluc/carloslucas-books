@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Scrum už IT ribų – Naujienos ir praktiniai gidai | Carlos Lucas</title>
+    <link>https://carloslucas.de/lt/scrum-news/</link>
+    <description>Praktiniai vadovai, aiškūs paaiškinimai be žargono ir nemokami įrankiai verslo komandoms, taikančioms Scrum už programavimo ribų.</description>
+    <language>lt</language>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="https://carloslucas.de/lt/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Metodų sprendimų matrica ne IT komandoms (su DI veiksniu): pasirink per 10 minučių</title>
+      <link>https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/metodu-sprendimu-matrica-verslo-komandoms-di/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <category>7 dalis iš 7 · Didysis finalas ir sprendimų matrica</category>
+      <description>7 dalių serijos finalas: palygink Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile ir skalavimo sistemas vienoje spausdinamoje matricoje su interaktyviu 5 klausimų įrankiu.</description>
+    </item>
+    <item>
+      <title>Skalavimo sistemos vs. Scrum: SAFe, LeSS, Nexus ir Scrum@Scale ne IT skyriams</title>
+      <link>https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/skalavimas-safe-less-nexus-scrum-verslo-komandoms/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <category>6 dalis iš 7 · Kelių skyrių skalavimas</category>
+      <description>6 dalis iš 7 ne IT metodų serijoje: palygink SAFe 6.0, LeSS, Nexus ir Scrum@Scale pagal State of Agile duomenis, komandų simuliatorių ir DI analizę.</description>
+    </item>
+    <item>
+      <title>PRINCE2 Agile vs. Scrum: kaip reguliuojami skyriai išlaiko auditus nesustabdant darbų?</title>
+      <link>https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/prince2-agile-vs-scrum-verslo-komandoms/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <category>5 dalis iš 7 · Valdymas ir lankstumas</category>
+      <description>5 dalis iš 7 ne IT metodų serijoje: kaip PRINCE2 Agile (įskaitant 2 versiją) apgaubia Scrum Stage-Gate etapais, Fix/Flex šešiakampiu, Agilometer ir valdymu pagal išimtis.</description>
+    </item>
+    <item>
+      <title>Shape Up vs. Scrum: kas keičiasi, kai amžinus sąrašus pakeičia 6 savaičių statymai?</title>
+      <link>https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/shape-up-vs-scrum-verslo-komandoms/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <category>4 dalis iš 7 · Radikali alternatyva Backlogui</category>
+      <description>4 dalis iš 7 ne IT metodų serijoje: kaip Basecamp sukurtas Shape Up pakeičia centrinį Backlogą fiksuotais 6 savaičių Appetite ciklais, Hill Chart ir Circuit Breaker stabdžiu.</description>
+    </item>
+    <item>
+      <title>Scrumban vs. Scrum: kai verslo skyriui reikia abiejų metodų vienu metu</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrumban-vs-scrum-verslo-komandoms/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <category>3 dalis iš 7 · Hibridinė analizė</category>
+      <description>3 dalis iš 7 ne IT metodų serijos: kaip Scrumban sujungia Order Point užsakymo tašką, 3 kibirų planavimą ir atskiras juostas planiniams projektams bei kasdieniams gaisrams.</description>
+    </item>
+    <item>
+      <title>177 Scrum sertifikatai ir mokymo centrai pasaulyje: kaip nepermokėti 2 500 €</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrum-sertifikatu-teikeju-palyginimas-pasaulyje/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrum-sertifikatu-teikeju-palyginimas-pasaulyje/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Specialus gidas · Pasaulinis katalogas</category>
+      <description>177 Scrum sertifikatų teikėjų palyginimas 17 šalių: nemokami keliai, Kursuok 500 € parama, 4 metų pratęsimo kainos ir atsiliepimų profiliai.</description>
+    </item>
+    <item>
+      <title>Kanban vs. Scrum: ar verslo skyriui apskritai reikia Sprintų?</title>
+      <link>https://carloslucas.de/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/kanban-vs-scrum-verslo-komandoms/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>2 dalis iš 7 · Tiesioginė dvikova</category>
+      <description>2 dalis iš 7 ne IT metodų serijos: kada laimi Kanban su WIP ribomis, kada būtinas fiksuotas Scrum Sprintas ir kaip DI juodraščiai užkemša abi sistemas be žmogaus filtro.</description>
+    </item>
+    <item>
+      <title>Už ką iš tiesų moka 2026 m. darbo rinka: Scrum, PMP, PRINCE2, Kanban ir SAFe</title>
+      <link>https://carloslucas.de/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/projektu-valdymo-darbo-rinka-sertifikatai-di-2026/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <category>1 dalis iš 7 · Pasaulinė rinkos analizė 2025/2026</category>
+      <description>1 dalis iš 7 dalių serijos apie metodus už IT ribų: Scrum, PMP, PRINCE2, Kanban, SAFe ir IPMA darbo rinkos analizė DACH, JAV, JK ir Indijoje/APAC DI eroje.</description>
+    </item>
+    <item>
+      <title>USB-C dirbtiniam intelektui: kodėl mūsų Scrum įrankiai supranta MCP (ir kurie lieka 100 % lokalūs)</title>
+      <link>https://carloslucas.de/lt/scrum-news/prijungti-di-prie-nemokamu-scrum-irankiu-mcp/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/prijungti-di-prie-nemokamu-scrum-irankiu-mcp/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>DI ir praktiniai įrankiai · Atviras standartas · 2026 m. gruodžio 15 d.</category>
+      <description>Kaip ne IT komandos prijungia Claude, ChatGPT ar Cursor prie mūsų nemokamų Scrum įrankių, 2027 m. konferencijų sąrašo, QR generatoriaus ir XML/YAML tikrintuvų per MCP neaukojant privatumo.</description>
+    </item>
+    <item>
+      <title>Karpykite, šviesinkite ir įgarsinkite vaizdo įrašus naršyklėje (be įkėlimo ir be vandens ženklų)</title>
+      <link>https://carloslucas.de/lt/scrum-news/vaizdo-irasu-redagavimas-narsykleje-lokaliai/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/vaizdo-irasu-redagavimas-narsykleje-lokaliai/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Įrankio gidas · Vaizdas ir Privatumas</category>
+      <description>Apkirpkite Sprint Review įrašus, iškirpkite vidurines pauzes, pašviesinkite tamsią kamerą ar seną VHS vaizdą, pridėkite papildomą garsą ir animuotus titrus 100 % lokaliai.</description>
+    </item>
+    <item>
+      <title>Paverskite neryškius logotipus ir lentos nuotraukas švariais SVG vektoriais naršyklėje (be įkėlimo)</title>
+      <link>https://carloslucas.de/lt/scrum-news/png-jpg-konvertavimas-i-svg-narsykleje-lokaliai/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/png-jpg-konvertavimas-i-svg-narsykleje-lokaliai/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Įrankio gidas · Vektorinė grafika ir Privatumas</category>
+      <description>Konvertuokite PNG, JPG ir WebP įmonės logotipus, piktogramas ar nufotografuotas Scrum lentas į aštrius, redaguojamus SVG vektorius 100 % lokaliai per WebAssembly.</description>
+    </item>
+    <item>
+      <title>Žalias taškas, raudona spūstis: kodėl buvimo kontrolė nuotoliniame darbe neveikia</title>
+      <link>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/nuotolines-komandos-zalias-taskas-raudona-spustis/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Miniserija: Nuotolinis ir hibridinis darbas be mikrovadybos · 1 dalis iš 3</category>
+      <description>1 dalis iš miniserijos apie nuotolinį darbą be mikrovadybos: kodėl žali pokalbių statusai slepia strigimus pirkimuose ir atrankoje bei ką keičia viena lenta.</description>
+    </item>
+    <item>
+      <title>„Ar turi dvi minutes?“: kaip nuotolinės komandos apsaugo dėmesį ir pristato kas savaitę</title>
+      <link>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/nuotolines-komandos-apsaugotas-demesys-savaitiniai-rezultatai/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Miniserija: Nuotolinis ir hibridinis darbas be mikrovadybos · 2 dalis iš 3</category>
+      <description>2 dalis iš miniserijos apie nuotolinį darbą be mikrovadybos: kaip finansų ir rinkodaros skyriai stabdo netikėtus skambučius ir pristato patikrintus savaitės rezultatus.</description>
+    </item>
+    <item>
+      <title>Be penktadienio viktorinų: kaip nuotolinėje komandoje iš tiesų gimsta pasitikėjimas</title>
+      <link>https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/nuotolines-komandos-pasitikejimas-be-penktadienio-viktorinu/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Miniserija: Nuotolinis ir hibridinis darbas be mikrovadybos · 3 dalis iš 3</category>
+      <description>3 dalis iš miniserijos apie nuotolinį darbą be mikrovadybos: kodėl privalomos penktadienio viktorinos vargina ir kaip darbas poromis bei trumpos retrospektyvos kuria tikrą ryšį.</description>
+    </item>
+    <item>
+      <title>Scrum konferencijos 2027 pasaulyje: Paieškos katalogas ir rekomendacijos</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrum-konferencijos-2027-pasaulyje/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrum-konferencijos-2027-pasaulyje/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <category>2027 m. pasaulio kalendorius · Konferencijų katalogas</category>
+      <description>26 tarptautinių 2027 m. Scrum ir Agile konferencijų katalogas Europoje, Šiaurės Amerikoje, Pietų Amerikoje, Azijoje ir Afrikoje su paieška pagal miestą, šalį, laiką ir vietą bei rekomendacijomis.</description>
+    </item>
+    <item>
+      <title>Ar agentinis DI naikina Scrum? Tik tuščią biurokratiją.</title>
+      <link>https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/agentinis-di-scrum-nemire/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Esė · Agentinis DI ir Scrum už IT ribų</category>
+      <description>Su agentiniu DI dviem generalistams pakanka dienų tam, kam anksčiau reikėjo mėnesio. Kodėl galingesnis variklis nepakeičia nei vairo, nei stabdžių.</description>
+    </item>
+    <item>
+      <title>Product Owner dirbtinio intelekto amžiuje: nuo užsakymų rinkėjo iki strateginio filtro</title>
+      <link>https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/di-ir-product-owner-nuo-uzsakymu-rinkejo-iki-filtro/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serija: DI ir Agile rolės · 1 dalis iš 4</category>
+      <description>Kai DI per kelias sekundes sukuria dešimtis idėjų ir tekstų, tikroji Product Owner vertė ne IT komandose pereina nuo užrašymo prie griežto atrinkimo.</description>
+    </item>
+    <item>
+      <title>Scrum Master dirbtinio intelekto amžiuje: nuo taisyklių prižiūrėtojo iki ramybės ir susitelkimo saugotojo</title>
+      <link>https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/di-ir-scrum-master-ramybe-audroje/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serija: DI ir Agile rolės · 2 dalis iš 4</category>
+      <description>Kai DI perima kvietimus, protokolus ir sąrašus, Scrum Master ne IT komandose pagaliau gali saugoti psichologinį saugumą, pasitikėjimą ir ramų susitelkimą.</description>
+    </item>
+    <item>
+      <title>Vykdančioji komanda dirbtinio intelekto amžiuje: nuo mechaninės rutinos iki tikro meistriškumo</title>
+      <link>https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/di-ir-scrum-komanda-nuo-rutinos-iki-meistriskumo/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serija: DI ir Agile rolės · 3 dalis iš 4</category>
+      <description>Kai DI per sekundes pateikia juodraščius, apžvalgas ir šablonus, tikroji ne IT komandos vertė atsiskleidžia per nuovoką, sujungimą ir kokybės atsakomybę.</description>
+    </item>
+    <item>
+      <title>Bendras vaizdas dirbtinio intelekto amžiuje: kodėl Agile rolės pagaliau tampa rimtos</title>
+      <link>https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/di-ir-agile-roles-bendras-darbas-be-triuksmo/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serija: DI ir Agile rolės · 4 dalis iš 4</category>
+      <description>DI nepadaro Agile rolių nereikalingų, jis nuima jų kaukę. Kaip dera prizmė, ramybės erdvė ir profesionali virtuvė, plius 3 realybės klausimai.</description>
+    </item>
+    <item>
+      <title>Penktadienis, 16:40: „XSD Validation Failed“: kaip verslo komandos greitai sutvarko atmestus XML užsakymus</title>
+      <link>https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/xml-xsd-schemos-tikrinimas-verslo-komandoms/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · EDI, sąskaitos ir duomenų kokybė</category>
+      <description>Kodėl tiekėjų portalai ir el. sąskaitos atmeta XML failus dėl XSD klaidų ir kaip Scrum bei verslo komandos per minutę randa ir pataiso tikslią eilutę.</description>
+    </item>
+    <item>
+      <title>PlantUML, Mermaid ir 9 diagramų tipai paprasta kalba</title>
+      <link>https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/plantuml-mermaid-procesu-diagramos/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Procesų ir UML diagramos</category>
+      <description>Kodėl „Visio“ ir „PowerPoint“ schemos subyra po kiekvieno pataisymo, kaip „PlantUML“ ir „Mermaid“ padeda Scrum komandoms bei visų 9 diagramų pavyzdžiai.</description>
+    </item>
+    <item>
+      <title>IT atsiuntė „.yaml“ failą? Kaip verslo komandoms skaityti Swagger ir OpenAPI be programavimo</title>
+      <link>https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/yaml-openapi-swagger-verslo-komandoms/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Sąsajos ir duomenys</category>
+      <description>Kodėl IT siunčia YAML ir OpenAPI failus vietoj „Excel“, ką reiškia GET, POST ir privalomi laukai bei kaip Scrum ir verslo komandos juos perskaito be kodo.</description>
+    </item>
+    <item>
+      <title>38 nebaigti darbai pirmadienio rytą? Kodėl paprasta Kanban lenta lenkia brangias programas</title>
+      <link>https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/pirmadienio-kanban-wip-ribos/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Matomi darbai ir srautas</category>
+      <description>Kaip 4 stulpelių Kanban lenta su spalvų žymomis ir WIP riba padeda Scrum bei verslo komandoms užbaigti pradėtus darbus be brangių įrankių.</description>
+    </item>
+    <item>
+      <title>Kodėl „nemokami“ QR kodai nustoja veikti po 14 dienų (ir kaip sukurti PNG, JPG bei SVG kodus su logotipu)</title>
+      <link>https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/saugus-qr-kodai-png-jpg-svg-be-spastu/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Dirbtuvės ir spauda</category>
+      <description>Išvenk 14 dienų spąstų Scrum dirbtuvių spaudiniuose: kaip veikia statiniai QR kodai, ECC H lygis su logotipu ir vietinis PNG, JPG bei SVG eksportas.</description>
+    </item>
+    <item>
+      <title>Kaip 15 minučių Daily virsta 45 minučių ataskaitų skambučiu (ir kaip jį susigrąžinti)</title>
+      <link>https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/15-minuciu-daily-be-ataskaitu-teatro/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Scrum įvykiai</category>
+      <description>Kodėl ne IT komandos per Daily Scrum ima skaityti darbotvarkes ir kaip žalias/raudonas laiko rezervas su temų stovėjimo aikštele grąžina 15 minučių ritmą.</description>
+    </item>
+    <item>
+      <title>Per didelis priedas? Kaip sumažinti MP3 ir ištraukti garsą iš MP4 nekeliant įmonės pokalbių į debesį</title>
+      <link>https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/mp3-spaudimas-mp4-konvertavimas-narsykleje/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Garsas ir privatumas</category>
+      <description>Kodėl 30 minučių Scrum Review ir dirbtuvių įrašai netelpa į el. paštą, ką keičia 64/96/128 kbps bei Mono ir kaip MP3 ar MP4 sumažinti lokaliai naršyklėje.</description>
+    </item>
+    <item>
+      <title>Kodėl tavo Retrospektyvoje niekas nebekalba (ir 4 geresni klausimai pirmadieniui)</title>
+      <link>https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/retrospektyvos-ne-tik-kas-pavyko/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Sprinto Retrospektyvos</category>
+      <description>Kai klausimas „kas pavyko, kas nepavyko“ po trijų Sprintų virsta mandagia tyla, tikslinės Scrum Retrospektyvos kortelės grąžina realius pirmadienio pokyčius.</description>
+    </item>
+    <item>
+      <title>Kodėl patyrę vadovai pakliūva į Scrum egzamino spąstus (4 biuro refleksai, prieštaraujantys Scrum)</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrum-egzamino-spastai-ne-it-komandoms/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis gidas · Scrum sertifikavimas ir praktika</category>
+      <description>Kodėl patyrę operacijų, personalo ir pirkimų vadovai suklumpa ties PSM I bei CSPO klausimais: 4 seni valdymo refleksai, prieštaraujantys Scrum gidui.</description>
+    </item>
+    <item>
+      <title>Paslėpti laiko vagys susirinkimuose: kodėl chaosas kainuoja brangiau nei Scrum</title>
+      <link>https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinė esė · Laikas ir susikaupimas</category>
+      <description>Vėlavimas, perjunginėjamas dėmesys tarp smulkių skambučių ir perkeliami laikai tyliai suryja dienas. Apskaičiuok, kiek laiko sutaupo aiškus Scrum ritmas.</description>
+    </item>
+    <item>
+      <title>Scrum 2026 metų apžvalga: traukiasi IT gigantuose, auga už IT ribų</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrum-metu-apzvalga-2026/</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <category>2026 metų apžvalga · Pasaulinė praktikos analizė</category>
+      <description>Faktais grįsta 2026 m. Scrum apžvalga: kodėl formalūs ritualai nyksta IT sektoriuje, o praktinis Scrum auga pirkimuose, HR ir operacijose.</description>
+    </item>
+    <item>
+      <title>Scrum su 30 žmonių, 12 senų sistemų ir kasdieniais gaisrais</title>
+      <link>https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/</link>
+      <guid isPermaLink="true">https://carloslucas.de/lt/scrum-news/scrum-30-zmoniu-senos-sistemos/</guid>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praktinis veiksmų planas · Scrum už vadovėlių ribų</category>
+      <description>Praktinis Scrum planas 30 žmonių mišriam verslo ir IT skyriui su 12 senų sistemų, kasdieniais gaisrais, laiko stoka ir atostogų pavadavimo spragomis.</description>
+    </item>
+  </channel>
+</rss>

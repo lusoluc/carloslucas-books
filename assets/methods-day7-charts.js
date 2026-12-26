@@ -301,8 +301,154 @@
     if (v3) v3.textContent = aiMeta.title || '';
     if (s3) s3.textContent = aiMeta.sub || '';
 
+    latestShareSummary = buildFinderShareText(topMeta.name, top.score, secMeta.name, second.score, aiMeta.title);
+
     draw2(ranked, topMeta, secMeta, aiMeta);
   }
+
+  var langCode = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var SHARE_L = {
+    en: {
+      prompt: 'Take this result to your team or manager:',
+      shareBtn: 'Share my result',
+      copyBtn: 'Copy summary',
+      copied: 'Summary copied \u2713',
+      fmt: 'Our 10-min Non-IT Method Finder match: {top} ({s1}%), alternative {sec} ({s2}%). AI guardrail: {ai}. Test your team:'
+    },
+    de: {
+      prompt: 'Teile euer Ergebnis direkt mit Team oder Leitung:',
+      shareBtn: 'Mein Ergebnis teilen',
+      copyBtn: 'Zusammenfassung kopieren',
+      copied: 'Kopiert \u2713',
+      fmt: 'Unser Ergebnis im 10-Min-Methoden-Finder: {top} ({s1} %), Alternative {sec} ({s2} %). KI-Leitplanke: {ai}. Selbst testen:'
+    },
+    es: {
+      prompt: 'Comparte este resultado con tu equipo o dirección:',
+      shareBtn: 'Compartir mi resultado',
+      copyBtn: 'Copiar resumen',
+      copied: 'Copiado \u2713',
+      fmt: 'Nuestro resultado en el selector de métodos (10 min): {top} ({s1} %), alternativa {sec} ({s2} %). Regla IA: {ai}. Pruébalo:'
+    },
+    pt: {
+      prompt: 'Partilha este resultado com a tua equipa ou chefia:',
+      shareBtn: 'Partilhar o meu resultado',
+      copyBtn: 'Copiar resumo',
+      copied: 'Copiado \u2713',
+      fmt: 'O nosso resultado no seletor de métodos (10 min): {top} ({s1} %), alternativa {sec} ({s2} %). Regra IA: {ai}. Testa aqui:'
+    },
+    lt: {
+      prompt: 'Pasidalinkite šiuo rezultatu su komanda ar vadovu:',
+      shareBtn: 'Dalintis rezultatu',
+      copyBtn: 'Kopijuoti santrauką',
+      copied: 'Nukopijuota \u2713',
+      fmt: 'Mūsų 10 min. metodų parinkiklio rezultatas: {top} ({s1} %), alternatyva {sec} ({s2} %). DI taisyklė: {ai}. Išbandykite:'
+    }
+  };
+  var SL = SHARE_L[langCode] || SHARE_L.en;
+  var latestShareSummary = '';
+
+  function getCanonicalUrl() {
+    var c = document.querySelector('link[rel="canonical"]');
+    return ((c && c.getAttribute('href')) || window.location.href).split('#')[0];
+  }
+
+  function buildFinderShareText(topName, s1, secName, s2, aiTitle) {
+    return SL.fmt
+      .replace('{top}', topName || '')
+      .replace('{s1}', String(s1 || 0))
+      .replace('{sec}', secName || '')
+      .replace('{s2}', String(s2 || 0))
+      .replace('{ai}', aiTitle || '');
+  }
+
+  function copyFinderText(text, statusEl) {
+    function showDone() {
+      if (!statusEl) return;
+      statusEl.textContent = SL.copied;
+      window.setTimeout(function () { statusEl.textContent = ''; }, 2200);
+    }
+    if (window.clShare && typeof window.clShare.copy === 'function') {
+      try {
+        window.clShare.copy(text, statusEl);
+        showDone();
+        return;
+      } catch (_) {}
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(showDone).catch(function () { fallbackFinderCopy(text, showDone); });
+    } else {
+      fallbackFinderCopy(text, showDone);
+    }
+  }
+
+  function fallbackFinderCopy(text, cb) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(ta);
+    if (cb) cb();
+  }
+
+  function mountFinderShareBar() {
+    var kpis = document.getElementById('mx-kpis');
+    if (!kpis || !kpis.parentNode || document.getElementById('mx-share-bar')) return;
+
+    var bar = document.createElement('div');
+    bar.id = 'mx-share-bar';
+    bar.className = 'aux-result-share-bar';
+
+    var prompt = document.createElement('span');
+    prompt.className = 'aux-result-share-prompt';
+    prompt.textContent = SL.prompt;
+    bar.appendChild(prompt);
+
+    var actions = document.createElement('div');
+    actions.className = 'aux-result-share-actions';
+
+    var shareBtn = document.createElement('button');
+    shareBtn.type = 'button';
+    shareBtn.className = 'aux-share-action-btn is-primary';
+    shareBtn.textContent = SL.shareBtn;
+
+    var copyBtn = document.createElement('button');
+    copyBtn.type = 'button';
+    copyBtn.className = 'aux-share-action-btn';
+    copyBtn.textContent = SL.copyBtn;
+
+    var statusEl = document.createElement('span');
+    statusEl.className = 'aux-share-status';
+    statusEl.setAttribute('aria-live', 'polite');
+
+    shareBtn.addEventListener('click', function () {
+      var url = getCanonicalUrl();
+      var title = (document.querySelector('h1') && document.querySelector('h1').textContent.trim()) || document.title;
+      var payloadText = latestShareSummary || title;
+      if (window.clShare && typeof window.clShare.open === 'function') {
+        window.clShare.open({ title: title, text: payloadText, url: url, lang: langCode });
+      } else if (navigator.share) {
+        navigator.share({ title: title, text: payloadText, url: url }).catch(function () {});
+      } else {
+        copyFinderText(payloadText + ' ' + url, statusEl);
+      }
+    });
+
+    copyBtn.addEventListener('click', function () {
+      var url = getCanonicalUrl();
+      copyFinderText((latestShareSummary || document.title) + ' ' + url, statusEl);
+    });
+
+    actions.appendChild(shareBtn);
+    actions.appendChild(copyBtn);
+    actions.appendChild(statusEl);
+    bar.appendChild(actions);
+    kpis.parentNode.insertBefore(bar, kpis.nextSibling);
+  }
+  mountFinderShareBar();
 
   function draw2(ranked, topMeta, secMeta, aiMeta) {
     var s = setupCanvas('c7_2', 540, 260);

@@ -16,9 +16,14 @@
   <meta property="og:description" content="Turn raster logos, icons, and photographed whiteboard sketches into crisp, editable SVG vectors locally in your browser. Powered by VTracer WebAssembly with zero uploads.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Local PNG &amp; JPG to SVG Vectorizer (Zero Uploads) | Carlos Lucas">
+  <meta name="twitter:description" content="Turn raster logos, icons, and photographed whiteboard sketches into crisp, editable SVG vectors locally in your browser. Powered by VTracer WebAssembly with zero uploads.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -1717,10 +1722,9 @@
           btn.setAttribute('aria-label', hex);
           btn.style.background = hex === 'currentColor' ? '#1A2B48' : hex;
           btn.addEventListener('click', function () {
-            if (navigator.clipboard) {
-              navigator.clipboard.writeText(hex).catch(function () {});
-            }
-            note.textContent = c.copiedHex(hex);
+            copySafe(hex, function () {
+              note.textContent = c.copiedHex(hex);
+            });
           });
           wrap.appendChild(btn);
         });
@@ -2077,16 +2081,29 @@
         else if (e.key === 'ArrowRight') { e.preventDefault(); setSplit(state.splitPct + 5); }
       });
 
+      function copySafe(text, done) {
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(text, done);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done || function () {}, done || function () {});
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          if (done) done();
+        }
+      }
+
       // Copy SVG code
       $('btn-copy-svg').addEventListener('click', function () {
         if (!state.lastSvg) return;
         var c = uiDict[state.lang];
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(state.lastSvg).then(function () {
-            $('sv-copy-status').textContent = c.copiedSvg;
-            setTimeout(function () { $('sv-copy-status').textContent = ''; }, 2400);
-          }).catch(function () {});
-        }
+        copySafe(state.lastSvg, function () {
+          $('sv-copy-status').textContent = c.copiedSvg;
+          setTimeout(function () { $('sv-copy-status').textContent = ''; }, 2400);
+        });
       });
 
       // Download high-res 2x PNG rendered from clean SVG
@@ -2117,12 +2134,10 @@
       $('btn-copy-bl').addEventListener('click', function () {
         var c = uiDict[state.lang];
         var txt = $('bl-code').textContent;
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(txt).then(function () {
-            $('bl-status').textContent = c.blCopied;
-            setTimeout(function () { $('bl-status').textContent = ''; }, 2200);
-          }).catch(function () {});
-        }
+        copySafe(txt, function () {
+          $('bl-status').textContent = c.blCopied;
+          setTimeout(function () { $('bl-status').textContent = ''; }, 2200);
+        });
       });
 
       // Language switcher
@@ -2147,5 +2162,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

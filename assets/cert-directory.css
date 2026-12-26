@@ -1059,6 +1059,64 @@
   color: var(--text-muted);
 }
 
+/* Compact Newcomer Readiness Callout (Prio 1) */
+.cd-newcomer-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1.25rem;
+  margin: 1.15rem 0 1.5rem;
+  padding: 0.95rem 1.15rem;
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-red);
+  border-radius: 4px;
+}
+
+.cd-newcomer-copy {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.cd-newcomer-copy strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  color: var(--brand-navy);
+  margin-bottom: 0.2rem;
+}
+
+.cd-newcomer-copy p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.cd-newcomer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.cd-dock-btn.is-share {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.cd-dock-btn.is-share:hover:not(:disabled) {
+  background: var(--white);
+  color: var(--brand-navy);
+}
+
+.cd-sheet .book-closing {
+  margin: 1.65rem 0 1rem;
+  padding: 3.6rem 2.25rem 2rem;
+}
+
 @media (max-width: 920px) {
   .cd-stats-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1076,6 +1134,9 @@
   .cd-pros-cons,
   .cd-nap-box-grid {
     grid-template-columns: 1fr;
+  }
+  .cd-sheet .book-closing {
+    padding: 3.5rem 1.35rem 1.75rem;
   }
 }
 
@@ -1116,4 +1177,5 @@
     transition: none;
   }
 }
+
 

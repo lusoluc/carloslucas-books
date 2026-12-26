@@ -15,9 +15,14 @@
   <meta property="og:description" content="Keep your Daily at 15 minutes in the room or on a video call, with Green/Red pacing buffer and zero cookies.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="15-Minute Daily Timer At the Wall | Carlos Lucas">
+  <meta name="twitter:description" content="Keep your Daily at 15 minutes in the room or on a video call, with Green/Red pacing buffer and zero cookies.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -297,6 +302,46 @@
       color: var(--text-main);
       border-radius: 3px;
     }
+    .parking-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+    .parking-row .parking-input {
+      flex: 1 1 220px;
+      width: auto;
+    }
+    .parking-list {
+      list-style: none;
+      margin: 0.55rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.35rem;
+    }
+    .parking-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.6rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-navy);
+      border-radius: 3px;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      color: var(--text-main);
+    }
+    .parking-del {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0.1rem 0.35rem;
+    }
+    .parking-del:hover { color: var(--accent-red); }
     .timer-stage.is-compact .questions-strip {
       grid-template-columns: 1fr;
       gap: 0.45rem;
@@ -413,7 +458,29 @@
 
           <div class="parking-box">
             <label for="parking-input" id="lbl-parking">After-Daily Parking Lot (resolve after 15:00 with only those needed)</label>
-            <input type="text" class="parking-input" id="parking-input" placeholder="e.g. Supplier invoice mismatch (Max &amp; Anna at 09:15)">
+            <div class="parking-row">
+              <input type="text" class="parking-input" id="parking-input" placeholder="e.g. Supplier invoice mismatch (Max &amp; Anna at 09:15)">
+              <button type="button" class="t-btn" id="btn-add-parking">+ Add Topic</button>
+              <button type="button" class="t-btn is-navy" id="btn-copy-wrapup">Copy Daily Wrap-up</button>
+              <span class="copy-feedback" id="wrapup-status"></span>
+            </div>
+            <ul class="parking-list" id="parking-list" aria-live="polite"></ul>
+          </div>
+
+          <div class="tc-post-panel" id="daily-done-panel" hidden>
+            <p class="tc-post-title" id="daily-done-title">Daily complete! Keep the room moving:</p>
+            <p class="tc-post-body" id="daily-done-body">Copy your After-Daily topics for the team chat, jump straight to your Kanban Board, or share this timer with another team.</p>
+            <div class="controls-row" style="margin-bottom:0.65rem;">
+              <button type="button" class="t-btn is-primary" id="btn-done-copy">Copy Daily Wrap-up</button>
+              <a href="/scrum-tools/kanban-board/" class="tc-link-pill" id="done-link-kanban">Open Kanban Board</a>
+              <a href="/scrum-tools/retro-cards/" class="tc-link-pill" id="done-link-retro">Open Retro Deck</a>
+            </div>
+            <div class="tc-share-row" id="daily-done-share"></div>
+            <div class="closing-buy-row">
+              <a href="/sample/" class="closing-buy-btn is-ghost" id="daily-done-sample">Read Chapter 1 Free</a>
+              <a href="/go/paperback?src=daily-timer&amp;lang=en" class="closing-buy-btn" id="daily-done-pb" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+              <a href="/go/kindle?src=daily-timer&amp;lang=en" class="closing-buy-btn is-accent" id="daily-done-kd" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+            </div>
           </div>
         </section>
 
@@ -590,6 +657,49 @@
         }
       };
 
+      var wrapDict = {
+        en: {
+          addTopic: '+ Add Topic', copyWrap: 'Copy Daily Wrap-up', wrapCopied: 'Wrap-up copied!',
+          doneTitle: 'Daily complete! Keep the room moving:',
+          doneBody: 'Copy your After-Daily topics for the team chat, jump straight to your Kanban Board, or share this timer with another team.',
+          openKanban: 'Open Kanban Board', openRetro: 'Open Retro Deck',
+          pb: 'Paperback on Amazon ($12.99)', kd: 'Kindle ($8.99) · Free with KU', sample: 'Read Chapter 1 Free',
+          hdrDaily: 'Daily Wrap-up', hdrWall: 'Number on the Wall:', hdrTime: 'Time left:', hdrPark: 'After-Daily Topics:', noPark: 'None', hdrTool: 'Timer:'
+        },
+        de: {
+          addTopic: '+ Thema merken', copyWrap: 'Daily-Kurzprotokoll kopieren', wrapCopied: 'Kurzprotokoll kopiert!',
+          doneTitle: 'Daily abgeschlossen! So geht es direkt weiter:',
+          doneBody: 'Kopiere die After-Daily-Themen in den Team-Chat, springe ins Kanban-Board oder teile den Timer mit anderen Teams.',
+          openKanban: 'Kanban-Board öffnen', openRetro: 'Retro-Deck öffnen',
+          pb: 'Taschenbuch auf Amazon (EN)', kd: 'Kindle & Kindle Unlimited (EN)', sample: 'Kapitel 1 gratis lesen (EN)',
+          hdrDaily: 'Daily-Kurzprotokoll', hdrWall: 'Number on the Wall:', hdrTime: 'Restzeit:', hdrPark: 'After-Daily-Themen:', noPark: 'Keine', hdrTool: 'Timer:'
+        },
+        es: {
+          addTopic: '+ Añadir tema', copyWrap: 'Copiar resumen Daily', wrapCopied: '¡Resumen copiado!',
+          doneTitle: '¡Daily terminada! Siguiente paso en segundos:',
+          doneBody: 'Copia los temas After-Daily para el chat, abre el tablero Kanban o comparte este temporizador con otro equipo.',
+          openKanban: 'Abrir tablero Kanban', openRetro: 'Abrir baraja Retro',
+          pb: 'Tapa blanda en Amazon (EN)', kd: 'Kindle y Kindle Unlimited (EN)', sample: 'Leer Capítulo 1 gratis (EN)',
+          hdrDaily: 'Resumen de la Daily', hdrWall: 'Número en la pared:', hdrTime: 'Tiempo restante:', hdrPark: 'Temas After-Daily:', noPark: 'Ninguno', hdrTool: 'Temporizador:'
+        },
+        pt: {
+          addTopic: '+ Adicionar tema', copyWrap: 'Copiar resumo Daily', wrapCopied: 'Resumo copiado!',
+          doneTitle: 'Daily concluída! Próximo passo imediato:',
+          doneBody: 'Copia os temas After-Daily para o chat da equipa, abre o quadro Kanban ou partilha este temporizador.',
+          openKanban: 'Abrir quadro Kanban', openRetro: 'Abrir baralho Retro',
+          pb: 'Capa mole na Amazon (EN)', kd: 'Kindle e Kindle Unlimited (EN)', sample: 'Ler Capítulo 1 grátis (EN)',
+          hdrDaily: 'Resumo da Daily', hdrWall: 'Número na parede:', hdrTime: 'Tempo restante:', hdrPark: 'Temas After-Daily:', noPark: 'Nenhum', hdrTool: 'Temporizador:'
+        },
+        lt: {
+          addTopic: '+ Pridėti temą', copyWrap: 'Kopijuoti Daily santrauką', wrapCopied: 'Santrauka nukopijuota!',
+          doneTitle: 'Daily baigtas! Kitas žingsnis komandai:',
+          doneBody: 'Nukopijuok temas po Daily į komandos pokalbį, atidaryk Kanban lentą arba pasidalink laikmačiu su kolegomis.',
+          openKanban: 'Atidaryti Kanban lentą', openRetro: 'Atidaryti Retro korteles',
+          pb: 'Popierinė knyga Amazon (EN)', kd: 'Kindle ir Kindle Unlimited (EN)', sample: 'Skaityti 1 skyrių nemokamai (EN)',
+          hdrDaily: 'Daily santrauka', hdrWall: 'Skaičius ant sienos:', hdrTime: 'Likęs laikas:', hdrPark: 'Temos po Daily:', noPark: 'Nėra', hdrTool: 'Laikmatis:'
+        }
+      };
+
       var state = {
         lang: 'en',
         totalSec: 900,
@@ -600,13 +710,124 @@
         teamSize: 6,
         speakerIdx: 1,
         warned3Min: false,
-        warnedEnd: false
+        warnedEnd: false,
+        parkingItems: []
       };
 
       function fmt(s) {
         var m = Math.floor(s / 60);
         var r = s % 60;
         return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+      }
+
+      function copySafe(text, done) {
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(text, done);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
+      }
+
+      function buildShareUrl() {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
+        var w = document.getElementById('wall-input').value.trim();
+        if (w) url.searchParams.set('wall', w);
+        else url.searchParams.delete('wall');
+        return url.toString();
+      }
+
+      function renderParkingList() {
+        var ul = document.getElementById('parking-list');
+        ul.innerHTML = '';
+        state.parkingItems.forEach(function (txt, idx) {
+          var li = document.createElement('li');
+          li.className = 'parking-item';
+          var sp = document.createElement('span');
+          sp.textContent = (idx + 1) + '. ' + txt;
+          var del = document.createElement('button');
+          del.type = 'button';
+          del.className = 'parking-del';
+          del.textContent = '×';
+          del.setAttribute('aria-label', 'Remove');
+          del.addEventListener('click', function () {
+            state.parkingItems.splice(idx, 1);
+            renderParkingList();
+          });
+          li.appendChild(sp);
+          li.appendChild(del);
+          ul.appendChild(li);
+        });
+      }
+
+      function addParkingTopic() {
+        var inp = document.getElementById('parking-input');
+        var val = inp.value.trim();
+        if (!val) return;
+        state.parkingItems.push(val);
+        inp.value = '';
+        renderParkingList();
+      }
+
+      function syncDonePanel() {
+        var w = wrapDict[state.lang] || wrapDict.en;
+        document.getElementById('daily-done-title').textContent = w.doneTitle;
+        document.getElementById('daily-done-body').textContent = w.doneBody;
+        document.getElementById('btn-done-copy').textContent = w.copyWrap;
+        document.getElementById('done-link-kanban').textContent = w.openKanban;
+        document.getElementById('done-link-kanban').setAttribute('href', toolHref('/scrum-tools/kanban-board/', state.lang));
+        document.getElementById('done-link-retro').textContent = w.openRetro;
+        document.getElementById('done-link-retro').setAttribute('href', toolHref('/scrum-tools/retro-cards/', state.lang));
+        document.getElementById('daily-done-sample').textContent = w.sample;
+        document.getElementById('daily-done-pb').textContent = w.pb;
+        document.getElementById('daily-done-pb').setAttribute('href', '/go/paperback?src=daily-timer&lang=' + state.lang);
+        document.getElementById('daily-done-kd').textContent = w.kd;
+        document.getElementById('daily-done-kd').setAttribute('href', '/go/kindle?src=daily-timer&lang=' + state.lang);
+        if (window.clToolCompanion) {
+          window.clToolCompanion.renderSharePills(document.getElementById('daily-done-share'), {
+            lang: state.lang,
+            url: buildShareUrl()
+          });
+        }
+      }
+
+      function revealDonePanel() {
+        syncDonePanel();
+        document.getElementById('daily-done-panel').hidden = false;
+      }
+
+      function copyWrapup() {
+        var w = wrapDict[state.lang] || wrapDict.en;
+        var wall = document.getElementById('wall-input').value.trim();
+        var pending = document.getElementById('parking-input').value.trim();
+        var topics = state.parkingItems.slice();
+        if (pending) topics.push(pending);
+        var lines = [w.hdrDaily + ' (' + w.hdrTime + ' ' + fmt(state.sec) + ')'];
+        if (wall) lines.push(w.hdrWall + ' ' + wall);
+        lines.push(w.hdrPark);
+        if (topics.length) {
+          topics.forEach(function (item, idx) { lines.push((idx + 1) + '. ' + item); });
+        } else {
+          lines.push('- ' + w.noPark);
+        }
+        lines.push(w.hdrTool + ' ' + buildShareUrl());
+        copySafe(lines.join('\n'), function () {
+          var st = document.getElementById('wrapup-status');
+          st.textContent = w.wrapCopied;
+          setTimeout(function () { st.textContent = ''; }, 2500);
+          revealDonePanel();
+        });
       }
 
       function playTone(freq, dur) {
@@ -671,6 +892,7 @@
             clearInterval(state.timerId);
             state.running = false;
             document.getElementById('btn-start').textContent = uiDict[state.lang].start;
+            revealDonePanel();
           }
           updateBufferUI();
         }
@@ -696,6 +918,7 @@
       function applyLang(lang) {
         state.lang = uiDict[lang] ? lang : 'en';
         var t = uiDict[state.lang];
+        var w = wrapDict[state.lang] || wrapDict.en;
         document.documentElement.lang = t.htmlLang;
         document.querySelectorAll('.lang-pill').forEach(function (b) {
           b.setAttribute('aria-pressed', b.getAttribute('data-lang') === state.lang ? 'true' : 'false');
@@ -739,6 +962,8 @@
         document.getElementById('q3').textContent = t.q3;
         document.getElementById('lbl-parking').textContent = t.lblParking;
         document.getElementById('parking-input').placeholder = t.phParking;
+        document.getElementById('btn-add-parking').textContent = w.addTopic;
+        document.getElementById('btn-copy-wrapup').textContent = w.copyWrap;
         document.getElementById('bridge-title').textContent = t.bridgeTitle;
         document.getElementById('bridge-body').innerHTML = t.bridgeBody;
         document.getElementById('bridge-link').textContent = t.bridgeLink;
@@ -746,6 +971,7 @@
         document.getElementById('back-tools').textContent = t.backTools;
         document.getElementById('back-tools').setAttribute('href', toolHref('/scrum-tools/', state.lang));
 
+        syncDonePanel();
         updateBufferUI();
       }
 
@@ -776,6 +1002,7 @@
         state.warnedEnd = false;
         document.getElementById('clock-display').textContent = fmt(state.sec);
         document.getElementById('btn-start').textContent = uiDict[state.lang].start;
+        document.getElementById('daily-done-panel').hidden = true;
         updateBufferUI();
       });
 
@@ -788,11 +1015,24 @@
       document.getElementById('btn-next-speaker').addEventListener('click', function () {
         if (state.speakerIdx <= state.teamSize) {
           state.speakerIdx += 1;
+          if (state.speakerIdx > state.teamSize) {
+            revealDonePanel();
+          }
         } else {
           state.speakerIdx = 1;
         }
         updateBufferUI();
       });
+
+      document.getElementById('btn-add-parking').addEventListener('click', addParkingTopic);
+      document.getElementById('parking-input').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          addParkingTopic();
+        }
+      });
+      document.getElementById('btn-copy-wrapup').addEventListener('click', copyWrapup);
+      document.getElementById('btn-done-copy').addEventListener('click', copyWrapup);
 
       document.getElementById('btn-chime').addEventListener('click', function () {
         state.chime = !state.chime;
@@ -822,18 +1062,11 @@
       });
 
       document.getElementById('btn-share-link').addEventListener('click', function () {
-        var url = new URL(window.location.href);
-        url.searchParams.delete('lang');
-        url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
-        var w = document.getElementById('wall-input').value.trim();
-        if (w) url.searchParams.set('wall', w);
-        else url.searchParams.delete('wall');
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url.toString());
-        }
-        var st = document.getElementById('share-status');
-        st.textContent = uiDict[state.lang].copied;
-        setTimeout(function () { st.textContent = ''; }, 2500);
+        copySafe(buildShareUrl(), function () {
+          var st = document.getElementById('share-status');
+          st.textContent = uiDict[state.lang].copied;
+          setTimeout(function () { st.textContent = ''; }, 2500);
+        });
       });
 
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
@@ -857,5 +1090,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

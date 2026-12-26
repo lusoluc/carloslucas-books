@@ -16,9 +16,14 @@
   <meta property="og:description" content="Trim, split, merge videos, clean webcam or VHS audio/image, and compare Before/After live inside your browser with zero uploads and zero watermarks.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Local Browser Video Editor &amp; Restoration Studio | Carlos Lucas">
+  <meta name="twitter:description" content="Trim, split, merge videos, clean webcam or VHS audio/image, and compare Before/After live inside your browser with zero uploads and zero watermarks.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
   <link rel="stylesheet" href="./video-editor.css?v=20261215d">
 
   <script type="application/ld+json">
@@ -820,6 +825,15 @@
               <video class="ve-result-video is-hidden" id="exp-result-video" controls playsinline></video>
               <div class="ve-result-meta" id="exp-result-meta"></div>
               <a class="ve-btn is-success" id="btn-exp-download" download="video-export.mp4">Download Exported File</a>
+              <div class="tc-post-panel" id="ve-exp-post">
+                <p class="tc-post-title" id="ve-post-title">Exported locally with zero watermarks? Share this studio with a colleague:</p>
+                <div class="tc-share-row" id="ve-post-share"></div>
+                <div class="closing-buy-row">
+                  <a href="/sample/" class="closing-buy-btn is-ghost" id="ve-post-sample">Read Chapter 1 Free</a>
+                  <a href="/go/paperback?src=video-editor&amp;lang=en" class="closing-buy-btn" id="ve-post-pb" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+                  <a href="/go/kindle?src=video-editor&amp;lang=en" class="closing-buy-btn is-accent" id="ve-post-kd" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+                </div>
+              </div>
             </div>
           </section>
 
@@ -882,14 +896,14 @@
             <a href="/scrum-tools/" id="ui-back-tools">All Free Tools</a>
           </p>
           <p id="ui-thanks-guide-note">
-            Want calmer weekly reviews without status theatre? Take a look at our free <a href="/scrum-news/15-minute-daily-without-status-theater/">15-Minute Daily Guide</a>.
+            Want step-by-step presets for VHS restoration, webcam lighting, and audio cleanup? Read our <a href="/scrum-news/edit-restore-videos-locally-in-browser/">Local Video Editing &amp; Restoration Guide</a>.
           </p>
           <p class="ve-license-note" id="ui-license-note">
             Open-source browser components (mp4-muxer, webm-muxer, mp4box.js) are documented under <a href="/imprint#licenses">Imprint &amp; Licenses</a>.
           </p>
           <div class="closing-buy-row">
-            <a href="/go/paperback?src=tool&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
-            <a href="/go/kindle?src=tool&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
+            <a href="/go/paperback?src=video-editor&amp;lang=en" class="closing-buy-btn" target="_blank" rel="nofollow noopener noreferrer">Paperback on Amazon ($12.99)</a>
+            <a href="/go/kindle?src=video-editor&amp;lang=en" class="closing-buy-btn is-accent" target="_blank" rel="nofollow noopener noreferrer">Kindle ($8.99) &middot; Free with KU</a>
             <a href="/sample/" class="closing-buy-btn is-ghost">Read Chapter 1 Free</a>
           </div>
         </aside>
@@ -934,7 +948,8 @@
   <script src="./timeline.js?v=20261215c"></script>
   <script src="./demo-generator.js?v=20261215c"></script>
   <script src="./exporter.js?v=20261215c"></script>
-  <script src="./i18n.js?v=20261217b"></script>
-  <script src="./app.js?v=20261217b"></script>
+  <script src="./i18n.js?v=20261225b"></script>
+  <script src="./app.js?v=20261225b"></script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

@@ -30,8 +30,9 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
-  <link rel="stylesheet" href="/assets/klartext-hub.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/klartext-hub.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
 
   <script type="application/ld+json">[
   {
@@ -147,6 +148,10 @@
   <main id="main-content">
     <div class="container">
       <article class="doc-sheet article-sheet">
+        <nav class="breadcrumb-trail" aria-label="Ruta de navegación">
+          <a href="/es/">El Libro</a> / <a href="/es/scrum-news/">Noticias</a> / <span>Scrum en claro</span>
+        </nav>
+
         <header class="article-header">
           <span class="eyebrow">Scrum fuera de TI · Traductor en claro</span>
           <h1>Scrum en claro: Al grano y sin jerga informática</h1>
@@ -155,7 +160,11 @@
         </header>
 
         <nav class="klartext-index-box" aria-label="Filtrar por categoría o desplegar todo">
-          <div class="klartext-index-label">Filtrar por categoría o desplegar todo</div>
+                    <div class="klartext-search-row">
+            <input type="search" id="klartext-search" class="klartext-search-input" aria-label="Buscar entre los 20 términos, ejemplos o trampas" placeholder="Buscar término, ejemplo o trampa (p. ej. Daily, WIP, Backlog)...">
+            <span class="klartext-search-count" id="klartext-search-count" data-fmt="{n} / 20 términos">20 / 20 términos</span>
+          </div>
+<div class="klartext-index-label">Filtrar por categoría o desplegar todo</div>
           <div class="filter-toolbar">
             <div class="cat-filter-row" role="group" aria-label="Filtrar por categoría o desplegar todo">
               <button type="button" class="cat-filter-btn" data-filter="all" aria-pressed="true">Todos (20)</button>
@@ -197,6 +206,10 @@
             <span class="az-chip is-empty" aria-hidden="true">Z</span>
           </div>
         </nav>
+        <div class="klartext-search-empty" id="klartext-search-empty" role="status" aria-live="polite">
+          <span>Ningún término coincide con tu búsqueda.</span>
+          <button type="button" class="cat-filter-btn" id="klartext-search-reset">Limpiar búsqueda</button>
+        </div>
 
         <figure class="sketch-figure" id="hub-sketch">
           <div class="sketch-head">
@@ -1009,7 +1022,7 @@
           </div>
         </details>
 
-        <details class="spokes-section hub-section-fold" id="bereiche">
+        <details class="spokes-section hub-section-fold" id="bereiche" open>
           <summary class="hub-section-summary">
             <div class="hub-section-summary-main">
               <span class="eyebrow">Scrum en la práctica · 10 áreas fuera de TI</span>
@@ -1061,7 +1074,10 @@
               <span class="spoke-status is-live">Leer guía</span>
             </li>
           </ol>
+          </div>
+        </details>
 
+        <div class="book-closing">
           <div class="index-card">
             <div class="index-card-pin" aria-hidden="true"></div>
             <div class="index-card-inner">
@@ -1078,12 +1094,11 @@
               </div>
             </div>
           </div>
-          </div>
-        </details>
+        </div>
 
         <nav class="article-footer-nav" aria-label="Navegación principal">
           <a href="/es/">&larr; Volver a <em>The Number on the Wall</em></a>
-          <a href="/scrum-tools/#lang=es">Las 9 herramientas gratuitas de Scrum &rarr;</a>
+          <a href="/scrum-tools/#lang=es">Las 11 herramientas gratuitas de Scrum &rarr;</a>
           <a href="/es/scrum-news/">Todas las noticias y guías &rarr;</a>
         </nav>
       </article>
@@ -1145,8 +1160,78 @@
       }
 
       filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () { applyFilter(btn.getAttribute('data-filter')); });
+        btn.addEventListener('click', function () {
+          if (searchInput && searchInput.value) {
+            searchInput.value = '';
+            detailsList.forEach(function (d) { d.classList.remove('is-search-hidden'); });
+            if (searchCount) searchCount.textContent = countFmt.replace('{n}', String(detailsList.length));
+            if (searchEmpty) searchEmpty.classList.remove('is-visible');
+          }
+          applyFilter(btn.getAttribute('data-filter'));
+        });
       });
+
+      var searchInput = document.getElementById('klartext-search');
+      var searchCount = document.getElementById('klartext-search-count');
+      var searchEmpty = document.getElementById('klartext-search-empty');
+      var searchReset = document.getElementById('klartext-search-reset');
+      var countFmt = (searchCount && searchCount.getAttribute('data-fmt')) || '{n} / 20';
+
+      function normQ(str) {
+        var s = (str || '').toLowerCase();
+        if (s.normalize) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        return s.replace(/\u00df/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
+      }
+
+      detailsList.forEach(function (d) {
+        d._ktHay = normQ(d.textContent || '');
+      });
+
+      function runGlossarySearch(rawQ) {
+        var tokens = normQ(rawQ).split(' ').filter(Boolean);
+        if (!tokens.length) {
+          detailsList.forEach(function (d) { d.classList.remove('is-search-hidden'); });
+          if (searchCount) searchCount.textContent = countFmt.replace('{n}', String(detailsList.length));
+          if (searchEmpty) searchEmpty.classList.remove('is-visible');
+          var activeBtn = filterBtns.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })[0];
+          applyFilter(activeBtn ? activeBtn.getAttribute('data-filter') : 'all');
+          return;
+        }
+        var totalHits = 0;
+        sections.forEach(function (sec) {
+          var secTerms = Array.prototype.slice.call(sec.querySelectorAll('.term-accordion'));
+          var secHits = 0;
+          secTerms.forEach(function (d) {
+            var ok = true;
+            for (var i = 0; i < tokens.length; i++) {
+              if ((d._ktHay || '').indexOf(tokens[i]) === -1) { ok = false; break; }
+            }
+            d.classList.toggle('is-search-hidden', !ok);
+            if (ok) {
+              secHits++;
+              totalHits++;
+            }
+          });
+          sec.classList.toggle('is-hidden', secHits === 0);
+          if (secHits > 0) sec.setAttribute('open', '');
+        });
+        if (searchCount) searchCount.textContent = countFmt.replace('{n}', String(totalHits));
+        if (searchEmpty) searchEmpty.classList.toggle('is-visible', totalHits === 0);
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          runGlossarySearch(searchInput.value);
+        });
+      }
+      if (searchReset && searchInput) {
+        searchReset.addEventListener('click', function () {
+          searchInput.value = '';
+          runGlossarySearch('');
+          searchInput.focus();
+        });
+      }
+
 
       if (expandBtn) {
         expandBtn.addEventListener('click', function () {
@@ -1175,6 +1260,7 @@
           return;
         }
         if (el.classList.contains('term-accordion')) {
+          if (searchInput && searchInput.value) { searchInput.value = ''; detailsList.forEach(function (d) { d.classList.remove('is-search-hidden'); }); if (searchEmpty) searchEmpty.classList.remove('is-visible'); }
           applyFilter('all');
           var parentFold = el.closest ? el.closest('.hub-section-fold') : null;
           if (parentFold) parentFold.setAttribute('open', '');
@@ -1197,6 +1283,7 @@
       }
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>

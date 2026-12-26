@@ -35,8 +35,10 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
   <link rel="stylesheet" href="/assets/legacy-articles.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
+
 <!-- Structured Data: Article + FAQPage -->
   <script type="application/ld+json">
   {
@@ -143,6 +145,10 @@
   <main id="main-content">
     <div class="container">
       <article class="doc-sheet article-sheet">
+
+        <nav class="breadcrumb-trail" aria-label="Ruta de navegación">
+          <a href="/es/">El Libro</a> / <a href="/es/scrum-news/">Noticias</a> / <span>Balance de Scrum 2026</span>
+        </nav>
 
         <header class="article-header">
           <span class="eyebrow">Balance anual 2026 · Análisis global</span>
@@ -267,7 +273,7 @@
           </p>
           <ul>
             <li><strong>Las personas ahorran tiempo, las empresas lo desperdician:</strong> En octubre de 2026, Gartner informó de que el <strong>62 %</strong> de los empleados ahorró tiempo con herramientas de IA, pero solo el <strong>7 %</strong> de las organizaciones explicó cómo reinvertir esas horas y apenas el <strong>3 %</strong> superó sus metas de ahorro (<a href="https://www.scrum.org/resources/blog/ai-saved-your-team-time-product-backlog-decides-where-it-goes" target="_blank" rel="noopener noreferrer">análisis de Scrum.org sobre Gartner, oct. 2026</a>).</li>
-            <li><strong>El miedo no es perder el empleo, sino trabajar en vacío:</strong> El informe <a href="https://www.scrum.org/resources/blog/ai4agile-practitioners-report-2026" target="_blank" rel="noopener noreferrer">AI4Agile Practitioners Report 2026</a> (289 profesionales) muestra que el <strong>83 %</strong> usa IA sobre todo para quitarse papeleo (<strong>73,7 %</strong> más productividad, <strong>71,6 %</strong> menor carga mental). Solo un <strong>7,6 %</strong> la ve como amenaza laboral, pero un <strong>54,3 %</strong> señala la *incertidumbre de integración* como principal barrera: hay herramientas, pero falta encaje en el flujo diario.</li>
+            <li><strong>El miedo no es perder el empleo, sino trabajar en vacío:</strong> El informe <a href="https://www.scrum.org/resources/blog/ai4agile-practitioners-report-2026" target="_blank" rel="noopener noreferrer">AI4Agile Practitioners Report 2026</a> (289 profesionales) muestra que el <strong>83 %</strong> usa IA sobre todo para quitarse papeleo (<strong>73,7 %</strong> más productividad, <strong>71,6 %</strong> menor carga mental). Solo un <strong>7,6 %</strong> la ve como amenaza laboral, pero un <strong>54,3 %</strong> señala la <em>incertidumbre de integración</em> como principal barrera: hay herramientas, pero falta encaje en el flujo diario.</li>
             <li><strong>La IA actúa como espejo y multiplicador:</strong> El <a href="https://echometerapp.com/en/scrum-statistics-2026/" target="_blank" rel="noopener noreferrer">DORA Report 2025</a> (casi 5.000 encuestados, <strong>90 %</strong> de uso de IA, <strong>30 %</strong> con baja confianza en sus salidas) concluye que la IA acelera equipos bien coordinados y deja al descubierto los fallos de paso en organizaciones fragmentadas.</li>
           </ul>
           <p>
@@ -279,7 +285,7 @@
             Una de las señales más claras de 2026 llegó con el <a href="https://www.scrum.org/resources/2026-state-agility-procurement-and-supply" target="_blank" rel="noopener noreferrer">2026 Global State of Agility in Procurement and Supply Study</a> (Scrum.org y Lean-Agile Procurement Alliance). Su conclusión apunta directo al corazón de las empresas: la tecnología se frena en seco mientras compras, finanzas, legal y cadena de suministro sigan atrapados en silos secuenciales.
           </p>
           <p>
-            En la misma línea, un <a href="https://www.ey.com/en_ch/insights/government-public-sector/integrating-agile-practices-into-procurement-processes" target="_blank" rel="noopener noreferrer">estudio de EY sobre Agile Sourcing</a> documentó cómo áreas de compras públicas y farmacéuticas están sustituyendo pliegos rígidos de meses por talleres breves e iteraciones inspiradas en Scrum. También el <a href="https://www.scrumalliance.org/about/annual-report-2025" target="_blank" rel="noopener noreferrer">informe anual de Scrum Alliance</a> destacó la expansión en *Agile for HR*, *Agile for Marketing*, *Agile in Sales* y sanidad.
+            En la misma línea, un <a href="https://www.ey.com/en_ch/insights/government-public-sector/integrating-agile-practices-into-procurement-processes" target="_blank" rel="noopener noreferrer">estudio de EY sobre Agile Sourcing</a> documentó cómo áreas de compras públicas y farmacéuticas están sustituyendo pliegos rígidos de meses por talleres breves e iteraciones inspiradas en Scrum. También el <a href="https://www.scrumalliance.org/about/annual-report-2025" target="_blank" rel="noopener noreferrer">informe anual de Scrum Alliance</a> destacó la expansión en <em>Agile for HR</em>, <em>Agile for Marketing</em>, <em>Agile in Sales</em> y sanidad.
           </p>
 
           <h2>4. Cuatro continentes, cuatro realidades distintas en 2026</h2>
@@ -402,6 +408,11 @@
           <a href="/es/scrum-news/" class="back-link">Volver a Noticias y Guías Prácticas</a>
         </aside>
 
+
+        <nav class="article-footer-nav" aria-label="Navegación del artículo">
+          <a href="/es/scrum-news/">&larr; Todas las noticias y guías</a>
+          <a href="/es/scrum-news/matriz-decision-metodos-equipos-negocio-ia/">Siguiente: Matriz de decisión de métodos &rarr;</a>
+        </nav>
       </article>
     </div>
   </main>
@@ -488,6 +499,7 @@
       });
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>

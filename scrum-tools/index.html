@@ -22,7 +22,8 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -219,7 +220,8 @@
       color: var(--accent-red);
       text-decoration: underline;
     }
-    .tool-card-item.is-hidden {
+    .tool-card-item.is-hidden,
+    .hub-index-grid li.is-hidden {
       display: none;
     }
     .tool-deck {
@@ -333,25 +335,59 @@
           Built for teams outside software development. Zero cookies, zero logins, zero trackers. Everything runs locally in your browser in English, German, Spanish, Portuguese, and Lithuanian.
         </p>
 
+        <section class="hub-start-strip" aria-labelledby="hub-start-title">
+          <div class="hub-start-head">
+            <div>
+              <span class="hub-start-eyebrow" id="hub-start-eyebrow">New to Scrum? Which tool do I need?</span>
+              <h2 class="hub-start-title" id="hub-start-title">Start with these 3 Monday-morning essentials</h2>
+            </div>
+          </div>
+          <div class="hub-start-grid">
+            <a href="/scrum-tools/daily-timer/" class="hub-start-card" id="hs-card-1">
+              <span class="hub-start-q" id="hs-q1">Need a calmer 15-min morning huddle?</span>
+              <span class="hub-start-name" id="hs-n1">15-Minute Daily Timer</span>
+              <span class="hub-start-why" id="hs-w1">Fair green/red speaking buffer + After-Daily parking lot.</span>
+            </a>
+            <a href="/scrum-tools/kanban-board/" class="hub-start-card" id="hs-card-2">
+              <span class="hub-start-q" id="hs-q2">Too many open tasks, nothing finishes?</span>
+              <span class="hub-start-name" id="hs-n2">Monday-Morning Kanban Board</span>
+              <span class="hub-start-why" id="hs-w2">Visual WIP limit alert + 3 non-IT templates, no login.</span>
+            </a>
+            <a href="/scrum-tools/exam-traps/" class="hub-start-card" id="hs-card-3">
+              <span class="hub-start-q" id="hs-q3">Testing Scrum rules or PSM I / CSPO?</span>
+              <span class="hub-start-name" id="hs-n3">Scrum Exam Traps Quiz</span>
+              <span class="hub-start-why" id="hs-w3">50 real office scenarios with plain-language explanations.</span>
+            </a>
+          </div>
+          <div class="hub-start-foot">
+            <span id="hs-foot-lbl">Want the concepts without jargon first?</span>
+            <a href="/scrum-plain-english/" id="hs-link-gloss">Scrum in Plain English</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="/scrum-news/" id="hs-link-news">Field Guides &amp; News</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="/#scrum-cheatsheet" id="hs-link-sheet">Free 1-Page Cheat Sheet</a>
+          </div>
+        </section>
+
         <nav class="hub-index-box" aria-label="Quick tool index">
           <div class="hub-filter-bar" role="group" aria-label="Filter by category">
             <button type="button" class="hub-filter-pill" data-cat="all" aria-pressed="true" id="f-all">All (11)</button>
-            <button type="button" class="hub-filter-pill" data-cat="scrum" aria-pressed="false" id="f-scrum">Scrum &amp; Meetings (3)</button>
-            <button type="button" class="hub-filter-pill" data-cat="flow" aria-pressed="false" id="f-flow">Planning &amp; Flows (2)</button>
-            <button type="button" class="hub-filter-pill" data-cat="files" aria-pressed="false" id="f-files">Files, QR &amp; API (6)</button>
+            <button type="button" class="hub-filter-pill" data-cat="scrum" aria-pressed="false" id="f-scrum">Scrum Team Tools (4)</button>
+            <button type="button" class="hub-filter-pill" data-cat="flow" aria-pressed="false" id="f-flow">Processes &amp; Data (3)</button>
+            <button type="button" class="hub-filter-pill" data-cat="files" aria-pressed="false" id="f-files">Media &amp; QR Utilities (4)</button>
           </div>
           <ol class="hub-index-grid">
-            <li><a href="/scrum-tools/exam-traps/" id="idx-1">1. Scrum Exam Traps Quiz</a></li>
-            <li><a href="/scrum-tools/kanban-board/" id="idx-6">6. Monday-Morning Kanban Board</a></li>
-            <li><a href="/scrum-tools/retro-cards/" id="idx-2">2. Beyond-IT Retrospective Deck</a></li>
-            <li><a href="/scrum-tools/flow-builder/" id="idx-7">7. Process &amp; UML Flow Builder</a></li>
-            <li><a href="/scrum-tools/daily-timer/" id="idx-3">3. 15-Minute Daily Timer</a></li>
-            <li><a href="/scrum-tools/yaml-reader/" id="idx-8">8. YAML &amp; OpenAPI Reader</a></li>
-            <li><a href="/scrum-tools/qr-generator/" id="idx-4">4. Safe QR Code Generator</a></li>
-            <li><a href="/scrum-tools/xml-xsd-validator/" id="idx-9">9. XML vs. XSD Schema Validator</a></li>
-            <li><a href="/scrum-tools/audio-converter/" id="idx-5">5. MP3 Compressor &amp; MP4-to-MP3</a></li>
-            <li><a href="/scrum-tools/svg-vectorizer/" id="idx-10">10. PNG &amp; JPG to SVG Vectorizer</a></li>
-            <li><a href="/scrum-tools/video-editor/" id="idx-11">11. Local Browser Video Editor &amp; Restoration Studio</a></li>
+            <li data-cat="scrum"><a href="/scrum-tools/exam-traps/" id="idx-1">1. Scrum Exam Traps Quiz</a></li>
+            <li data-cat="scrum"><a href="/scrum-tools/daily-timer/" id="idx-3">2. 15-Minute Daily Timer "At the Wall"</a></li>
+            <li data-cat="scrum"><a href="/scrum-tools/kanban-board/" id="idx-6">3. Monday-Morning Kanban Board</a></li>
+            <li data-cat="scrum"><a href="/scrum-tools/retro-cards/" id="idx-2">4. Beyond-IT Retrospective Card Deck</a></li>
+            <li data-cat="flow"><a href="/scrum-tools/flow-builder/" id="idx-7">5. Click-and-Drop Process Flow Builder</a></li>
+            <li data-cat="files"><a href="/scrum-tools/qr-generator/" id="idx-4">6. Safe QR Code Generator (PNG, JPG &amp; SVG)</a></li>
+            <li data-cat="files"><a href="/scrum-tools/audio-converter/" id="idx-5">7. MP3 Compressor &amp; MP4-to-MP3 Converter</a></li>
+            <li data-cat="flow"><a href="/scrum-tools/yaml-reader/" id="idx-8">8. YAML &amp; Swagger/OpenAPI Reader for Business Teams</a></li>
+            <li data-cat="flow"><a href="/scrum-tools/xml-xsd-validator/" id="idx-9">9. XML vs. XSD Schema Validator (100% Local)</a></li>
+            <li data-cat="files"><a href="/scrum-tools/svg-vectorizer/" id="idx-10">10. PNG, JPG &amp; WebP to SVG Vectorizer (100% Local)</a></li>
+            <li data-cat="files"><a href="/scrum-tools/video-editor/" id="idx-11">11. Local Browser Video Editor &amp; Restoration Studio</a></li>
           </ol>
         </nav>
 
@@ -372,24 +408,8 @@
             </div>
           </section>
 
-          <section id="tool-2" data-cat="scrum" class="tool-card-item" aria-labelledby="t2-title">
-            <div class="tool-meta-row" id="t2-meta">Tool 2 · Sprint Retrospective Facilitator</div>
-            <h2 id="t2-title">Beyond-IT Retrospective Card Deck</h2>
-            <p id="t2-desc">
-              Stop repeating "what went well, what went badly" until nobody speaks. Pick what your team actually needs to fix, draw a structured retro format, and capture 1 or 2 real actions.
-            </p>
-            <ul class="tool-bullets" id="t2-list">
-              <li>Four practical focus modes: bottlenecks, meetings, handoffs, and energy</li>
-              <li>Built-in phase timer and concrete non-IT guiding questions</li>
-              <li>One-click plain-text summary or printable card for the team wall</li>
-            </ul>
-            <div class="tool-actions">
-              <a href="/scrum-tools/retro-cards/" class="tool-cta" id="t2-btn">Open Retro Card Deck</a>
-            </div>
-          </section>
-
-          <section id="tool-3" data-cat="scrum" class="tool-card-item" aria-labelledby="t3-title">
-            <div class="tool-meta-row" id="t3-meta">Tool 3 · Physical &amp; Remote Daily</div>
+          <section id="tool-3" data-cat="scrum" class="tool-card-item is-featured" aria-labelledby="t3-title">
+            <div class="tool-meta-row" id="t3-meta">Tool 2 · Physical &amp; Remote Daily</div>
             <h2 id="t3-title">15-Minute Daily Timer "At the Wall"</h2>
             <p id="t3-desc">
               Keep your Daily at 15 minutes whether your team stands in front of a whiteboard or shares a screen in a video call. Green and red buffer signals keep uneven speaking times fair.
@@ -404,8 +424,56 @@
             </div>
           </section>
 
+          <section id="tool-6" data-cat="scrum" class="tool-card-item is-featured" aria-labelledby="t6-title">
+            <div class="tool-meta-row" id="t6-meta">Tool 3 · Daily &amp; Workshop Board</div>
+            <h2 id="t6-title">Monday-Morning Kanban Board</h2>
+            <p id="t6-desc">
+              Run your 15-minute Daily on screen-share or projector without complex software. Drag and drop colour-coded cards, watch your WIP limit, and share via 1-click link or CSV.
+            </p>
+            <ul class="tool-bullets" id="t6-list">
+              <li>Drag &amp; drop across 4 columns plus 5 colour tags for urgency or team</li>
+              <li>Configurable WIP limit with visual warning plus 3 non-IT templates</li>
+              <li>Firewall-safe: 1-click ?b= share link, Excel CSV export/import, and print view</li>
+            </ul>
+            <div class="tool-actions">
+              <a href="/scrum-tools/kanban-board/" class="tool-cta" id="t6-btn">Open Kanban Board</a>
+            </div>
+          </section>
+
+          <section id="tool-2" data-cat="scrum" class="tool-card-item is-featured" aria-labelledby="t2-title">
+            <div class="tool-meta-row" id="t2-meta">Tool 4 · Sprint Retrospective Facilitator</div>
+            <h2 id="t2-title">Beyond-IT Retrospective Card Deck</h2>
+            <p id="t2-desc">
+              Stop repeating "what went well, what went badly" until nobody speaks. Pick what your team actually needs to fix, draw a structured retro format, and capture 1 or 2 real actions.
+            </p>
+            <ul class="tool-bullets" id="t2-list">
+              <li>Four practical focus modes: bottlenecks, meetings, handoffs, and energy</li>
+              <li>Built-in phase timer and concrete non-IT guiding questions</li>
+              <li>One-click plain-text summary or printable card for the team wall</li>
+            </ul>
+            <div class="tool-actions">
+              <a href="/scrum-tools/retro-cards/" class="tool-cta" id="t2-btn">Open Retro Card Deck</a>
+            </div>
+          </section>
+
+          <section id="tool-7" data-cat="flow" class="tool-card-item" aria-labelledby="t7-title">
+            <div class="tool-meta-row" id="t7-meta">Tool 5 · PlantUML &amp; Mermaid Flow Builder</div>
+            <h2 id="t7-title">Click-and-Drop Process Flow Builder</h2>
+            <p id="t7-desc">
+              Build clear process flows with steps, decisions, waits (e.g. 1 day), and repeat checks (e.g. every 5 min) in seconds. Compatible with PlantUML and Mermaid, 100% locally in your browser.
+            </p>
+            <ul class="tool-bullets" id="t7-list">
+              <li>Click-and-drop blocks: Start, Task, Decision (Yes/No), Wait, Repeat, Handoff, End</li>
+              <li>Live PlantUML (@startuml) and Mermaid (flowchart) sync and code converter</li>
+              <li>Export crisp SVG or PNG, copy shareable ?f= link, or print</li>
+            </ul>
+            <div class="tool-actions">
+              <a href="/scrum-tools/flow-builder/" class="tool-cta" id="t7-btn">Open Flow Builder</a>
+            </div>
+          </section>
+
           <section id="tool-4" data-cat="files" class="tool-card-item" aria-labelledby="t4-title">
-            <div class="tool-meta-row" id="t4-meta">Tool 4 · Zero-Trap QR Generator</div>
+            <div class="tool-meta-row" id="t4-meta">Tool 6 · Zero-Trap QR Generator</div>
             <h2 id="t4-title">Safe QR Code Generator (PNG, JPG &amp; SVG)</h2>
             <p id="t4-desc">
               Create clean PNG or JPG QR codes directly in your browser without shortlink traps, expiry dates, or tracking. Includes strict URL validation against unsafe code.
@@ -421,7 +489,7 @@
           </section>
 
           <section id="tool-5" data-cat="files" class="tool-card-item" aria-labelledby="t5-title">
-            <div class="tool-meta-row" id="t5-meta">Tool 5 · Private Audio Utility</div>
+            <div class="tool-meta-row" id="t5-meta">Tool 7 · Private Audio Utility</div>
             <h2 id="t5-title">MP3 Compressor &amp; MP4-to-MP3 Converter</h2>
             <p id="t5-desc">
               Shrink oversized MP3 files or extract audio from MP4 videos directly in your browser. Zero server uploads, instant audio preview, and zero ads.
@@ -436,39 +504,7 @@
             </div>
           </section>
 
-          <section id="tool-6" data-cat="flow" class="tool-card-item" aria-labelledby="t6-title">
-            <div class="tool-meta-row" id="t6-meta">Tool 6 · Daily &amp; Workshop Board</div>
-            <h2 id="t6-title">Monday-Morning Kanban Board</h2>
-            <p id="t6-desc">
-              Run your 15-minute Daily on screen-share or projector without complex software. Drag and drop colour-coded cards, watch your WIP limit, and share via 1-click link or CSV.
-            </p>
-            <ul class="tool-bullets" id="t6-list">
-              <li>Drag &amp; drop across 4 columns plus 5 colour tags for urgency or team</li>
-              <li>Configurable WIP limit with visual warning plus 3 non-IT templates</li>
-              <li>Firewall-safe: 1-click ?b= share link, Excel CSV export/import, and print view</li>
-            </ul>
-            <div class="tool-actions">
-              <a href="/scrum-tools/kanban-board/" class="tool-cta" id="t6-btn">Open Kanban Board</a>
-            </div>
-          </section>
-
-          <section id="tool-7" data-cat="flow" class="tool-card-item" aria-labelledby="t7-title">
-            <div class="tool-meta-row" id="t7-meta">Tool 7 · PlantUML &amp; Mermaid Flow Builder</div>
-            <h2 id="t7-title">Click-and-Drop Process Flow Builder</h2>
-            <p id="t7-desc">
-              Build clear process flows with steps, decisions, waits (e.g. 1 day), and repeat checks (e.g. every 5 min) in seconds. Compatible with PlantUML and Mermaid, 100% locally in your browser.
-            </p>
-            <ul class="tool-bullets" id="t7-list">
-              <li>Click-and-drop blocks: Start, Task, Decision (Yes/No), Wait, Repeat, Handoff, End</li>
-              <li>Live PlantUML (@startuml) and Mermaid (flowchart) sync and code converter</li>
-              <li>Export crisp SVG or PNG, copy shareable ?f= link, or print</li>
-            </ul>
-            <div class="tool-actions">
-              <a href="/scrum-tools/flow-builder/" class="tool-cta" id="t7-btn">Open Flow Builder</a>
-            </div>
-          </section>
-
-          <section id="tool-8" data-cat="files" class="tool-card-item" aria-labelledby="t8-title">
+          <section id="tool-8" data-cat="flow" class="tool-card-item" aria-labelledby="t8-title">
             <div class="tool-meta-row" id="t8-meta">Tool 8 · Business-Friendly YAML &amp; OpenAPI Reader</div>
             <h2 id="t8-title">YAML &amp; Swagger/OpenAPI Reader for Business Teams</h2>
             <p id="t8-desc">
@@ -484,7 +520,7 @@
             </div>
           </section>
 
-          <section id="tool-9" data-cat="files" class="tool-card-item" aria-labelledby="t9-title">
+          <section id="tool-9" data-cat="flow" class="tool-card-item" aria-labelledby="t9-title">
             <div class="tool-meta-row" id="t9-meta">Tool 9 · XML vs. XSD Schema Validator</div>
             <h2 id="t9-title">XML vs. XSD Schema Validator (100% Local)</h2>
             <p id="t9-desc">
@@ -604,7 +640,7 @@
             'One-click replay of only the questions you missed'
           ],
           t1Btn: 'Start Exam Traps Quiz',
-          t2Meta: 'Tool 2 · Sprint Retrospective Facilitator',
+          t2Meta: 'Tool 4 · Sprint Retrospective Facilitator',
           t2Title: 'Beyond-IT Retrospective Card Deck',
           t2Desc: 'Stop repeating "what went well, what went badly" until nobody speaks. Pick what your team actually needs to fix, draw a structured retro format, and capture 1 or 2 real actions.',
           t2List: [
@@ -613,7 +649,7 @@
             'One-click plain-text summary or printable card for the team wall'
           ],
           t2Btn: 'Open Retro Card Deck',
-          t3Meta: 'Tool 3 · Physical & Remote Daily',
+          t3Meta: 'Tool 2 · Physical & Remote Daily',
           t3Title: '15-Minute Daily Timer "At the Wall"',
           t3Desc: 'Keep your Daily at 15 minutes whether your team stands in front of a whiteboard or shares a screen in a video call. Green and red buffer signals keep uneven speaking times fair.',
           t3List: [
@@ -622,7 +658,7 @@
             'Optional soft 2-stage chime and shareable ?wall= link for team chat'
           ],
           t3Btn: 'Launch Daily Timer',
-          t4Meta: 'Tool 4 · Zero-Trap QR Generator',
+          t4Meta: 'Tool 6 · Zero-Trap QR Generator',
           t4Title: 'Safe QR Code Generator (PNG, JPG & SVG)',
           t4Desc: 'Create clean PNG or JPG QR codes directly in your browser without shortlink traps, expiry dates, or tracking. Includes strict URL validation against unsafe code.',
           t4List: [
@@ -631,7 +667,7 @@
             'Optional centre logo or background image (auto ECC H 30%), rounded/dot styles, 3200 px PNG/JPG & SVG, and live scan check'
           ],
           t4Btn: 'Open QR Generator',
-          t5Meta: 'Tool 5 · Private Audio Utility',
+          t5Meta: 'Tool 7 · Private Audio Utility',
           t5Title: 'MP3 Compressor & MP4-to-MP3 Converter',
           t5Desc: 'Shrink oversized MP3 files or extract audio from MP4 videos directly in your browser. Zero server uploads, instant audio preview, and zero ads.',
           t5List: [
@@ -640,7 +676,7 @@
             'Built-in audio player to preview quality before downloading'
           ],
           t5Btn: 'Open Audio Converter',
-          t6Meta: 'Tool 6 · Daily & Workshop Board',
+          t6Meta: 'Tool 3 · Daily & Workshop Board',
           t6Title: 'Monday-Morning Kanban Board',
           t6Desc: 'Run your 15-minute Daily on screen-share or projector without complex software. Drag and drop colour-coded cards, watch your WIP limit, and share via 1-click link or CSV.',
           t6List: [
@@ -649,7 +685,7 @@
             'Firewall-safe: 1-click ?b= share link, Excel CSV export/import, and print view'
           ],
           t6Btn: 'Open Kanban Board',
-          t7Meta: 'Tool 7 · PlantUML & Mermaid Flow Builder',
+          t7Meta: 'Tool 5 · PlantUML & Mermaid Flow Builder',
           t7Title: 'Click-and-Drop Process Flow Builder',
           t7Desc: 'Build clear process flows with steps, decisions, waits (e.g. 1 day), and repeat checks (e.g. every 5 min) in seconds. Compatible with PlantUML and Mermaid, 100% locally in your browser.',
           t7List: [
@@ -673,7 +709,7 @@
           t9List: [
             'Checks well-formedness, required fields, attributes, enumerations, and XSD types',
             'Plain-language XSD rules table plus XML formatter and printable report',
-            '100% local in your browser with <!DOCTYPE / <!ENTITY security block'
+            '100% local in your browser with &lt;!DOCTYPE / &lt;!ENTITY security block'
           ],
           t9Btn: 'Open XML/XSD Validator',
           t10Meta: 'Tool 10 · Private Image-to-SVG Vectorizer',
@@ -705,7 +741,7 @@
           htmlLang: 'de',
           eyebrow: 'Scrum außerhalb der IT · Kostenlose Praxis-Tools',
           title: 'Elf kostenlose Werkzeuge für Montagmorgen',
-          lead: 'Entwickelt für Teams außerhalb der Softwareentwicklung. Ohne Cookies, ohne Login, ohne Tracking. Alles läuft direkt in deinem Browser auf Deutsch, Englisch, Spanisch und Portugiesisch.',
+          lead: 'Entwickelt für Teams außerhalb der Softwareentwicklung. Ohne Cookies, ohne Login, ohne Tracking. Alles läuft direkt in deinem Browser auf Deutsch, Englisch, Spanisch, Portugiesisch und Litauisch.',
           navBook: 'Das Buch',
           navNews: 'News',
           navTools: 'Tools',
@@ -719,7 +755,7 @@
             '1-Klick-Wiederholung gezielt nur für falsch beantwortete Fragen'
           ],
           t1Btn: 'Prüfungsfallen-Quiz starten',
-          t2Meta: 'Tool 2 · Retrospektiven-Moderator',
+          t2Meta: 'Tool 4 · Retrospektiven-Moderator',
           t2Title: 'Beyond-IT Retrospektiven-Deck',
           t2Desc: 'Schluss mit endlosem „Was lief gut, was lief schlecht?“. Wähle den Fokus für dein Team, ziehe ein passendes Retro-Format und halte 1 bis 2 echte Maßnahmen fest.',
           t2List: [
@@ -728,7 +764,7 @@
             '1-Klick-Kurzprotokoll für den Team-Chat oder Druckansicht für die Wand'
           ],
           t2Btn: 'Retro-Karten öffnen',
-          t3Meta: 'Tool 3 · Präsenz- & Remote-Daily',
+          t3Meta: 'Tool 2 · Präsenz- & Remote-Daily',
           t3Title: '15-Minuten Daily-Timer „At the Wall“',
           leadNote: '',
           t3Desc: 'Halte euer Daily bei 15 Minuten, ob am physischen Whiteboard oder im Video-Call. Die Grün/Rot-Pufferlogik gleicht kurze und längere Redezeiten fair aus.',
@@ -738,7 +774,7 @@
             'Optionaler 2-Stufen-Gong und teilbarer ?wall=-Link für Teams oder Slack'
           ],
           t3Btn: 'Daily-Timer starten',
-          t4Meta: 'Tool 4 · Sicherer QR-Generator',
+          t4Meta: 'Tool 6 · Sicherer QR-Generator',
           t4Title: 'Kostenloser QR-Code-Generator (PNG, JPG & SVG)',
           t4Desc: 'Erstelle gestochen scharfe PNG-, JPG- oder SVG-QR-Codes direkt im Browser ohne Abo-Falle, Ablaufdatum oder Weiterleitung. Mit strenger Sicherheitsprüfung gegen Schadlinks.',
           t4List: [
@@ -747,7 +783,7 @@
             'Optionales Logo oder Hintergrundbild (Auto-ECC H 30 %), Rund-/Punkte-Stil, 3200 px PNG/JPG & SVG und Live-Scan-Check'
           ],
           t4Btn: 'QR-Generator öffnen',
-          t5Meta: 'Tool 5 · Privater Audio-Konverter',
+          t5Meta: 'Tool 7 · Privater Audio-Konverter',
           t5Title: 'MP3 verkleinern & MP4 zu MP3 umwandeln',
           t5Desc: 'Verkleinere zu große MP3-Dateien oder extrahiere die Tonspur aus MP4-Videos direkt im Browser. Kein Server-Upload, direktes Probehören und keine Werbung.',
           t5List: [
@@ -756,7 +792,7 @@
             'Integrierter Audio-Player zum Probehören vor dem Speichern'
           ],
           t5Btn: 'Audio-Konverter öffnen',
-          t6Meta: 'Tool 6 · Daily- & Workshop-Board',
+          t6Meta: 'Tool 3 · Daily- & Workshop-Board',
           t6Title: 'Montagmorgen-Kanban-Board',
           t6Desc: 'Ideal für euer 15-Minuten-Daily per Bildschirmfreigabe oder Beamer, ohne teure Cloud-Software. Karten per Drag & Drop verschieben, farblich markieren, WIP-Limit prüfen und per Link oder CSV teilen.',
           t6List: [
@@ -765,7 +801,7 @@
             'Firewall-sicher: 1-Klick ?b=-Link, Excel-CSV-Export/-Import und Druckansicht'
           ],
           t6Btn: 'Kanban-Board öffnen',
-          t7Meta: 'Tool 7 · PlantUML & Mermaid Flow-Builder',
+          t7Meta: 'Tool 5 · PlantUML & Mermaid Flow-Builder',
           t7Title: 'Click-&-Drop Prozess-Flow-Builder',
           t7Desc: 'Erstelle klare Prozessabläufe mit Schritten, Entscheidungen, Wartezeiten (z. B. 1 Tag) und Intervall-Prüfungen (z. B. alle 5 Min.) in Sekunden. Kompatibel mit PlantUML und Mermaid, 100 % lokal im Browser.',
           t7List: [
@@ -789,7 +825,7 @@
           t9List: [
             'Prüft Wohlgeformtheit, Pflichtfelder, Attribute, Aufzählungen und XSD-Datentypen',
             'Klartext-Regeltabelle aus dem XSD plus XML-Formatierer und Druckbericht',
-            '100 % lokal im Browser mit <!DOCTYPE- / <!ENTITY-Sicherheitsblock'
+            '100 % lokal im Browser mit &lt;!DOCTYPE- / &lt;!ENTITY-Sicherheitsblock'
           ],
           t9Btn: 'XML/XSD-Prüfer öffnen',
           t10Meta: 'Tool 10 · Privater Bild-zu-SVG-Vektorisierer',
@@ -821,7 +857,7 @@
           htmlLang: 'es',
           eyebrow: 'Scrum fuera de TI · Herramientas gratuitas',
           title: 'Once herramientas gratuitas para el lunes',
-          lead: 'Pensadas para equipos ajenos al desarrollo de software. Sin cookies, sin registro y sin rastreadores. Todo funciona localmente en tu navegador en español, inglés, alemán y portugués.',
+          lead: 'Pensadas para equipos ajenos al desarrollo de software. Sin cookies, sin registro y sin rastreadores. Todo funciona localmente en tu navegador en español, inglés, alemán, portugués y lituano.',
           navBook: 'El libro',
           navNews: 'Noticias',
           navTools: 'Herramientas',
@@ -835,7 +871,7 @@
             'Repetición en un clic solo de las preguntas falladas'
           ],
           t1Btn: 'Empezar test de trampas',
-          t2Meta: 'Herramienta 2 · Facilitador de retrospectiva',
+          t2Meta: 'Herramienta 4 · Facilitador de retrospectiva',
           t2Title: 'Baraja de retrospectivas fuera de TI',
           t2Desc: 'Deja de repetir siempre "¿qué fue bien y qué fue mal?" hasta que nadie habla. Elige qué necesita resolver tu equipo, saca un formato claro y fija 1 o 2 acciones reales.',
           t2List: [
@@ -844,7 +880,7 @@
             'Resumen en un clic para el chat del equipo o ficha imprimible'
           ],
           t2Btn: 'Abrir baraja de retrospectiva',
-          t3Meta: 'Herramienta 3 · Daily presencial o remota',
+          t3Meta: 'Herramienta 2 · Daily presencial o remota',
           t3Title: 'Temporizador Daily de 15 minutos "At the Wall"',
           t3Desc: 'Mantén la Daily en 15 minutos tanto frente a una pizarra como en videollamada. El indicador verde/rojo equilibra turnos cortos y bloqueos reales sin estrés.',
           t3List: [
@@ -853,7 +889,7 @@
             'Aviso sonoro opcional en dos fases y enlace ?wall= para el chat'
           ],
           t3Btn: 'Abrir temporizador Daily',
-          t4Meta: 'Herramienta 4 · Generador QR seguro',
+          t4Meta: 'Herramienta 6 · Generador QR seguro',
           t4Title: 'Generador de códigos QR gratis (PNG, JPG y SVG)',
           t4Desc: 'Crea códigos QR nítidos en PNG o JPG directamente en tu navegador sin trampas de suscripción, caducidad ni rastreo, con bloqueo estricto de enlaces inseguros.',
           t4List: [
@@ -862,7 +898,7 @@
             'Logo central o imagen de fondo (ECC H 30 % auto), estilos redondeado/puntos, PNG/JPG hasta 3200 px, SVG y control de lectura'
           ],
           t4Btn: 'Abrir generador QR',
-          t5Meta: 'Herramienta 5 · Conversor de audio privado',
+          t5Meta: 'Herramienta 7 · Conversor de audio privado',
           t5Title: 'Compresor MP3 y conversor MP4 a MP3',
           t5Desc: 'Reduce archivos MP3 grandes o extrae el audio de vídeos MP4 directamente en tu navegador. Sin subidas a servidores, con escucha previa y sin anuncios.',
           t5List: [
@@ -871,7 +907,7 @@
             'Reproductor integrado para comprobar la calidad antes de descargar'
           ],
           t5Btn: 'Abrir conversor de audio',
-          t6Meta: 'Herramienta 6 · Tablero Daily y taller',
+          t6Meta: 'Herramienta 3 · Tablero Daily y taller',
           t6Title: 'Tablero Kanban para el lunes',
           t6Desc: 'Ideal para tu Daily de 15 minutos compartiendo pantalla o con proyector, sin software complejo. Arrastra tarjetas con colores, controla el límite WIP y comparte por enlace o CSV.',
           t6List: [
@@ -880,7 +916,7 @@
             'A prueba de cortafuegos: enlace ?b=, CSV para Excel e impresión'
           ],
           t6Btn: 'Abrir tablero Kanban',
-          t7Meta: 'Herramienta 7 · Constructor PlantUML y Mermaid',
+          t7Meta: 'Herramienta 5 · Constructor PlantUML y Mermaid',
           t7Title: 'Constructor Visual de Flujos de Proceso',
           t7Desc: 'Crea flujos claros con pasos, decisiones, esperas (p. ej. 1 día) y revisiones periódicas (p. ej. cada 5 min) en segundos. Compatible con PlantUML y Mermaid, 100 % local en tu navegador.',
           t7List: [
@@ -904,7 +940,7 @@
           t9List: [
             'Comprueba sintaxis, campos obligatorios, atributos, enumeraciones y tipos XSD',
             'Tabla clara de reglas XSD más formateador XML e informe imprimible',
-            '100 % local en tu navegador con bloqueo de <!DOCTYPE / <!ENTITY'
+            '100 % local en tu navegador con bloqueo de &lt;!DOCTYPE / &lt;!ENTITY'
           ],
           t9Btn: 'Abrir validador XML/XSD',
           t10Meta: 'Herramienta 10 · Vectorizador Privado de Imagen a SVG',
@@ -936,7 +972,7 @@
           htmlLang: 'pt',
           eyebrow: 'Scrum fora de TI · Ferramentas gratuitas',
           title: 'Onze ferramentas gratuitas para segunda-feira',
-          lead: 'Pensadas para equipas fora da área de software. Sem cookies, sem registo e sem rastreadores. Tudo corre localmente no teu navegador em português europeu, inglês, alemão e espanhol.',
+          lead: 'Pensadas para equipas fora da área de software. Sem cookies, sem registo e sem rastreadores. Tudo corre localmente no teu navegador em português europeu, inglês, alemão, espanhol e lituano.',
           navBook: 'O livro',
           navNews: 'Notícias',
           navTools: 'Ferramentas',
@@ -950,7 +986,7 @@
             'Repetição num clique apenas das perguntas em que falhaste'
           ],
           t1Btn: 'Iniciar teste de armadilhas',
-          t2Meta: 'Ferramenta 2 · Facilitador de retrospetiva',
+          t2Meta: 'Ferramenta 4 · Facilitador de retrospetiva',
           t2Title: 'Baralho de retrospetivas fora de TI',
           t2Desc: 'Acaba com o eterno "o que correu bem e mal" até ninguém falar. Escolhe o foco da tua equipa, retira um formato estruturado e define 1 ou 2 ações concretas.',
           t2List: [
@@ -959,7 +995,7 @@
             'Resumo em texto num clique ou ficha imprimível para a parede'
           ],
           t2Btn: 'Abrir baralho de retrospetiva',
-          t3Meta: 'Ferramenta 3 · Daily presencial ou remota',
+          t3Meta: 'Ferramenta 2 · Daily presencial ou remota',
           t3Title: 'Temporizador Daily de 15 minutos "At the Wall"',
           t3Desc: 'Mantém a Daily nos 15 minutos, quer a equipa esteja diante de um quadro branco ou numa videochamada. O sinal verde/vermelho equilibra turnos rápidos e bloqueios reais.',
           t3List: [
@@ -968,7 +1004,7 @@
             'Sinal sonoro opcional em duas fases e ligação ?wall= para o chat'
           ],
           t3Btn: 'Abrir temporizador Daily',
-          t4Meta: 'Ferramenta 4 · Gerador QR seguro',
+          t4Meta: 'Ferramenta 6 · Gerador QR seguro',
           t4Title: 'Gerador de códigos QR gratuito (PNG, JPG e SVG)',
           t4Desc: 'Cria códigos QR nítidos em PNG, JPG ou SVG diretamente no navegador sem armadilhas de subscrição, prazo de validade ou rastreio, com validação rigorosa contra código malicioso.',
           t4List: [
@@ -977,7 +1013,7 @@
             'Logo central ou imagem de fundo (ECC H 30 % auto), estilos arredondado/pontos, PNG/JPG até 3200 px, SVG e verificação de leitura'
           ],
           t4Btn: 'Abrir gerador QR',
-          t5Meta: 'Ferramenta 5 · Conversor de áudio privado',
+          t5Meta: 'Ferramenta 7 · Conversor de áudio privado',
           t5Title: 'Compressor MP3 e conversor MP4 para MP3',
           t5Desc: 'Reduz ficheiros MP3 grandes ou extrai o áudio de vídeos MP4 diretamente no navegador. Sem envios para servidores, com pré-escuta e sem anúncios.',
           t5List: [
@@ -986,7 +1022,7 @@
             'Leitor integrado para ouvir a qualidade antes de descarregar'
           ],
           t5Btn: 'Abrir conversor de áudio',
-          t6Meta: 'Ferramenta 6 · Quadro Daily e workshop',
+          t6Meta: 'Ferramenta 3 · Quadro Daily e workshop',
           t6Title: 'Quadro Kanban para segunda-feira',
           t6Desc: 'Ideal para a tua Daily de 15 minutos em partilha de ecrã ou projetor, sem software complexo. Arrasta cartões com cores, controla o limite WIP e partilha por ligação ou CSV.',
           t6List: [
@@ -995,7 +1031,7 @@
             'À prova de firewall: ligação ?b=, CSV para Excel e vista de impressão'
           ],
           t6Btn: 'Abrir quadro Kanban',
-          t7Meta: 'Ferramenta 7 · Construtor PlantUML e Mermaid',
+          t7Meta: 'Ferramenta 5 · Construtor PlantUML e Mermaid',
           t7Title: 'Construtor Visual de Fluxos de Processo',
           t7Desc: 'Cria fluxos claros com passos, decisões, esperas (ex.: 1 dia) e verificações periódicas (ex.: a cada 5 min) em segundos. Compatível com PlantUML e Mermaid, 100 % local no teu navegador.',
           t7List: [
@@ -1019,7 +1055,7 @@
           t9List: [
             'Verifica sintaxe, campos obrigatórios, atributos, enumerações e tipos XSD',
             'Tabela clara de regras XSD mais formatador XML e relatório imprimível',
-            '100 % local no navegador com bloqueio de <!DOCTYPE / <!ENTITY'
+            '100 % local no navegador com bloqueio de &lt;!DOCTYPE / &lt;!ENTITY'
           ],
           t9Btn: 'Abrir validador XML/XSD',
           t10Meta: 'Ferramenta 10 · Vetorizador Privado de Imagem para SVG',
@@ -1065,7 +1101,7 @@
             'Vienu paspaudimu pakartok tik tuos klausimus, kuriuose suklydai'
           ],
           t1Btn: 'Pradėti spąstų testą',
-          t2Meta: '2 įrankis · Sprinto retrospektyvos vedlys',
+          t2Meta: '4 įrankis · Sprinto retrospektyvos vedlys',
           t2Title: 'Retrospektyvos kortelių kaladė ne IT komandoms',
           t2Desc: 'Užtenka kartoti „kas pavyko, kas nepavyko“, kol niekas nebekalba. Pasirink, ką komandai iš tikrųjų reikia išspręsti, ištrauk aiškų retrospektyvos formatą ir užsirašyk 1 ar 2 realius žingsnius.',
           t2List: [
@@ -1074,7 +1110,7 @@
             'Vieno paspaudimo santrauka komandos pokalbiui arba spausdinama kortelė sienai'
           ],
           t2Btn: 'Atidaryti retro korteles',
-          t3Meta: '3 įrankis · Gyvas ir nuotolinis Daily',
+          t3Meta: '2 įrankis · Gyvas ir nuotolinis Daily',
           t3Title: '15 minučių Daily laikmatis „Prie sienos“',
           t3Desc: 'Išlaikykite Daily per 15 minučių tiek stovėdami prie lentos, tiek dalindamiesi ekranu vaizdo skambutyje. Žalias ir raudonas rezervo indikatorius sąžiningai subalansuoja nevienodą kalbėjimo laiką.',
           t3List: [
@@ -1083,7 +1119,7 @@
             'Pasirenkamas švelnus dviejų etapų garsas ir dalijama ?wall= nuoroda komandos pokalbiui'
           ],
           t3Btn: 'Paleisti Daily laikmatį',
-          t4Meta: '4 įrankis · Saugus QR kodų generatorius',
+          t4Meta: '6 įrankis · Saugus QR kodų generatorius',
           t4Title: 'Saugus QR kodų generatorius (PNG, JPG ir SVG)',
           t4Desc: 'Kurk švarius PNG, JPG ar SVG QR kodus tiesiai naršyklėje be trumpųjų nuorodų spąstų, galiojimo terminų ar sekimo. Su griežta nuorodų patikra prieš nesaugų kodą.',
           t4List: [
@@ -1092,7 +1128,7 @@
             'Pasirenkamas logotipas centre arba fono paveikslėlis (automatinis ECC H 30 %), apvalūs ar taškų stiliai, 3200 px PNG/JPG ir SVG bei tiesioginė nuskaitymo patikra'
           ],
           t4Btn: 'Atidaryti QR generatorių',
-          t5Meta: '5 įrankis · Privatus garso įrankis',
+          t5Meta: '7 įrankis · Privatus garso įrankis',
           t5Title: 'MP3 glaudintuvas ir MP4 konvertavimas į MP3',
           t5Desc: 'Sumažink per didelius MP3 failus arba ištrauk garso takelį iš MP4 vaizdo įrašų tiesiai naršyklėje. Jokių įkėlimų į serverį, greita perklausa ir jokių reklamų.',
           t5List: [
@@ -1101,7 +1137,7 @@
             'Integruotas grotuvas kokybei perklausyti prieš atsisiunčiant'
           ],
           t5Btn: 'Atidaryti garso konverterį',
-          t6Meta: '6 įrankis · Daily ir dirbtuvių lenta',
+          t6Meta: '3 įrankis · Daily ir dirbtuvių lenta',
           t6Title: 'Pirmadienio ryto Kanban lenta',
           t6Desc: 'Vesk 15 minučių Daily dalindamasis ekranu ar projektoriuje be sudėtingų sistemų. Tempk spalvomis pažymėtas korteles, stebėk WIP ribą ir dalinkis vieno paspaudimo nuoroda arba CSV failu.',
           t6List: [
@@ -1110,7 +1146,7 @@
             'Veikia už bet kokios ugniasienės: ?b= dalijimosi nuoroda, Excel CSV eksportas ir importas bei spausdinimo vaizdas'
           ],
           t6Btn: 'Atidaryti Kanban lentą',
-          t7Meta: '7 įrankis · PlantUML ir Mermaid srautų kūrimas',
+          t7Meta: '5 įrankis · PlantUML ir Mermaid srautų kūrimas',
           t7Title: 'Procesų srautų kūrimo įrankis (Click-and-Drop)',
           t7Desc: 'Per kelias sekundes sukurk aiškius procesų srautus su žingsniais, sprendimais, laukimu (pvz., 1 diena) ir pasikartojančiomis patikromis (pvz., kas 5 min.). Suderinamas su PlantUML ir Mermaid, 100 % vietoje naršyklėje.',
           t7List: [
@@ -1299,22 +1335,90 @@
         document.getElementById('t11-btn').textContent = c.t11Btn;
         document.getElementById('t11-btn').setAttribute('href', toolHref('/scrum-tools/video-editor/', lang));
 
+        var startDict = {
+          en: {
+            eyebrow: 'New to Scrum? Which tool do I need?',
+            title: 'Start with these 3 Monday-morning essentials',
+            q1: 'Need a calmer 15-min morning huddle?', n1: '15-Minute Daily Timer', w1: 'Fair green/red speaking buffer + After-Daily parking lot.',
+            q2: 'Too many open tasks, nothing finishes?', n2: 'Monday-Morning Kanban Board', w2: 'Visual WIP limit alert + 3 non-IT templates, no login.',
+            q3: 'Testing Scrum rules or PSM I / CSPO?', n3: 'Scrum Exam Traps Quiz', w3: '50 real office scenarios with plain-language explanations.',
+            foot: 'Want the concepts without jargon first?', gloss: 'Scrum in Plain English', glossHref: '/scrum-plain-english/', news: 'Field Guides & News', sheet: 'Free 1-Page Cheat Sheet'
+          },
+          de: {
+            eyebrow: 'Neu bei Scrum? Welches Tool passt?',
+            title: 'Starte mit diesen 3 Montagmorgen-Werkzeugen',
+            q1: 'Ruhigeres 15-Minuten-Morgen-Meeting?', n1: '15-Minuten Daily-Timer', w1: 'Fairer Grün/Rot-Zeitpuffer + After-Daily-Parkplatz.',
+            q2: 'Zu viel angefangen, nichts wird fertig?', n2: 'Montagmorgen-Kanban-Board', w2: 'Sichtbare WIP-Limit-Warnung + 3 Nicht-IT-Vorlagen.',
+            q3: 'Scrum-Fallen oder PSM I / CSPO testen?', n3: 'Scrum-Prüfungsfallen-Quiz', w3: '50 Praxis-Szenarien mit Klartext-Erklärung ohne IT-Jargon.',
+            foot: 'Erst die Begriffe ohne Fachchinesisch?', gloss: 'Scrum im Klartext', glossHref: '/de/scrum-klartext/', news: 'Praxis-Leitfäden & News', sheet: 'Gratis 1-Seiten-Cheat-Sheet'
+          },
+          es: {
+            eyebrow: '¿Nuevo en Scrum? ¿Qué herramienta necesitas?',
+            title: 'Empieza con estos 3 básicos para el lunes',
+            q1: '¿Reunión diaria más ágil en 15 min?', n1: 'Temporizador Daily 15 min', w1: 'Margen verde/rojo justo y aparcamiento After-Daily.',
+            q2: '¿Muchas tareas abiertas y poco cerrado?', n2: 'Tablero Kanban para el lunes', w2: 'Alerta visual de límite WIP y 3 plantillas fuera de TI.',
+            q3: '¿Probar reglas Scrum o PSM I / CSPO?', n3: 'Test de trampas Scrum', w3: '50 escenarios de oficina explicados sin tecnicismos.',
+            foot: '¿Prefieres aclarar conceptos primero?', gloss: 'Scrum en claro', glossHref: '/es/scrum-claro/', news: 'Guías prácticas y Noticias', sheet: 'Hoja resumen gratuita'
+          },
+          pt: {
+            eyebrow: 'Novo em Scrum? De que ferramenta precisas?',
+            title: 'Começa por estes 3 essenciais de segunda-feira',
+            q1: 'Queres uma Daily calma em 15 minutos?', n1: 'Temporizador Daily 15 min', w1: 'Reserva verde/vermelha justa e lista After-Daily.',
+            q2: 'Demasiadas tarefas abertas por fechar?', n2: 'Quadro Kanban de segunda-feira', w2: 'Aviso visual de limite WIP e 3 modelos fora de TI.',
+            q3: 'Testar regras Scrum ou PSM I / CSPO?', n3: 'Teste de armadilhas Scrum', w3: '50 cenários reais de escritório sem jargão técnico.',
+            foot: 'Preferes esclarecer os conceitos primeiro?', gloss: 'Scrum em claro', glossHref: '/pt/scrum-claro/', news: 'Guias práticos e Notícias', sheet: 'Folha resumo gratuita'
+          },
+          lt: {
+            eyebrow: 'Naujokas Scrum srityje? Kurį įrankį rinktis?',
+            title: 'Pradėk nuo šių 3 pirmadienio ryto įrankių',
+            q1: 'Reikia ramesnio 15 min. rytinio susitikimo?', n1: '15 min. Daily laikmatis', w1: 'Sąžiningas žalias/raudonas rezervas ir temos po Daily.',
+            q2: 'Per daug pradėtų darbų, niekas nesibaigia?', n2: 'Pirmadienio Kanban lenta', w2: 'Vaizdinis WIP ribos įspėjimas ir 3 šablonai be prisijungimo.',
+            q3: 'Tikrini Scrum taisykles ar PSM I / CSPO?', n3: 'Scrum egzamino spąstų testas', w3: '50 tikrų biuro scenarijų su aiškiais paaiškinimais.',
+            foot: 'Pirmiausia nori sąvokų be žargono?', gloss: 'Scrum paprastai', glossHref: '/lt/scrum-paprastai/', news: 'Praktiniai gidai ir Naujienos', sheet: 'Nemokama 1 psl. atmintinė'
+          }
+        }[lang] || {};
+        if (startDict.eyebrow) {
+          document.getElementById('hub-start-eyebrow').textContent = startDict.eyebrow;
+          document.getElementById('hub-start-title').textContent = startDict.title;
+          document.getElementById('hs-q1').textContent = startDict.q1;
+          document.getElementById('hs-n1').textContent = startDict.n1;
+          document.getElementById('hs-w1').textContent = startDict.w1;
+          document.getElementById('hs-card-1').setAttribute('href', toolHref('/scrum-tools/daily-timer/', lang));
+          document.getElementById('hs-q2').textContent = startDict.q2;
+          document.getElementById('hs-n2').textContent = startDict.n2;
+          document.getElementById('hs-w2').textContent = startDict.w2;
+          document.getElementById('hs-card-2').setAttribute('href', toolHref('/scrum-tools/kanban-board/', lang));
+          document.getElementById('hs-q3').textContent = startDict.q3;
+          document.getElementById('hs-n3').textContent = startDict.n3;
+          document.getElementById('hs-w3').textContent = startDict.w3;
+          document.getElementById('hs-card-3').setAttribute('href', toolHref('/scrum-tools/exam-traps/', lang));
+          document.getElementById('hs-foot-lbl').textContent = startDict.foot;
+          document.getElementById('hs-link-gloss').textContent = startDict.gloss;
+          document.getElementById('hs-link-gloss').setAttribute('href', startDict.glossHref);
+          document.getElementById('hs-link-news').textContent = startDict.news;
+          document.getElementById('hs-link-news').setAttribute('href', c.newsHref);
+          document.getElementById('hs-link-sheet').textContent = startDict.sheet;
+          document.getElementById('hs-link-sheet').setAttribute('href', c.bridgeHref);
+        }
+
         var filterLabels = {
-          en: ['All (11)', 'Scrum & Meetings (3)', 'Planning & Flows (2)', 'Files, QR & API (6)'],
-          de: ['Alle (11)', 'Scrum & Meetings (3)', 'Planung & Flows (2)', 'Dateien, QR & API (6)'],
-          es: ['Todas (11)', 'Scrum y Reuniones (3)', 'Planificación y Flujos (2)', 'Archivos, QR y API (6)'],
-          pt: ['Todas (11)', 'Scrum e Reuniões (3)', 'Planeamento e Fluxos (2)', 'Ficheiros, QR e API (6)'],
-          lt: ['Visi (11)', 'Scrum ir susitikimai (3)', 'Planavimas ir srautai (2)', 'Failai, QR ir API (6)']
-        }[lang] || ['All (11)', 'Scrum & Meetings (3)', 'Planning & Flows (2)', 'Files, QR & API (6)'];
+          en: ['All (11)', 'Scrum Team Tools (4)', 'Processes & Data (3)', 'Media & QR Utilities (4)'],
+          de: ['Alle (11)', 'Scrum-Team-Tools (4)', 'Prozesse & Daten (3)', 'Medien & QR-Helfer (4)'],
+          es: ['Todas (11)', 'Herramientas Scrum (4)', 'Procesos y Datos (3)', 'Medios y QR (4)'],
+          pt: ['Todas (11)', 'Ferramentas Scrum (4)', 'Processos e Dados (3)', 'Multimédia e QR (4)'],
+          lt: ['Visi (11)', 'Scrum komandos įrankiai (4)', 'Procesai ir duomenys (3)', 'Medija ir QR (4)']
+        }[lang] || ['All (11)', 'Scrum Team Tools (4)', 'Processes & Data (3)', 'Media & QR Utilities (4)'];
         document.getElementById('f-all').textContent = filterLabels[0];
         document.getElementById('f-scrum').textContent = filterLabels[1];
         document.getElementById('f-flow').textContent = filterLabels[2];
         document.getElementById('f-files').textContent = filterLabels[3];
-        for (var i = 1; i <= 11; i++) {
-          var idxLink = document.getElementById('idx-' + i);
-          var btnLink = document.getElementById('t' + i + '-btn');
+        var orderedIds = [1, 3, 6, 2, 7, 4, 5, 8, 9, 10, 11];
+        for (var pos = 0; pos < orderedIds.length; pos++) {
+          var idNum = orderedIds[pos];
+          var idxLink = document.getElementById('idx-' + idNum);
+          var btnLink = document.getElementById('t' + idNum + '-btn');
           if (idxLink) {
-            idxLink.textContent = i + '. ' + c['t' + i + 'Title'];
+            idxLink.textContent = (pos + 1) + '. ' + c['t' + idNum + 'Title'];
             if (btnLink) idxLink.setAttribute('href', btnLink.getAttribute('href'));
           }
         }
@@ -1343,6 +1447,10 @@
             var show = cat === 'all' || card.getAttribute('data-cat') === cat;
             card.classList.toggle('is-hidden', !show);
           });
+          document.querySelectorAll('.hub-index-grid li').forEach(function (li) {
+            var show = cat === 'all' || li.getAttribute('data-cat') === cat;
+            li.classList.toggle('is-hidden', !show);
+          });
         });
       });
 
@@ -1357,5 +1465,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

@@ -247,6 +247,100 @@ export const RETRO_CARDS = {
           "Ką iš tos komandos galime pakviesti 15 minučių į kitą Sprinto peržiūrą?"
         ]
       }
+    },
+    {
+      "en": {
+        "title": "The Missing-Info Intake Check",
+        "intro": "Stop wasting days chasing basic facts that should arrive on day one.",
+        "prompts": [
+          "Which incoming request arrived with half the required details missing?",
+          "What 3 mandatory facts would save two email rounds before we accept a task?",
+          "Where can we put a 3-line request checklist so partners actually see it?"
+        ]
+      },
+      "de": {
+        "title": "Pflichtangaben-Check am Eingang",
+        "intro": "Schluss mit tagelanger Rückfragen-Schleife für Angaben, die am ersten Tag da sein könnten.",
+        "prompts": [
+          "Welche Anfrage kam halbfertig an und hat sofort Rückfragen ausgelöst?",
+          "Welche 3 Pflichtangaben sparen zwei E-Mail-Runden, bevor wir starten?",
+          "Wo platzieren wir eine 3-Zeilen-Checkliste, die andere Abteilungen wirklich nutzen?"
+        ]
+      },
+      "es": {
+        "title": "Filtro de datos mínimos en la entrada",
+        "intro": "Dejad de perder días persiguiendo datos básicos que deberían llegar desde el primer momento.",
+        "prompts": [
+          "¿Qué petición llegó a medias y obligó a pedir aclaraciones enseguida?",
+          "¿Qué 3 datos obligatorios ahorrarían dos rondas de correos antes de empezar?",
+          "¿Dónde colocamos una lista de 3 puntos para que otras áreas la usen de verdad?"
+        ]
+      },
+      "pt": {
+        "title": "Filtro de dados mínimos à entrada",
+        "intro": "Parem de perder dias atrás de dados básicos que deviam chegar no primeiro momento.",
+        "prompts": [
+          "Que pedido chegou incompleto e obrigou logo a trocas de e-mails?",
+          "Que 3 dados obrigatórios poupariam duas rondas de perguntas antes de arrancar?",
+          "Onde colocamos uma lista de 3 linhas para as outras áreas a usarem mesmo?"
+        ]
+      },
+      "lt": {
+        "title": "Privalomos informacijos patikra pradžioje",
+        "intro": "Nustokite gaišti dienas rinkdami pagrindinius duomenis, kurie turėjo ateiti pirmą dieną.",
+        "prompts": [
+          "Kuri užklausa atėjo be pusės būtinų detalių ir iškart sustabdė darbą?",
+          "Kokie 3 privalomi duomenys sutaupytų dvi laiškų serijas prieš imantis užduoties?",
+          "Kur padėti 3 eilučių atmintinę, kad kiti skyriai ja tikrai naudotųsi?"
+        ]
+      }
+    },
+    {
+      "en": {
+        "title": "The Silent Waiting Room",
+        "intro": "Make external approvals and vendor waits visible instead of letting them vanish.",
+        "prompts": [
+          "Which approval or supplier reply sat silent for more than 48 hours this Sprint?",
+          "Who owns nudging a stalled handoff after two working days?",
+          "How do we mark \"Waiting On...\" on our board so nobody forgets it until Friday?"
+        ]
+      },
+      "de": {
+        "title": "Das stille Wartezimmer",
+        "intro": "Macht externe Freigaben und Lieferanten-Wartezeiten sichtbar, statt sie im Postfach zu verlieren.",
+        "prompts": [
+          "Welche Freigabe oder Lieferanten-Antwort lag länger als 48 Stunden still?",
+          "Wer hakt bei einer offenen Übergabe nach zwei Werktagen verbindlich nach?",
+          "Wie markieren wir „Wartet auf ...“ am Board, damit nichts bis Freitag untergeht?"
+        ]
+      },
+      "es": {
+        "title": "La sala de espera silenciosa",
+        "intro": "Haced visibles las aprobaciones externas y respuestas de proveedores para que no desaparezcan.",
+        "prompts": [
+          "¿Qué aprobación o respuesta externa estuvo en silencio más de 48 horas?",
+          "¿Quién se encarga de reactivar una entrega parada tras dos días laborables?",
+          "¿Cómo marcamos \"En espera de...\" en el tablero para no olvidarlo hasta el viernes?"
+        ]
+      },
+      "pt": {
+        "title": "A sala de espera silenciosa",
+        "intro": "Tornem visíveis as aprovações externas e respostas de fornecedores para não caírem no esquecimento.",
+        "prompts": [
+          "Que aprovação ou resposta externa ficou parada mais de 48 horas neste Sprint?",
+          "Quem assume o seguimento quando uma passagem fica bloqueada há dois dias úteis?",
+          "Como assinalamos \"À espera de...\" no quadro para nada ficar esquecido até sexta?"
+        ]
+      },
+      "lt": {
+        "title": "Tylusis laukiamasis",
+        "intro": "Padarykite išorinius patvirtinimus ir tiekėjų atsakymus matomus, kad jie nepradingtų.",
+        "prompts": [
+          "Kuris patvirtinimas ar tiekėjo atsakymas tylėjo ilgiau nei 48 valandas?",
+          "Kas prisiima atsakomybę priminti apie įstrigusį perdavimą po dviejų darbo dienų?",
+          "Kaip lentoje žymėsime „Laukiama...“, kad užduotis neliktų pamiršta iki penktadienio?"
+        ]
+      }
     }
   ],
   "energy": [
@@ -294,6 +388,100 @@ export const RETRO_CARDS = {
           "Kas šiame Sprinte davė tikro pagreičio ir pasididžiavimo jausmo?",
           "Kokia pasikartojanti trintis iki trečiadienio išsekino visą komandą?",
           "Kokį vieną stabdį galime pašalinti dar iki kito pirmadienio?"
+        ]
+      }
+    },
+    {
+      "en": {
+        "title": "Corridor Favours & Fire-Drill Check",
+        "intro": "Expose the unplanned interruptions that quietly ate your calm focus blocks.",
+        "prompts": [
+          "Which \"quick 5-minute favour\" derailed half a day this Sprint?",
+          "How much capacity should we reserve honestly for urgent operational fires?",
+          "What polite one-sentence boundary routes new ad-hoc requests to the Product Owner?"
+        ]
+      },
+      "de": {
+        "title": "Zuruf- & Feuerwehr-Check",
+        "intro": "Macht ungeplante Unterbrechungen sichtbar, die still eure ruhige Fokuszeit aufgefressen haben.",
+        "prompts": [
+          "Welcher „kurze 5-Minuten-Gefallen“ hat diese Woche einen halben Tag gekostet?",
+          "Wie viel Kapazität reservieren wir ehrlich für echte Tages-Feuerwehr?",
+          "Mit welchem höflichen Satz leiten wir spontane Zurufe künftig zum Product Owner?"
+        ]
+      },
+      "es": {
+        "title": "Auditoría de favores de pasillo e incendios",
+        "intro": "Sacad a la luz las interrupciones no planificadas que devoraron vuestras horas de foco.",
+        "prompts": [
+          "¿Qué \"favor de cinco minutos\" descarriló media jornada en este Sprint?",
+          "¿Qué margen honesto reservamos para urgencias operativas reales?",
+          "¿Qué frase amable usamos para canalizar peticiones sueltas hacia el Product Owner?"
+        ]
+      },
+      "pt": {
+        "title": "Auditoria de favores de corredor e urgências",
+        "intro": "Exponham as interrupções não planeadas que consumiram silenciosamente o vosso foco.",
+        "prompts": [
+          "Que \"favor rápido de 5 minutos\" descarrilou meio dia de trabalho neste Sprint?",
+          "Que margem honesta devemos reservar para urgências operacionais reais?",
+          "Que frase educada usamos para encaminhar pedidos avulsos para o Product Owner?"
+        ]
+      },
+      "lt": {
+        "title": "Koridoriaus paslaugėlių ir gaisrų patikra",
+        "intro": "Parodykite neplanuotus trukdžius, kurie tyliai suvalgė ramias susitelkimo valandas.",
+        "prompts": [
+          "Kuri „greita 5 minučių paslaugėlė“ šį Sprintą sugadino pusę dienos?",
+          "Kokią dalį laiko sąžiningai pasiliksime tikriems kasdieniams gaisrams?",
+          "Kokiu mandagiu sakiniu nukreipsime atsitiktinius prašymus pas Product Owner?"
+        ]
+      }
+    },
+    {
+      "en": {
+        "title": "Protect One Calm Habit",
+        "intro": "Reinforce what actually kept stress low instead of only hunting for flaws.",
+        "prompts": [
+          "Which small team habit saved the most stress or rework this Sprint?",
+          "When did someone step in early to unblock a colleague before it became urgent?",
+          "How do we make sure that good habit survives next month when workload spikes?"
+        ]
+      },
+      "de": {
+        "title": "Eine gute Gewohnheit schützen",
+        "intro": "Stärkt gezielt das, was Ruhe gebracht hat, statt immer nur nach Fehlern zu suchen.",
+        "prompts": [
+          "Welche kleine Gewohnheit hat uns diese Woche am meisten Stress oder Nacharbeit erspart?",
+          "Wo hat jemand frühzeitig geholfen, bevor ein Problem eskalierte?",
+          "Wie sichern wir diese Gewohnheit auch dann, wenn es nächsten Monat wieder voll wird?"
+        ]
+      },
+      "es": {
+        "title": "Proteger un buen hábito",
+        "intro": "Reforzad lo que realmente redujo el estrés en lugar de buscar solo fallos.",
+        "prompts": [
+          "¿Qué pequeño hábito del equipo evitó más estrés o retrabajo este Sprint?",
+          "¿Cuándo ayudó alguien a tiempo para desbloquear a un compañero antes de la urgencia?",
+          "¿Cómo protegemos ese hábito cuando suba la carga el mes que viene?"
+        ]
+      },
+      "pt": {
+        "title": "Proteger um hábito que funciona",
+        "intro": "Reforcem o que realmente manteve a calma em vez de procurar apenas falhas.",
+        "prompts": [
+          "Que pequeno hábito da equipa poupou mais stress ou retrabalho neste Sprint?",
+          "Quando é que alguém interveio cedo para desbloquear um colega antes de virar urgência?",
+          "Como garantimos que esse hábito se mantém quando a carga aumentar no próximo mês?"
+        ]
+      },
+      "lt": {
+        "title": "Apsaugoti vieną gerą įprotį",
+        "intro": "Sustiprinkite tai, kas iš tikrųjų mažino įtampą, o ne vien ieškokite trūkumų.",
+        "prompts": [
+          "Kuris nedidelis komandos įprotis šiame Sprinte sutaupė daugiausia streso ar perdarymo?",
+          "Kada kolega laiku padėjo atrakinti kliūtį, kol ji netapo skubia problema?",
+          "Kaip išsaugosime šį gerą įprotį kitą mėnesį, kai padidės darbo krūvis?"
         ]
       }
     }

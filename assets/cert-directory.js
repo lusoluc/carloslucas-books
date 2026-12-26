@@ -122,73 +122,108 @@
     }
   }
 
-  /* ---------------- Compact CSS Share Icon (Live Hash URL) ---------------- */
+  /* ---------------- Share Helper & Compact Labeled Share Widget ---------------- */
 
-  function buildShareWidget(shareTitleText, targetUrlOverride) {
+  function copyWithFallback(payload, btn, doneLabel) {
+    if (window.clShare && typeof window.clShare.copy === 'function') {
+      window.clShare.copy(payload, btn, doneLabel, lang);
+      return;
+    }
+    var orig = btn ? btn.textContent : '';
+    function done() {
+      if (!btn) return;
+      btn.textContent = doneLabel || L.shareCopied || 'Copied \u2713';
+      btn.classList.add('is-copied');
+      window.setTimeout(function () {
+        btn.textContent = orig;
+        btn.classList.remove('is-copied');
+      }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(payload).then(done).catch(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = payload;
+      ta.className = 'skip-link';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (_) {}
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+
+  function buildComparisonSummary(cols, shareUrl) {
+    var lines = [(L.compareModalTitle || 'Side-by-Side Comparison') + ': ' + cols.map(function (c) { return c.name; }).join(' vs. ')];
+    cols.forEach(function (c) {
+      var price = c.price || ((L.tiers && L.tiers[c.tier]) || c.tier || '-');
+      var validity = c.renewalText || ((L.renewals && L.renewals[c.renewal]) || c.renewal || '-');
+      var funding = (c.schemes && c.schemes.length) ? c.schemes.slice(0, 2).join(', ') : (L.fundingNone || '-');
+      lines.push('- ' + c.name + ' | ' + price + ' | ' + validity + ' | ' + funding);
+    });
+    lines.push(shareUrl);
+    return lines.join('\n');
+  }
+
+  function buildShareWidget(shareTitleText, targetUrlOverride, summaryTextOverride) {
     var wrap = el('div', 'cl-share-inline');
     var menuId = 'cd-share-menu-' + Math.random().toString(36).slice(2, 8);
     var menu = el('div', 'cl-share-menu');
     menu.id = menuId;
     menu.hidden = true;
 
-    function currentShareUrl() {
-      return targetUrlOverride || window.location.href;
+    var shareUrl = targetUrlOverride || window.location.href;
+    var shareTitle = shareTitleText || document.title;
+
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      var nativeBtn = el('button', 'cl-share-pill is-native', (L.shareLabel || 'Share') + '...');
+      nativeBtn.type = 'button';
+      nativeBtn.addEventListener('click', function () {
+        navigator.share({
+          title: shareTitle,
+          text: summaryTextOverride || shareTitle,
+          url: shareUrl
+        }).catch(function () {});
+      });
+      menu.appendChild(nativeBtn);
     }
 
-    function makeShareLink(label, buildHref, isExternal) {
+    function makeShareLink(label, href, isExternal) {
       var a = el('a', 'cl-share-pill', label);
-      a.href = '#';
+      a.href = href;
       if (isExternal) {
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
       }
-      a.addEventListener('click', function () {
-        a.href = buildHref(currentShareUrl(), shareTitleText || document.title);
-      });
       menu.appendChild(a);
     }
 
-    makeShareLink('LinkedIn', function (u) {
-      return 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(u);
-    }, true);
-    makeShareLink('X', function (u, t) {
-      return 'https://x.com/intent/tweet?url=' + encodeURIComponent(u) + '&text=' + encodeURIComponent(t);
-    }, true);
-    makeShareLink('WhatsApp', function (u, t) {
-      return 'https://wa.me/?text=' + encodeURIComponent(t + ' ' + u);
-    }, true);
-    makeShareLink(L.shareEmail || 'Email', function (u, t) {
-      return 'mailto:?subject=' + encodeURIComponent(t) + '&body=' + encodeURIComponent(u);
-    }, false);
+    makeShareLink('WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(shareTitle + ' ' + shareUrl), true);
+    makeShareLink('LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl), true);
+    makeShareLink('X', 'https://x.com/intent/tweet?url=' + encodeURIComponent(shareUrl) + '&text=' + encodeURIComponent(shareTitle), true);
+    makeShareLink(
+      L.shareEmail || 'Email',
+      'mailto:?subject=' + encodeURIComponent(shareTitle) + '&body=' + encodeURIComponent((summaryTextOverride || (shareTitle + '\n\n' + shareUrl))),
+      false
+    );
 
-    var copyBtn = el('button', 'cl-share-pill cl-share-copy-link', L.shareLink || 'Link');
+    if (summaryTextOverride) {
+      var sumBtn = el('button', 'cl-share-pill', L.copySummary || 'Copy summary');
+      sumBtn.type = 'button';
+      sumBtn.addEventListener('click', function () {
+        copyWithFallback(summaryTextOverride, sumBtn, L.summaryCopied || L.shareCopied || 'Copied \u2713');
+      });
+      menu.appendChild(sumBtn);
+    }
+
+    var copyBtn = el('button', 'cl-share-pill cl-share-copy-link', L.shareLink || 'Copy link');
     copyBtn.type = 'button';
     copyBtn.addEventListener('click', function () {
-      var u = currentShareUrl();
-      function done() {
-        copyBtn.textContent = L.shareCopied || 'Copied \u2713';
-        copyBtn.classList.add('is-copied');
-        window.setTimeout(function () {
-          copyBtn.textContent = L.shareLink || 'Link';
-          copyBtn.classList.remove('is-copied');
-        }, 1800);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(u).then(done).catch(done);
-      } else {
-        var ta = document.createElement('textarea');
-        ta.value = u;
-        ta.className = 'skip-link';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); } catch (_) {}
-        document.body.removeChild(ta);
-        done();
-      }
+      copyWithFallback(shareUrl, copyBtn, L.shareCopied || 'Copied \u2713');
     });
     menu.appendChild(copyBtn);
 
-    var trigger = el('button', 'cl-share-trigger is-compact');
+    var trigger = el('button', 'cl-share-trigger is-compact is-labeled');
     trigger.type = 'button';
     trigger.setAttribute('aria-label', L.shareAria || 'Share');
     trigger.setAttribute('title', L.shareAria || 'Share');
@@ -201,6 +236,7 @@
     icon.appendChild(el('span', 'cl-share-dot is-tr'));
     icon.appendChild(el('span', 'cl-share-dot is-br'));
     trigger.appendChild(icon);
+    trigger.appendChild(el('span', 'cl-share-label', L.shareLabel || 'Share'));
 
     trigger.addEventListener('click', function (ev) {
       ev.stopPropagation();
@@ -219,6 +255,7 @@
   var dockEl = document.getElementById('cd-compare-dock');
   var dockItemsEl = document.getElementById('cd-dock-items');
   var dockOpenBtn = document.getElementById('cd-dock-open');
+  var dockShareBtn = document.getElementById('cd-dock-share');
   var dockClearBtn = document.getElementById('cd-dock-clear');
 
   var modalBackdrop = document.getElementById('cd-modal-backdrop');
@@ -226,6 +263,13 @@
   var modalTools = document.getElementById('cd-modal-tools');
   var modalBody = document.getElementById('cd-modal-body');
   var modalClose = document.getElementById('cd-modal-close');
+
+  function getCompareShareUrl(ids) {
+    var hashStr = 'compare=' + ids.map(encodeURIComponent).join(',');
+    return CFG.hubAbsoluteUrl
+      ? (CFG.hubAbsoluteUrl + '#' + hashStr)
+      : (window.location.origin + (CFG.hubPath || window.location.pathname) + '#' + hashStr);
+  }
 
   function syncCompareUI() {
     document.querySelectorAll('.cd-compare-toggle').forEach(function (btn) {
@@ -258,6 +302,9 @@
       if (dockOpenBtn) {
         dockOpenBtn.textContent = (L.compareNow || 'Compare now') + ' (' + compareIds.length + ')';
         dockOpenBtn.disabled = compareIds.length === 0;
+      }
+      if (dockShareBtn) {
+        dockShareBtn.disabled = compareIds.length === 0;
       }
     }
   }
@@ -296,7 +343,18 @@
     });
   }
   document.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape' && modalBackdrop && !modalBackdrop.classList.contains('is-hidden')) {
+    if (ev.key !== 'Escape') return;
+    var openShareMenu = document.querySelector('.cd-modal-tools .cl-share-menu:not([hidden])');
+    if (openShareMenu) {
+      openShareMenu.hidden = true;
+      var trg = openShareMenu.parentNode && openShareMenu.parentNode.querySelector('.cl-share-trigger');
+      if (trg) {
+        trg.setAttribute('aria-expanded', 'false');
+        trg.focus();
+      }
+      return;
+    }
+    if (modalBackdrop && !modalBackdrop.classList.contains('is-hidden')) {
       closeModal();
     }
   });
@@ -470,17 +528,16 @@
       var hashStr = 'compare=' + compareIds.map(encodeURIComponent).join(',');
       setHashString(hashStr);
 
-      var shareUrl = CFG.hubAbsoluteUrl
-        ? (CFG.hubAbsoluteUrl + '#' + hashStr)
-        : (window.location.origin + (CFG.hubPath || window.location.pathname) + '#' + hashStr);
+      var shareUrl = getCompareShareUrl(compareIds);
       var shareTitle = (L.compareModalTitle || 'Side-by-Side Comparison') + ': ' + cols.map(function (c) { return c.name; }).join(' vs. ');
+      var summaryText = buildComparisonSummary(cols, shareUrl);
 
       modalTitle.textContent = L.compareModalTitle || 'Side-by-Side Comparison';
       modalTools.innerHTML = '';
-      modalTools.appendChild(buildShareWidget(shareTitle, shareUrl));
+      modalTools.appendChild(buildShareWidget(shareTitle, shareUrl, summaryText));
 
       if (!hubApp && CFG.hubPath) {
-        var hubLink = el('a', 'cd-btn-secondary', L.openCompareOnHub || 'Edit selection in directory \u2192');
+        var hubLink = el('a', 'cd-btn-secondary', L.openCompareHub || L.openCompareOnHub || 'Edit comparison in directory \u2192');
         hubLink.href = CFG.hubPath + '#' + hashStr;
         modalTools.appendChild(hubLink);
       }
@@ -596,6 +653,28 @@
   if (dockOpenBtn) {
     dockOpenBtn.addEventListener('click', function () {
       openCompareModal(compareIds);
+    });
+  }
+  if (dockShareBtn) {
+    dockShareBtn.addEventListener('click', function () {
+      if (!compareIds.length) return;
+      loadData().then(function () {
+        var cols = compareIds.map(function (id) { return providerMap[id]; }).filter(Boolean);
+        var shareUrl = getCompareShareUrl(compareIds);
+        var shareTitle = (L.compareModalTitle || 'Side-by-Side Comparison') + ': ' + cols.map(function (c) { return c.name; }).join(' vs. ');
+        var summaryText = buildComparisonSummary(cols, shareUrl);
+        if (window.clShare && typeof window.clShare.open === 'function') {
+          window.clShare.open({
+            title: shareTitle,
+            text: summaryText,
+            url: shareUrl,
+            lang: lang,
+            mode: 'hub'
+          });
+        } else {
+          copyWithFallback(shareUrl, dockShareBtn, L.shareCopied || 'Copied \u2713');
+        }
+      });
     });
   }
   if (dockClearBtn) {

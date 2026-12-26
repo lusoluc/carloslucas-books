@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Scrum außerhalb der IT – News &amp; Praxisleitfäden | Carlos Lucas</title>
+    <link>https://carloslucas.de/de/scrum-news/</link>
+    <description>Konkrete Praxisleitfäden, Klartext-Übersichten und kompakte Einordnungen für Fachabteilungen und Teams außerhalb der Softwareentwicklung.</description>
+    <language>de</language>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="https://carloslucas.de/de/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Die Entscheidungsmatrix für Fachabteilungen (inkl. KI-Faktor): In 10 Minuten zur passenden Methode</title>
+      <link>https://carloslucas.de/de/scrum-news/methoden-entscheidungsmatrix-fachabteilungen-ki/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/methoden-entscheidungsmatrix-fachabteilungen-ki/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 7 von 7 · Großes Finale &amp; Entscheidungsmatrix</category>
+      <description>Großes Finale der 7-teiligen Serie: Scrum, Kanban, Scrumban, Shape Up, PRINCE2 Agile und Skalierungs-Frameworks in einer druckbaren Matrix samt interaktivem 5-Fragen-Check.</description>
+    </item>
+    <item>
+      <title>Skalierungs-Frameworks vs. Scrum: SAFe, LeSS, Nexus &amp; Scrum@Scale außerhalb der IT</title>
+      <link>https://carloslucas.de/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/skalierung-safe-less-nexus-scrum-fachabteilungen/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 6 von 7 · Mehrere Abteilungen skalieren</category>
+      <description>Teil 6 der 7-teiligen Non-IT-Methodenserie: SAFe 6.0, LeSS, Nexus und Scrum@Scale nüchtern verglichen – mit State-of-Agile-Daten, Team-Simulator und KI-Reality-Check.</description>
+    </item>
+    <item>
+      <title>PRINCE2 Agile vs. Scrum: Wie regulierte Fachbereiche Audits bestehen, ohne Projekte einzufrieren</title>
+      <link>https://carloslucas.de/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/prince2-agile-vs-scrum-fachabteilungen/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 5 von 7 · Governance trifft Agilität</category>
+      <description>Teil 5 der 7-teiligen Non-IT-Methodenserie: Wie PRINCE2 Agile (inkl. Version 2) Scrum in Stage-Gates, Hexagon, Agilometer und Management by Exception einbettet.</description>
+    </item>
+    <item>
+      <title>Shape Up vs. Scrum: Was bringen feste 6-Wochen-Wetten ohne endloses Backlog?</title>
+      <link>https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/shape-up-vs-scrum-fachabteilungen/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 4 von 7 · Radikale Backlog-Alternative</category>
+      <description>Teil 4 der 7-teiligen Non-IT-Methodenserie: Wie Basecamps Shape Up zentrale Backlogs durch 6-Wochen-Appetite, Hill Charts, Circuit Breaker und Cooldown ersetzt – und wo es kippt.</description>
+    </item>
+    <item>
+      <title>Scrumban vs. Scrum: Wenn deine Fachabteilung beides gleichzeitig braucht</title>
+      <link>https://carloslucas.de/de/scrum-news/scrumban-vs-scrum-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrumban-vs-scrum-fachabteilungen/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 3 von 7 · Hybrid-Vergleich</category>
+      <description>Teil 3 der 7-teiligen Non-IT-Methodenserie: Wie Scrumban mit Order Point, 3-Eimer-Planung und getrennten Swimlanes Planbarkeit und Tagesgeschäft verbindet – und wo der Haken liegt.</description>
+    </item>
+    <item>
+      <title>177 Scrum-Zertifikate weltweit vergleichen: So umgehst du die 2.500-Euro-Falle</title>
+      <link>https://carloslucas.de/de/scrum-news/scrum-zertifikat-anbieter-weltweit-vergleichen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrum-zertifikat-anbieter-weltweit-vergleichen/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sonderartikel · Weltweites Verzeichnis</category>
+      <description>177 Scrum-Zertifizierungsstellen und Trainingshäuser in 17 Ländern im Vergleich: Gratis-Einstieg, Bildungsgutschein (AZAV), Folgekosten und Bewertungen.</description>
+    </item>
+    <item>
+      <title>Kanban vs. Scrum: Braucht deine Fachabteilung überhaupt Sprints?</title>
+      <link>https://carloslucas.de/de/scrum-news/kanban-vs-scrum-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/kanban-vs-scrum-fachabteilungen/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 2 von 7 · Methoden-Duell</category>
+      <description>Teil 2 der 7-teiligen Non-IT-Methodenserie: Wann Kanban mit WIP-Limits trägt, wann feste Scrum-Sprints nötig bleiben und wie KI-Entwürfe ohne Gate beide Systeme verstopfen.</description>
+    </item>
+    <item>
+      <title>Was der Arbeitsmarkt 2026 wirklich bezahlt: Scrum, PMP, PRINCE2, Kanban und SAFe im KI-Zeitalter</title>
+      <link>https://carloslucas.de/de/scrum-news/projektmanagement-jobmarkt-zertifikate-ki-2026/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/projektmanagement-jobmarkt-zertifikate-ki-2026/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Teil 1 von 7 · Marktanalyse 2025/2026</category>
+      <description>Teil 1 der 7-teiligen Non-IT-Methodenserie: Datenbasierte Analyse zu Scrum, PMP, PRINCE2, Kanban, SAFe und IPMA für DACH, USA, UK und Indien/APAC im KI-Zeitalter.</description>
+    </item>
+    <item>
+      <title>USB-C für KI-Assistenten: Warum unsere kostenlosen Scrum-Tools jetzt MCP sprechen – und welche bewusst lokal bleiben</title>
+      <link>https://carloslucas.de/de/scrum-news/ki-mit-kostenlosen-scrum-tools-verbinden-mcp/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/ki-mit-kostenlosen-scrum-tools-verbinden-mcp/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>KI &amp; Praxis-Tools · Offener Standard · 15. Dezember 2026</category>
+      <description>Wie Fachabteilungen Claude, ChatGPT oder Cursor per offenem MCP-Endpunkt mit unseren kostenlosen Scrum-Tools, dem 2027-Konferenzfinder, QR-Generator und XML/YAML-Prüfern verbinden – und welche Tools bewusst lokal bleiben.</description>
+    </item>
+    <item>
+      <title>Videos lokal im Browser schneiden, aufhellen, vertonen &amp; betiteln (ohne Upload, ohne Wasserzeichen)</title>
+      <link>https://carloslucas.de/de/scrum-news/videos-lokal-im-browser-schneiden-aufhellen-vertonen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/videos-lokal-im-browser-schneiden-aufhellen-vertonen/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Tool-Leitfaden · Video &amp; Datenschutz</category>
+      <description>Sprint-Review-Aufnahmen kürzen, Denkpausen herausschneiden, dunkle Webcams oder alte VHS-Mitschnitte aufhellen, eigene Tonspur wechseln und animierte Titel einblenden – 100 % lokal im Browser.</description>
+    </item>
+    <item>
+      <title>Unscharfe Logos &amp; Whiteboard-Fotos lokal in saubere SVG-Vektoren umwandeln (ohne Upload)</title>
+      <link>https://carloslucas.de/de/scrum-news/png-jpg-zu-svg-vektorisieren-lokal-im-browser/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/png-jpg-zu-svg-vektorisieren-lokal-im-browser/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Tool-Leitfaden · Vektorgrafik &amp; Datenschutz</category>
+      <description>PNG-, JPG- und WebP-Logos, Icons oder fotografierte Scrum-Whiteboards per WebAssembly 100 % lokal im Browser in scharfe SVG-Vektorgrafiken umwandeln – ohne Konto und ohne Wasserzeichen.</description>
+    </item>
+    <item>
+      <title>Grüner Punkt, roter Stau: Warum Präsenzkontrolle im Homeoffice scheitert</title>
+      <link>https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/remote-teams-gruener-punkt-roter-stau/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: Remote &amp; Hybrid ohne Kontrollwahn · Teil 1 von 3</category>
+      <description>Teil 1 der Serie Remote &amp; Hybrid ohne Kontrollwahn: Warum Teams-Punkte und Chat-Updates echte Blockaden in Einkauf und HR verdecken und wie ein Board Abhilfe schafft.</description>
+    </item>
+    <item>
+      <title>„Hast du kurz zwei Minuten?“: Wie Remote-Teams Fokus schützen und wöchentlich liefern</title>
+      <link>https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/remote-teams-fokus-schuetzen-woechentlich-liefern/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: Remote &amp; Hybrid ohne Kontrollwahn · Teil 2 von 3</category>
+      <description>Teil 2 der Serie Remote &amp; Hybrid ohne Kontrollwahn: Wie Fachabteilungen Spontan-Anrufe beenden, Fokus-Fenster im Controlling schützen und Ergebnisse in Wochen-Scheiben liefern.</description>
+    </item>
+    <item>
+      <title>Kein Online-Quiz am Freitag: Wie im Remote-Team wirklich Vertrauen entsteht</title>
+      <link>https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/remote-teams-vertrauen-ohne-freitags-quiz/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: Remote &amp; Hybrid ohne Kontrollwahn · Teil 3 von 3</category>
+      <description>Teil 3 der Serie Remote &amp; Hybrid ohne Kontrollwahn: Warum Pflicht-Spiele am Freitag erschöpfen und wie gezieltes Pairing und kurze Retrospektiven echte Entlastung schaffen.</description>
+    </item>
+    <item>
+      <title>Scrum-Konferenzen 2027 weltweit: Verzeichnis mit Suchfunktion &amp; Kontinent-Empfehlungen</title>
+      <link>https://carloslucas.de/de/scrum-news/scrum-konferenzen-2027-weltweit/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrum-konferenzen-2027-weltweit/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Konferenzkalender 2027 · Weltweite Übersicht</category>
+      <description>Übersicht über 26 Scrum- und Agile-Konferenzen 2027 in Europa, Nordamerika, Südamerika, Asien und Afrika mit Live-Suche nach Ort, Land, Zeitraum und Location sowie fundierter Empfehlung pro Kontinent.</description>
+    </item>
+    <item>
+      <title>Tötet Agentic AI Scrum? Nur die Beschäftigungstherapie.</title>
+      <link>https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/agentic-ai-scrum-nicht-tot/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Essay · Agentic AI &amp; Scrum außerhalb der IT</category>
+      <description>Mit Agentic AI liefern kleine Teams in Tagen, wofür früher Monate nötig waren. Warum ein stärkerer Motor weder Lenkrad noch Bremsen ersetzt.</description>
+    </item>
+    <item>
+      <title>Der Product Owner im KI-Zeitalter: Vom Bestellannehmer zum strategischen Filter</title>
+      <link>https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/ki-und-product-owner-vom-bestellannehmer-zum-filter/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: KI &amp; Agile Rollen · Teil 1 von 4</category>
+      <description>Wenn KI in Sekunden Ideen und Texte erzeugt, zählt beim Product Owner im Scrum nicht mehr das Aufschreiben, sondern das konsequente Filtern für Nicht-IT-Teams.</description>
+    </item>
+    <item>
+      <title>Der Scrum Master im KI-Zeitalter: Vom Regel-Wächter zum Beschützer von Ruhe und Fokus</title>
+      <link>https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/ki-und-scrum-master-ruhe-im-sturm/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: KI &amp; Agile Rollen · Teil 2 von 4</category>
+      <description>Wenn KI Termine, Checklisten und Protokolle übernimmt, wird der Scrum Master frei für das Wesentliche: psychologische Sicherheit, Konfliktlösung und echte Ruhe im Sturm.</description>
+    </item>
+    <item>
+      <title>Das Umsetzungsteam im KI-Zeitalter: Von der Fleißarbeit zur echten Fachkompetenz</title>
+      <link>https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/ki-und-scrum-team-von-fleissarbeit-zu-fachkompetenz/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: KI &amp; Agile Rollen · Teil 3 von 4</category>
+      <description>Wenn KI Entwürfe, Analysen und Vorlagen in Sekunden liefert, steigt der Wert echter Fachkompetenz: Urteilskraft, Zusammenführung und Qualitätsverantwortung im Scrum-Team.</description>
+    </item>
+    <item>
+      <title>Das große Ganze im KI-Zeitalter: Warum agile Rollen jetzt erst richtig ernst werden</title>
+      <link>https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/ki-und-agile-rollen-zusammenspiel-ohne-hype/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Serie: KI &amp; Agile Rollen · Teil 4 von 4</category>
+      <description>Abschluss der Serie „KI &amp; Agile Rollen“: Wie Product Owner, Scrum Master und Team im KI-Zeitalter ruhig ineinandergreifen, plus 3 Realitätscheck-Fragen für Nicht-IT-Teams.</description>
+    </item>
+    <item>
+      <title>Freitag, 16:40 Uhr: „XSD-Validierung fehlgeschlagen“: Wie Fachbereiche fehlerhafte XML-Dateien selbst lösen</title>
+      <link>https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/xml-xsd-schema-pruefung-fuer-fachabteilungen/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · EDI, Rechnungen &amp; Datenqualität</category>
+      <description>Warum E-Rechnungen und Lieferantenportale XML-Bestellungen mit XSD-Fehlern ablehnen und wie Scrum- und Fachabteilungen den Fehler lokal in der richtigen Zeile beheben.</description>
+    </item>
+    <item>
+      <title>Warum Prozess-Kästchen in PowerPoint nerven: PlantUML, Mermaid &amp; alle 9 Diagrammtypen menschlich erklärt</title>
+      <link>https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/plantuml-mermaid-prozessdiagramme-erklaert/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Prozess- &amp; UML-Diagramme</category>
+      <description>Schluss mit verrutschten Pfeilen in Visio und PowerPoint: Wie PlantUML, Mermaid und alle 9 Diagrammtypen plus Swimlanes Scrum- und Fachabteilungen Arbeit sparen.</description>
+    </item>
+    <item>
+      <title>Die IT schickt eine „.yaml“-Datei? Wie Fachabteilungen Swagger &amp; OpenAPI ohne Code verstehen</title>
+      <link>https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/yaml-openapi-swagger-fuer-fachabteilungen/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Schnittstellen &amp; Daten</category>
+      <description>Warum Entwickler YAML statt Excel schicken, was GET, POST und required bedeuten und wie Scrum- und Fachabteilungen OpenAPI-Dateien sicher lokal lesen.</description>
+    </item>
+    <item>
+      <title>38 offene Aufgaben am Montagmorgen? Warum ein einfaches Kanban-Board teure Software schlägt</title>
+      <link>https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/montagmorgen-kanban-wip-limits/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Sichtbare Arbeit &amp; Flow</category>
+      <description>Wie 4 klare Spalten, Kartenfarben und ein WIP-Limit im Scrum- und Büroalltag verhindern, dass alle Aufgabe 39 anfangen, bevor Aufgabe 1 wirklich fertig ist.</description>
+    </item>
+    <item>
+      <title>Warum „kostenlose“ QR-Codes nach 14 Tagen tot sind (und wie du sichere Logo-QR-Codes als PNG, JPG &amp; SVG erstellst)</title>
+      <link>https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/sichere-qr-codes-png-jpg-svg-ohne-abofalle/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Workshops &amp; Druck</category>
+      <description>Schluss mit der 14-Tage-Abo-Falle auf Handouts und Scrum-Workshop-Unterlagen: Statische QR-Codes mit Logo, ECC-Level H und lokalem PNG-, JPG- &amp; SVG-Export.</description>
+    </item>
+    <item>
+      <title>Warum aus dem 15-Minuten-Daily ein 45-Minuten-Status-Meeting wird (und wie ihr es zurückholt)</title>
+      <link>https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/15-minuten-daily-ohne-statusbericht/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Scrum-Meetings</category>
+      <description>Weshalb Teams im Daily Scrum ihre Termine vorlesen statt Engpässe zu lösen, und wie ein fairer Grün/Rot-Puffer samt Parkplatz-Liste den 15-Minuten-Fokus zurückbringt.</description>
+    </item>
+    <item>
+      <title>Anhang zu groß? So verkleinerst du MP3s &amp; MP4-Videos sicher, ohne Firmen-Aufnahmen hochzuladen</title>
+      <link>https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/mp3-verkleinern-mp4-umwandeln-lokal-im-browser/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Audio &amp; Datenschutz</category>
+      <description>Warum 30-Minuten-Aufnahmen aus Workshops und Scrum-Reviews am E-Mail-Limit scheitern und wie du MP3 oder MP4 sicher und 100 % lokal im Browser verkleinerst.</description>
+    </item>
+    <item>
+      <title>Warum in eurer Retrospektive niemand mehr etwas sagt (und 4 Fragen, die wirklich helfen)</title>
+      <link>https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/retrospektiven-jenseits-was-lief-gut/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Sprint-Retrospektiven</category>
+      <description>Wenn „Was lief gut, was lief schlecht?“ nach drei Sprints nur noch Schweigen erzeugt, bringen gezielte Scrum-Retrospektive-Karten für Nicht-IT-Teams echte Verbesserungen.</description>
+    </item>
+    <item>
+      <title>Warum erfahrene Führungskräfte in Scrum-Prüfungen stolpern (4 Büro-Reflexe im Test)</title>
+      <link>https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrum-pruefungsfallen-fuer-nicht-it-teams/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Leitfaden · Scrum-Zertifizierung &amp; Alltag</category>
+      <description>Weshalb gestandene Fach- und Projektleiter bei PSM-I- und CSPO-Scrum-Fragen danebenliegen: 4 typische Büro-Reflexe, die dem Scrum Guide widersprechen.</description>
+    </item>
+    <item>
+      <title>Verdeckte Zeitfresser in Meetings: Warum Termin-Chaos mehr kostet als Scrum</title>
+      <link>https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/verdeckte-zeitfresser-meetings/</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxis-Essay · Zeit &amp; Fokus</category>
+      <description>Verspätete Starts, Themenwechsel in kleinen Calls und Termin-Verschiebungen kosten ganze Tage. Berechne deinen realen Zeitverlust im Vergleich zum festen Scrum-Takt.</description>
+    </item>
+    <item>
+      <title>Scrum-Jahresrückblick 2026: Weniger Hype in der IT, mehr Nutzen in den Fachbereichen</title>
+      <link>https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrum-jahresrueckblick-2026/</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Jahresrückblick 2026 · Globale Praxis-Analyse</category>
+      <description>Faktenbasierter Scrum-Jahresrückblick 2026 für Europa, Nordamerika, Südamerika und Asien: Warum starre Rituale in der IT schrumpfen, während Fachabteilungen, Einkauf, HR und Verwaltung auf Scrum setzen.</description>
+    </item>
+    <item>
+      <title>Scrum mit 30 Leuten, 12 Legacy-Systemen und täglichem Feuerlöschen</title>
+      <link>https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/</link>
+      <guid isPermaLink="true">https://carloslucas.de/de/scrum-news/scrum-30-personen-legacy-systeme/</guid>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Praxisleitfaden · Scrum jenseits der Lehrbücher</category>
+      <description>Ein praxisnaher Field Blueprint für Scrum in einem gemischten 30-Personen-Bereich aus Fachseite und Technik mit 12 Legacy-Systemen, täglichen Bränden, Zeitnot und Urlaubs-Engpässen.</description>
+    </item>
+  </channel>
+</rss>

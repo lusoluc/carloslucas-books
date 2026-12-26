@@ -314,12 +314,12 @@
       try {
         lastRaw = window.sessionStorage.getItem('nh_last_cover');
       } catch (_) {}
-      var lastIdx = (lastRaw !== null && /^\d+$/.test(lastRaw)) ? parseInt(lastRaw, 10) : -1;
-      var pool = [];
-      for (var i = 0; i < covers.length; i++) {
-        if (i !== lastIdx) pool.push(i);
+      if (lastRaw !== null && /^\d+$/.test(lastRaw)) {
+        var lastIdx = parseInt(lastRaw, 10);
+        currentCover = (lastIdx + 1) % covers.length;
+      } else {
+        currentCover = 0;
       }
-      currentCover = pool[Math.floor(Math.random() * pool.length)];
     }
 
     try {

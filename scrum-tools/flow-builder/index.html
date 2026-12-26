@@ -14,7 +14,12 @@
   <meta property="og:url" content="https://carloslucas.de/scrum-tools/flow-builder/">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Process &amp; UML Flow Builder (9 Diagram Types &amp; Swimlanes) | Carlos Lucas">
+  <meta name="twitter:description" content="Click-and-drop process and UML diagram builder: Activity (+ Swimlanes), Sequence, Use Case, Class, Object, Component, Deployment, State Machine, and Timing. 100% local.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
 {
@@ -2889,9 +2894,7 @@
               var cleanCode = lastImportSource.kind === 'plantuml'
                 ? document.getElementById('txt-puml').value
                 : document.getElementById('txt-mmd').value;
-              if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(cleanCode);
-              }
+              copySafe(cleanCode);
               clearDiagnostics();
               showStatus(isDe ? 'Code automatisch bereinigt & in die Zwischenablage kopiert!' : 'Code auto-fixed & copied to clipboard!');
             }
@@ -3013,13 +3016,33 @@
         var raw = document.getElementById('txt-mmd').value;
         applyParsedResult(parseMermaid(raw, false), 'mermaid', raw);
       });
+      function copySafe(text, done) {
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(text, done);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done || function () {}, done || function () {});
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          if (done) done();
+        }
+      }
+
       document.getElementById('btn-copy-puml').addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(document.getElementById('txt-puml').value);
-        showStatus(uiDict[state.lang].copiedCode);
+        copySafe(document.getElementById('txt-puml').value, function () {
+          showStatus(uiDict[state.lang].copiedCode);
+        });
       });
       document.getElementById('btn-copy-mmd').addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(document.getElementById('txt-mmd').value);
-        showStatus(uiDict[state.lang].copiedCode);
+        copySafe(document.getElementById('txt-mmd').value, function () {
+          showStatus(uiDict[state.lang].copiedCode);
+        });
       });
 
       document.getElementById('btn-svg').addEventListener('click', function () {
@@ -3062,8 +3085,9 @@
         url.searchParams.delete('lang');
         url.hash = (state.lang && state.lang !== 'en') ? ('lang=' + state.lang) : '';
         url.searchParams.set('f', encodeFlow());
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url.toString());
-        showStatus(uiDict[state.lang].copiedLink);
+        copySafe(url.toString(), function () {
+          showStatus(uiDict[state.lang].copiedLink);
+        });
       });
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 
@@ -3092,5 +3116,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

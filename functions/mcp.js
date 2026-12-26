@@ -145,8 +145,8 @@ const TOOL_DEFINITIONS = [
       properties: {
         deck: {
           type: 'string',
-          enum: ['all', 'roles', 'events', 'artifacts'],
-          description: 'Filter scenarios by Scrum deck (default: all).',
+          enum: ['all', 'roles', 'events', 'value', 'daily'],
+          description: 'Filter scenarios by Scrum deck (roles, events, value, daily, or all; default: all).',
         },
         question_id: {
           type: 'integer',

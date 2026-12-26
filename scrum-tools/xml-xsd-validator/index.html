@@ -14,7 +14,12 @@
   <meta property="og:url" content="https://carloslucas.de/scrum-tools/xml-xsd-validator/">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="XML vs. XSD Schema Validator (100% Local) | Carlos Lucas">
+  <meta name="twitter:description" content="Validate business XML against XSD schemas safely in your browser with plain-language error reports and zero server uploads.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
 {
@@ -208,7 +213,9 @@
           <div class="xv-group">
             <button type="button" class="xv-btn is-primary" id="btn-validate">Validate XML vs. XSD</button>
             <button type="button" class="xv-btn is-navy" id="btn-format-xml">Format XML</button>
+            <button type="button" class="xv-btn" id="btn-copy-report">Copy Report</button>
             <button type="button" class="xv-btn" id="btn-print">Print Report</button>
+            <span class="xv-lbl" id="xv-copy-status" role="status" aria-live="polite" style="color:#1D6B44;"></span>
           </div>
         </div>
 
@@ -378,7 +385,7 @@
           bookHref: '/es/', newsHref: '/es/scrum-news/', sheetHref: '/es/#scrum-cheatsheet',
           lblTpl: 'Ejemplo:', tplOrder: 'Pedido de repuestos (Válido)', tplInv: 'Factura (Válida)', tplBrk: 'XML con errores (Prueba)',
           btnOpenXml: 'Cargar .xml', btnOpenXsd: 'Cargar .xsd', btnVal: 'Validar XML vs. XSD', btnFmt: 'Formatear XML', btnPrint: 'Imprimir informe',
-          lblXml: 'Documento XML (máx. 2 MB)', liveBadge: 'Verificação ao vivo', lineLbl: 'Linha', liveBadge: 'Comprobación en vivo', lineLbl: 'Línea', lblXsd: 'Esquema XSD (máx. 2 MB)',
+          lblXml: 'Documento XML (máx. 2 MB)', liveBadge: 'Comprobación en vivo', lineLbl: 'Línea', lblXsd: 'Esquema XSD (máx. 2 MB)',
           lblSchemaSum: 'Reglas del XSD de un vistazo (Obligatorios y tipos)',
           validTitle: 'Válido: el XML cumple el esquema XSD',
           validDesc: 'XML bien formado y todas las reglas XSD comprobadas son correctas.',
@@ -405,7 +412,7 @@
           bookHref: '/pt/', newsHref: '/pt/scrum-news/', sheetHref: '/pt/#scrum-cheatsheet',
           lblTpl: 'Exemplo:', tplOrder: 'Encomenda de peças (Válido)', tplInv: 'Fatura (Válida)', tplBrk: 'XML com erros (Teste)',
           btnOpenXml: 'Carregar .xml', btnOpenXsd: 'Carregar .xsd', btnVal: 'Validar XML vs. XSD', btnFmt: 'Formatar XML', btnPrint: 'Imprimir relatório',
-          lblXml: 'Documento XML (máx. 2 MB)', liveBadge: 'Verificação ao vivo', lineLbl: 'Linha', liveBadge: 'Comprobación en vivo', lineLbl: 'Línea', lblXsd: 'Esquema XSD (máx. 2 MB)',
+          lblXml: 'Documento XML (máx. 2 MB)', liveBadge: 'Verificação ao vivo', lineLbl: 'Linha', lblXsd: 'Esquema XSD (máx. 2 MB)',
           lblSchemaSum: 'Regras XSD num relance (Obrigatórios e tipos)',
           validTitle: 'Válido: o XML cumpre o esquema XSD',
           validDesc: 'XML bem formado e todas as regras XSD verificadas estão corretas.',
@@ -871,6 +878,8 @@
         document.getElementById('btn-open-xsd').textContent = t.btnOpenXsd;
         document.getElementById('btn-validate').textContent = t.btnVal;
         document.getElementById('btn-format-xml').textContent = t.btnFmt;
+        var copyRepLabels = { en: 'Copy Report', de: 'Bericht kopieren', es: 'Copiar informe', pt: 'Copiar relatório', lt: 'Kopijuoti ataskaitą' };
+        document.getElementById('btn-copy-report').textContent = copyRepLabels[state.lang] || copyRepLabels.en;
         document.getElementById('btn-print').textContent = t.btnPrint;
         document.getElementById('lbl-xml').textContent = t.lblXml;
         document.getElementById('lbl-live').textContent = t.liveBadge;
@@ -890,6 +899,24 @@
         document.getElementById('book-bridge-link').setAttribute('href', t.sheetHref);
         document.getElementById('footer-tools-link').setAttribute('href', toolHref('/scrum-tools/', state.lang));
         document.getElementById('footer-book-link').setAttribute('href', t.bookHref);
+      }
+
+      function copySafe(text, done) {
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(text, done);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
       }
 
       document.querySelectorAll('.lang-pill').forEach(function (btn) {
@@ -929,6 +956,22 @@
         document.getElementById('xsd-gutter').scrollTop = this.scrollTop;
       });
       window.addEventListener('resize', updateGutter);
+      document.getElementById('btn-copy-report').addEventListener('click', function () {
+        var title = document.getElementById('xv-res-title').textContent;
+        var desc = document.getElementById('xv-res-desc').textContent;
+        var errs = [];
+        document.querySelectorAll('#xv-err-list li').forEach(function (li) {
+          errs.push('- ' + li.textContent.replace(/\s+/g, ' ').trim());
+        });
+        var locUrl = 'https://carloslucas.de' + toolHref('/scrum-tools/xml-xsd-validator/', state.lang);
+        var report = [title, desc].concat(errs).concat(['', locUrl]).join('\n');
+        var okMsg = { en: 'Report copied!', de: 'Bericht kopiert!', es: '¡Informe copiado!', pt: 'Relatório copiado!', lt: 'Ataskaita nukopijuota!' };
+        copySafe(report, function () {
+          var st = document.getElementById('xv-copy-status');
+          st.textContent = okMsg[state.lang] || okMsg.en;
+          setTimeout(function () { st.textContent = ''; }, 2400);
+        });
+      });
       document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
 
       document.getElementById('btn-open-xml').addEventListener('click', function () { document.getElementById('file-xml').click(); });
@@ -958,5 +1001,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

@@ -337,6 +337,140 @@
   color: var(--white);
 }
 
+/* New to Scrum? 3-Step Onboarding Rail */
+.nh-start-rail {
+  background: var(--bg-paper);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-red);
+  border-radius: 4px;
+  padding: 0.9rem 1.05rem;
+  margin: 0 0 1.2rem;
+}
+
+.nh-start-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.nh-start-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent-red);
+}
+
+.nh-start-sub {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.nh-start-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.72rem;
+}
+
+.nh-start-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  padding: 0.72rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.38rem;
+}
+
+.nh-start-step-num {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-navy);
+}
+
+.nh-start-step h2 {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.28;
+  color: var(--brand-navy);
+  margin: 0.1rem 0 0.2rem;
+}
+
+.nh-start-step p {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.44;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.nh-start-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.38rem 0.62rem;
+  margin-top: 0.35rem;
+}
+
+.nh-start-link {
+  font-family: var(--font-sans);
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  text-decoration: none;
+}
+
+.nh-start-link:hover {
+  color: var(--brand-navy);
+  text-decoration: underline;
+}
+
+.nh-rss-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.18rem 0.5rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-muted);
+  background: var(--bg-paper);
+  color: var(--brand-navy);
+  text-decoration: none;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.nh-rss-pill:hover {
+  background: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.nh-stay-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  margin-top: 0.65rem;
+}
+
+@media (max-width: 820px) {
+  .nh-start-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Single-Row Filter Tabs & Search Bar */
 .nh-filter-bar {
   display: flex;

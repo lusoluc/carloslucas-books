@@ -31,8 +31,9 @@
   <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
   <link rel="stylesheet" href="/assets/legacy-articles.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/article-ux.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -90,13 +91,18 @@
   <main id="main-content" class="doc-band">
     <div class="container">
       <article class="doc-sheet">
+        <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+          <a href="/de/">Das Buch</a> / <a href="/de/scrum-news/">News</a> / <span>Verdeckte Zeitfresser in Meetings</span>
+        </nav>
+
         <span class="eyebrow">Praxis-Essay · Zeit &amp; Fokus</span>
         <h1>Verdeckte Zeitfresser in Meetings: Warum Termin-Chaos mehr kostet als Scrum</h1>
         <p class="article-meta">
           Von Carlos Lucas &middot; 27. November 2026 &middot; Lesen auf
           <a href="/scrum-news/hidden-meeting-time-drains/">English</a>,
           <a href="/es/scrum-news/ladrones-ocultos-tiempo-reuniones/">Español</a>,
-          <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">Português</a>
+          <a href="/pt/scrum-news/ladroes-ocultos-tempo-reunioes/">Português</a>,
+          <a href="/lt/scrum-news/paslepti-laiko-vagys-susirinkimuose/">Lietuvių</a>
         </p>
 
         <p class="doc-lead">
@@ -202,6 +208,15 @@
               </table>
             </div>
           </div>
+
+          <div class="aux-result-share-bar" id="calc-share-bar">
+            <span class="aux-result-share-prompt">Zeige diese Rechnung direkt deinem Team oder deiner Leitung:</span>
+            <div class="aux-result-share-actions">
+              <button type="button" class="aux-share-action-btn is-primary" id="calc-share-btn">Meine Rechnung teilen</button>
+              <button type="button" class="aux-share-action-btn" id="calc-copy-btn">Zahlen kopieren</button>
+              <span class="aux-share-status" id="calc-share-status" aria-live="polite"></span>
+            </div>
+          </div>
         </section>
 
         <h2>So holst du diese Stunden am Montagmorgen zurück</h2>
@@ -222,6 +237,11 @@
             <a href="/sample/" class="closing-buy-btn is-ghost">Kapitel 1 gratis lesen (EN)</a>
           </div>
         </aside>
+
+        <nav class="article-footer-nav" aria-label="Artikelnavigation">
+          <a href="/de/scrum-news/">&larr; Alle News &amp; Praxisleitfäden</a>
+          <a href="/de/scrum-news/15-minuten-daily-ohne-statusbericht/">Weiter: 15-Minuten-Daily ohne Statustheater &rarr;</a>
+        </nav>
       </article>
     </div>
   </main>
@@ -334,8 +354,49 @@
       });
 
       recalc();
+
+      var shareBtn = document.getElementById('calc-share-btn');
+      var copyBtn = document.getElementById('calc-copy-btn');
+      var shareStatus = document.getElementById('calc-share-status');
+      function buildCalcSummary() {
+        var t = document.getElementById('in-team').value || '6';
+        var w = document.getElementById('in-weeks').value || '2';
+        var d = (document.getElementById('leg-drains').textContent || '').trim();
+        var g = (document.getElementById('cmp-gain').textContent || '').trim();
+        return 'Verdeckte Meeting-Zeitfresser ({team} Personen, {weeks} Wo.): {drains} verloren. {gain} Selbst berechnen:'.replace('{team}', t).replace('{weeks}', w).replace('{drains}', d).replace('{gain}', g);
+      }
+      function copyCalcText(text) {
+        function done() {
+          if (shareStatus) { shareStatus.textContent = 'Kopiert \u2713'; window.setTimeout(function () { shareStatus.textContent = ''; }, 2200); }
+        }
+        if (window.clShare && typeof window.clShare.copy === 'function') { try { window.clShare.copy(text, shareStatus); done(); return; } catch (_) {} }
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done).catch(done); }
+        else {
+          var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (_) {} document.body.removeChild(ta); done();
+        }
+      }
+      if (shareBtn) {
+        shareBtn.addEventListener('click', function () {
+          var can = document.querySelector('link[rel="canonical"]');
+          var url = ((can && can.getAttribute('href')) || window.location.href).split('#')[0];
+          var title = (document.querySelector('h1') && document.querySelector('h1').textContent.trim()) || document.title;
+          var summary = buildCalcSummary();
+          if (window.clShare && typeof window.clShare.open === 'function') { window.clShare.open({ title: title, text: summary, url: url, lang: 'de' }); }
+          else if (navigator.share) { navigator.share({ title: title, text: summary, url: url }).catch(function () {}); }
+          else { copyCalcText(summary + ' ' + url); }
+        });
+      }
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var can = document.querySelector('link[rel="canonical"]');
+          var url = ((can && can.getAttribute('href')) || window.location.href).split('#')[0];
+          copyCalcText(buildCalcSummary() + ' ' + url);
+        });
+      }
     })();
   </script>
-  <script src="/assets/article-share.js?v=20261217b" defer></script>
+  <script src="/assets/article-share.js?v=20261225b" defer></script>
+  <script src="/assets/article-ux.js?v=20261225b" defer></script>
 </body>
 </html>

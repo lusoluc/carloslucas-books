@@ -1831,6 +1831,9 @@
       state.lastResultUrl = URL.createObjectURL(res.blob);
       var baseName = (activeClip() ? activeClip().name.replace(/\.[^.]+$/, '') : 'audio') + '-clean.wav';
       $('exp-result-box').classList.remove('is-hidden');
+      if ($('ve-post-share') && window.clToolCompanion) {
+        window.clToolCompanion.renderSharePills($('ve-post-share'), { lang: state.lang });
+      }
       $('exp-result-video').classList.add('is-hidden');
       $('exp-result-video').removeAttribute('src');
       $('exp-result-meta').textContent =
@@ -1916,6 +1919,9 @@
       var outName = stem + (isTestClip ? '-5s-preview.' : '-edited.') + res.ext;
 
       $('exp-result-box').classList.remove('is-hidden');
+      if ($('ve-post-share') && window.clToolCompanion) {
+        window.clToolCompanion.renderSharePills($('ve-post-share'), { lang: state.lang });
+      }
       var resVid = $('exp-result-video');
       resVid.classList.remove('is-hidden');
       resVid.src = state.lastResultUrl;
@@ -2446,6 +2452,20 @@
     $('ui-back-tools').textContent = x.backTools;
     $('ui-back-tools').setAttribute('href', x.toolsHref);
     $('ui-thanks-guide-note').innerHTML = d.thanksGuideNote;
+    var postCopy = {
+      en: ['Exported locally with zero watermarks? Share this studio with a colleague:', 'Read Chapter 1 Free', 'Paperback on Amazon ($12.99)', 'Kindle ($8.99) \u00b7 Free with KU'],
+      de: ['Lokal und ohne Wasserzeichen exportiert? Teile dieses Studio mit dem Team:', 'Kapitel 1 gratis lesen (EN)', 'Taschenbuch auf Amazon (EN)', 'Kindle & Kindle Unlimited (EN)'],
+      es: ['\u00bfExportado en local sin marcas de agua? Comparte este estudio con tu equipo:', 'Leer Cap\u00edtulo 1 gratis (EN)', 'Tapa blanda en Amazon (EN)', 'Kindle y Kindle Unlimited (EN)'],
+      pt: ['Exportado localmente sem marcas de \u00e1gua? Partilha este est\u00fadio com a equipa:', 'Ler Cap\u00edtulo 1 gr\u00e1tis (EN)', 'Capa mole na Amazon (EN)', 'Kindle e Kindle Unlimited (EN)'],
+      lt: ['Eksportuota vietoje be vandens \u017eenkl\u0173? Pasidalink \u0161ia studija su kolegomis:', 'Skaityti 1 skyri\u0173 nemokamai (EN)', 'Popierin\u0117 knyga Amazon (EN)', 'Kindle ir Kindle Unlimited (EN)']
+    }[state.lang] || ['Exported locally with zero watermarks? Share this studio with a colleague:', 'Read Chapter 1 Free', 'Paperback on Amazon ($12.99)', 'Kindle ($8.99) \u00b7 Free with KU'];
+    if ($('ve-post-title')) $('ve-post-title').textContent = postCopy[0];
+    if ($('ve-post-sample')) $('ve-post-sample').textContent = postCopy[1];
+    if ($('ve-post-pb')) { $('ve-post-pb').textContent = postCopy[2]; $('ve-post-pb').setAttribute('href', '/go/paperback?src=video-editor&lang=' + state.lang); }
+    if ($('ve-post-kd')) { $('ve-post-kd').textContent = postCopy[3]; $('ve-post-kd').setAttribute('href', '/go/kindle?src=video-editor&lang=' + state.lang); }
+    if ($('ve-post-share') && window.clToolCompanion) {
+      window.clToolCompanion.renderSharePills($('ve-post-share'), { lang: state.lang });
+    }
     var licEl = $('ui-license-note');
     licEl.textContent = x.licensePrefix;
     var licLink = document.createElement('a');
@@ -3126,12 +3146,29 @@
     // Backlink copy
     $('btn-copy-bl').addEventListener('click', function () {
       var txt = $('bl-code-snippet').textContent;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).catch(function () {});
+      function markCopied() {
+        var st = $('bl-copy-status');
+        st.classList.remove('is-hidden');
+        setTimeout(function () { st.classList.add('is-hidden'); }, 2200);
       }
-      var st = $('bl-copy-status');
-      st.classList.remove('is-hidden');
-      setTimeout(function () { st.classList.add('is-hidden'); }, 2200);
+      if (window.clToolCompanion && window.clToolCompanion.copyText) {
+        window.clToolCompanion.copyText(txt, markCopied);
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(markCopied, markCopied);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(ta);
+        markCopied();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', function () {
+      if ($('ve-post-share') && window.clToolCompanion) {
+        window.clToolCompanion.renderSharePills($('ve-post-share'), { lang: state.lang });
+      }
     });
 
     // Language switcher pills

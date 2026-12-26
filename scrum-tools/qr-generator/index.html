@@ -16,9 +16,14 @@
   <meta property="og:description" content="100% local browser QR code generator with logo/image overlay, rounded & dot styles, ECC Level H, live scan check, and PNG/JPG/SVG export.">
   <meta property="og:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
   <meta property="og:image:alt" content="The Number on the Wall: Practical Scrum Beyond IT by Carlos Lucas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Safe QR Code Generator (PNG, JPG &amp; SVG, Logo &amp; Scan Check) | Carlos Lucas">
+  <meta name="twitter:description" content="100% local browser QR code generator with logo/image overlay, rounded &amp; dot styles, ECC Level H, live scan check, and PNG/JPG/SVG export.">
+  <meta name="twitter:image" content="https://carloslucas.de/assets/og-the-number-on-the-wall.jpg">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.min.css?v=20261217b">
+  <link rel="stylesheet" href="/assets/style.min.css?v=20261225b">
+  <link rel="stylesheet" href="/assets/tool-companion.min.css?v=20261225b">
 
   <script type="application/ld+json">
   {
@@ -1242,12 +1247,22 @@
 
       document.getElementById('btn-copy-bl').addEventListener('click', function () {
         var snippet = document.getElementById('bl-code').textContent;
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(snippet);
+        function onDone() {
+          var st = document.getElementById('bl-status');
+          st.textContent = uiDict[state.lang].blCopied;
+          setTimeout(function () { st.textContent = ''; }, 2200);
         }
-        var st = document.getElementById('bl-status');
-        st.textContent = uiDict[state.lang].blCopied;
-        setTimeout(function () { st.textContent = ''; }, 2200);
+        if (window.clToolCompanion && window.clToolCompanion.copyText) {
+          window.clToolCompanion.copyText(snippet, onDone);
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(snippet).then(onDone, onDone);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = snippet; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta); onDone();
+        }
       });
 
       document.getElementById('btn-download').addEventListener('click', function () {
@@ -1288,5 +1303,6 @@
       });
     })();
   </script>
+  <script src="/assets/tool-companion.js?v=20261225b" defer></script>
 </body>
 </html>

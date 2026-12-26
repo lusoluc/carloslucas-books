@@ -21,6 +21,67 @@
   margin-bottom: 0.5rem;
 }
 
+.klartext-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.klartext-search-input {
+  flex: 1 1 240px;
+  min-width: 0;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  padding: 0.46rem 0.78rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 3px;
+  background: var(--bg-card);
+  color: var(--text-main);
+}
+
+.klartext-search-input:focus {
+  outline: 2px solid var(--brand-navy);
+  outline-offset: 1px;
+  border-color: var(--brand-navy);
+}
+
+.klartext-search-count {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.klartext-search-empty {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.4rem;
+  padding: 0.85rem 1.05rem;
+  background: var(--bg-paper);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-red);
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.klartext-search-empty.is-visible {
+  display: flex;
+}
+
+.term-accordion.is-search-hidden {
+  display: none;
+}
+
 .filter-toolbar {
   display: flex;
   flex-wrap: wrap;
